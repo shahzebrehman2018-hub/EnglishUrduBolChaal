@@ -156253,6 +156253,1390 @@
    "def": "Person, thing that cuts",
    "ur": "لباس کے لئے کپڑا قطع کرنے والا - کاٹنے والا - اچھی قسم کی پختہ اینٹ جو کاٹی جا سکے - جنگی جہاز کی کشتی -",
    "ex": []
+  },
+  {
+   "w": "Cutting",
+   "pron": "kut-ing",
+   "pos": "n.",
+   "def": "Excavation of high ground",
+   "ur": "بلند زمین کی کٹائی - تراش - کٹائی کھدائی - زمین کاری -",
+   "ex": []
+  },
+  {
+   "w": "Cutty-ie",
+   "pron": "kuti",
+   "pos": "adj. & n.",
+   "def": "Abnormally short",
+   "ur": "بونی عورت - بونا مرد - مختصر سا - ذرا سا - پینے کا چھوٹا پائپ -",
+   "ex": []
+  },
+  {
+   "w": "Cyanic",
+   "pron": "si-an-ik",
+   "pos": "adj.",
+   "def": "Blue",
+   "ur": "نیلا - نیلگوں -",
+   "ex": []
+  },
+  {
+   "w": "Cyanosis",
+   "pron": "sia-nə-sis",
+   "pos": "n.",
+   "def": "Blue discoloration",
+   "ur": "اکسیجن کی خون میں کمی - یرقان اسود - یرقان -",
+   "ex": []
+  },
+  {
+   "w": "Cycle",
+   "pron": "si-kl",
+   "pos": "n. & v.i.",
+   "def": "Recurrent period",
+   "ur": "ایام - چکر - گردش - دور - کامل دور - مجموعہ نظم - بائیسکل - گھومنا - چکر کھانا - بائیسکل چلانا -",
+   "ex": []
+  },
+  {
+   "w": "Cyclic",
+   "pron": "si-klik",
+   "pos": "adj.",
+   "def": "Recurring in cycles",
+   "ur": "گردش یا دور کے متعلق - دوری - قرن یا دور کے متعلق - حلقہ وار - مجموعہ نظم کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Cycloid",
+   "pron": "sī-kloid",
+   "pos": "n.",
+   "def": "Curve traced by a point",
+   "ur": "مستدیرہ - کروی شکل - دائرہ نما -",
+   "ex": []
+  },
+  {
+   "w": "Cyclone",
+   "pron": "sī-klōn",
+   "pos": "n.",
+   "def": "Violent hurricane",
+   "ur": "طوفان - گرد و باد - چکر دار ہوا - بہت تیز ہوا - آندھی -",
+   "ex": []
+  },
+  {
+   "w": "Cyclopaedia",
+   "pron": "sī-klo-pe-di-a",
+   "pos": "n.",
+   "def": "All embracing collection",
+   "ur": "جامع اللغات - مخزن علوم - مجموعہ علوم -",
+   "ex": []
+  },
+  {
+   "w": "Cyclopean-clopian",
+   "pron": "sīk-lo-pən",
+   "pos": "adj.",
+   "def": "Huge",
+   "ur": "جناتی - بہت بڑی - عظیم -",
+   "ex": []
+  },
+  {
+   "w": "Cyclops",
+   "pron": "sī-klop",
+   "pos": "n.",
+   "def": "One eyed giant",
+   "ur": "یونان کا افسانوی ایک آنکھ کا دیو -",
+   "ex": []
+  },
+  {
+   "w": "Cyclostyle",
+   "pron": "sī-klo-stil",
+   "pos": "n. & v.t.",
+   "def": "Apparatus printing copies",
+   "ur": "ایک کل جس سے قلمی تحریر کی نقلیں نکالتے ہیں - سٹیل چھاپہ -",
+   "ex": []
+  },
+  {
+   "w": "Cygnet",
+   "pron": "sig-nit",
+   "pos": "n.",
+   "def": "Young swan",
+   "ur": "قاز کا بچہ - ہنس کا بچہ -",
+   "ex": []
+  },
+  {
+   "w": "Cylinder",
+   "pron": "si-lin-dər",
+   "pos": "n.",
+   "def": "Roller shaped body",
+   "ur": "استوانہ - مختلف کلوں کا بیلن -",
+   "ex": []
+  },
+  {
+   "w": "Cylindrical",
+   "pron": "si-lin-dri-kal",
+   "pos": "adj.",
+   "def": "Cylinder shaped",
+   "ur": "استوانی - استوانہ نما -",
+   "ex": []
+  },
+  {
+   "w": "Cymar",
+   "pron": "si-mar",
+   "pos": "n.",
+   "def": "Woman's loose light garment",
+   "ur": "ڈھیلی کرتی - صدری - اوڑھنی -",
+   "ex": []
+  },
+  {
+   "w": "Cymbal",
+   "pron": "sim-bəl",
+   "pos": "n.",
+   "def": "Pair of bronze plates",
+   "ur": "جھنجھرے - جھنج - تھالی نما ساز -",
+   "ex": []
+  },
+  {
+   "w": "Cynic",
+   "pron": "sin-ik",
+   "pos": "adj. & n.",
+   "def": "Of cynic philosophers",
+   "ur": "ترشرو - روکھا - کلبیہ فلسفیوں کا - تارک لذات - خشک مزاج آدمی - کلبی -",
+   "ex": []
+  },
+  {
+   "w": "Cynicism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ترشروئی - لذات سے نفرت - کلبیت -",
+   "ex": []
+  },
+  {
+   "w": "Cynical",
+   "pron": "sin-i-k-əl",
+   "pos": "adj.",
+   "def": "Churlish",
+   "ur": "نوع انسان کی نیکی کا منکر - ترش رو - روکھا - سگ خو -",
+   "ex": []
+  },
+  {
+   "w": "Cynosure",
+   "pron": "sin-o-shoor",
+   "pos": "n.",
+   "def": "Pole star, Little Bear",
+   "ur": "مرکز کشش - رہنما تارا - قطب تارا -",
+   "ex": []
+  },
+  {
+   "w": "Cypher",
+   "pron": "si-fer",
+   "pos": "n.",
+   "def": "Cipher",
+   "ur": "دیکھو -",
+   "ex": []
+  },
+  {
+   "w": "Cypress",
+   "pron": "si-pres",
+   "pos": "n.",
+   "def": "Coniferous tree",
+   "ur": "صنوبر - سرو - شمشاد -",
+   "ex": []
+  },
+  {
+   "w": "Cyst",
+   "pron": "sist",
+   "pos": "n.",
+   "def": "Hollow organ, sac containing morbid matter",
+   "ur": "اسد مادے کی تھیلی - مثانہ - بیضہ دانی -",
+   "ex": []
+  },
+  {
+   "w": "Czar, Tsar",
+   "pron": "zar, Tzar",
+   "pos": "n.",
+   "def": "Emperor of Russia",
+   "ur": "شہنشاہ روس - زار روس -",
+   "ex": []
+  },
+  {
+   "w": "Czarin",
+   "pron": "a, zarina",
+   "pos": "n.",
+   "def": "Empress of Russia",
+   "ur": "ملکہ روس -",
+   "ex": []
+  },
+  {
+   "w": "Czarowich",
+   "pron": "zar-vich",
+   "pos": "n.",
+   "def": "Heir apparent of Russia",
+   "ur": "روس کا ولی عہد - ولیعہد روس -",
+   "ex": []
+  },
+  {
+   "w": "D",
+   "pron": "dē",
+   "pos": "n.",
+   "def": "Fourth letter of the English alphabet as well as Phoenician Hebrew, Greek and Latin",
+   "ur": "انگریزی حروف تہجی کا چوتھا حرف - بڑے سرگم کی دوسری سرق -",
+   "ex": []
+  },
+  {
+   "w": "Dab",
+   "pron": "dab",
+   "pos": "v.t.",
+   "def": "Hit feebly",
+   "ur": "برش کرنا - پچارہ پھیرنا - آہستہ سے لگانا - چپڑنا - کوچی یا گدی پھیرنا - تھپ تھپانا - تھپکنا - ٹھونک مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Dab",
+   "pron": "dab",
+   "pos": "n.",
+   "def": "Slight but undecided sudden blow",
+   "ur": "تھپکی - دھول - دھپا - چپارا - اسفنج یا گدی کا آہستہ آہستہ پھیرنا - (بول چال) کامل - ماہر - استاد - کاریگر -",
+   "ex": []
+  },
+  {
+   "w": "Dabble",
+   "pron": "dab-l",
+   "pos": "v.t. & n.",
+   "def": "Wet, moisten, splash",
+   "ur": "گیلا کرنا - بھگونا - تر کرنا - چھڑکنا - پانی میں کھیلنا - سرسری طور پر دل بہلانے کے لئے کوئی کام کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dabbler",
+   "pron": "Dab-lər",
+   "pos": "n.",
+   "def": "One who dabbles",
+   "ur": "اناڑی - نیم حکیم - کیچڑ پانی میں کھیلنے والا - کام کو بے توجہی سے کرنے والا - دل بہلاوے کے لئے کام کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Dab-chik",
+   "pron": "dab-chik",
+   "pos": "n.",
+   "def": "Water bird, grebe",
+   "ur": "مرغابی - بن ڈبکی - ایک آبی پرندہ -",
+   "ex": []
+  },
+  {
+   "w": "Dabster",
+   "pron": "dab-star",
+   "pos": "n.",
+   "def": "Clever",
+   "ur": "لیپنے والا - بہدا روغن کرنے والا - ہوشیار - کامل - ہنر مند - چالاک -",
+   "ex": []
+  },
+  {
+   "w": "Dace",
+   "pron": "das",
+   "pos": "n.",
+   "def": "Small fresh water fish",
+   "ur": "چھوٹی چمکیلی مچھلی - چھوٹی دریائی مچھلی -",
+   "ex": []
+  },
+  {
+   "w": "Dacoit",
+   "pron": "da-koit",
+   "pos": "n.",
+   "def": "Robber",
+   "ur": "قزاق - مسلح ڈاکو - راہزن - ڈاکو -",
+   "ex": []
+  },
+  {
+   "w": "Dacoity",
+   "pron": "da-koiti",
+   "pos": "n.",
+   "def": "Gang robbery",
+   "ur": "قزاقی - ڈکیتی - راہزنی -",
+   "ex": []
+  },
+  {
+   "w": "Dactyl",
+   "pron": "dak-til",
+   "pos": "n.",
+   "def": "Metrical foot",
+   "ur": "شعر کا ایک وزن جس میں ایک بڑا اور دو چھوٹے رکن ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Dactylogi",
+   "pron": "dak-ti-lo-gi",
+   "pos": "n.",
+   "def": "The art of talking with fingers",
+   "ur": "انگلیوں کے ذریعے بات چیت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dad, Dada, Daddy",
+   "pron": "dad",
+   "pos": "n.",
+   "def": "Father",
+   "ur": "(بول چال) ابا - والد - دیدی -",
+   "ex": []
+  },
+  {
+   "w": "Daffodil",
+   "pron": "dâfə-dil",
+   "pos": "n.",
+   "def": "Lent lily",
+   "ur": "آبی نرگس - نرگس کے قسم کا ایک پھول -",
+   "ex": []
+  },
+  {
+   "w": "Daft",
+   "pron": "dâft",
+   "pos": "adj.",
+   "def": "Foolish, wild",
+   "ur": "بے وقوف - دیوانہ - خبطی - باؤلا - پاگل -",
+   "ex": []
+  },
+  {
+   "w": "Dagger",
+   "pron": "dag-er",
+   "pos": "n.",
+   "def": "Stabbing weapon",
+   "ur": "حوالہ دینے کا نشان (†) - پیش قبض - کٹار - چھری - خنجر -",
+   "ex": []
+  },
+  {
+   "w": "Daggle-Draggle",
+   "pron": "dag-l",
+   "pos": "v.t. & i.",
+   "def": "To wet or go wet by dragging",
+   "ur": "گیلی زمین پر گھسیٹنا - آلودہ کرنا یا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Daily",
+   "pron": "dā-li",
+   "pos": "adv., adj. & n.",
+   "def": "Every day",
+   "ur": "لگاتار - مسلسل - دن بھر - روز مرہ - روزانہ - روزنامہ (اخبار) - روزانہ اخبار -",
+   "ex": []
+  },
+  {
+   "w": "Dainty",
+   "pron": "dān-ti",
+   "pos": "n. & adj.",
+   "def": "Choice dish, tasteful",
+   "ur": "خوشذائقہ - لطیف - مزیدار - لذیذ - لذیذ کھانا - حسین - خوبصورت - نازک - نزاکت پسند - حد سے زیادہ نفیس مزاج -",
+   "ex": []
+  },
+  {
+   "w": "Daintiness",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عیش پسندی - نفیس مزاجی - نفاست -",
+   "ex": []
+  },
+  {
+   "w": "Dairy",
+   "pron": "dāri",
+   "pos": "n.",
+   "def": "Building for making butter, cream and selling milk",
+   "ur": "دودھ کی دوکان - مکھن - ملائی اور پنیر بنانے کا کارخانہ - دودھ کے کارخانے کی گائیں -",
+   "ex": []
+  },
+  {
+   "w": "Dais",
+   "pron": "dās",
+   "pos": "n.",
+   "def": "Raised platform",
+   "ur": "کمرے کے سرے کا چبوترا - شد نشین - اونچا چبوترا -",
+   "ex": []
+  },
+  {
+   "w": "Daisy",
+   "pron": "dā-zi",
+   "pos": "n.",
+   "def": "Small wild and garden flower",
+   "ur": "ایک چھوٹا سنہرا پھول - گل بہاری - ڈیزی -",
+   "ex": []
+  },
+  {
+   "w": "Dale",
+   "pron": "dal",
+   "pos": "n.",
+   "def": "Valley",
+   "ur": "نشیبی زمین - درہ - گھاٹی - وادی -",
+   "ex": []
+  },
+  {
+   "w": "Dalesman",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "شمالی انگلستان کی وادی کا ایک باشندہ -",
+   "ex": []
+  },
+  {
+   "w": "Dalliance",
+   "pron": "dal-i-əns",
+   "pos": "n.",
+   "def": "Amorous sport",
+   "ur": "ناز و نیاز - بوس و کنار - رنگ رلیاں - نخرہ - نخرہ بازی - تساہل - ٹال مٹول -",
+   "ex": []
+  },
+  {
+   "w": "Dally",
+   "pron": "dali",
+   "pos": "v.i.",
+   "def": "Amuse oneself",
+   "ur": "مٹر گشت کرنا - ٹال مٹول کرنا - پیار کرنا - جی بہلانا - کھیلنا - کلول کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dam",
+   "pron": "dam",
+   "pos": "v.t. & n.",
+   "def": "Barrier for stopping water and raising level",
+   "ur": "پشتہ - بند - روک - کٹہ - پشتہ باندھنا - بند باندھنا - بند کرنا - روکنا -",
+   "ex": []
+  },
+  {
+   "w": "Damage",
+   "pron": "dam-ij",
+   "pos": "n. & v.t.",
+   "def": "Harm, injury",
+   "ur": "خسارہ - زیاں - ضرر - نقصان - گھاٹا - ضرر پہنچانا - نقصان پہنچانا - قدر گھٹانا -",
+   "ex": []
+  },
+  {
+   "w": "Damask",
+   "pron": "dam-əsk",
+   "pos": "n., adj. & v.t.",
+   "def": "Rose, sword, Silk work",
+   "ur": "دمشقی تلوار - دمشقی گلاب - گلابی رنگ کا بونے دار ریشمی کپڑا - جوار دار فولاد - پھول بنانا - رخسار سرخ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dame",
+   "pron": "dam",
+   "pos": "n.",
+   "def": "Lady",
+   "ur": "بانو - بیگم - خاتون -",
+   "ex": []
+  },
+  {
+   "w": "Damn",
+   "pron": "dam",
+   "pos": "v.t., i. & n.",
+   "def": "Condemn",
+   "ur": "جہنم واصل کرنا - مردود ٹھہرانا - ملعون کرنا - لعنت ملامت کرنا - کوسنا - بد دعا دینا - بد دعا - لعنت -",
+   "ex": []
+  },
+  {
+   "w": "Damnable",
+   "pron": "dam-n-əbl",
+   "pos": "adj.",
+   "def": "Deserving damnation",
+   "ur": "لعنتی - نفرت انگیز - ملعون - قابل ملامت -",
+   "ex": []
+  },
+  {
+   "w": "Damnation",
+   "pron": "dam-nə-shən",
+   "pos": "n.",
+   "def": "Eternal punishment in hell",
+   "ur": "عذاب ابدی - دوزخ کا عذاب - لعنت دائمی - لعنت بھیجو - جہنم میں جانے -",
+   "ex": []
+  },
+  {
+   "w": "Damp",
+   "pron": "damp",
+   "pos": "n., v.t., i. & adj.",
+   "def": "Moisture, defection",
+   "ur": "ایک قسم کی گیس جو کان میں جمع ہو جاتی ہے - اس سے دم گھٹتا ہے - تری - رطوبت - مرطوب - گیلا پن - پژمردگی - بدلی الکسی - خفا کرنا - سانس بند کرنا - افسردہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dampness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نمی - تری - سیل رطوبت -",
+   "ex": []
+  },
+  {
+   "w": "Damper",
+   "pron": "dampər",
+   "pos": "n.",
+   "def": "Person or thing that depresses",
+   "ur": "پژمردہ کرنے والا - افسردہ کرنے والا - پیانو کی آواز کو مدھم کرنے والی گدی - کاغذ یا ٹکٹ کو نم کرنے والی گدی - بھوبل میں پھینکی ہوئی روک -",
+   "ex": []
+  },
+  {
+   "w": "Damsel",
+   "pron": "dam-zl",
+   "pos": "n.",
+   "def": "Young unmarried woman",
+   "ur": "دوشیزہ - کنواری - ناکتخدا - باکرہ -",
+   "ex": []
+  },
+  {
+   "w": "Damson",
+   "pron": "dam-zn",
+   "pos": "n.",
+   "def": "Small dark purple plum",
+   "ur": "آلو بخارے کے رنگ کا دمشقی آلو بخارا - آلو بخارا -",
+   "ex": []
+  },
+  {
+   "w": "Dance",
+   "pron": "dâns",
+   "pos": "v.t. & i.",
+   "def": "Move with rhythmical steps",
+   "ur": "ناچنا - رقص کرنا - خوشی سے اچھلنا - کودنا - کلول کرنا - کسی خاص قسم کا رقص کرنا - نچانا -",
+   "ex": []
+  },
+  {
+   "w": "Dance",
+   "pron": "dâns",
+   "pos": "n.",
+   "def": "Rhythmical motion",
+   "ur": "رقص کا دور - صحبت رقص - ناچ - رقص -",
+   "ex": []
+  },
+  {
+   "w": "Dandelion",
+   "pron": "dan-di-liən",
+   "pos": "n.",
+   "def": "Yellow flowered plant with dented leaves",
+   "ur": "ککروندا - ایک زرد پھول جس کے پتے دندانہ دار ہوتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Dander",
+   "pron": "dân-dər",
+   "pos": "n.",
+   "def": "Temper, anger",
+   "ur": "(بول چال) غصہ - خفگی - ناراضگی - بدمزاجی -",
+   "ex": []
+  },
+  {
+   "w": "Dandle",
+   "pron": "dân-dl",
+   "pos": "v.t.",
+   "def": "Dance a child in arms",
+   "ur": "بچے کو گود میں اچھالنا - پیار کرنا - لاڈ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dandriff",
+   "pron": "dân-drəf",
+   "pos": "n.",
+   "def": "Scurf",
+   "ur": "سر کی خشکی - بھا -",
+   "ex": []
+  },
+  {
+   "w": "Dandy",
+   "pron": "dan-di",
+   "pos": "n. & adj.",
+   "def": "Person devoted to smartness",
+   "ur": "بانکا - چھیلا - رنگیلا - خوش لباس - بادبان کی کشتی -",
+   "ex": []
+  },
+  {
+   "w": "Danger",
+   "pron": "danjer",
+   "pos": "n.",
+   "def": "Exposure to peril",
+   "ur": "ڈر - خطرہ - خوف - وسوسہ - خدشہ - اندیشہ - خطرے کی چیز - خطرے کا نشان -",
+   "ex": []
+  },
+  {
+   "w": "Dangerous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مہلک - ہولناک - اندیشناک - خطرناک -",
+   "ex": []
+  },
+  {
+   "w": "Dangle",
+   "pron": "dang-gl",
+   "pos": "v.t. & i.",
+   "def": "Sway to and fro",
+   "ur": "لٹکنا - جھومنا - للچانا - جھولنا -",
+   "ex": []
+  },
+  {
+   "w": "Dangler",
+   "pron": "dang-glər",
+   "pos": "n.",
+   "def": "A person who hovers about a person as a lover",
+   "ur": "پیچھے پیچھے پھرنے والا - عورتوں کے پیچھے چکر لگانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Daniel",
+   "pron": "dan-yel",
+   "pos": "n.",
+   "def": "Upright judge",
+   "ur": "پورا پورا انصاف کرنے والا - عاقل - عادل -",
+   "ex": []
+  },
+  {
+   "w": "Dank",
+   "pron": "dank",
+   "pos": "adj.",
+   "def": "Soaked, oozy",
+   "ur": "گیلا - رستا ہوا - پرنم - تر - مرطوب -",
+   "ex": []
+  },
+  {
+   "w": "Dapper",
+   "pron": "dap-ər",
+   "pos": "adj.",
+   "def": "Neat smart person",
+   "ur": "مستعد - صاف ستھرا - چست - چھوٹے قد کا چست آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Dapple",
+   "pron": "dap-l",
+   "pos": "v.t., i. & n.",
+   "def": "Become variegated",
+   "ur": "دھبے ڈالنا - داغدار کرنا - رنگ برنگ کرنا - بوقلمونی - نیرنگ -",
+   "ex": []
+  },
+  {
+   "w": "Darbies",
+   "pron": "dar-biz",
+   "pos": "n.",
+   "def": "Handcuffs",
+   "ur": "ہتھکڑی -",
+   "ex": []
+  },
+  {
+   "w": "Darby and Joan",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بوڑھے میاں بیوی ایک دوسرے کے عاشق -",
+   "ex": []
+  },
+  {
+   "w": "Dare",
+   "pron": "dār",
+   "pos": "v.t.",
+   "def": "Venture",
+   "ur": "جرأت کرنا - ہمت کرنا - جسارت کرنا - قصد کرنا - جوکھوں میں پڑنا - مردانگی دکھانا - مقابلے میں آنا -",
+   "ex": []
+  },
+  {
+   "w": "Daring",
+   "pron": "dār-ing",
+   "pos": "adj. & n.",
+   "def": "Adventurous courage, bold",
+   "ur": "دلیر - شجاع - سور ویر - من چلا - جرات - ہمت - جسارت - بہادری -",
+   "ex": []
+  },
+  {
+   "w": "Dark",
+   "pron": "därk",
+   "pos": "adj. & n.",
+   "def": "With no light",
+   "ur": "اداسی - بھیانک - اندھیرا - تاریک - سیاہی مائل - سانولا رنگ - سنگین - شدید - غمگین - غضبناک - پوشیدہ - خفی - نامعلوم - غیر معروف - غیر مہذب -",
+   "ex": []
+  },
+  {
+   "w": "Dark ages",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "زمانہ جاہلیت -",
+   "ex": []
+  },
+  {
+   "w": "Dark sayings",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چیستانی مقولے -",
+   "ex": []
+  },
+  {
+   "w": "Dark looks",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پر غضب نگاہیں -",
+   "ex": []
+  },
+  {
+   "w": "Dark deeds",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "برے اعمال -",
+   "ex": []
+  },
+  {
+   "w": "Pitch dark",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اندھیرا گھپ -",
+   "ex": []
+  },
+  {
+   "w": "Dark horse",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خلاف توقع جیتنے والا گھوڑا -",
+   "ex": []
+  },
+  {
+   "w": "Darkness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جہالت - ظلمت - تاریکی - اندھیر -",
+   "ex": []
+  },
+  {
+   "w": "Darken",
+   "pron": "där-kən",
+   "pos": "v.t. & i.",
+   "def": "Make or become dark",
+   "ur": "اندھیرا چھانا - اندھیر ہونا یا کرنا - سجھائی نہ دینا - تاریک ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Darky-ki",
+   "pron": "där-ki",
+   "pos": "adj. & n.",
+   "def": "Of dark colour,",
+   "ur": "حبشی - سانولے رنگ کا آدمی - ملیح - سانولا -",
+   "ex": []
+  },
+  {
+   "w": "Darling",
+   "pron": "där-ling",
+   "pos": "n. & adj.",
+   "def": "Loved, best loved",
+   "ur": "آنکھوں کا تارا - جان سے عزیز - لخت جگر - نور نظر - جان من - دلربا - دلبر - چشم و چراغ -",
+   "ex": []
+  },
+  {
+   "w": "Darn",
+   "pron": "därn",
+   "pos": "v.t. & n.",
+   "def": "Mend",
+   "ur": "رفو کیا ہوا حصہ - مرمت کرنا - پھر دینا - رفو کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Darning",
+   "pron": "där-ning",
+   "pos": "n.",
+   "def": "Art of mending",
+   "ur": "رفو کا کام - رفوگری -",
+   "ex": []
+  },
+  {
+   "w": "Dart",
+   "pron": "därt",
+   "pos": "n., v.t. & i.",
+   "def": "Pointed missile",
+   "ur": "بلم - بھالا - برچھی - نیزہ - تیر - برچھی مارنا - تیر چلانا - جھپٹنا - تیزی سے بڑھنا -",
+   "ex": []
+  },
+  {
+   "w": "Darter",
+   "pron": "därtər",
+   "pos": "n.",
+   "def": "One who darts,",
+   "ur": "جھپٹنے والا - تیر چلانے والا - ایک قسم کی مچھلی - ایک قسم کی آبی چڑیا -",
+   "ex": []
+  },
+  {
+   "w": "Dash",
+   "pron": "dash",
+   "pos": "v.t, i. & n.",
+   "def": "Shatter to pieces",
+   "ur": "دے مارنا - پٹکنا - ٹکرانا - پاش پاش کرنا - ریزہ ریزہ کرنا - امیدوں پر پانی پھیرنا - ہمت توڑنا - (بول چال) لاحول بھیجنا - اترا کے چلنا - شان دکھانا - پھٹیان کرنا - کاٹ ڈالنا - قلم کرنا - ٹھوکر - حملہ - دھاوا کرنا - نشان (—) پر جوش - عمل - جوش کا کام -",
+   "ex": []
+  },
+  {
+   "w": "Dashing",
+   "pron": "dash-ing",
+   "pos": "adj.",
+   "def": "Brilliant",
+   "ur": "شیخی باز - بھڑکیلا - پرجوش - شان دکھانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Dastard",
+   "pron": "das-tard",
+   "pos": "n.",
+   "def": "Coward skulker",
+   "ur": "نامرد - گیدی - ڈرپوک - بزدل - بے حمیت -",
+   "ex": []
+  },
+  {
+   "w": "Dastardly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "مفسدانہ - بزدلانہ -",
+   "ex": []
+  },
+  {
+   "w": "Data",
+   "pron": "dat-a",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Datum -",
+   "ex": []
+  },
+  {
+   "w": "Date",
+   "pron": "dat",
+   "pos": "n., v.t. & i.",
+   "def": "Mark with date",
+   "ur": "وقت - دن - تاریخ - خرما - کھجور - تاریخ ڈالنا - زمانے کا شمار کرنا - ابتدا ہونا - شروع ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Up to date",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تازہ ترین - مکمل - اب تک - آج تک -",
+   "ex": []
+  },
+  {
+   "w": "Out of date",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "غیر مستعمل - متروک -",
+   "ex": []
+  },
+  {
+   "w": "Date palm",
+   "pron": "dat-pam",
+   "pos": "n.",
+   "def": "Date tree",
+   "ur": "کھجور کا درخت -",
+   "ex": []
+  },
+  {
+   "w": "Dative",
+   "pron": "da-tiv",
+   "pos": "n.",
+   "def": "The case in nouns",
+   "ur": "مفعول - اسم کی حالت ظرفی -",
+   "ex": []
+  },
+  {
+   "w": "Datum",
+   "pron": "da-təm",
+   "pos": "n.",
+   "def": "Thing known",
+   "ur": "معلوم - مفروض - نقطہ آغاز - مانی ہوئی بات - معلوم یا جانی ہوئی بات -",
+   "ex": []
+  },
+  {
+   "w": "Daub",
+   "pron": "dawb",
+   "pos": "v.t., i. & n.",
+   "def": "Coat wall with plaster",
+   "ur": "استرکاری کرنا - پلستر کرنا - لیپنا - پوتنا - آلودہ کرنا - تصویر پر رنگ تھوپنا - لیپ پوت - استر کاری - بھدی تصویر -",
+   "ex": []
+  },
+  {
+   "w": "Daughter",
+   "pron": "daw-tər",
+   "pos": "n.",
+   "def": "Ones female child",
+   "ur": "بنت - دختر - بیٹی - لڑکی - کسی خاص نسل یا خاندان کی عورت - دختر معنوی -",
+   "ex": []
+  },
+  {
+   "w": "Daunt",
+   "pron": "dawnt",
+   "pos": "v.t.",
+   "def": "Discourage",
+   "ur": "جی چھڑانا - بددل کرنا - ہمت پست کرنا - ڈرانا - پیرنگ پھیلیوں کو دبا کر پھے میں بھرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dauntless",
+   "pron": "dawnt-les",
+   "pos": "adj.",
+   "def": "Persevering",
+   "ur": "دلیر - بے باک - بے خوف - نڈر - مستقل مزاج - دن کا پکا -",
+   "ex": []
+  },
+  {
+   "w": "Davy",
+   "pron": "davi",
+   "pos": "n.",
+   "def": "Statement on oath",
+   "ur": "حلف نامہ - بیان حلفی -",
+   "ex": []
+  },
+  {
+   "w": "Davy Jones's locker",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پانی کی قبر - قبر دریا -",
+   "ex": []
+  },
+  {
+   "w": "Davy lamp",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کان کنوں کا محفوظ چراغ جس سے آگ لگنے کا اندیشہ نہیں ہوتا -",
+   "ex": []
+  },
+  {
+   "w": "Daw",
+   "pron": "daw",
+   "pos": "n.",
+   "def": "A species of crow",
+   "ur": "سب سے بڑا کوا - ایک قسم کا بڑا کوا -",
+   "ex": []
+  },
+  {
+   "w": "Dawdle",
+   "pron": "daw-dl",
+   "pos": "v.t., i. & n.",
+   "def": "Waste time",
+   "ur": "وقت گزارنا - تضیع اوقات کرنا - بے کار پھرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dawn",
+   "pron": "dawn",
+   "pos": "v.t. & n.",
+   "def": "Grow light, Begin",
+   "ur": "صبح ہونا - تڑکا ہونا - پھوٹنا - نمودار ہونا - آغاز - ابتدا - فجر - صبح - تڑکا -",
+   "ex": []
+  },
+  {
+   "w": "Day",
+   "pron": "dā",
+   "pos": "n.",
+   "def": "Time while sun comes above horizon",
+   "ur": "دن - یوم - روز - تہوار کا دن - مقررہ تاریخ - فتح - جیت - کامیابی - زندگی - عمر - زمانہ خوشحالی -",
+   "ex": []
+  },
+  {
+   "w": "Day boarder",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مدرسہ میں کھانا گھر پر سونا - طالب علم جو مدرسہ میں کھانا کھائے -",
+   "ex": []
+  },
+  {
+   "w": "Day dreaming",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "شیخ چلی کا منصوبہ - خیالی پلاؤ پکانا -",
+   "ex": []
+  },
+  {
+   "w": "Day school",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "معمولی مدرسہ جو دن میں کھلتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Day light",
+   "pron": "dā-lit",
+   "pos": "n.",
+   "def": "Light of the sun",
+   "ur": "اشتہار - اعلان - اشاعت - روز روشن - سورج کی روشنی -",
+   "ex": []
+  },
+  {
+   "w": "Daze",
+   "pron": "dāz",
+   "pos": "v.t. & n.",
+   "def": "Bewilder",
+   "ur": "بدحواس کر دینا - چندھیا دینا - پریشان کرنا - خیرہ کرنا - گھبرا دینا - بدحواسی - گھبراہٹ - حیرانی -",
+   "ex": []
+  },
+  {
+   "w": "Dazzle",
+   "pron": "dāz-l",
+   "pos": "v.t. & n.",
+   "def": "Confuse with excess of light",
+   "ur": "خیرہ کرنا - پریشان کرنا - گھبرا دینا - چمک دمک - تابانی -",
+   "ex": []
+  },
+  {
+   "w": "Dazzling",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "درخشندہ - درخشاں - تاباں - چمکتا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Deacon",
+   "pron": "de-kn",
+   "pos": "n.",
+   "def": "Member of third order of ministry below bishop and priest",
+   "ur": "کلیسیا کے دینی کاموں کا منتظم - مہتمم نیازات و صدقات -",
+   "ex": []
+  },
+  {
+   "w": "Dead",
+   "pron": "ded",
+   "pos": "adj. & n.",
+   "def": "Lifeless",
+   "ur": "روحانیت سے عاری - بے حرکت - بے جان - مردہ - بجھا ہوا انگارہ - بے نور - سست - کابل - اچانک - یکایک - کابل - سراسر -",
+   "ex": []
+  },
+  {
+   "w": "Dead as a door nail",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بالکل مردہ -",
+   "ex": []
+  },
+  {
+   "w": "Dead sleep",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خواب غفلت - مردے کی طرح سونا -",
+   "ex": []
+  },
+  {
+   "w": "To come to a dead stop",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بالکل رک جانا -",
+   "ex": []
+  },
+  {
+   "w": "Dead loss",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سراسر نقصان -",
+   "ex": []
+  },
+  {
+   "w": "Dead drunk",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بد ہوش - بد مست - نشے میں دھت -",
+   "ex": []
+  },
+  {
+   "w": "Deaden",
+   "pron": "ded-n",
+   "pos": "v.t. & i.",
+   "def": "Deprive of or lose vitality",
+   "ur": "کمزور ہونا - مردہ کرنا یا ہونا - بے طاقت کرنا - جوش ٹھنڈا کرنا - بے حس کرنا - کسی بات کی طرف سے بے خبر کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Deadly",
+   "pron": "ded-li",
+   "pos": "adj. & adv.",
+   "def": "As if dead, extremely",
+   "ur": "نہایت ہی - مہلک - حد سے زیادہ - مردہ کی طرح -",
+   "ex": []
+  },
+  {
+   "w": "Deaf",
+   "pron": "def",
+   "pos": "adj.",
+   "def": "Wholly or partly without hearing",
+   "ur": "اونچا سننے والا - بہرا - لاپروا - نہ سننے والا - نہ ماننے والا -",
+   "ex": []
+  },
+  {
+   "w": "Deafen",
+   "pron": "def-en",
+   "pos": "v.t.",
+   "def": "Deprive of hearing by noise",
+   "ur": "شور غوغا سے کان پڑی آواز نہ سننے دینا -",
+   "ex": []
+  },
+  {
+   "w": "Deal-A great deal",
+   "pron": "del",
+   "pos": "n.",
+   "def": "Large amount",
+   "ur": "بڑی حد تک - کافی مقدار - بہت کچھ - بہت سا مال -",
+   "ex": []
+  },
+  {
+   "w": "Deal",
+   "pron": "dēl",
+   "pos": "v.t. & i.",
+   "def": "Distribute",
+   "ur": "تاش کے پتے بانٹنا - حصے کرنا - تقسیم کرنا - بانٹنا - کاروبار کرنا - بحث کرنا - تدبیر کرنا - حق کے مطابق دینا -",
+   "ex": []
+  },
+  {
+   "w": "Dealer",
+   "pron": "dē-ler",
+   "pos": "n.",
+   "def": "One who deals",
+   "ur": "تاش کے پتے بانٹنے والا - تقسیم کرنے والا - بانٹنے والا - کاروباری - سوداگر -",
+   "ex": []
+  },
+  {
+   "w": "Dealing",
+   "pron": "dēl-ing",
+   "pos": "n.",
+   "def": "Business",
+   "ur": "برتاؤ - سلوک - لین دین - تجارت -",
+   "ex": []
+  },
+  {
+   "w": "Dean",
+   "pron": "dēn",
+   "pos": "n.",
+   "def": "Head of cathedral",
+   "ur": "بڑا پادری - بڑے گرجے کا افسر اعلیٰ - کالج کا رفیق جو طلبا کی نگرانی پر مامور ہو - جامعہ کے کسی شعبے کا صدر -",
+   "ex": []
+  },
+  {
+   "w": "Dear",
+   "pron": "dēr",
+   "pos": "adj., n. & adv.",
+   "def": "Beloved, precious",
+   "ur": "پیارا - محبوب - عزیز - بیش قیمت - چہیتا - مرغوب - گراں - مہنگا -",
+   "ex": []
+  },
+  {
+   "w": "Dearly",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پیار سے - محبت سے - بے حد مہنگا - شوق سے -",
+   "ex": []
+  },
+  {
+   "w": "Dearness",
+   "pron": "dēr-nes",
+   "pos": "n.",
+   "def": "High cost",
+   "ur": "اخلاص - پیار - مہنگائی - گرانی -",
+   "ex": []
+  },
+  {
+   "w": "Dearth",
+   "pron": "də-rth",
+   "pos": "n.",
+   "def": "Scarcity",
+   "ur": "کمی - قلت - تنگی - قحط - کال - کم یابی -",
+   "ex": []
+  },
+  {
+   "w": "Death",
+   "pron": "deth",
+   "pos": "n.",
+   "def": "End of life",
+   "ur": "روحانی موت - فنا - وفات - قضا - مرگ - اجل - موت -",
+   "ex": []
+  },
+  {
+   "w": "At death's door",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "قریب المرگ -",
+   "ex": []
+  },
+  {
+   "w": "Dead blow",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سخت چوٹ - مہلک ضرب -",
+   "ex": []
+  },
+  {
+   "w": "Death token",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "موت کی علامت -",
+   "ex": []
+  },
+  {
+   "w": "Snap from death jaw",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "موت کے منہ سے نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Debacle",
+   "pron": "de-bak-l",
+   "pos": "n.",
+   "def": "Rout",
+   "ur": "بھگدڑ - زوال - خاتمہ - سیلاب جو پتھروں کو بہا لے جائے - سخت طغیانی -",
+   "ex": []
+  },
+  {
+   "w": "Debar",
+   "pron": "di-bar",
+   "pos": "v.t.",
+   "def": "Exclude",
+   "ur": "محروم کرنا - باز رکھنا - آڑ لگانا - منع کرنا - روکنا - سد راہ ہونا - خارج ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Debase",
+   "pron": "di-bās",
+   "pos": "v.t.",
+   "def": "Lower in value",
+   "ur": "بے قدر کرنا - ذلیل کرنا - وقار گھٹانا - خفیف کرنا - نظروں سے گرانا - بے آبرو کرنا - گھٹانا - گرانا -",
+   "ex": []
+  },
+  {
+   "w": "Debasement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سبکی - بے قدری - رسوائی - ذلت - خفت -",
+   "ex": []
+  },
+  {
+   "w": "Debatable",
+   "pron": "di-bat-ə-bl",
+   "pos": "adj.",
+   "def": "Questionable",
+   "ur": "مباحثہ کے لائق - قابل عذر - قابل بحث -",
+   "ex": []
+  },
+  {
+   "w": "Debate",
+   "pron": "di-bār",
+   "pos": "v.t., i. & n.",
+   "def": "Dispute",
+   "ur": "استدلال کرنا - جھگڑا کرنا - مباحثہ کرنا - بحث کرنا - غور و فکر کرنا - نزاع - جھگڑا - بحث مباحثہ - مناظرہ -",
+   "ex": []
+  },
+  {
+   "w": "Debater",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مناظرہ کرنے والا - بحث کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Debauch",
+   "pron": "di-bawch",
+   "pos": "v.t. & n.",
+   "def": "Make intemperate",
+   "ur": "عیاش بنانا - خراب کرنا - بگاڑنا - بہکانا - ورغلانا - عیاشی کرنا - بے اعتدالی - عیاشی - تماش بینی - شراب خوری -",
+   "ex": []
+  },
+  {
+   "w": "Debauchee",
+   "pron": "debaw-shi",
+   "pos": "n.",
+   "def": "Viciously sensual person",
+   "ur": "شہدہ - شرابی - عیاش - بدکار - شہوت پرست -",
+   "ex": []
+  },
+  {
+   "w": "Debauchery",
+   "pron": "de-bawsh-er-i",
+   "pos": "n.",
+   "def": "Sensuality",
+   "ur": "شہوت پرستی - عیاشی - رنڈی بازی - بدکاری -",
+   "ex": []
+  },
+  {
+   "w": "Debenture",
+   "pron": "di-bən-yer",
+   "pos": "n.",
+   "def": "Voucher given to person supplying goods",
+   "ur": "کسی کمپنی یا کاروبار میں لگائے ہوئے روپے کی دستاویز - تمسک - قرض نامہ -",
+   "ex": []
+  },
+  {
+   "w": "Debilitate",
+   "pron": "di-bili-tat",
+   "pos": "v.t.",
+   "def": "Enfeeble",
+   "ur": "مضمحل کرنا - ضعیف کرنا - کمزور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Debility",
+   "pron": "di-bi-li-ti",
+   "pos": "n.",
+   "def": "Feebleness",
+   "ur": "اندمحال - ناتوانی - ناطاقتی - نقاہت - کمزوری -",
+   "ex": []
+  },
+  {
+   "w": "Debit",
+   "pron": "de-bit",
+   "pos": "n. & v.t.",
+   "def": "Charge person with a sum",
+   "ur": "قرض - ادھار - کسی کے ذمے لکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Debonair",
+   "pron": "deb-ə-nar",
+   "pos": "adj.",
+   "def": "Genial",
+   "ur": "خوش اخلاق - خلیق - خوش طبع -",
+   "ex": []
+  },
+  {
+   "w": "Debouch",
+   "pron": "di-boosh",
+   "pos": "v.i.",
+   "def": "Issue from ravine",
+   "ur": "تنگ جگہ یا گھاٹی سے نکلنا -",
+   "ex": []
+  },
+  {
+   "w": "Debris",
+   "pron": "deb-ris",
+   "pos": "n.",
+   "def": "Wreckage",
+   "ur": "ٹوٹی ہوئی لکڑی - ٹکڑے - ریزے - ملبہ -",
+   "ex": []
+  },
+  {
+   "w": "Debt",
+   "pron": "det",
+   "pos": "n.",
+   "def": "Money, goods or service owing",
+   "ur": "ادھار - قرض دام - قرض داری - زیر باری -",
+   "ex": []
+  },
+  {
+   "w": "Debt of honour",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "قرض جو قانوناً وصول نہ ہو سکے - جوئے میں ہاری ہوئی رقم - شریفانہ قرض -",
+   "ex": []
   }
  ],
  "urdu_english": [
