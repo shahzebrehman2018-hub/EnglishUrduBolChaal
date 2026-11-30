@@ -159373,6 +159373,1294 @@
    "def": "",
    "ur": "قرض جو قانوناً وصول نہ ہو سکے - جوئے میں ہاری ہوئی رقم - شریفانہ قرض -",
    "ex": []
+  },
+  {
+   "w": "National debt",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حکومت کا قرضہ - قومی قرضہ -",
+   "ex": []
+  },
+  {
+   "w": "Debtor",
+   "pron": "det-ər",
+   "pos": "n.",
+   "def": "One who owes money",
+   "ur": "مقروض - قرضدار - زیر بار - قرض گیرندہ - مرہون منت (کاروباری حساب) قرض کا عنوان -",
+   "ex": []
+  },
+  {
+   "w": "Debut",
+   "pron": "da-bu",
+   "pos": "n.",
+   "def": "First appearance",
+   "ur": "ابتدا - آغاز - شروع - پہلی بار حصہ لینا - سوسائٹی سے تعارف - ایکٹر کی پہلی ادا کاری -",
+   "ex": []
+  },
+  {
+   "w": "Decade",
+   "pron": "de-kad",
+   "pos": "n.",
+   "def": "Set of ten",
+   "ur": "دسویں برسی - دس کا مجموعہ - عشرہ - دس برس -",
+   "ex": []
+  },
+  {
+   "w": "Decadence",
+   "pron": "dek-ə-dans",
+   "pos": "n.",
+   "def": "Falling down",
+   "ur": "ابتری - انحطاط - تنزل - زوال -",
+   "ex": []
+  },
+  {
+   "w": "Decagon",
+   "pron": "de-kə-gon",
+   "pos": "n.",
+   "def": "Plane figure with ten sides",
+   "ur": "دہ گوشہ - دس پہلوؤں کی شکل -",
+   "ex": []
+  },
+  {
+   "w": "Decalogue",
+   "pron": "de-kə-log",
+   "pos": "n.",
+   "def": "Ten commandments",
+   "ur": "دس احکام جو شریعت موسوی کی بنیاد ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Decamp",
+   "pron": "di-kamp",
+   "pos": "v.i.",
+   "def": "Go away suddenly",
+   "ur": "کوچ کرنا - ڈیرہ اکھاڑنا - پڑاؤ اٹھانا - یک بہ یک چل دینا - چمپت ہونا - رفو چکر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Decant",
+   "pron": "di-kant",
+   "pos": "v.t.",
+   "def": "Pour gradually",
+   "ur": "انڈیلنا - انڈھیلنا - آہستہ آہستہ ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Decanter",
+   "pron": "de-kan-tər",
+   "pos": "n.",
+   "def": "Stoppered glass bottle",
+   "ur": "کنٹر - شیشے کی صراحی - مینا - شیشہ -",
+   "ex": []
+  },
+  {
+   "w": "Decapitate",
+   "pron": "de-kap-i-tāt",
+   "pos": "v.t.",
+   "def": "Cut the head",
+   "ur": "گردن مارنا - قتل کرنا - سر قلم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Decapitation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گردن مارنا - قتل -",
+   "ex": []
+  },
+  {
+   "w": "Decay",
+   "pron": "di-kā",
+   "pos": "v.t., i. & n.",
+   "def": "Lose quality",
+   "ur": "زوال پذیر ہونا - مرجھانا - سڑنا - زائل ہونا - خراب ہونا - زوال کا باعث ہونا - گھٹنا - گھٹانا - زوال - تنزل - فرسودگی - تباہی - بربادی - افتراق - سڑے ہوئے رنگ و ریشے -",
+   "ex": []
+  },
+  {
+   "w": "Decease",
+   "pron": "di-ses",
+   "pos": "v.t. & n.",
+   "def": "Die",
+   "ur": "انتقال - فنا - موت - دنیا سے گزرنا - مرنا -",
+   "ex": []
+  },
+  {
+   "w": "Deceased",
+   "pron": "di-sesd",
+   "pos": "adj.",
+   "def": "Dead",
+   "ur": "مرا ہوا شخص - متوفی - مردہ - مرحوم -",
+   "ex": []
+  },
+  {
+   "w": "Deceit",
+   "pron": "di-set",
+   "pos": "n.",
+   "def": "Deceiving",
+   "ur": "عیاری - حیلہ گری - دروغ بیانی - دھوکا - دغا - مکر - فریب -",
+   "ex": []
+  },
+  {
+   "w": "Deceitful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "حیلہ گر - دغا باز - فریبی - مکار -",
+   "ex": []
+  },
+  {
+   "w": "Deceive",
+   "pron": "di-siv",
+   "pos": "v.t.",
+   "def": "Mislead",
+   "ur": "مکر کرنا - فریب دینا - دھوکا دینا - دغا بازی کرنا - بہکانا - مایوس کرنا - نا امید کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Deceiver",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دغا باز - حیلہ ساز - بہکا یا کہت - فریبی -",
+   "ex": []
+  },
+  {
+   "w": "December",
+   "pron": "de-sem-ber",
+   "pos": "n.",
+   "def": "Last month of year",
+   "ur": "دسمبر - انگریزی سال کا بارہواں مہینہ -",
+   "ex": []
+  },
+  {
+   "w": "Decency",
+   "pron": "di-sen-si",
+   "pos": "n.",
+   "def": "Propriety of behaviour",
+   "ur": "شائستگی - شعور - ذوق سلیم - معقولیت - پاس - لحاظ - تہذیب - شرم - حیا - عزت - آبرو -",
+   "ex": []
+  },
+  {
+   "w": "Decennary",
+   "pron": "di-sen-əri",
+   "pos": "adj. & n.",
+   "def": "Tenth year",
+   "ur": "دس برس کی مدت - دسواں برس -",
+   "ex": []
+  },
+  {
+   "w": "Decennial",
+   "pron": "de-seni-əl",
+   "pos": "adj.",
+   "def": "Of ten-year period",
+   "ur": "دس برس کے بعد آنے والا - دس سال کا - دس سالہ -",
+   "ex": []
+  },
+  {
+   "w": "Decent",
+   "pron": "de-sənt",
+   "pos": "adj.",
+   "def": "Respectable",
+   "ur": "آبرو دار - باحیا - با سلیقہ - معقول - شائستہ - مہربان - غیر نکتہ چین -",
+   "ex": []
+  },
+  {
+   "w": "Deception",
+   "pron": "di-sep-shən",
+   "pos": "n.",
+   "def": "Deceiving",
+   "ur": "فریب - دھوکا - چال - حیلہ سازی - دھوکہ دہی - دغا بازی -",
+   "ex": []
+  },
+  {
+   "w": "Deceptive",
+   "pron": "di-sep-tiv",
+   "pos": "adj.",
+   "def": "Apt to deceive",
+   "ur": "گمراہ کن - فریب دہ - دھوکے میں ڈالنے والی -",
+   "ex": []
+  },
+  {
+   "w": "Decide",
+   "pron": "di-sīd",
+   "pos": "v.t. & i.",
+   "def": "Settle",
+   "ur": "قرار دینا - ٹھہرانا - فیصلہ کا حکم دینا - طے کرنا - فیصلہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Decided",
+   "pron": "de-sī-dəd",
+   "pos": "adj.",
+   "def": "Definite",
+   "ur": "اٹل - مقررہ - طے شدہ - قطعی - یقینی - مصمم - مستقل مزاج - پس و پیش کے بغیر -",
+   "ex": []
+  },
+  {
+   "w": "Deciduous",
+   "pron": "di-si-du-əs",
+   "pos": "adj.",
+   "def": "Fleeting, transitory",
+   "ur": "سال کے بعد پتے جھاڑنے والا - پت جھڑا - چند روزہ - عارضی - ناپائدار -",
+   "ex": []
+  },
+  {
+   "w": "Decimal",
+   "pron": "de-si-məl",
+   "pos": "adj. & n.",
+   "def": "Of ten or tenths",
+   "ur": "عشری - اعشاریہ - دسواں -",
+   "ex": []
+  },
+  {
+   "w": "Decimate",
+   "pron": "de-si-māt",
+   "pos": "v.t.",
+   "def": "Put to death one out of ten",
+   "ur": "ہر دس میں سے ایک کو قتل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Decimation",
+   "pron": "de-si-mā-shən",
+   "pos": "n.",
+   "def": "Killing one out of ten",
+   "ur": "دسویں حصہ کو تباہ کرنا - بڑے حصہ کو ہلاک کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Decipher",
+   "pron": "di-si-fer",
+   "pos": "v.t.",
+   "def": "Turn into ordinary writing",
+   "ur": "رمزی تحریر کو پڑھنا - حل کرنا - مطلب نکالنا (بد خط تحریر کا) -",
+   "ex": []
+  },
+  {
+   "w": "Decipherable",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حل کے قابل - حل کئے جانے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Decision",
+   "pron": "di-sizh-ən",
+   "pos": "n.",
+   "def": "Resolve",
+   "ur": "مستقل مزاجی - ثابت قدمی - قطعی رائے - پکا ارادہ - فیصلہ -",
+   "ex": []
+  },
+  {
+   "w": "Decisive",
+   "pron": "de-sī-siv",
+   "pos": "adj.",
+   "def": "Conclusive",
+   "ur": "ناطق - قطعی - فیصلہ کن -",
+   "ex": []
+  },
+  {
+   "w": "Deck",
+   "pron": "dek",
+   "pos": "n.",
+   "def": "Wood covered platform of ship",
+   "ur": "تختہ والی منزل - تختہ جہاز -",
+   "ex": []
+  },
+  {
+   "w": "Deck",
+   "pron": "dek",
+   "pos": "v.t.",
+   "def": "Furnish, cover as a deck",
+   "ur": "ڈھانپنا - آراستہ کرنا - سنوارنا - سجانا - مزین کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Declaim",
+   "pron": "di-klam",
+   "pos": "v.t. & i.",
+   "def": "Deliver impassioned speech",
+   "ur": "کلام کرنا، جوشیلی تقریر کرنا - جذباتی تقریر کرنا - لمبی چوڑی ہانکنا -",
+   "ex": []
+  },
+  {
+   "w": "Declaimer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ہانکنے والا - جذباتی تقریر کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Declamation",
+   "pron": "dek-lə-ma-shən",
+   "pos": "n.",
+   "def": "Impassioned speech",
+   "ur": "تقریر کی مشق - جذباتی تقریر - تیار کی ہوئی تقریر -",
+   "ex": []
+  },
+  {
+   "w": "Declamatory",
+   "pron": "di-klə-ma-təri",
+   "pos": "adj.",
+   "def": "Rhetorical",
+   "ur": "لمبی چوڑی - کھوکھلی - جذباتی - ہیجانی -",
+   "ex": []
+  },
+  {
+   "w": "Declaration",
+   "pron": "dek-lə-ra-shən",
+   "pos": "n.",
+   "def": "Emphatic assertion",
+   "ur": "اقرار نامہ - اعلان - حتمی بیان - اقرار - عرضی - دعویٰ - محصول مال کی تفصیل -",
+   "ex": []
+  },
+  {
+   "w": "Declaratory",
+   "pron": "de-klə-ra-təri",
+   "pos": "adj.",
+   "def": "Stating publicly",
+   "ur": "مظہر - توضیحی - تشریحی -",
+   "ex": []
+  },
+  {
+   "w": "Declarative",
+   "pron": "de-klə-ra-tiv",
+   "pos": "",
+   "def": "",
+   "ur": "مظہر - توضیحی - تشریحی -",
+   "ex": []
+  },
+  {
+   "w": "Declare",
+   "pron": "di-klar",
+   "pos": "v.t. & i.",
+   "def": "Proclaim",
+   "ur": "حکم لگانا - ظاہر کرنا - بیان کرنا - اقرار کرنا - اعلان کرنا - وضاحت کرنا - محصول مال کی تفصیل بتانا -",
+   "ex": []
+  },
+  {
+   "w": "Declension",
+   "pron": "di-klen-shən",
+   "pos": "",
+   "def": "Deviation from uprightness",
+   "ur": "اتار - نشیب - زوال - تنزل - تصریف یا اسم کی گردان -",
+   "ex": []
+  },
+  {
+   "w": "Declinable",
+   "pron": "de-klan-əbl",
+   "pos": "adj.",
+   "def": "Sinking, sloping",
+   "ur": "نشیبی - گردان کے قابل - قابل تصریف -",
+   "ex": []
+  },
+  {
+   "w": "Declination",
+   "pron": "dek-le-na-shən",
+   "pos": "n.",
+   "def": "Downward bend",
+   "ur": "زوال - تنزل - میلان - جھکاؤ - نزول - انحراف - عرض ساوی - (قطب نما) سوئی کا شمال و جنوب سے انحراف -",
+   "ex": []
+  },
+  {
+   "w": "Decline",
+   "pron": "di-klīn",
+   "pos": "v.t. & i.",
+   "def": "Slope downward",
+   "ur": "ڈھلوان ہونا - جھکا ہوا ہونا - جھکنا - ڈھلنا - زوال پذیر ہونا - انکار کرنا - رد کرنا - پرہیز کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Decline",
+   "pron": "di-klīn",
+   "pos": "n.",
+   "def": "Sinking",
+   "ur": "بہاؤ گرنا - کساد بازاری - زوال - تنزل - اتار - کمی - غروب - اختتام -",
+   "ex": []
+  },
+  {
+   "w": "Declivity",
+   "pron": "di-klivi-ti",
+   "pos": "n.",
+   "def": "Downward slope",
+   "ur": "زمین کا 23½ ڈگری جھکا ہوا ہونا - جھکاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Decoct",
+   "pron": "de-kokt",
+   "pos": "v.t.",
+   "def": "Extract essence by boiling",
+   "ur": "جوش دینا - ابالنا - عرق نکالنا - جوش دے کر عرق تیار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Decoction",
+   "pron": "de-kok-shən",
+   "pos": "",
+   "def": "Essence extracted",
+   "ur": "کاڑھا - جوش دے کر نکالا ہوا عرق -",
+   "ex": []
+  },
+  {
+   "w": "Decoctable",
+   "pron": "de-kok-tə-bl",
+   "pos": "adj.",
+   "def": "Able to be boiled",
+   "ur": "عرق نکالنے کے قابل - جوش دینے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Decollate",
+   "pron": "de-kolāt",
+   "pos": "v.t.",
+   "def": "Behead",
+   "ur": "درخت قلم کرنا - گردن اڑانا - سر کاٹنا -",
+   "ex": []
+  },
+  {
+   "w": "Decompose",
+   "pron": "de-kom-poz",
+   "pos": "v.t. & i.",
+   "def": "Separate into elements",
+   "ur": "اجزا علیحدہ کرنا - اجزا کا علیحدہ ہونا - سڑنا - سڑانا - گلنا -",
+   "ex": []
+  },
+  {
+   "w": "Decomposition",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کسی مرکب سے اجزا کا علیحدہ ہونا - بوسیدگی - روائیت -",
+   "ex": []
+  },
+  {
+   "w": "Decontrol",
+   "pron": "di-kən-trol",
+   "pos": "v.t. & n.",
+   "def": "Release from control",
+   "ur": "حکومت کی لگائی ہوئی قیمت اور دوسری پابندیوں کو ختم کر دینا - پابندیوں کا ہٹا لینا -",
+   "ex": []
+  },
+  {
+   "w": "Decorate",
+   "pron": "dek-ərāt",
+   "pos": "v.t.",
+   "def": "Furnish with adornment",
+   "ur": "سجانا - آراستہ کرنا - سنوارنا - آرائش کرنا - اعزاز دینا -",
+   "ex": []
+  },
+  {
+   "w": "Decoration",
+   "pron": "dekə-ra-shən",
+   "pos": "n.",
+   "def": "Adornment",
+   "ur": "آرائش کا سامان - آرائش - زیبائش - سجاوٹ - تمغہ - اعزازی نشان -",
+   "ex": []
+  },
+  {
+   "w": "Decorous",
+   "pron": "dekə-rəs",
+   "pos": "adj.",
+   "def": "Decent and dignified",
+   "ur": "لائق - شائستہ - مہذب - متین - معقول -",
+   "ex": []
+  },
+  {
+   "w": "Decorticate",
+   "pron": "de-kor-ti-kāt",
+   "pos": "v.t.",
+   "def": "Remove the bark or husk from",
+   "ur": "چھلکا اتارنا - چھیلنا - پوست دور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Decorum",
+   "pron": "di-kə-rum",
+   "pos": "n.",
+   "def": "Propriety",
+   "ur": "سلیقہ - شائستگی - شعور - پاس و لحاظ - تمیز - تہذیب - آداب مجلس -",
+   "ex": []
+  },
+  {
+   "w": "Decoy",
+   "pron": "di-koi",
+   "pos": "n. & v.t.",
+   "def": "Entice by help of trained birds",
+   "ur": "دھوکا - دام - پالتو پرندوں کی مدد سے پرندوں کو پکڑنا - فریب سے پکڑنا - پالتو پرند - پھسلاوا - ترغیب - فریب -",
+   "ex": []
+  },
+  {
+   "w": "Decrease",
+   "pron": "di-kris",
+   "pos": "n., v.i. & t.",
+   "def": "Lessen, diminish",
+   "ur": "گھٹانا - تخفیف - کمی - کم کرنا یا ہونا - گھٹنا - تخفیف کرنا یا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Decree",
+   "pron": "di-kre",
+   "pos": "n. & v.t.",
+   "def": "Ordinance set forth by authority",
+   "ur": "حکم - فرمان - ڈگری - فیصلہ - تنسیخ نکاح کا حکم - حکم جاری کرنا - ڈگری دینا - فیصلہ سنانا -",
+   "ex": []
+  },
+  {
+   "w": "Decrement",
+   "pron": "de-kri-mant",
+   "pos": "n.",
+   "def": "Decrease, loss",
+   "ur": "کمی - تخفیف - گھٹاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Decrepit",
+   "pron": "de-krep-it",
+   "pos": "adj.",
+   "def": "Enfeebled with age",
+   "ur": "بوڑھا - ضعیف - کمین سال - نحیف - فرسودہ - خستہ حال -",
+   "ex": []
+  },
+  {
+   "w": "Decrepitude",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "درماندگی - خستہ حالی - کمزوری - ضعف - پیری -",
+   "ex": []
+  },
+  {
+   "w": "Decrepitate",
+   "pron": "di-krep-i-tāt",
+   "pos": "v.t. & i.",
+   "def": "Crackle under heat",
+   "ur": "معدنیات کا راکھ ہو جانا - آگ میں ٹرکنا -",
+   "ex": []
+  },
+  {
+   "w": "Decrescent",
+   "pron": "di-kres-ənt",
+   "pos": "adj.",
+   "def": "Waning",
+   "ur": "زوال پذیر - چھوٹا ہونے والا - گھٹنے والا چاند -",
+   "ex": []
+  },
+  {
+   "w": "Decretal",
+   "pron": "di-kre-təl",
+   "pos": "adj. & n.",
+   "def": "Papal decree",
+   "ur": "پوپ کے فرامین کا مجموعہ - پوپ کا فرمان یا فتویٰ -",
+   "ex": []
+  },
+  {
+   "w": "Decry",
+   "pron": "di-kri",
+   "pos": "v.t.",
+   "def": "Disparage",
+   "ur": "حقیر کرنا - مذمت کرنا - برائی کرنا - بدنام کرنا - عیب لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Decumbent",
+   "pron": "di-kum-bənt",
+   "pos": "adj.",
+   "def": "Lying along ground",
+   "ur": "گرا ہوا - زمین پر لیٹا ہوا - جھکا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Decussate",
+   "pron": "di-kus-āt",
+   "pos": "adj., v.t. & i.",
+   "def": "X shaped, intersecting",
+   "ur": "کاٹنا - چیرنا - چلیپا بنانا - ایک لکیر دوسری لکیر سے کاٹنا - چلیپا کی شکل بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Dedicate",
+   "pron": "dedi-kāt",
+   "pos": "v.t.",
+   "def": "Devote with solemn rites",
+   "ur": "چڑھاوا چڑھانا - نذر کرنا - بھینٹ چڑھانا - مذہبی کاموں کے لئے وقف کرنا - منسوب کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dedication",
+   "pron": "dedi-kā-shən",
+   "pos": "n.",
+   "def": "Dedicating",
+   "ur": "انتسابی کتبہ - بدیہ - چڑھاوا - بھینٹ - نذر و نیاز -",
+   "ex": []
+  },
+  {
+   "w": "Deduce",
+   "pron": "di-dus",
+   "pos": "v.t.",
+   "def": "Trace descent of persons",
+   "ur": "استنباط کرنا - نتیجہ نکالنا - پیدا کرنا - حاصل کرنا - کسی خاص زمانہ کے واقعات قلم بند کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Deducible",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قابل استنباط - نتیجہ نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Deduct",
+   "pron": "di-dukt",
+   "pos": "v.t.",
+   "def": "Take away",
+   "ur": "کاٹنا - وضع کرنا - تفریق کرنا - کم کرنا - گھٹانا -",
+   "ex": []
+  },
+  {
+   "w": "Deduction",
+   "pron": "de-duk-shən",
+   "pos": "n.",
+   "def": "Reduction",
+   "ur": "نتیجہ - قیاس - وضع شدہ رقم - تفریق - کمی -",
+   "ex": []
+  },
+  {
+   "w": "Deductive",
+   "pron": "de-duk-tiv",
+   "pos": "adj.",
+   "def": "Of reasoning by deduction",
+   "ur": "استنباطی - قیاسی - استخراجی -",
+   "ex": []
+  },
+  {
+   "w": "Dee",
+   "pron": "de",
+   "pos": "n.",
+   "def": "D shaped instrument",
+   "ur": "حروف D کی شکل کے ساز کا حلقہ -",
+   "ex": []
+  },
+  {
+   "w": "Deed",
+   "pron": "dēd",
+   "pos": "n.",
+   "def": "Thing done intentionally",
+   "ur": "کام - کرتوت - مہم - کردار - فعل - کار نمایاں - اصل - اصلیت - دستاویز - واقعہ - حقیقت -",
+   "ex": []
+  },
+  {
+   "w": "Deem",
+   "pron": "dēm",
+   "pos": "v.t.",
+   "def": "Consider",
+   "ur": "تصور کرنا - قیاس کرنا - سمجھنا - سوچنا - غور کرنا - خیال کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Deem highly of",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بہت اچھی رائے رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Deep",
+   "pron": "dēp",
+   "pos": "adj.",
+   "def": "Going in from surface, profound",
+   "ur": "عمیق - گہرا - غیر سطحی - پکا شرابی - جواری - دوربین - دلی - انتہائی محو - غرق - شدید - سنگین -",
+   "ex": []
+  },
+  {
+   "w": "Deep-The deep",
+   "pron": "dep",
+   "pos": "n.",
+   "def": "The sea",
+   "ur": "تکر کی گہرائی - گہرا سمندر - بحر - ساگر -",
+   "ex": []
+  },
+  {
+   "w": "Deep",
+   "pron": "dep",
+   "pos": "adv.",
+   "def": "Far in",
+   "ur": "بہت دور تک - حد سے زیادہ - نہایت گہری نظر سے - بہت غور سے -",
+   "ex": []
+  },
+  {
+   "w": "Deepen",
+   "pron": "depen",
+   "pos": "v.t.",
+   "def": "To make deep",
+   "ur": "رنج یا تکلیف بڑھانا - رنگ گہرا کرنا - شوخ رنگ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Deep laid",
+   "pron": "dep-lad",
+   "pos": "adj.",
+   "def": "Well planned",
+   "ur": "راسخ - دور تک - دقیق - گہرا -",
+   "ex": []
+  },
+  {
+   "w": "Still water run deep",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خاموش پانی گہرا ہوتا ہے - دھیمے گھیرے -",
+   "ex": []
+  },
+  {
+   "w": "Deer",
+   "pron": "dēr",
+   "pos": "n.",
+   "def": "Common animal of forests",
+   "ur": "ہرن - آہو - غزال - چکارا - مرگ -",
+   "ex": []
+  },
+  {
+   "w": "Small deer",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چھوٹی چیزیں - چھوٹے جانور - چھوٹے آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Deface",
+   "pron": "di-fas",
+   "pos": "v.t.",
+   "def": "Disfigure",
+   "ur": "بدنام کرنا - خراب کرنا - صورت یا شکل بگاڑنا - بد صورت کرنا - مٹانا - محو کرنا - کھوج نکالنا - رسوا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Defacement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تخریب - بربادی - شکل بگاڑنا - محو کرنا - مٹانا -",
+   "ex": []
+  },
+  {
+   "w": "Defacto",
+   "pron": "di-fak-to",
+   "pos": "adv.",
+   "def": "In fact",
+   "ur": "بالفعل - فی الواقع - حقیقت میں - در حقیقت -",
+   "ex": []
+  },
+  {
+   "w": "Defalcation",
+   "pron": "de-fal-kā-shən",
+   "pos": "n.",
+   "def": "Deficiency",
+   "ur": "قصور - کوتاہی - غبن - خیانت - خرد برد -",
+   "ex": []
+  },
+  {
+   "w": "Defamation",
+   "pron": "de-fē-mā-shən",
+   "pos": "n.",
+   "def": "Attack on the good name",
+   "ur": "رسوائی - ہتک - ازالہ حیثیت عرفی -",
+   "ex": []
+  },
+  {
+   "w": "Defamatory",
+   "pron": "di-fā-mā-tari",
+   "pos": "adj.",
+   "def": "Speaking ill of",
+   "ur": "ہتک آمیز - رسوا کرنے والا - بدنام کن -",
+   "ex": []
+  },
+  {
+   "w": "Defame",
+   "pron": "di-fām",
+   "pos": "v.t.",
+   "def": "Attach the good of",
+   "ur": "بدنام کرنا - تہمت لگانا - نام کو دھبہ لگانا - عیب لگانا - رسوا کرنا - ازالہ حیثیت عرفی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Default",
+   "pron": "di-fawlt",
+   "pos": "n.",
+   "def": "Failure to act or appear",
+   "ur": "عدم ادائی - عدم موجودگی - عدم پیروی - چوک - بھول - خطا - تقصیر - غفلت -",
+   "ex": []
+  },
+  {
+   "w": "Default",
+   "pron": "di-fawlt",
+   "pos": "v.t. & i.",
+   "def": "Make, be guilty of",
+   "ur": "غفلت کرنا - کوتاہی کرنا - مقدمہ کی پیروی نہ کرنا - رقم ادا نہ کرنا - حاضر عدالت نہ ہونا - پابندی نہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Defaulter",
+   "pron": "di-fawl-ter",
+   "pos": "n.",
+   "def": "One who fails to meet his commitment",
+   "ur": "قصور وار - غیر حاضر - نادہند - غیر حاضر شخص - باقی دار -",
+   "ex": []
+  },
+  {
+   "w": "Defeasance",
+   "pron": "di-fi-zəns",
+   "pos": "n.",
+   "def": "Rendering null and void",
+   "ur": "ابطال - تردید - منسوخی -",
+   "ex": []
+  },
+  {
+   "w": "Defeasible",
+   "pron": "di-fi-zəbl",
+   "pos": "adj.",
+   "def": "Capable of annulment",
+   "ur": "ضبطی کے قابل - قابل تنسیخ -",
+   "ex": []
+  },
+  {
+   "w": "Defeat",
+   "pron": "di-fēt",
+   "pos": "n. & v.t.",
+   "def": "Frustration, overthrow",
+   "ur": "مغلوب کرنا - ہرانا - ہزیمت دینا - اکارت کرنا - بیکار کرنا - توڑنا - باطل کرنا - ناکام بنانا - برباد کرنا - وانگان کرنا - مٹانا - محو کرنا - منسوخ کرنا - ہات - ہار - شکست - ہزیمت - زک -",
+   "ex": []
+  },
+  {
+   "w": "Defeatism",
+   "pron": "de-fet-izm",
+   "pos": "n.",
+   "def": "Conduct tending to bring about acceptance of defeat",
+   "ur": "شکست پسندی - احساس کمتری و کمزوری -",
+   "ex": []
+  },
+  {
+   "w": "Defecate",
+   "pron": "defi-kāt",
+   "pos": "v.t.",
+   "def": "Refine",
+   "ur": "تلچھٹ دور کرنا - نتھارنا - صاف کرنا - میل یا گناہوں وغیرہ سے صاف کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Defect",
+   "pron": "di-fekt",
+   "pos": "n.",
+   "def": "Short-coming",
+   "ur": "خامی - کسر - کوتاہی - نقص - عیب - کھوٹ -",
+   "ex": []
+  },
+  {
+   "w": "Defection",
+   "pron": "de-fek-shən",
+   "pos": "n.",
+   "def": "Desertion",
+   "ur": "ارتداد - انحراف - سرتابی - برگشتگی -",
+   "ex": []
+  },
+  {
+   "w": "Defective",
+   "pron": "di-fek-tiv",
+   "pos": "adj.",
+   "def": "Faulty",
+   "ur": "عیب دار - کھوٹا - نا تمام - ادھورا - غیر مکمل - ناقص -",
+   "ex": []
+  },
+  {
+   "w": "Defence",
+   "pron": "di-fens",
+   "pos": "n.",
+   "def": "Resistance",
+   "ur": "پناہ - دفاع - حفاظت - بچاؤ - قلعہ بندی - مورچہ - جواب دعویٰ - حمایت - توجیہ -",
+   "ex": []
+  },
+  {
+   "w": "Best defence in offence",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حملہ کرنا مدافعت کی بہترین صورت ہے -",
+   "ex": []
+  },
+  {
+   "w": "Defend",
+   "pron": "di-fend",
+   "pos": "v.t. & i.",
+   "def": "Ward off attack",
+   "ur": "حملہ روکنا - بچاؤ کرنا - بچانا - حفاظت کرنا - مقابلہ کرنا - سامنا کرنا - سہارا دینا - دست گیری کرنا - طرف داری کرنا - عذر داری کرنا - صفائی پیش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Defendant",
+   "pron": "de-fen-dant",
+   "pos": "n.",
+   "def": "Person sued in law court",
+   "ur": "جواب دہ - مدعا علیہ -",
+   "ex": []
+  },
+  {
+   "w": "Defender",
+   "pron": "de-fen-dər",
+   "pos": "n.",
+   "def": "One who defends",
+   "ur": "حمایتی - طرفدار - دستگیر - ناصر - حامی -",
+   "ex": []
+  },
+  {
+   "w": "Defensible",
+   "pron": "de-fen-səbl",
+   "pos": "adj.",
+   "def": "Justifiable",
+   "ur": "حفاظت پذیر - قابل جواب دہی - قابل تائید -",
+   "ex": []
+  },
+  {
+   "w": "Defensive",
+   "pron": "de-fen-siv",
+   "pos": "adj. & n.",
+   "def": "Protective",
+   "ur": "محافظانہ - مدافعانہ حالت - مدافعت -",
+   "ex": []
+  },
+  {
+   "w": "Defer",
+   "pron": "di-fər",
+   "pos": "v.t. & i.",
+   "def": "Put off",
+   "ur": "لیت و لعل کرنا - ملتوی کرنا - تاخیر کرنا - ٹالنا - دیر کرنا - تسلیم کرنا - مان لینا - پاس یا لحاظ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Deference",
+   "pron": "di-fər-əns",
+   "pos": "n.",
+   "def": "Respect",
+   "ur": "قدر - تعظیم - لحاظ - پاس یا ادب -",
+   "ex": []
+  },
+  {
+   "w": "Deferential",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بڑوں کا ادب کرنے والا - با ادب -",
+   "ex": []
+  },
+  {
+   "w": "Defiance",
+   "pron": "di-fi-əns",
+   "pos": "n.",
+   "def": "Open disobedience",
+   "ur": "نافرمانی - دھمکی - سرکشی - عدول حکمی - کھلم کھلا گستاخی - دعوت مقابلہ -",
+   "ex": []
+  },
+  {
+   "w": "Defiant",
+   "pron": "de-fi-ənt",
+   "pos": "adj.",
+   "def": "Disobedient",
+   "ur": "متمرد - دلیر - نڈر - سرکش - گستاخ -",
+   "ex": []
+  },
+  {
+   "w": "Deficiency",
+   "pron": "di-fish-ən-si",
+   "pos": "n.",
+   "def": "Faultiness",
+   "ur": "خسارہ - قلت - نقص - کسر - کوتاہی - کمی -",
+   "ex": []
+  },
+  {
+   "w": "Deficient",
+   "pron": "di-fish-ənt",
+   "pos": "adj.",
+   "def": "Falling short of standard",
+   "ur": "گھٹیا - ادھورا - نا مکمل - نا تمام -",
+   "ex": []
+  },
+  {
+   "w": "Deficit",
+   "pron": "defi-sit",
+   "pos": "n.",
+   "def": "Excess of liabilities over assets",
+   "ur": "کمی - گھاٹا - خسارہ - فاضل خرچ -",
+   "ex": []
+  },
+  {
+   "w": "Defile",
+   "pron": "di-fīl",
+   "pos": "n., v.t. & i.",
+   "def": "Make dirty",
+   "ur": "گھاٹی - ایسا راستہ جس پر ایک قطار ہی میں چل سکتے ہیں - تنگ گھاٹی - گدلا یا میلا کرنا - گندہ کرنا - کیچڑ بھرنا - بے حرمتی کرنا - ناپاک کرنا - قطار میں چلنا - صف باندھ کر چلنا -",
+   "ex": []
+  },
+  {
+   "w": "Defilement",
+   "pron": "de-fil-ment",
+   "pos": "n.",
+   "def": "Corruption, pollution",
+   "ur": "آلودگی - نجاست - ناپاکی - گندگی - غلاظت - آلائش -",
+   "ex": []
+  },
+  {
+   "w": "Define",
+   "pron": "di-fīn",
+   "pos": "v.t.",
+   "def": "Make clear",
+   "ur": "تعریف کرنا - حد بندی کرنا - حد قائم کرنا - واضح کرنا - تصریح کرنا - توضیح کرنا - صراحت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Definable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "تعریف و تشریح کے قابل - صراحت کے قابل - حد بندی کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Definite",
+   "pron": "de-fi-nit",
+   "pos": "adj.",
+   "def": "With exact limit",
+   "ur": "واضح - حد بندی کیا ہوا - قطعی - روشن - غیر مبہم -",
+   "ex": []
+  },
+  {
+   "w": "Definitely",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بالکل - قطعاً - صاف طور پر - واضح طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Definition",
+   "pron": "de-fi-ni-shən",
+   "pos": "n.",
+   "def": "Stating precise nature of a thing",
+   "ur": "صفت - خاصیت - تعریف - حد الفاظ - نمایاں حالت - وضاحت -",
+   "ex": []
+  },
+  {
+   "w": "Definitive",
+   "pron": "di-fi-ni-tiv",
+   "pos": "adj.",
+   "def": "Decisive",
+   "ur": "محدود کرنے والی صفت - ناطق - قطعی - فیصلہ کن -",
+   "ex": []
+  },
+  {
+   "w": "Deflate",
+   "pron": "di-flāt",
+   "pos": "v.t.",
+   "def": "Let inflating air out",
+   "ur": "پھولی ہوئی چیز کی ہوا نکالنا - گری ہوئی قیمت کو اوپر لے جانا - اصل قیمت پر لے جانا -",
+   "ex": []
+  },
+  {
+   "w": "Deflect",
+   "pron": "di-flekt",
+   "pos": "v.t. & i.",
+   "def": "Bend aside or down",
+   "ur": "خم کرنا - موڑنا - کجروی اختیار کرنا - گمراہ ہو جانا یا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Deflection",
+   "pron": "di-flek-shən",
+   "pos": "n.",
+   "def": "Deviation",
+   "ur": "کجروی - گمراہی - کجی - جھکاؤ - موڑ - جہاز کا سیدھے راستے سے ہٹ جانا - شعاع کا پھیلنا - سوئی کا مرکزی نقطہ سے انحراف -",
+   "ex": []
+  },
+  {
+   "w": "Deflower",
+   "pron": "di-flow-er",
+   "pos": "v.t.",
+   "def": "Deprive of virginity",
+   "ur": "کنوار پن ختم کرنا - ازالہ بکر کرنا - زنا بالجبر کرنا - بے آبرو کرنا - تاخت و تاراج کرنا - لوٹنا -",
+   "ex": []
+  },
+  {
+   "w": "Deforest",
+   "pron": "de-for-ist",
+   "pos": "v.t.",
+   "def": "Disforest",
+   "ur": "دیکھیو -",
+   "ex": []
+  },
+  {
+   "w": "Deform",
+   "pron": "di-form",
+   "pos": "v.t.",
+   "def": "Make ugly",
+   "ur": "بد نما کرنا - صورت بگاڑنا - بد شکل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Deformation",
+   "pron": "di-for-mā-shən",
+   "pos": "n.",
+   "def": "Disfigurement",
+   "ur": "تنزل - خرابی - بگاڑ - بد صورتی - لفظ کی بگڑی ہوئی صورت -",
+   "ex": []
+  },
+  {
+   "w": "Deformity",
+   "pron": "de-for-miti",
+   "pos": "n.",
+   "def": "Ugliness",
+   "ur": "عیب - بد صورتی - بد نمائی -",
+   "ex": []
+  },
+  {
+   "w": "Defraud",
+   "pron": "di-frawd",
+   "pos": "v.t.",
+   "def": "Cheat",
+   "ur": "ٹھگنا - حق مارنا - حق تلفی کرنا - فریب دینا -",
+   "ex": []
+  },
+  {
+   "w": "Defray",
+   "pron": "di-frā",
+   "pos": "v.t.",
+   "def": "Settle",
+   "ur": "خرچ اٹھانا - خرج ادا کرنا - حساب چکانا -",
+   "ex": []
+  },
+  {
+   "w": "Deft",
+   "pron": "deft",
+   "pos": "adj.",
+   "def": "Skilful",
+   "ur": "کاریگر - سبک دست - ہوشیار - چالاک -",
+   "ex": []
+  },
+  {
+   "w": "Deftly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "ہاتھ کی صفائی سے - چالاکی سے - ہوشیاری سے -",
+   "ex": []
+  },
+  {
+   "w": "Deftness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ہاتھ کی صفائی - ہوشیاری - چالاکی -",
+   "ex": []
+  },
+  {
+   "w": "Defunct",
+   "pron": "di-fungkt",
+   "pos": "adj.",
+   "def": "No longer existing",
+   "ur": "مرا ہوا - متوفی - مرحوم -",
+   "ex": []
+  },
+  {
+   "w": "Defy",
+   "pron": "di-fī",
+   "pos": "v.t.",
+   "def": "Challenge to fight",
+   "ur": "کسی بات کا آرن دینا - مقابلہ کرنا - خم ٹھونکنا - للکارنا - خاطر میں نہ لانا - طاقت یا اسکن سے باہر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Degenerate",
+   "pron": "di-jen-ər-it",
+   "pos": "adj. & n.",
+   "def": "Sunk from former excellence",
+   "ur": "ناخلف - ذلیل - کمینہ - خستہ حال - جانور جو اپنی نسل کی خوبیاں کھو بیٹھے -",
+   "ex": []
+  },
+  {
+   "w": "Degeneracy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کمی - کم ہمتی - خفت - ابتذال - تنزل - انحطاط -",
+   "ex": []
+  },
+  {
+   "w": "Degenerate",
+   "pron": "di-jen-ər-it",
+   "pos": "v.i.",
+   "def": "Become ignoble",
+   "ur": "رویہ تنزل ہونا - اخلاق خراب ہو جانا - شرافت کھو دینا - خستہ حال ہونا - ذلیل ہونا - نسل بگاڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Degeneration",
+   "pron": "di-jen-ər-a-shən",
+   "pos": "n.",
+   "def": "Become degenerate",
+   "ur": "خواری - ذلت - پستی - بگاڑ - ابتری - انحطاط - پیٹا پن -",
+   "ex": []
+  },
+  {
+   "w": "Deglutinate",
+   "pron": "di-glōō-ti-nāt",
+   "pos": "v.t.",
+   "def": "Separate",
+   "ur": "چپھڑانا - جدا کرنا - چپٹی ہوئی چیزوں کو چپھڑانا - الگ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Degradation",
+   "pron": "də-gra-da-shən",
+   "pos": "n.",
+   "def": "Demotion, reduction",
+   "ur": "رسوائی - ذلت - معزول - تنزل - گھٹاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Degrade",
+   "pron": "di-grāde",
+   "pos": "v.t.",
+   "def": "Reduce to lower rank",
+   "ur": "کم رتبہ کرنا - درجے سے اتارنا یا گھٹانا - تنزل کرنا - برخواست یا بر طرف کرنا - اصالت - شرافت کھو دینا - بگاڑنا - ذلیل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Degree",
+   "pron": "di-gre",
+   "pos": "n.",
+   "def": "Academic rank, step",
+   "ur": "سیڑھی کا ڈنڈا - پایہ - منزل - درجہ - واسطہ - حیثیت - رتبہ - حد - سند - اعزازی سند - دائرہ کا تین سو ساٹھواں حصہ - پیمانہ - حرارت کی اکائی -",
+   "ex": []
+  },
+  {
+   "w": "Deification",
+   "pron": "de-fi-kə-shən",
+   "pos": "n.",
+   "def": "Worshipping",
+   "ur": "معبودیت - خدائی درجہ - پرستش -",
+   "ex": []
+  },
+  {
+   "w": "Deify",
+   "pron": "di-fī",
+   "pos": "v.t.",
+   "def": "Regard as a god",
+   "ur": "معبود ٹھہرانا - خدا کا درجہ دینا - خدا بنانا - پوجنا - دیوتا کی طرح پوجنا کرنا - خدا سمجھنا -",
+   "ex": []
   }
  ],
  "urdu_english": [
