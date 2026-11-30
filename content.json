@@ -162141,6 +162141,1262 @@
    "def": "Regard as a god",
    "ur": "معبود ٹھہرانا - خدا کا درجہ دینا - خدا بنانا - پوجنا - دیوتا کی طرح پوجنا کرنا - خدا سمجھنا -",
    "ex": []
+  },
+  {
+   "w": "Deign",
+   "pron": "dān",
+   "pos": "v.t. & i.",
+   "def": "Think fit",
+   "ur": "فروتنی دینا - عنایت کرنا - از راہ نوازش دینا - مناسب سمجھنا -",
+   "ex": []
+  },
+  {
+   "w": "Deism",
+   "pron": "de-izm",
+   "pos": "n.",
+   "def": "Belief without accepting revelation",
+   "ur": "عقیدہ جس کا ماننے والا خدا کا قائل اور منکر وحی ہوتا ہے - مذہب فطرت -",
+   "ex": []
+  },
+  {
+   "w": "Deist",
+   "pron": "deist",
+   "pos": "adj.",
+   "def": "Unitarian",
+   "ur": "دین فطرت کا معتقد - اللہ کو ماننے اور رسول کو نہ ماننے والا موحد -",
+   "ex": []
+  },
+  {
+   "w": "Deity",
+   "pron": "deit-i",
+   "pos": "n.",
+   "def": "Divine status",
+   "ur": "دیوتائی - خدائی - دیوی - دیوتا - اللہ -",
+   "ex": []
+  },
+  {
+   "w": "Deject",
+   "pron": "di-jekt",
+   "pos": "v.t.",
+   "def": "Depress",
+   "ur": "شکستہ خاطر کرنا - مبادل کرنا - رنجیدہ کرنا - آزردہ کرنا - اداس کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dejection",
+   "pron": "di-jek-shən",
+   "pos": "n.",
+   "def": "Depression",
+   "ur": "آزردگی - پس ماندگی - ملال - اداسی -",
+   "ex": []
+  },
+  {
+   "w": "Dejecta",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گوبر - پاخانہ - بول و براز -",
+   "ex": []
+  },
+  {
+   "w": "Dejeuner",
+   "pron": "di-zhonā",
+   "pos": "n.",
+   "def": "Breakfast, lunch",
+   "ur": "چاشت - ناشتہ - نہاری -",
+   "ex": []
+  },
+  {
+   "w": "Dejure",
+   "pron": "de-joo-ri",
+   "pos": "adj. & n.",
+   "def": "By right",
+   "ur": "ازروئے قانون - قانوناً -",
+   "ex": []
+  },
+  {
+   "w": "Delate",
+   "pron": "di-lāt",
+   "pos": "v.t.",
+   "def": "Inform against",
+   "ur": "مجرم ٹھہرا کر عدالت میں پیش کرنا - جرم کی اطلاع دینا - مخبری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Delation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "الزام - جرم کی اطلاع - مخبری -",
+   "ex": []
+  },
+  {
+   "w": "Delay",
+   "pron": "di-lā",
+   "pos": "v.t., i. & n.",
+   "def": "Postpone",
+   "ur": "ملتوی رکھنا - سستی کرنا - برآنندہ کرنا - تاخیر کرنا - توقف کرنا - کھٹائی میں ڈالنا - انتظار کرنا - باز رکھنا - مزاحم ہونا - دیر - تاخیر - التوا -",
+   "ex": []
+  },
+  {
+   "w": "Dele",
+   "pron": "de-le",
+   "pos": "n.",
+   "def": "Printing direction",
+   "ur": "مٹانا - کاٹنا - قلم زد کرنا - کسی حرف یا عبارت کو مٹانے کی یہ علامت D تا Dele حاشیہ پر بنائی جاتی ہے - جو Delete کی مخفف ہے -",
+   "ex": []
+  },
+  {
+   "w": "Delectable",
+   "pron": "di-lekt-əbl",
+   "pos": "adj.",
+   "def": "Delightful",
+   "ur": "دلپسند - خوش آئند - سہانا - خوشگوار - فرحت بخش - مرغوب -",
+   "ex": []
+  },
+  {
+   "w": "Delectation",
+   "pron": "de-lekt-əshən",
+   "pos": "n.",
+   "def": "Enjoyment",
+   "ur": "حظ - لطف - مزا - دلچسپی - تفریح -",
+   "ex": []
+  },
+  {
+   "w": "Delegate",
+   "pron": "deli-gat",
+   "pos": "n.",
+   "def": "Elected or selected representative for a conference",
+   "ur": "ایلچی - سفیر - منتخب نمائندہ - مندوب -",
+   "ex": []
+  },
+  {
+   "w": "Delegate",
+   "pron": "del-i-gāt",
+   "pos": "v.t.",
+   "def": "Depute",
+   "ur": "اختیارات دینا - نمائندہ بنا کر بھیجنا - ایلچی یا سفیر بنا کر بھیجنا - تفویض کرنا - سپرد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Delegation",
+   "pron": "del-e-gā-shən",
+   "pos": "n.",
+   "def": "Entrusting of authority to a body of delegate",
+   "ur": "اختیارات کی سپردگی - جماعت نمائندگان - جماعت مندوین -",
+   "ex": []
+  },
+  {
+   "w": "Delete",
+   "pron": "di-let",
+   "pos": "v.t.",
+   "def": "Strike-out",
+   "ur": "مٹانا - محو کرنا - قلم زد کرنا - قطع کرنا - خارج کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Deleterious",
+   "pron": "del-i-teri-əs",
+   "pos": "adj.",
+   "def": "Injurious",
+   "ur": "مخرب - نقصان رساں - مہلک - زہریلا - مضر -",
+   "ex": []
+  },
+  {
+   "w": "Delf",
+   "pron": "delf",
+   "pos": "n.",
+   "def": "Glazed earthenware",
+   "ur": "ایک قسم کا مٹی یا چینی کا برتن - پہلے یہ ہالینڈ کے شہر ڈلف میں بنتے تھے -",
+   "ex": []
+  },
+  {
+   "w": "Deliberate",
+   "pron": "di-libər-at",
+   "pos": "adj.",
+   "def": "Intentional",
+   "ur": "غور کیا ہوا - ارادی - بالاارادہ - سوچ بچار کیا ہوا - سوچ سمجھ کر فیصلہ کرنے والا - محتاط -",
+   "ex": []
+  },
+  {
+   "w": "Deliberately",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "دیدہ و دانستہ - جان بوجھ کر - سوچ سمجھ کر - قصداً - ارادتاً -",
+   "ex": []
+  },
+  {
+   "w": "Deliberation",
+   "pron": "de-libər-a-shən",
+   "pos": "n.",
+   "def": "Careful consideration",
+   "ur": "غور فکر - سوچ بچار - سمجھ بوجھ - بحث - مباحثہ - استدلال - احتیاط - اطمینان -",
+   "ex": []
+  },
+  {
+   "w": "Delicacy",
+   "pron": "del-i-ke-si",
+   "pos": "n.",
+   "def": "Choice kind of food",
+   "ur": "نفیس غذا - اچھا کھانا - نفاست - نزاکت - لطافت - نازک بات - نکتہ - باریکی - دوسروں کے جذبات کا احترام - حیا - پاکیزگی -",
+   "ex": []
+  },
+  {
+   "w": "Delicate",
+   "pron": "deli-kit",
+   "pos": "adj.",
+   "def": "Delightful",
+   "ur": "نازک - باریک - رقیق - لطیف - نفیس - لذیذ - مرغوب - نازوں کا پلا ہوا - عیش پسند - دبلا پتلا - نرم - ملائم - استادانہ - باریک کام کا - احتیاط طلب - باحیا - پاکیزہ -",
+   "ex": []
+  },
+  {
+   "w": "Delicately",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "نفاست سے - ملائمت سے - ماہرانہ طور پر - پاکیزگی سے - نزاکت سے -",
+   "ex": []
+  },
+  {
+   "w": "Delicious",
+   "pron": "di-li-shəs",
+   "pos": "adj.",
+   "def": "Highly delightful",
+   "ur": "لذیذ - لطیف - نفیس - مزیدار - خوش ذائقہ - مطلوب خوش گوار -",
+   "ex": []
+  },
+  {
+   "w": "Delight",
+   "pron": "di-līt",
+   "pos": "v.t., i. & n.",
+   "def": "Please highly",
+   "ur": "پسند آنا - خوش کرنا - محظوظ کرنا - مسرور ہونا - خوش ہونا - خوشی - خرمی - سرور - حظ فرحت",
+   "ex": []
+  },
+  {
+   "w": "Delightful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مسرت بخش - دلکش - خوش آئند - مسرت افزا - دلچسپ -",
+   "ex": []
+  },
+  {
+   "w": "Delimit",
+   "pron": "de-lim-it",
+   "pos": "v.t.",
+   "def": "Determine limits",
+   "ur": "سرحد مقرر کرنا - حدبندی کرنا - حد مقرر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Delineate",
+   "pron": "di-lin-i-et",
+   "pos": "v.t.",
+   "def": "Show by drawing",
+   "ur": "نقشہ کھینچنا - خاکہ اتارنا - شبیہ اتارنا - بیان کرنا - ذکر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Delineation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شبیہ - بیان - روداد - نقشہ - خاکہ -",
+   "ex": []
+  },
+  {
+   "w": "Delinquent",
+   "pron": "di-ling-kuənt",
+   "pos": "adj.",
+   "def": "Guilty",
+   "ur": "عاصی - گنہگار - مجرم - قصور وار -",
+   "ex": []
+  },
+  {
+   "w": "Deliquescent",
+   "pron": "del-i-kwes-ənt",
+   "pos": "adj.",
+   "def": "Melting",
+   "ur": "ہوا کی رطوبت سے گھلنے والا - پتلا - رقیق -",
+   "ex": []
+  },
+  {
+   "w": "Delirious",
+   "pron": "del-iriəs",
+   "pos": "adj.",
+   "def": "Raving",
+   "ur": "بے ہوش - حواس باختہ - مسلوب الحواس - ہذیانی -",
+   "ex": []
+  },
+  {
+   "w": "Delirium",
+   "pron": "dele-ri-em",
+   "pos": "n.",
+   "def": "Disordered state of mind",
+   "ur": "بے ہوشی - سرسام - حالت غشی یا دیوانگی - سراسیمگی - اضطراب -",
+   "ex": []
+  },
+  {
+   "w": "Deliver",
+   "pron": "deliv-ər",
+   "pos": "v.t.",
+   "def": "Rescue, save",
+   "ur": "نجات دینا - چھٹکارا دینا - رہا کرنا - آزاد کرنا - بچانا - پیدا کرنا - سونپنا - حوالے کرنا - سپرد کرنا - تفویض کرنا - دست بردار ہونا - ترک کرنا - خطوط تقسیم کرنا - بولنا - تقریر کرنا - پہنچانا - گیند پھینکنا -",
+   "ex": []
+  },
+  {
+   "w": "Deliverance",
+   "pron": "de-liv-ərəns",
+   "pos": "n.",
+   "def": "Rescue",
+   "ur": "نجات - بریت - خلاصی - چھٹکارا -",
+   "ex": []
+  },
+  {
+   "w": "Delivery",
+   "pron": "de-liv-əni",
+   "pos": "n.",
+   "def": "Child birth",
+   "ur": "سپردگی - پیدائش - ولادت - وضع حمل - حوالگی - پنڈ کی تقسیم - لہجہ - بولنے کا ڈھنگ - گیند کا پھینکنا (کرکٹ) -",
+   "ex": []
+  },
+  {
+   "w": "Dell",
+   "pron": "del",
+   "pos": "n.",
+   "def": "A small hollow or valley",
+   "ur": "خندق - کھڈ - وادی - کھائی -",
+   "ex": []
+  },
+  {
+   "w": "Delta",
+   "pron": "del-tə",
+   "pos": "n.",
+   "def": "Triangular alluvial tract at the mouth of river",
+   "ur": "یونانی ابجد کا حرف یہ شکل △ - تکونی زمین جو کسی دریا کے دہانے پر بن گئی ہو - ڈیلٹا -",
+   "ex": []
+  },
+  {
+   "w": "Deltoid",
+   "pron": "del-təid",
+   "pos": "adj.",
+   "def": "Triangular",
+   "ur": "تکونیا - یونانی تکتی حرف جیسا - مثلث نما -",
+   "ex": []
+  },
+  {
+   "w": "Delude",
+   "pron": "dil (y) ood",
+   "pos": "v.t.",
+   "def": "Deceive",
+   "ur": "فریب دینا - بہکانا - دھوک دینا - بہکنا - جھانسا دینا - مغالطہ دینا - سبز باغ دکھانا -",
+   "ex": []
+  },
+  {
+   "w": "Deluge",
+   "pron": "del-ūj",
+   "pos": "n. & v.t.",
+   "def": "The great flood",
+   "ur": "طوفان نوح - طوفان - سیلاب - طغیانی - سخت بارش - الفاظ کا طوفان - ڈبونا - غرق کرنا - بہمبار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Delusion",
+   "pron": "del (y) oozhən",
+   "pos": "n.",
+   "def": "False impression",
+   "ur": "سراب - وسوسہ - وہم - خیال خام - مغالطہ - دھوکا - فریب - دغا -",
+   "ex": []
+  },
+  {
+   "w": "Delusive",
+   "pron": "del (y) oosiv",
+   "pos": "adj.",
+   "def": "Deceptive",
+   "ur": "مانوس کن - پرفریب - دھوکا میں ڈالنے والا - بے اصل - غیر حقیقی - وہمی -",
+   "ex": []
+  },
+  {
+   "w": "Delve",
+   "pron": "delv",
+   "pos": "v.t., i. & n.",
+   "def": "Dig",
+   "ur": "پھاوڑے سے کھودنا - کھودنا - تاریخی دستاویزات کا مطالعہ کرنا - چھان بین کرنا - نشیب غار - گڑھا -",
+   "ex": []
+  },
+  {
+   "w": "Demagnetize",
+   "pron": "di-mag-nit-īz",
+   "pos": "v.t.",
+   "def": "Deprive of magnetic quality",
+   "ur": "مقناطیسی اثر دور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Demagogue",
+   "pron": "dem-a-gog",
+   "pos": "n.",
+   "def": "Popular leader",
+   "ur": "فتنہ انگیز خطیب - بازاری لیڈر - ہردلعزیز -",
+   "ex": []
+  },
+  {
+   "w": "Demand",
+   "pron": "di-mand",
+   "pos": "v.t.",
+   "def": "Ask for as a right",
+   "ur": "مطالبہ کرنا - طلب کرنا - چاہنا - مانگنا - تقاضا کرنا - ضرورت رکھنا - مقتضی ہونا - دریافت کرنا - سوال کرنا - اصرار سے پوچھنا -",
+   "ex": []
+  },
+  {
+   "w": "Demand",
+   "pron": "di-mand",
+   "pos": "n.",
+   "def": "Asking for a thing as a right",
+   "ur": "مطالبہ - مانگ - خواہش - استدعا - تقاضا - جس چیز کا مطالبہ یا تقاضا کیا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Demarcation",
+   "pron": "de-mar-kā-shən",
+   "pos": "n.",
+   "def": "Marking of boundary",
+   "ur": "انتہا - حد - کنارا - حدبندی - احاطہ -",
+   "ex": []
+  },
+  {
+   "w": "Demarcate",
+   "pron": "di-markāt",
+   "pos": "v.t.",
+   "def": "Mark bounds of",
+   "ur": "حصہ لگنا - حدیں لگنا - حدبندی کرنا - حد مقرر کرنا - حدود کا تعین کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Demean",
+   "pron": "di-mēn",
+   "pos": "v.t.",
+   "def": "Lower in dignity",
+   "ur": "گھٹانا - خوار کرنا - قدر گھٹانا - ذلیل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Demeanour",
+   "pron": "di-men-ər",
+   "pos": "n.",
+   "def": "Outward behaviour",
+   "ur": "وضع - طریق - طور - ڈھنگ - چلن - برتاؤ - سلوک - روش -",
+   "ex": []
+  },
+  {
+   "w": "Dement",
+   "pron": "di-ment",
+   "pos": "v.t.",
+   "def": "Drive mad",
+   "ur": "مجنوں بنا دینا - پاگل بنانا - دیوانہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dementate",
+   "pron": "di-men-tāt",
+   "pos": "v.t.",
+   "def": "Make crazy",
+   "ur": "دیوانہ کرنا - پاگل بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Demerit",
+   "pron": "di-mer-it",
+   "pos": "n.",
+   "def": "Fault, defect",
+   "ur": "قصور - خطا - نقص - خرابی - نالائقی - عیب -",
+   "ex": []
+  },
+  {
+   "w": "Demesne",
+   "pron": "di-mān",
+   "pos": "n.",
+   "def": "Possession of property as one's own, state territory",
+   "ur": "قبضہ مالکانہ - مقبوضہ جائیداد - علاقہ - ملک - مروسہ اراضی -",
+   "ex": []
+  },
+  {
+   "w": "Demi",
+   "pron": "dem-i",
+   "pos": "Prefix",
+   "def": "half size, half",
+   "ur": "ادھورا - ناتمام - آدھا - نصف -",
+   "ex": []
+  },
+  {
+   "w": "Demigod",
+   "pron": "demi-god",
+   "pos": "n.",
+   "def": "Partly divine-being",
+   "ur": "وہ سورما جو دیوتا کی طرح مانے جاتے ہیں - نیم دیوتا - (جو دیوتا اور انسان کی اولاد ہو) -",
+   "ex": []
+  },
+  {
+   "w": "Demise",
+   "pron": "di-mīz",
+   "pos": "n. & v.t.",
+   "def": "Death",
+   "ur": "انتقال - رحلت - مرگ - وفات - موت - جائیداد ہبہ کرنا - ہبہ - انتقال خطاب و جائیداد -",
+   "ex": []
+  },
+  {
+   "w": "Demit",
+   "pron": "di-mit",
+   "pos": "v.t. & i.",
+   "def": "Resign",
+   "ur": "دست بردار ہونا - استعفیٰ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Demob",
+   "pron": "di-mob",
+   "pos": "v.t.",
+   "def": "Disband",
+   "ur": "فوجی خدمت سے سبکدوش ہونا - فوجی خدمت سے آزاد کیا جانا -",
+   "ex": []
+  },
+  {
+   "w": "Demobilize",
+   "pron": "di-mob-līz",
+   "pos": "v.t.",
+   "def": "Disband",
+   "ur": "فوجی خدمت سے سبکدوش ہونا - فوجی خدمت سے آزاد کیا جانا -",
+   "ex": []
+  },
+  {
+   "w": "Democracy",
+   "pron": "di-mok-rasi",
+   "pos": "n.",
+   "def": "Direct or representative government",
+   "ur": "جمہوریت - جمہوری حکومت - عوامی راج -",
+   "ex": []
+  },
+  {
+   "w": "Democrat",
+   "pron": "dimo-krat",
+   "pos": "n.",
+   "def": "Member of, advocate of democratic party",
+   "ur": "جمہوری حکومت کا حامی - جمہوری جماعت کا رکن -",
+   "ex": []
+  },
+  {
+   "w": "Democratism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جمہوریت کی حمایت - جمہوریت پسندی -",
+   "ex": []
+  },
+  {
+   "w": "Demolish",
+   "pron": "dimol-ish",
+   "pos": "v.t.",
+   "def": "Pull or throw down",
+   "ur": "زمین کے برابر کرنا - گرانا - منہدم کرنا - ملیا میٹ کرنا - دھجیاں اڑانا -",
+   "ex": []
+  },
+  {
+   "w": "Demolition",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اتلاف - بگاڑ - انہدام -",
+   "ex": []
+  },
+  {
+   "w": "Demon",
+   "pron": "de-mon",
+   "pos": "n.",
+   "def": "Spirit, ghost",
+   "ur": "دیو - بھوت پریت - جن - شیطان - بے رحم ظالم شخص - بری عادت - بری خواہش -",
+   "ex": []
+  },
+  {
+   "w": "Demonetization",
+   "pron": "de-mon-itī-za-shən",
+   "pos": "n.",
+   "def": "Depriving metal of its status as money",
+   "ur": "سکہ زر کو غیر مروجہ قرار دینا - زر کا رواج بند کر دینا - سکہ زر کا چلن بند کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Demonetize",
+   "pron": "de-mon-i-tīz",
+   "pos": "v.t.",
+   "def": "Deprive metal of its status",
+   "ur": "معدنی سکہ مسدود کرنا - سکہ زر کا چلن بند کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Demoniac-nic",
+   "pron": "di-mon-i-ək",
+   "pos": "adj. & n.",
+   "def": "Possessed by an evil spirit",
+   "ur": "آسیب زدہ شخص - بھوت کا ستایا ہوا - شیطانی - بلا کا چست چالاک - بھوت -",
+   "ex": []
+  },
+  {
+   "w": "Demonstrable",
+   "pron": "de-mən-str-əbl",
+   "pos": "adj.",
+   "def": "Capable of being shown",
+   "ur": "جو دکھایا جا سکے - قابل اثبات - مشاہدہ پذیر -",
+   "ex": []
+  },
+  {
+   "w": "Demonstrate",
+   "pron": "de-men-strāt",
+   "pos": "v.t. & i.",
+   "def": "Prove the truth",
+   "ur": "واضح کرنا - ثابت کرنا - بتلانا - بیان کرنا - ظاہر کرنا - مثالوں سے سمجھانا - دکھانا -",
+   "ex": []
+  },
+  {
+   "w": "Demonstration",
+   "pron": "de-men-strā-shən",
+   "pos": "n.",
+   "def": "Logical proving",
+   "ur": "اثبات - دلالت - ثبوت - دلیل - مثالوں کے ذریعے تعلیم - مظاہرہ - قومی یا فوجی نمائش -",
+   "ex": []
+  },
+  {
+   "w": "Demonstrative",
+   "pron": "de-men-stra-tiv",
+   "pos": "adj.",
+   "def": "Logically conclusive",
+   "ur": "قاطع - مدلل - مثبت - مظاہرہ پسند - جو جذبات کا اظہار کرتا ہو - اشارے کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Demonstrator",
+   "pron": "de-men-strā-tər",
+   "pos": "n.",
+   "def": "One who demonstrates",
+   "ur": "معمل خانے میں تجربات کرنے والا - مثال اور عمل سے تجربوں سے تعلیم دینے والا - تعلیم کا مدد گار -",
+   "ex": []
+  },
+  {
+   "w": "Demoralization",
+   "pron": "de-mor-əli-zā-shən",
+   "pos": "n.",
+   "def": "Destruction of discipline",
+   "ur": "اخلاق ابتری - نظم و ضبط کا بگاڑ - بد اخلاق - بد اطواری - فوج میں نظم و ضبط کا فقدان -",
+   "ex": []
+  },
+  {
+   "w": "Demoralize",
+   "pron": "de-mor-ə-līz",
+   "pos": "v.t.",
+   "def": "Corrupt morals",
+   "ur": "بگاڑنا - اخلاق خراب کرنا - فوج کا نظم تباہ کرنا - بد دل کرنا - ہمت پست کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Demulcent",
+   "pron": "di-muls-ənt",
+   "pos": "adj. & n.",
+   "def": "Soothing",
+   "ur": "نرم کرنے والی - تسکین دہ (دوا) -",
+   "ex": []
+  },
+  {
+   "w": "Demur",
+   "pron": "di-mur",
+   "pos": "v.i. & n.",
+   "def": "Raise objections",
+   "ur": "تامل کرنا - پس و پیش کرنا - اعتراض کرنا - تاخیر کرنا - اعتراض - شک و شبہ - پس و پیشی -",
+   "ex": []
+  },
+  {
+   "w": "Demurrant",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پس و پیش کرنے والا - تامل کرنے والا - معترض -",
+   "ex": []
+  },
+  {
+   "w": "Demure",
+   "pron": "di-mur",
+   "pos": "adj.",
+   "def": "Sober, grave",
+   "ur": "مطمئن - متین - سنجیدہ -",
+   "ex": []
+  },
+  {
+   "w": "Demurely",
+   "pron": "di-mur-li",
+   "pos": "adv.",
+   "def": "Gravely",
+   "ur": "شرم سے - متانت سے - سنجیدگی سے -",
+   "ex": []
+  },
+  {
+   "w": "Demurrage",
+   "pron": "di-mur-əg",
+   "pos": "n.",
+   "def": "Amount payable for over staying of a ship in the dock",
+   "ur": "تاوان جو جہاز کو وقت مقررہ سے زائد ٹھہرنے پر ادا کرنا پڑتا ہے - ٹھہرنے کا ہرجانہ - تاوان - خسارہ - ہرجانہ -",
+   "ex": []
+  },
+  {
+   "w": "Demy",
+   "pron": "di-mi",
+   "pos": "n.",
+   "def": "Size of paper",
+   "ur": "تقطیع - کاغذ کی ناپ - ماذرن کالج آکسفورڈ کا طالب علم -",
+   "ex": []
+  },
+  {
+   "w": "Den",
+   "pron": "den",
+   "pos": "n.",
+   "def": "Cave",
+   "ur": "آمد و رفت کی جگہ - چوروں کا اڈا - اکھاڑہ - غار - خلوت خانہ - جنگلی جانوروں کا مسکن -",
+   "ex": []
+  },
+  {
+   "w": "Denationalize",
+   "pron": "de-na-shən-ə-līz",
+   "pos": "v.t.",
+   "def": "Deprive an institution of its position as a national property",
+   "ur": "کسی قوم کی خصوصیت زائل کرنا - قومی ملکیت سے خارج کرنا - قومیت سے خارج کرنا - کسی ادارے کو قوم کی ملکیت نہ رہنے دینا -",
+   "ex": []
+  },
+  {
+   "w": "Denaturalize",
+   "pron": "de-natu-rə-līz",
+   "pos": "v.t.",
+   "def": "Change nature of",
+   "ur": "فطرت تبدیل کرنا - غیر فطری بنا دینا - کسی ملک کی شہریت سے محروم کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Denature",
+   "pron": "de-nat-yər",
+   "pos": "v.t.",
+   "def": "Change nature of essential qualities",
+   "ur": "خلاف فطرت بنانا - خصوصیات تبدیل کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Dendriform",
+   "pron": "den-dri-form",
+   "pos": "adj.",
+   "def": "Tree like (stones)",
+   "ur": "درختوں کی شکل کے (پتھر) درخت آسا - شجر پیکر -",
+   "ex": []
+  },
+  {
+   "w": "Dendrology",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "درختوں کا علم - علم اشجار - حجری اشجار کا علم - اشجار کی ساخت کا علم -",
+   "ex": []
+  },
+  {
+   "w": "Dengue",
+   "pron": "deng-oa",
+   "pos": "n.",
+   "def": "Infectious eruptive fever",
+   "ur": "ایک قسم کا بخار - لال بخار - بخار جس میں جوڑوں میں سخت درد ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Deniable",
+   "pron": "di-nī-əbl",
+   "pos": "adj.",
+   "def": "That one can deny",
+   "ur": "قابل تردید - قابل انکار -",
+   "ex": []
+  },
+  {
+   "w": "Denial",
+   "pron": "di-nī-el",
+   "pos": "n.",
+   "def": "Refusal of request",
+   "ur": "رد نفی - نامنظوری - انکار -",
+   "ex": []
+  },
+  {
+   "w": "Denizen",
+   "pron": "de-ni-zn",
+   "pos": "n.",
+   "def": "Occupant",
+   "ur": "شہری - باشندہ - رہنے والا - اجنبی لفظ - پودا یا جانور جو ملکی بن گیا ہو - اجنبی کو ملکی حقوق ملنا -",
+   "ex": []
+  },
+  {
+   "w": "Denominate",
+   "pron": "di-no-mi-nāt",
+   "pos": "v.t.",
+   "def": "Give name to",
+   "ur": "پکارنا - ملقب کرنا - نام رکھنا - نامزد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Denomination",
+   "pron": "di-nomi-nā-shən",
+   "pos": "n.",
+   "def": "Designation",
+   "ur": "لقب - اسم - نام رکھنا - نام دینا - عرفیت - نوعیت - قسم ذات - فرقہ - مذہب - گروہ -",
+   "ex": []
+  },
+  {
+   "w": "Denominative",
+   "pron": "di-nomi-nā-tiv",
+   "pos": "adj.",
+   "def": "Giving a name",
+   "ur": "اسمی - تسمیے کا -",
+   "ex": []
+  },
+  {
+   "w": "Denominator",
+   "pron": "di-nome-nā-tər",
+   "pos": "n.",
+   "def": "Number below the line in vulgar fraction",
+   "ur": "نام رکھنے والا - (ریاضی) نسب نما -",
+   "ex": []
+  },
+  {
+   "w": "Denote",
+   "pron": "di-not",
+   "pos": "v.t.",
+   "def": "Indicate",
+   "ur": "جتانا - بتانا - دلالت کرنا - ظاہر کرنا - علامت ہونا - لقب ہونا - نام ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Denounce",
+   "pron": "di-now-ns",
+   "pos": "v.t.",
+   "def": "Inform against",
+   "ur": "کھلم کھلا الزام دینا - انتقام کی پیش گوئی کرنا - معاہدے کے اختتام کا اعلان کرنا - مخبری کرنا - ملامت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dense",
+   "pron": "dens",
+   "pos": "adj.",
+   "def": "Crowded together",
+   "ur": "گاڑھا - ٹھوس - گہنا - منجمد - بیوقوف - احمق - کند ذہن -",
+   "ex": []
+  },
+  {
+   "w": "Density",
+   "pron": "den-si-ti",
+   "pos": "n.",
+   "def": "Closeness of substance",
+   "ur": "کثافت - گاڑھا پن - گہنا پن - بیوقوفی -",
+   "ex": []
+  },
+  {
+   "w": "Dent",
+   "pron": "dent",
+   "pos": "v.t. & n.",
+   "def": "Surface impression from a blow",
+   "ur": "چک جانے کا نشان - سطحی نشان جو کسی کند آلے سے لگایا جائے - نشان ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Dental",
+   "pron": "den-təl",
+   "pos": "adj.",
+   "def": "Of tooth, teeth",
+   "ur": "دندانی - دندان سازی کے متعلق - دانتوں کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Dentate",
+   "pron": "den-tāt",
+   "pos": "adj.",
+   "def": "Toothed",
+   "ur": "دندانی - ستانی - دندانہ دار -",
+   "ex": []
+  },
+  {
+   "w": "Dentiform",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دانتوں کی طرح - دندان آسا -",
+   "ex": []
+  },
+  {
+   "w": "Dentifrice",
+   "pron": "den-ti-fris",
+   "pos": "n.",
+   "def": "Powder, paste for tooth cleaning",
+   "ur": "سنون - مسی - منجن -",
+   "ex": []
+  },
+  {
+   "w": "Dentist",
+   "pron": "den-tist",
+   "pos": "n.",
+   "def": "One who treats diseases of teeth",
+   "ur": "دندان ساز - دانت نکالنے اور بنانے والا - دانتوں کا ڈاکٹر -",
+   "ex": []
+  },
+  {
+   "w": "Dentistry",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دندان سازی - دانت بنانے یا نکالنے کا پیشہ -",
+   "ex": []
+  },
+  {
+   "w": "Dentition",
+   "pron": "den-ti-shən",
+   "pos": "n.",
+   "def": "Cutting of teeth, teething",
+   "ur": "دانت بڑھنا اور دکھائی دینا - دانت نکلنا -",
+   "ex": []
+  },
+  {
+   "w": "Denture",
+   "pron": "den-chur",
+   "pos": "n.",
+   "def": "Set of artificial teeth",
+   "ur": "مصنوعی دانتوں کا چوکا -",
+   "ex": []
+  },
+  {
+   "w": "Denude",
+   "pron": "di-nūd",
+   "pos": "v.t.",
+   "def": "Make naked",
+   "ur": "کنگال کرنا - کپڑے اتارنا - برہنہ کرنا - ننگا کرنا - چٹان وغیرہ پر سے مٹی یا خس و خاشاک ہٹانا -",
+   "ex": []
+  },
+  {
+   "w": "Denudation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "برہنگی - عریانی -",
+   "ex": []
+  },
+  {
+   "w": "Denudative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "برہنہ کرنے والا - عریاں کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Denunciation",
+   "pron": "di-nun-siə-shən",
+   "pos": "n.",
+   "def": "Invective",
+   "ur": "ملامت - گالیوں کی بوچھاڑ - بد زبانی - دھمکی - الزام - مخبری - معاہدے کے اختتام کا اعلان -",
+   "ex": []
+  },
+  {
+   "w": "Denunciative",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دشنام آمیز - ملامت آمیز -",
+   "ex": []
+  },
+  {
+   "w": "Denunciatory",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دشنام آمیز - ملامت آمیز -",
+   "ex": []
+  },
+  {
+   "w": "Deny",
+   "pron": "di-nī",
+   "pos": "v.t.",
+   "def": "Declare untrue",
+   "ur": "تردید کرنا - نفی کرنا - انکار کرنا - درخواست نامنظور کرنا - قبول نہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Deodar",
+   "pron": "de-o-dar",
+   "pos": "n.",
+   "def": "Himalayan cedar",
+   "ur": "ایک قسم کا جنگلی درخت - دیو دار -",
+   "ex": []
+  },
+  {
+   "w": "Deontology",
+   "pron": "de-on-to-laji",
+   "pos": "n.",
+   "def": "Science of duty, ethics",
+   "ur": "فلسفہ اخلاق - علم الاخلاق - اخلاقیات -",
+   "ex": []
+  },
+  {
+   "w": "Deontologist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "علم الاخلاق کا جاننے والا - فلسفہ اخلاق کا عالم - ماہر اخلاقیات -",
+   "ex": []
+  },
+  {
+   "w": "Depart",
+   "pron": "di-pärt",
+   "pos": "v.t. & i.",
+   "def": "Go away",
+   "ur": "وداع ہونا - رخصت ہونا - روانہ ہونا - چلے جانا - تشریف لے جانا - مرنا - فوت ہونا - انتقال کرنا - منہ پھیرنا - پیٹھ دکھانا - انحراف کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Departed",
+   "pron": "di-pär-td",
+   "pos": "adj. & n.",
+   "def": "By gone",
+   "ur": "فوت شدہ - مرحوم - گزشتہ - گزرا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Department",
+   "pron": "di-pärt-ment",
+   "pos": "n.",
+   "def": "Administration branch",
+   "ur": "صیغہ - محکمہ - سرشتہ - ضلع - علاقہ -",
+   "ex": []
+  },
+  {
+   "w": "Departmental",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سرشتہ داری - محکمے سے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Departmentally",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "محکمہ دارانہ - قواعد محکمہ کے مطابق -",
+   "ex": []
+  },
+  {
+   "w": "Departure",
+   "pron": "di-part-yər",
+   "pos": "n.",
+   "def": "Deviation, going away",
+   "ur": "رخصت - روانگی - انحراف - رحلت - مرگ - موت - انتقال - گمراہی - تجاوز - کنارہ کشی - گریز -",
+   "ex": []
+  },
+  {
+   "w": "Depasture",
+   "pron": "di-päs-tyər",
+   "pos": "v.t. & i.",
+   "def": "Graze",
+   "ur": "مویشیوں کا چرنا - چرانا - جانور سہا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Depauperate",
+   "pron": "di-paw-pə-rət",
+   "pos": "v.t.",
+   "def": "Impoverish",
+   "ur": "اخلاق بگاڑنا - غریب کرنا - محتاج بنانا - مفلس کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Depauperation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تخریب اخلاق - مفلسی -",
+   "ex": []
+  },
+  {
+   "w": "Depauperize",
+   "pron": "di-paw-pə-riz",
+   "pos": "v.t.",
+   "def": "Raise from pauperism",
+   "ur": "ناداری سے نجات دلانا - افلاس کے پنجے سے چھڑانا -",
+   "ex": []
+  },
+  {
+   "w": "Depend",
+   "pron": "di-pend",
+   "pos": "v.i.",
+   "def": "Rest for maintenance",
+   "ur": "منحصر ہونا - بھروسہ رکھنا - موقوف ہونا - امید رکھنا - آسرا رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Depend upon it",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آپ یقین رکھئے -",
+   "ex": []
+  },
+  {
+   "w": "Dependable",
+   "pron": "di-pend-əbl",
+   "pos": "adj.",
+   "def": "Reliable",
+   "ur": "اعتبار کے قابل - بھروسے کے قابل - قابل اعتماد -",
+   "ex": []
+  },
+  {
+   "w": "Dependant",
+   "pron": "di-pend-ənt",
+   "pos": "n.",
+   "def": "One who depends on another",
+   "ur": "ماتحت - تابع - دست نگر - ملازم - نوکر -",
+   "ex": []
+  },
+  {
+   "w": "Dependence",
+   "pron": "di-pen-dens",
+   "pos": "n.",
+   "def": "Reliance",
+   "ur": "آسرا - سہارا - تکیہ - رابطہ - لگاؤ - تعلق - انحصار - دارو مدار - اطاعت - تابعداری - فرمانبرداری -",
+   "ex": []
+  },
+  {
+   "w": "Dependency",
+   "pron": "di-pen-densi",
+   "pos": "n.",
+   "def": "Something subordinate",
+   "ur": "ماتحتی - تابعداری - انحصار - محکوم علاقہ یا ملک -",
+   "ex": []
+  },
+  {
+   "w": "Dependent",
+   "pron": "di-pen-dent",
+   "pos": "adj.",
+   "def": "Subordinate, subject",
+   "ur": "وابستہ - ماتحت - زیر حکم - تابع - محتاج -",
+   "ex": []
+  },
+  {
+   "w": "Dephosphorize",
+   "pron": "di-fos-fo-riz",
+   "pos": "v.t.",
+   "def": "Remove phosphorus from",
+   "ur": "فاسفورس دور کرنا - فاسفورس علیحدہ کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Depict",
+   "pron": "di-pikt",
+   "pos": "v.t.",
+   "def": "Represent in colours, describe",
+   "ur": "تصویر یا نقشہ بنانا - صورت یا روپ اتارنا - بیان کرنا - الفاظ میں تصویر کھینچنا - سماں باندھنا -",
+   "ex": []
+  },
+  {
+   "w": "Depiction",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بیان - تصویر کشی - مصوری -",
+   "ex": []
+  },
+  {
+   "w": "Depicture",
+   "pron": "de-pik-tər",
+   "pos": "v.t.",
+   "def": "Picture, depict",
+   "ur": "بیان کرنا - نقل کرنا - نقشہ اتارنا - تصویر کھینچنا -",
+   "ex": []
+  },
+  {
+   "w": "Depilate",
+   "pron": "de-pi-lāt",
+   "pos": "v.t.",
+   "def": "Remove hair from",
+   "ur": "بال صاف کرنا - بال دور کرنا - بال اڑانا -",
+   "ex": []
+  },
+  {
+   "w": "Depilation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بال صفا کرنا - بال کی صفائی -",
+   "ex": []
+  },
+  {
+   "w": "Depilatory",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بال دور کرنے والی دوا - بال صفا -",
+   "ex": []
+  },
+  {
+   "w": "Deplenish",
+   "pron": "di-ple-nish",
+   "pos": "v.t.",
+   "def": "Exhaust",
+   "ur": "ختم کر دینا - خالی کرنا - ذخیرے کو ختم کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Deplete",
+   "pron": "di-plēt",
+   "pos": "v.t.",
+   "def": "Relieve of congestion",
+   "ur": "ختم کر دینا - خالی کرنا - خون نکالنا - انجہاد خون کا ازالہ کرنا - خرچ کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Depletion",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انجہاد خون کا ازالہ - خون کا اخراج -",
+   "ex": []
+  },
+  {
+   "w": "Depletive",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خالی کرنے والا - خون نکالنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Depletory",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خالی کرنے والا - خون نکالنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Deplore",
+   "pron": "di-plōr",
+   "pos": "v.t.",
+   "def": "Grieve over",
+   "ur": "ماتم کرنا - تاسف کرنا - افسوس کرنا - حیا اور غصے سے مغلوب ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Deplorable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قابل رحم - شرمناک - افسوسناک -",
+   "ex": []
   }
  ],
  "urdu_english": [
