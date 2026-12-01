@@ -572280,6 +572280,1350 @@
    "def": "Confinement",
    "ur": "گرفتاری - مزاحمت - قید - روک - حراست - دیر - توقف - تاخیر - طالب علم کو مدرسہ میں بطور سزا - ختم مدرسہ کے بعد روکنا -",
    "ex": []
+  },
+  {
+   "w": "Deter",
+   "pron": "di-tər",
+   "pos": "v.t.",
+   "def": "Discourage or hinder",
+   "ur": "ڈرا کر - روکنا - باز رکھنا - چشم تمائی کرنا - سد راہ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Determent",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مزاحمت - باز رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Deterrance",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مانع ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Deterrent",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "سد راہ - باز رکھنے والا - مزاحمت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Detergent",
+   "pron": "di-tər-jent",
+   "pos": "adj. & n.",
+   "def": "cleansing",
+   "ur": "زخم کو صاف کرنے والا - صاف کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Deteriorate",
+   "pron": "di-te-ria-rāt",
+   "pos": "v.t. & i.",
+   "def": "Make worse",
+   "ur": "خاصیت بگڑ جانا - اور خراب ہونا - بگاڑنا - بگڑنا - کم قدر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Deterioration",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انحطاط - زوال - نقص - بگاڑ - خرابی -",
+   "ex": []
+  },
+  {
+   "w": "Deteriorative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "خراب کرنے والا - بگاڑنے والا - مخرب -",
+   "ex": []
+  },
+  {
+   "w": "Determinant",
+   "pron": "de-tər-mi-nant",
+   "pos": "adj. & n.",
+   "def": "Decisive",
+   "ur": "قطعی - فیصلہ کن -",
+   "ex": []
+  },
+  {
+   "w": "Determinate",
+   "pron": "de-tər-mi-nāt",
+   "pos": "adj.",
+   "def": "Limited, definite",
+   "ur": "تمیز کرنے والا - مضمم - مقرر شدہ - محدود - قاطع - ناطق -",
+   "ex": []
+  },
+  {
+   "w": "Determination",
+   "pron": "de-tər-mi-nā-shən",
+   "pos": "n.",
+   "def": "Conclusion of debate",
+   "ur": "تاریخ یا وقت کا تعین - فیصلہ - تصفیہ - نتیجہ - حدود کا تعین - ارادہ - قصد - عزم - منصوبہ - استقلال - ثابت قدمی -",
+   "ex": []
+  },
+  {
+   "w": "Determinative",
+   "pron": "de-tər-min-ā-tiv",
+   "pos": "adj.",
+   "def": "Serving to define",
+   "ur": "یقین بخش - یقینی - فیصلہ میں مدد دینے والی - متحقق - ارادی - سمت معین کرنے والی -",
+   "ex": []
+  },
+  {
+   "w": "Determine",
+   "pron": "de-tər-min",
+   "pos": "v.t. & i.",
+   "def": "Settle, decide",
+   "ur": "تعریف کرنا - احاطہ کرنا - محدود کرنا - حد بندی کرنا - تاریخ یا وقت مقرر کرنا - طے کرنا - جھگڑا چکانا - فیصلہ کرنا - راہ پر لگانا - مقصد کا تعین کرنا - ارادہ کرنا - مصمم ارادہ کرنا - ٹھان لینا -",
+   "ex": []
+  },
+  {
+   "w": "Determinable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "تصفیہ کے لائق - حد بندی کے لائق - تعین کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Determined",
+   "pron": "de-tər-mind",
+   "pos": "adj.",
+   "def": "Resolute",
+   "ur": "محدود - مقرر - طے شدہ - مستقل - مضبوط - معین - پکا - پختہ -",
+   "ex": []
+  },
+  {
+   "w": "Determinism",
+   "pron": "de-tər-min-izm",
+   "pos": "n.",
+   "def": "Theory that human action is not free",
+   "ur": "عقیدہ جبریت - یہ عقیدہ کہ انسان فاعل مختار نہیں ہے - بلکہ اس کے ارادے کا انحصار تقدیری فیصلوں پر ہے -",
+   "ex": []
+  },
+  {
+   "w": "Determinist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جبریہ -",
+   "ex": []
+  },
+  {
+   "w": "Detersive",
+   "pron": "de-tər-siv",
+   "pos": "adj. & n.",
+   "def": "Cleaning",
+   "ur": "صاف کرنے والا - مصفی -",
+   "ex": []
+  },
+  {
+   "w": "Detest",
+   "pron": "de-test",
+   "pos": "v.t.",
+   "def": "Dislike intensely",
+   "ur": "بے حد نفرت کرنا - سخت نفرت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Detestable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "غلیظ - ناپاک - مکروہ - قابل نفرت -",
+   "ex": []
+  },
+  {
+   "w": "Detestation",
+   "pron": "de-tes-tā-shən",
+   "pos": "n.",
+   "def": "Abhorrence",
+   "ur": "کراہت - تنفر - سخت نفرت -",
+   "ex": []
+  },
+  {
+   "w": "Dethrone",
+   "pron": "di-thron",
+   "pos": "v.t.",
+   "def": "Depose",
+   "ur": "اختیار شاہی چھین لینا - بے اختیار کرنا - راج گدی سے اتارنا - تخت سے اتارنا -",
+   "ex": []
+  },
+  {
+   "w": "Dethronement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تخت سے اتارا جانا - علیحدگی - معزولی -",
+   "ex": []
+  },
+  {
+   "w": "Detinue",
+   "pron": "det-in-u",
+   "pos": "n.",
+   "def": "Suit for recovery",
+   "ur": "رکی ہوئی چیز یا آدمی - مال کو قبضہ ناجائز سے چھڑانے کا مقدمہ - حکم عدالت برائے برخواست قبضہ ناجائز -",
+   "ex": []
+  },
+  {
+   "w": "Detonate",
+   "pron": "dit-ō-nāt",
+   "pos": "v.t. & i.",
+   "def": "Explode",
+   "ur": "بھک سے اڑا دینا - زور سے پھٹنا - دھماکے سے اڑانا -",
+   "ex": []
+  },
+  {
+   "w": "Detonator",
+   "pron": "ditō-nātər",
+   "pos": "n.",
+   "def": "Detonating contrivance",
+   "ur": "زور سے پھٹنے والا مادہ - دھماکہ کرنے والا - وہ آلہ جو دھماکہ پیدا کرتا ہے - کمر میں اشارے کے طور پر داغا جانے والا گولہ -",
+   "ex": []
+  },
+  {
+   "w": "Detort",
+   "pron": "di-tort",
+   "pos": "v.t.",
+   "def": "Twist",
+   "ur": "اینٹھنا - بل دینا - مروڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Detract",
+   "pron": "di-trakt",
+   "pos": "v.t. & i.",
+   "def": "Take away",
+   "ur": "عیب لگانا - کھینچ لینا - جدا کرنا - الگ کرنا - نام کو بٹہ لگانا - ہتک عزت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Detraction",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "رسوائی - خفت - ہتک - بد گوئی - عیب گوئی - غمازی -",
+   "ex": []
+  },
+  {
+   "w": "Detractor",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بدنام کرنے والا - بد گو - غماز - عیب گو -",
+   "ex": []
+  },
+  {
+   "w": "Detrain",
+   "pron": "di-trān",
+   "pos": "v.t. & i.",
+   "def": "Alight from train",
+   "ur": "ریل سے اترنا یا اتارنا -",
+   "ex": []
+  },
+  {
+   "w": "Detriment",
+   "pron": "det-ri-ment",
+   "pos": "n.",
+   "def": "Harm, damages",
+   "ur": "خرابی - ضرر - قباحت - زیاں - گھاٹا - نقصان -",
+   "ex": []
+  },
+  {
+   "w": "Detrimental",
+   "pron": "det-ri-mentəl",
+   "pos": "adj. & n.",
+   "def": "Harmful",
+   "ur": "نقصان پہنچانے والا - مضر - ضرر رساں -",
+   "ex": []
+  },
+  {
+   "w": "Detrition",
+   "pron": "detri-shən",
+   "pos": "n.",
+   "def": "Wearing away by rubbing",
+   "ur": "نقصان - رگڑ سے گھس جانا -",
+   "ex": []
+  },
+  {
+   "w": "Deuce",
+   "pron": "dus",
+   "pos": "n.",
+   "def": "The 2 at dice or card The devil, mischief",
+   "ur": "پانے کا دوا - تاش کی دوکی - ٹینس میں چالیس برابر کو ڈوس کہتے ہیں - شرارت - مصیبت - بلا - خبیث - شیطان -",
+   "ex": []
+  },
+  {
+   "w": "Deuteragonist",
+   "pron": "du-tə-rago-nist",
+   "pos": "n.",
+   "def": "Person of next importance in drama",
+   "ur": "ڈرامے کا وہ شخص جو ہیرو سے دوسرے درجے پر ہو -",
+   "ex": []
+  },
+  {
+   "w": "Deuterogamist",
+   "pron": "du-təro-gam-ist",
+   "pos": "n.",
+   "def": "Man or woman marrying second time",
+   "ur": "عورت یا مرد جو دوسرا بیاہ کرے دوباجو -",
+   "ex": []
+  },
+  {
+   "w": "Deuterogamy",
+   "pron": "du-tə-ro-gami",
+   "pos": "n.",
+   "def": "Second marriage",
+   "ur": "دوسرا بیاہ - دوسری شادی -",
+   "ex": []
+  },
+  {
+   "w": "Deuteronomist",
+   "pron": "",
+   "pos": "n.",
+   "def": "Author or joint author of Deuteronomy",
+   "ur": "توریت کی پانچویں کتاب کا مولف -",
+   "ex": []
+  },
+  {
+   "w": "Deuteronomy",
+   "pron": "dutero-nomi",
+   "pos": "n.",
+   "def": "Fifth book of Pentateuch",
+   "ur": "توریت کی پانچویں کتاب -",
+   "ex": []
+  },
+  {
+   "w": "Devastate",
+   "pron": "devə-stat",
+   "pos": "v.t.",
+   "def": "Lay waste",
+   "ur": "پامال کرنا - ویران کرنا - تباہ کرنا - برباد کرنا - خاک میں ملانا - غارت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Devastation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ویرانی - بربادی - پامالی - تباہی -",
+   "ex": []
+  },
+  {
+   "w": "Develop",
+   "pron": "di-vel-əp",
+   "pos": "v.t. & i.",
+   "def": "Unfold reveal",
+   "ur": "آشکارا کرنا - کھولنا - واضح کرنا - افشا کرنا - ظاہر کرنا - قوت سے فعلیت میں لانا - بڑھنا - تکمیل کو پہنچنا - نشو و نما پانا - فلم کو کیمیاوی مسالے سے دھونا - شوق ہو جانا - عادت پڑ جانا -",
+   "ex": []
+  },
+  {
+   "w": "Development",
+   "pron": "di-vel-əp-ment",
+   "pos": "n.",
+   "def": "Growth, evolution",
+   "ur": "ارتقا - نشو و نما - ترقی - تکمیل - پختگی - بہتر صورت - فلم کی دھلائی -",
+   "ex": []
+  },
+  {
+   "w": "Deviate",
+   "pron": "de-vi-āt",
+   "pos": "v.i.",
+   "def": "Turn aside",
+   "ur": "خلاف کرنا - روگردانی کرنا - انحراف کرنا - پھرنا - تجاوز کرنا - بھٹکنا - عدول حکمی کرنا - منحرف ہونا - راستے سے ہٹنا -",
+   "ex": []
+  },
+  {
+   "w": "Deviation",
+   "pron": "de-vi-a-shən",
+   "pos": "n.",
+   "def": "Deflection of compass needle by iron in a ship",
+   "ur": "قطب نما کی سوئی کا انحراف - روگردانی - تجاوز - انحراف - خطا -",
+   "ex": []
+  },
+  {
+   "w": "Device",
+   "pron": "",
+   "pos": "n.",
+   "def": "Make, look, plan",
+   "ur": "دھوکا - فریب - چال - منصوبہ - صورت - ساخت - ایجاد - اختراع - نقشہ - خاکہ - تصویر - شکل - سردار یا رئیس کا امتیازی نشان -",
+   "ex": []
+  },
+  {
+   "w": "Devil, The devil",
+   "pron": "dev-l",
+   "pos": "n.",
+   "def": "Spirit of Evil",
+   "ur": "بھوت - جن - خناس - شیطان - ابلیس - آسیب - عفریت - بدمعاش - ظالم - خونخوار - چالاک - عیار - خود سر - ذلیل - بد نصیب - غریب - دکھیا - جونیر وکیل - بری عادت یا گناہ جو شیطانی اثرات سے ہو - جنگ جوئی - جرأت - مسالحہ دار کھانا -",
+   "ex": []
+  },
+  {
+   "w": "Devil may care",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بے پرواہ - لا ابالی طبیعت والا -",
+   "ex": []
+  },
+  {
+   "w": "Devil's advocate-cy",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عیب جو -",
+   "ex": []
+  },
+  {
+   "w": "Devil take the hindmost",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جو پیچھے رہ جائے جہنم میں جائے -",
+   "ex": []
+  },
+  {
+   "w": "Devil of a man",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عجیب آدمی - دلچسپ آدمی - غیر معمولی -",
+   "ex": []
+  },
+  {
+   "w": "Between the devil and the deep sea",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دو مصیبتوں میں پھنسا ہوا - نہ جائے ماندن نہ پائے رفتن -",
+   "ex": []
+  },
+  {
+   "w": "Give the devil his due",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دشمن کا بھی حق ادا کرو -",
+   "ex": []
+  },
+  {
+   "w": "Go to the devil",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جہنم میں جاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Talk of the devil and he will appear",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "شیطان کا ذکر کیا اور وہ آ موجود ہوا -",
+   "ex": []
+  },
+  {
+   "w": "The devil to pay",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آنے والی مصیبت -",
+   "ex": []
+  },
+  {
+   "w": "Devil",
+   "pron": "dev-l",
+   "pos": "v.t. & i.",
+   "def": "Work as lawyers or another devil",
+   "ur": "چھوٹے وکیل کا بڑے وکیل کے لئے سخت محنت کا کام کرنا - اجرت پر تصنیف و تالیف کا کام کرنا ، گرم مسالہ ڈال کر بھوننا -",
+   "ex": []
+  },
+  {
+   "w": "Devilish",
+   "pron": "dev-l-ish",
+   "pos": "adj. & adv.",
+   "def": "Like devil",
+   "ur": "جہنمی - لعنتی - شیطان کی طرح - شیطانی -",
+   "ex": []
+  },
+  {
+   "w": "Devilment",
+   "pron": "dev-l-ment",
+   "pos": "n.",
+   "def": "Wild spirits, mischief",
+   "ur": "شیطنت - شرارت - شوریدہ سری - بے باکی - شیطانی شغلہ -",
+   "ex": []
+  },
+  {
+   "w": "Devilry",
+   "pron": "dev-l-ri",
+   "pos": "n.",
+   "def": "Magic, wickedness",
+   "ur": "سحر - آسیب - شیطنت - شرارت - بدمعاشی - خونخواری - ظلم - شوخی - شب بازی - شیطانی فن -",
+   "ex": []
+  },
+  {
+   "w": "Devious",
+   "pron": "de-vi-əs",
+   "pos": "adj.",
+   "def": "Remote",
+   "ur": "پیچ دار - دور افتادہ - کج رو - شاہ راہ سے الگ - پیچیدہ راستہ -",
+   "ex": []
+  },
+  {
+   "w": "Devise",
+   "pron": "di-vīz",
+   "pos": "v.t. & n.",
+   "def": "Contrive, invent",
+   "ur": "ترکیب سوچنا - اختراع کرنا - ایجاد کرنا - تدبیر کرنا - منصوبہ باندھنا - وصیت کی رو سے دینا - ہبا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Devisable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "وصیت کی رو سے ایجاد کے لائق - قابل اختراع -",
+   "ex": []
+  },
+  {
+   "w": "Deviser",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "منصوبہ باندھنے والا - صناع - موجد - بانی -",
+   "ex": []
+  },
+  {
+   "w": "Devisor",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "وصیت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Devitalize",
+   "pron": "dē-vīt-ə-līz",
+   "pos": "v.t.",
+   "def": "Make lifeless",
+   "ur": "بے کار کر دینا - قوت زائل کرنا - بے جان کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Devoid",
+   "pron": "di-void",
+   "pos": "adj.",
+   "def": "Empty",
+   "ur": "کھوکھلا - تہی - محروم - خالی -",
+   "ex": []
+  },
+  {
+   "w": "Devolute",
+   "pron": "di-və-loot",
+   "pos": "v.",
+   "def": "Depute",
+   "ur": "وراثتاً منتقل کرنا - تفویض کرنا - سپرد کرنا - منتقل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Devolution",
+   "pron": "dī-və-loo-shən",
+   "pos": "n.",
+   "def": "Descent of property, delegation of power",
+   "ur": "تفویض اختیارات - سپردگی - انتقال جائداد بطور ورثہ - تنزل - ورثہ -",
+   "ex": []
+  },
+  {
+   "w": "Devolve",
+   "pron": "dī-volv",
+   "pos": "v.t. & i.",
+   "def": "Fall, descend",
+   "ur": "عائد کرنا یا ہونا - تفویض کرنا - سونپنا - ایک کے دوسرے کو پہنچانا - ذمہ ہونا یا کرنا - ورثہ میں ملنا -",
+   "ex": []
+  },
+  {
+   "w": "Devote",
+   "pron": "dī-vot",
+   "pos": "v.t.",
+   "def": "Dedicate, give up",
+   "ur": "نذر کرنا - صدقہ کرنا - بھینٹ چڑھانا - تصدق کرنا - نثار کرنا - وقف کرنا - مصروف کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Devote to the flames",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جلا ڈالنا - نذر آتش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Devoted",
+   "pron": "dī-voted",
+   "pos": "adj.",
+   "def": "Zealously loyal",
+   "ur": "نذر کیا ہوا - فدا - قربان - جانثار -",
+   "ex": []
+  },
+  {
+   "w": "Devotee",
+   "pron": "dī-votee",
+   "pos": "n.",
+   "def": "Pious person",
+   "ur": "زاہد - عابد - گوشہ نشین - پرستار - پجاری -",
+   "ex": []
+  },
+  {
+   "w": "Devotion",
+   "pron": "dē-vo-shən",
+   "pos": "n.",
+   "def": "Devoutness",
+   "ur": "دینداری - پرستش - ریاضت - عبادت - زہد -",
+   "ex": []
+  },
+  {
+   "w": "Devotional",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "زہد کا - عشق الہی کا - دین دارانہ - پرہیزگارانہ -",
+   "ex": []
+  },
+  {
+   "w": "Devotionalist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "متقی - پرہیزگار - مست خدا -",
+   "ex": []
+  },
+  {
+   "w": "Devour",
+   "pron": "di-vowr",
+   "pos": "v.t.",
+   "def": "Eat ravenously",
+   "ur": "نگل جانا - ہڑپ کر جانا - کھا جانا - پھاڑ کھانا -",
+   "ex": []
+  },
+  {
+   "w": "Devour the way",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "راستہ جلد ختم کرنا - سرپٹ بھاگنا - بہت تیز دوڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Devout",
+   "pron": "dī-vowt",
+   "pos": "adj.",
+   "def": "Religious, pious",
+   "ur": "دیندار - پارسا - خدا پرست - عابد - نمازی - صوفی - صادق - مخلص -",
+   "ex": []
+  },
+  {
+   "w": "Devoutness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "صدق - اخلاص - پارسائی - خدا پرستی -",
+   "ex": []
+  },
+  {
+   "w": "Dew",
+   "pron": "du",
+   "pos": "n.",
+   "def": "Vapour condensed in small drops",
+   "ur": "شبنم - اوس - تر و تازگی - تازگی - فرحت -",
+   "ex": []
+  },
+  {
+   "w": "Mountain dew",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ناجائز طور پر کشید کی ہوئی شراب -",
+   "ex": []
+  },
+  {
+   "w": "Dewiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تراوٹ - تر و تازگی - شبنم سے تر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Dewy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "اوس سے بھیگا ہوا یا تر -",
+   "ex": []
+  },
+  {
+   "w": "Dew",
+   "pron": "du",
+   "pos": "v.t. & i.",
+   "def": "Bedew, moisten",
+   "ur": "اوس سے بھگونا یا تر کرنا - اوس یا شبنم پڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Dewlap",
+   "pron": "du-lop",
+   "pos": "n.",
+   "def": "Fold of loose skin hanging from throat of cattle",
+   "ur": "جانوروں کی لٹکتی ہوئی گلے کی کھال - غضب -",
+   "ex": []
+  },
+  {
+   "w": "Dexter",
+   "pron": "dekst-ər",
+   "pos": "adj.",
+   "def": "Of or on the right hand side",
+   "ur": "دایاں - دائیں ہاتھ کا -",
+   "ex": []
+  },
+  {
+   "w": "Dexterity",
+   "pron": "deks-tor-iti",
+   "pos": "n.",
+   "def": "Skill, neatness of handling",
+   "ur": "ہنر مندی - کاریگری - چستی - پھرتی - چالاکی - دائیں ہاتھ کا مشاق -",
+   "ex": []
+  },
+  {
+   "w": "Dextrous",
+   "pron": "deks-trəs",
+   "pos": "adj.",
+   "def": "Right handed, skilful",
+   "ur": "چالاک - پھرتیلا - چست - تیز - ماہر - استاد - ذہین - تیز فہم - دائیں ہاتھ سے کام لینے والا -",
+   "ex": []
+  },
+  {
+   "w": "D(h)ow",
+   "pron": "dow",
+   "pos": "n.",
+   "def": "Single masted Arabian sea ship",
+   "ur": "ایک مستولی جہاز جو بحیرہ عرب میں چلتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Diabetes",
+   "pron": "dī-ə-betez",
+   "pos": "n.",
+   "def": "Disease of high percentage of sugar in urine",
+   "ur": "ذیابیطس - شکر کی زیادتی - پیشاب میں شکر کا آنا -",
+   "ex": []
+  },
+  {
+   "w": "Diabetic",
+   "pron": "dīə-bet-ik",
+   "pos": "adj.",
+   "def": "Suffering from diabetes",
+   "ur": "ذیابیطس کا - ذیابیطس کا مریض -",
+   "ex": []
+  },
+  {
+   "w": "Diabolic",
+   "pron": "dīə-bol-ik",
+   "pos": "adj.",
+   "def": "Cruel or wicked",
+   "ur": "شیطانی - شیطان سے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Diadem",
+   "pron": "dīə-dem",
+   "pos": "",
+   "def": "Crown, wreath of flowers worn round head",
+   "ur": "تاج - مکٹ - کلاہ شاہی - پھولوں کا سر پیچ -",
+   "ex": []
+  },
+  {
+   "w": "Diagnose",
+   "pron": "dī-ag-noz",
+   "pos": "v.t.",
+   "def": "Determine the nature of a disease",
+   "ur": "تشخیص کرنا - علامت سے مرض معلوم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Diagnosis",
+   "pron": "dī-ag-nosis",
+   "pos": "n.",
+   "def": "",
+   "ur": "بیماری کا پتہ لگانا - مرض پہچاننا - تشخیص -",
+   "ex": []
+  },
+  {
+   "w": "Diagram",
+   "pron": "dī-ə-gram",
+   "pos": "n.",
+   "def": "Figure made of lines",
+   "ur": "شکل ہندسہ - نقشہ - صورت - خاکہ -",
+   "ex": []
+  },
+  {
+   "w": "Diagonal",
+   "pron": "dī- agənel",
+   "pos": "n. adj.",
+   "def": "Straight line joining two adjacent angles",
+   "ur": "قطر - وتر - وتری - زاویہ قائمہ سے منحرف -",
+   "ex": []
+  },
+  {
+   "w": "Diagraph",
+   "pron": "diə-graf",
+   "pos": "n.",
+   "def": "Instrument for enlarging make",
+   "ur": "نقشے کو بڑا کرنے کا آلہ -",
+   "ex": []
+  },
+  {
+   "w": "Dial",
+   "pron": "dīəl",
+   "pos": "n., v.t. & i.",
+   "def": "Instrument showing time by sun's shadow",
+   "ur": "دھوپ گھڑی - گھڑی یا گھنٹے کا چہرہ - بھاپ یا گیس کا مقیاس - بھاپ ناپنا -",
+   "ex": []
+  },
+  {
+   "w": "Dialect",
+   "pron": "dīə-lekt",
+   "pos": "n.",
+   "def": "Form of speech peculiar to a locality",
+   "ur": "زبان - بولی - محاورہ - مقامی زبان - مخصوص علاقے کی بولی -",
+   "ex": []
+  },
+  {
+   "w": "Dialectologist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کسی علاقہ کی زبان کا محقق - مقامی زبان کا ماہر -",
+   "ex": []
+  },
+  {
+   "w": "Dialectology",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زبان دانی - مقامی زبان اور محاورات کا علم -",
+   "ex": []
+  },
+  {
+   "w": "Dialectic",
+   "pron": "dīə-lek-tik",
+   "pos": "n.",
+   "def": "Logical disputation",
+   "ur": "علم مناظرہ - منطق - علم کلام -",
+   "ex": []
+  },
+  {
+   "w": "Dialectician",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نقاد - علم کلام کا ماہر - منطق دان - کلامی -",
+   "ex": []
+  },
+  {
+   "w": "Dialectic",
+   "pron": "dīə-lek-tik",
+   "pos": "adj. & n.",
+   "def": "Logical",
+   "ur": "مقامی زبان سے متعلق - علم کلام سے متعلق - منطقی -",
+   "ex": []
+  },
+  {
+   "w": "Dialogic",
+   "pron": "dīə-lojik",
+   "pos": "adj.",
+   "def": "Of dialogue",
+   "ur": "بات چیت کے متعلق - مکالمے کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Diameter",
+   "pron": "dīa-mit-ər",
+   "pos": "n.",
+   "def": "Straight line passing through the centre of a circle",
+   "ur": "قطر - خط جو مرکز سے محیط تک جائے -",
+   "ex": []
+  },
+  {
+   "w": "Diametrical",
+   "pron": "dīa-mita-rikal",
+   "pos": "adj.",
+   "def": "Along a diameter",
+   "ur": "قطر کی شکل کا - قطری - کلی مخالف - بالکل مخالف -",
+   "ex": []
+  },
+  {
+   "w": "Diamond",
+   "pron": "dīə-mənd",
+   "pos": "n., v.t. & i.",
+   "def": "Colourless or tinted precious stone",
+   "ur": "الماس - ہیرا - پرپ ہیرا - الماس کی قلم یا ریزہ - (تاش) اینٹ کا رنگ - ایک چھوٹا ٹائپ - ہیرا جڑا ہوا - ہیرے کا - معین - شادی کے ساٹھویں سال کا جشن -",
+   "ex": []
+  },
+  {
+   "w": "Diamond cut diamond",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "لوہا لوہے کو کاٹتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Rough diamond",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وہ شخص جس میں جوہر ہوں مگر تربیت نہ ہوئی ہو - بغیر ترشا ہوا ہیرا - نا تراشیدہ الماس -",
+   "ex": []
+  },
+  {
+   "w": "Diamondiferous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "الماس خیز - الماس پیدا کرنے والی -",
+   "ex": []
+  },
+  {
+   "w": "Diana",
+   "pron": "dī-an-ä",
+   "pos": "n.",
+   "def": "Woman bent on remaining single, huntress",
+   "ur": "شہوار شکاری عورت - شادی سے متنفر عورت -",
+   "ex": []
+  },
+  {
+   "w": "Diaphanous",
+   "pron": "dī-af-ə-nəs",
+   "pos": "adj.",
+   "def": "Transparent",
+   "ur": "صاف - شفاف - چمکدار - جس کے پار نظر جا سکے -",
+   "ex": []
+  },
+  {
+   "w": "Diaphoretic",
+   "pron": "dī-ə-for-ə-tik",
+   "pos": "adj. & n.",
+   "def": "Productive of perspiration",
+   "ur": "پسینہ لانے والی دوا -",
+   "ex": []
+  },
+  {
+   "w": "Diaphragm",
+   "pron": "dīə-fram",
+   "pos": "n.",
+   "def": "Muscular partition",
+   "ur": "پردہ یا جھلی - پردہ شکم - اعضائے رئیسہ اور معدہ کے بیچ کا پردہ -",
+   "ex": []
+  },
+  {
+   "w": "Diarchy",
+   "pron": "dī-arki",
+   "pos": "n.",
+   "def": "Government by two independent authorities",
+   "ur": "دو عملی حکومت -",
+   "ex": []
+  },
+  {
+   "w": "Diarist",
+   "pron": "dī-ə-rist",
+   "pos": "n.",
+   "def": "One who writes a diary",
+   "ur": "منیم - روزنامچہ نویس - محرر پولیس -",
+   "ex": []
+  },
+  {
+   "w": "Diarize",
+   "pron": "dī-ə-rīz",
+   "pos": "v.t. & i.",
+   "def": "Enter in a diary",
+   "ur": "روز نامچہ میں اندراج ہونا - روز نامچہ میں اندراج کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Diarrhoea",
+   "pron": "dī-ə-rē-ä",
+   "pos": "n.",
+   "def": "Excessive evacuation of too fluid faeces",
+   "ur": "اسہال - تخمہ - دستوں کی بیماری -",
+   "ex": []
+  },
+  {
+   "w": "Diary",
+   "pron": "dīə-ri",
+   "pos": "n.",
+   "def": "Daily record",
+   "ur": "روز نامچہ -",
+   "ex": []
+  },
+  {
+   "w": "Diatribe",
+   "pron": "di-ə-trib",
+   "pos": "n.",
+   "def": "Bitter criticism, invective",
+   "ur": "کسی چیز کی برائیوں کا اظہار - تلخ تنقید - گالیوں کی بوچھاڑ - سب و شتم سے مملو تقریر -",
+   "ex": []
+  },
+  {
+   "w": "Dibber",
+   "pron": "di-ber",
+   "pos": "n.",
+   "def": "Instrument for dibbling",
+   "ur": "ایک اوزار جس سے زمین کھود کر بیج بوتے ہیں - کدال - سبل -",
+   "ex": []
+  },
+  {
+   "w": "Dibble",
+   "pron": "dib-l",
+   "pos": "n., v.t. & i.",
+   "def": "Instrument for making holes for seeds",
+   "ur": "ایک قسم کی کدال جس سے زمین تخم ریزی کے لئے تیار کی جاتی ہے - زمین تیار کرنا - زمین میں بیج بونا -",
+   "ex": []
+  },
+  {
+   "w": "Dibs",
+   "pron": "dib-s",
+   "pos": "n. & p.",
+   "def": "Child's game with sheep bones",
+   "ur": "بھیڑ کے پائے کی ہڈیاں جس سے بچے ایک کھیل کھیلتے ہیں - دھات کے ٹوکن - بول چال (روپیہ) -",
+   "ex": []
+  },
+  {
+   "w": "Dice",
+   "pron": "dīs",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Die -",
+   "ex": []
+  },
+  {
+   "w": "Dice",
+   "pron": "dīs",
+   "pos": "v.t. & i.",
+   "def": "Play dice",
+   "ur": "پانسہ یا کھٹی سے کھیلنا - چوسر - بساط بنانا - جوئے میں روپیہ اڑا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Dicer",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جواری - پھڑ باز -",
+   "ex": []
+  },
+  {
+   "w": "Dice-box",
+   "pron": "dīs-boks",
+   "pos": "n.",
+   "def": "Glass shaped box from which dice are thrown",
+   "ur": "پانسہ پھینکنے کی گلاس نما ڈبیا -",
+   "ex": []
+  },
+  {
+   "w": "Dichroic",
+   "pron": "dīk-rə-ik",
+   "pos": "adj.",
+   "def": "Showing two colours",
+   "ur": "دو رنگا - دو رنگ نما -",
+   "ex": []
+  },
+  {
+   "w": "Dichromatic",
+   "pron": "dī-kro-mat-ik",
+   "pos": "adj.",
+   "def": "Two coloured",
+   "ur": "دو رنگی -",
+   "ex": []
+  },
+  {
+   "w": "Dichromic",
+   "pron": "dī-kro-mik",
+   "pos": "adj.",
+   "def": "With only two colours",
+   "ur": "دو رنگ بین -",
+   "ex": []
+  },
+  {
+   "w": "Dickens",
+   "pron": "dik-ənz",
+   "pos": "n.",
+   "def": "Devil",
+   "ur": "(بول چال) ابلیس - شیطان - جن - بھوت -",
+   "ex": []
+  },
+  {
+   "w": "Dicky-ey",
+   "pron": "dik-i",
+   "pos": "n.",
+   "def": "Donkey",
+   "ur": "(بول چال) گدھا - قمیض کے سامنے کا حصہ - بچوں کا ایپرن - گاڑی کے سامنے نوکر یا سائیں کی نشست -",
+   "ex": []
+  },
+  {
+   "w": "Dicky",
+   "pron": "dik-i",
+   "pos": "adj.",
+   "def": "Unsound",
+   "ur": "(بول چال) ٹوٹا پھوٹا - خراب - بوسیدہ -",
+   "ex": []
+  },
+  {
+   "w": "Dictaphone",
+   "pron": "dik-tə-fōn",
+   "pos": "n.",
+   "def": "Machine for recording speech",
+   "ur": "تقریر محفوظ کرنے کا آلہ - وہ آلہ جس میں تقریر محفوظ رہے اور پھر نقل کر لی جائے -",
+   "ex": []
+  },
+  {
+   "w": "Dictate",
+   "pron": "dik-tāt",
+   "pos": "v.t. & i.",
+   "def": "Say or read aloud",
+   "ur": "حکم چلانا - تقریر یا حکم لکھوانا - من مانی شرطیں منوانا - دباؤ ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Dictate",
+   "pron": "dik-tāt",
+   "pos": "n.",
+   "def": "Authoritative direction",
+   "ur": "ہدایت - فرمان - حکم - ارشاد - قانون -",
+   "ex": []
+  },
+  {
+   "w": "Dictation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "املا - تحریر - حکم نامہ - فرمان - قاعدہ -",
+   "ex": []
+  },
+  {
+   "w": "Dictator",
+   "pron": "dik-tāt-ər",
+   "pos": "n.",
+   "def": "Absolute ruler",
+   "ur": "مطلق العنان - آمر - تادری حکم دینے والا - مختار کل -",
+   "ex": []
+  },
+  {
+   "w": "Dictatorship",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شخصی فرمانروائی - مطلق العنانی - آمریت -",
+   "ex": []
+  },
+  {
+   "w": "Dictatorial",
+   "pron": "dik-tā-tōrial",
+   "pos": "adj.",
+   "def": "Over bearing",
+   "ur": "حاکمانہ - استبدادی - آمرانہ -",
+   "ex": []
+  },
+  {
+   "w": "Diction",
+   "pron": "dik-shən",
+   "pos": "n.",
+   "def": "Wording and phrasing",
+   "ur": "الفاظ کی چست بندش - الفاظ کا برمحل استعمال - طرز تحریر - زبان - بولی - گفتگو -",
+   "ex": []
+  },
+  {
+   "w": "Dictionary",
+   "pron": "dik-shen-əri",
+   "pos": "n.",
+   "def": "Book dealing with the words of a language",
+   "ur": "کسی زبان کا لغت - لغات - فرہنگ - قاموس -",
+   "ex": []
+  },
+  {
+   "w": "Dictum",
+   "pron": "dik-təm",
+   "pos": "n.",
+   "def": "Formal saying",
+   "ur": "دعویٰ - قول - کہاوت - مشہور مقولہ - حاکم عدالت کی رائے جو قانونی حیثیت نہ رکھتی ہو -",
+   "ex": []
+  },
+  {
+   "w": "Did",
+   "pron": "did",
+   "pos": "",
+   "def": "",
+   "ur": "دیکھو Do -",
+   "ex": []
+  },
+  {
+   "w": "Didactic",
+   "pron": "di-dak-tik",
+   "pos": "adj.",
+   "def": "Meant to instruct",
+   "ur": "ہوش افزا - پند آمیز - عبرت خیز - نصیحت آمیز -",
+   "ex": []
+  },
+  {
+   "w": "Diddle",
+   "pron": "did-l",
+   "pos": "v.t.",
+   "def": "Cheat, swindle",
+   "ur": "(بول چال) دھوکہ دینا - فریب دینا - دغا دینا - ٹھگنا -",
+   "ex": []
+  },
+  {
+   "w": "Didst",
+   "pron": "did-st",
+   "pos": "v.",
+   "def": "Past tense of do",
+   "ur": "کیا تھا -",
+   "ex": []
+  },
+  {
+   "w": "Die",
+   "pron": "dī",
+   "pos": "n.",
+   "def": "Small cube with black spots",
+   "ur": "دانہ - کعبتین - پانسہ - ٹھپا - سکہ - چھاپ -",
+   "ex": []
+  },
+  {
+   "w": "The die is cast",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اب معاملہ اٹل ہے - پانسہ پڑ گیا -",
+   "ex": []
+  },
+  {
+   "w": "Die",
+   "pron": "dī",
+   "pos": "v.i.",
+   "def": "Cease to live",
+   "ur": "رحلت کرنا - ہلاک ہونا - وفات پانا - مرنا - انتقال کرنا - فنا ہونا - ختم ہونا - موت کا سا دکھ سہنا - روحانی حیثیت سے مردہ ہو جانا - پودوں کا مرجھا جانا - گل ہو جانا - مٹ جانا -",
+   "ex": []
+  },
+  {
+   "w": "Die hard",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مشکل سے مرنا -",
+   "ex": []
+  },
+  {
+   "w": "Die in harness",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کام کرتے کرتے مرنا -",
+   "ex": []
+  },
+  {
+   "w": "Die in last ditch",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مرتے دم تک لڑنا - حفاظت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Die in ones bed",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "طبعی موت مرنا -",
+   "ex": []
+  },
+  {
+   "w": "Be dying for",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آرزو میں مرنا - حد سے زیادہ شوقین ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Never say die",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہمت نہ ہارنا -",
+   "ex": []
+  },
+  {
+   "w": "Diet",
+   "pron": "dī-ət",
+   "pos": "n.",
+   "def": "Conference of national or international business",
+   "ur": "قومی یا بین الاقوامی کانفرنس -",
+   "ex": []
+  },
+  {
+   "w": "Diet",
+   "pron": "dī-ət",
+   "pos": "n. & v.t.",
+   "def": "Prescribed course of food",
+   "ur": "خوراک - کھانا - مقررہ غذا - پرہیزی غذا - پرہیزی غذا کھانا - سزا کے طور پر مخصوص غذا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Dietary",
+   "pron": "dī-ə-tari",
+   "pos": "n. & adj.",
+   "def": "Course of diet",
+   "ur": "قید خانے - شفا خانے - محتاج خانے کی مقررہ غذا - مقررہ غذا -",
+   "ex": []
+  },
+  {
+   "w": "Dietatic",
+   "pron": "dī-ət-atik",
+   "pos": "adj.",
+   "def": "About diet",
+   "ur": "پرہیزی غذا کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Differ",
+   "pron": "di-fər",
+   "pos": "v.i.",
+   "def": "Be unlike",
+   "ur": "الگ ہونا - تفاوت ہونا - اختلاف رکھنا - فرق ہونا - فرق رکھنا - اختلاف کرنا - مختلف ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Difference",
+   "pron": "di-fərens",
+   "pos": "n.",
+   "def": "Dissimilarity",
+   "ur": "نااتفاقی - عدم مطابقت - تفاوت - اختلاف - فرق - مناقشت - جھگڑا - فساد - اختلاف رائے -",
+   "ex": []
+  },
+  {
+   "w": "Different",
+   "pron": "di-fərent",
+   "pos": "adj.",
+   "def": "Unlike, not the same",
+   "ur": "مختلف - نیارا - الگ - جدا - ان میل - بے جوڑ - طرح طرح کا -",
+   "ex": []
   }
  ],
  "urdu_english": [
