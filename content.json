@@ -1,5 +1,5 @@
 {
- "version": 242,
+ "version": 243,
  "sections": [
   {
    "id": "asbaq",
@@ -589487,6 +589487,1318 @@
    "pos": "n.",
    "def": "Eight in numbers",
    "ur": "ہشت - آٹھ -",
+   "ex": []
+  },
+  {
+   "w": "Eighteen",
+   "pron": "āt-en",
+   "pos": "n.",
+   "def": "Eighteen in numbers",
+   "ur": "دہ ہشت - اٹھارہ -",
+   "ex": []
+  },
+  {
+   "w": "Eighty",
+   "pron": "āt-i",
+   "pos": "n.",
+   "def": "Eighty in numbers",
+   "ur": "اٹھشاد [؟] - اسی -",
+   "ex": []
+  },
+  {
+   "w": "Either",
+   "pron": "e-dher",
+   "pos": "adj., in. & pro.",
+   "def": "Each of two, one of the two",
+   "ur": "خواہ یہ یا وہ - چاہے یہ - دونوں میں سے ایک - یا یہ یا وہ - کوئی ایک - دونوں - ہر دو - ہر ایک - دونوں صورتوں میں - ہر دو حالتوں میں -",
+   "ex": []
+  },
+  {
+   "w": "Either",
+   "pron": "ēdher",
+   "pos": "adv.",
+   "def": "On one or other",
+   "ur": "اس طرح سے - یا اس طرح سے - چاہے اس طرح - چاہے اس طرح - اس راہ سے - یا اس راہ سے -",
+   "ex": []
+  },
+  {
+   "w": "Ejaculate",
+   "pron": "i-jak-u-lat",
+   "pos": "v.t.",
+   "def": "Utter suddenly",
+   "ur": "یکایک بول اٹھنا - بول اٹھنا - جسم سے رقیق مادہ نکال پھینکنا -",
+   "ex": []
+  },
+  {
+   "w": "Eject",
+   "pron": "ē-jekt",
+   "pos": "v.t.",
+   "def": "Emit, expel",
+   "ur": "بے دخل کرنا - نکالنا - باہر کرنا - بر طرف کرنا - خارج کرنا - فاسد مادے کا نکالنا - باہر پھینکنا -",
+   "ex": []
+  },
+  {
+   "w": "Ejection",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جلا وطنی - دیس نکالا - بے دخلی - اخراج - نکاس -",
+   "ex": []
+  },
+  {
+   "w": "Ejectment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اخراج نامہ - اخراج - بے دخلی کا حکم - بے دخلی -",
+   "ex": []
+  },
+  {
+   "w": "Ejective",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "استباطی [؟] - خارج کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Eke",
+   "pron": "ēk",
+   "pos": "v.t.",
+   "def": "Support",
+   "ur": "کمی پوری کرنا - زیادہ کرنا - تکملہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Eke out an existence",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تنگ ترشی [؟] سے بسر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Elaborate",
+   "pron": "i-lab-ər-āt",
+   "pos": "v.t.",
+   "def": "Work out in detail",
+   "ur": "تفصیلی طور پر مکمل کرنا - تفصیل کرنا - محنت اور مشکل سے بنانا - کسی ایجاد کی تفصیلات کو تکمیل تک پہنچانا -",
+   "ex": []
+  },
+  {
+   "w": "Elaborate",
+   "pron": "i-lab-ər-āt",
+   "pos": "adj.",
+   "def": "Carefully finished",
+   "ur": "محنت اور توجہ سے تکمیل کو پہنچایا ہوا - محنت سے بنایا ہوا - دشوار - مشکل -",
+   "ex": []
+  },
+  {
+   "w": "Elapse",
+   "pron": "i-laps",
+   "pos": "v.i.",
+   "def": "Pass away",
+   "ur": "ہو جانا - ہو چکنا - وقت ختم ہو جانا - گزر جانا -",
+   "ex": []
+  },
+  {
+   "w": "Elastic",
+   "pron": "i-lās-tik",
+   "pos": "adj. & n.",
+   "def": "Springy",
+   "ur": "زندہ دل - سکڑنے - پھیلنے والا - لچکدار - کھینچنے سے پھیلنے اور دباؤ ہٹا لینے پر اپنی اصلی حالت پر آ جانے والا - حالات کے مطابق رنگ اختیار کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Elastic conscience",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آسانی سے بدل جانے والا - لچکدار ضمیر -",
+   "ex": []
+  },
+  {
+   "w": "Elasticity",
+   "pron": "i-las-ti-siti",
+   "pos": "n.",
+   "def": "Flexibility",
+   "ur": "اصلی حالت پر آ جانے والی خصوصیت - لچک -",
+   "ex": []
+  },
+  {
+   "w": "Elate",
+   "pron": "i-lāt",
+   "pos": "v.t. & adj.",
+   "def": "Exult",
+   "ur": "خوشی کے مارے پھولنا - خوشی میں آپے سے باہر ہونا - شاداں و مغرور ہونا - مغرور بنانا - ہمت یا دل بڑھانا - فرحاں - شاداں - خوش خوش -",
+   "ex": []
+  },
+  {
+   "w": "Elbow",
+   "pron": "el-bō",
+   "pos": "n.",
+   "def": "Outer part of joint between fore and upper arm",
+   "ur": "کہنی - مرفق - کہنی کی شکل کی موڑ - بانک -",
+   "ex": []
+  },
+  {
+   "w": "Out at elbows",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پھٹے حالوں - فرسودہ - بوسیدہ - کہنیوں سے پھٹا ہوا لباس -",
+   "ex": []
+  },
+  {
+   "w": "Elbow",
+   "pron": "el-bō",
+   "pos": "v.t. & i.",
+   "def": "Thrust, jostle",
+   "ur": "کہنی مار کر راستہ بنانا - کہنی مار کر گھس جانا -",
+   "ex": []
+  },
+  {
+   "w": "Elbow chair",
+   "pron": "el-bō-char",
+   "pos": "n.",
+   "def": "Chair with handle",
+   "ur": "ایسی کرسی جس میں دستے ہوں - دستہ دار کرسی -",
+   "ex": []
+  },
+  {
+   "w": "Elbow friend",
+   "pron": "el-bō-frend",
+   "pos": "n.",
+   "def": "Class-fellow",
+   "ur": "ہم جماعت - دوست -",
+   "ex": []
+  },
+  {
+   "w": "Elder",
+   "pron": "eld-ər",
+   "pos": "adj.",
+   "def": "Senior of the two",
+   "ur": "بڑا دوسرا - ایک سے بڑا - بڑا - بزرگ - جد - مرشد - دادا - پیر -",
+   "ex": []
+  },
+  {
+   "w": "Elderly",
+   "pron": "eld-ər-li",
+   "pos": "adj.",
+   "def": "Getting old",
+   "ur": "مسن - بوڑھا سا - سن رسیدہ -",
+   "ex": []
+  },
+  {
+   "w": "Eldorado",
+   "pron": "eldō-ra-dō",
+   "pos": "n.",
+   "def": "Fictitious country abounding in gold",
+   "ur": "ایک افسانوی شہر جہاں سونے کی افراط ہے -",
+   "ex": []
+  },
+  {
+   "w": "Eldritch",
+   "pron": "el(d)rich",
+   "pos": "adj.",
+   "def": "Hideous",
+   "ur": "جسے دیکھ کر رونگٹے کھڑے ہو جائیں - دہشت انگیز - بھیانک -",
+   "ex": []
+  },
+  {
+   "w": "Elect",
+   "pron": "i-lekt",
+   "pos": "adj.",
+   "def": "Chosen, select",
+   "ur": "کسی عہدے کے لیے منتخب شدہ - برگزیدہ - منتخب - چنا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Elect",
+   "pron": "i-lekt",
+   "pos": "v.t.",
+   "def": "Choose by vote",
+   "ur": "رائے شماری سے انتخاب کرنا - چن لینا - منتخب کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Election",
+   "pron": "i-lek-shən",
+   "pos": "n.",
+   "def": "Voting",
+   "ur": "کثرت رائے سے انتخاب - رائے شماری - انتخاب - چناؤ -",
+   "ex": []
+  },
+  {
+   "w": "Electioneer",
+   "pron": "i-lek-shən-eyer",
+   "pos": "v.t. & i.",
+   "def": "Busy oneself in election",
+   "ur": "چناؤ میں مصروف ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Elective",
+   "pron": "i-lek-tiv",
+   "pos": "adj.",
+   "def": "Appointed by election",
+   "ur": "انتخاب کا حق رکھنے والا - انتخاب سے حاصل کردہ - انتخابی -",
+   "ex": []
+  },
+  {
+   "w": "Elector",
+   "pron": "i-lek-tər",
+   "pos": "n.",
+   "def": "One who has right of election",
+   "ur": "انتخاب کا حق رکھنے والا - جرمن شہزادہ جس کو شہنشاہ جرمنی کے انتخاب میں رائے دینے کا حق ہو -",
+   "ex": []
+  },
+  {
+   "w": "Electoral",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "انتخاب کے متعلق - انتخابی -",
+   "ex": []
+  },
+  {
+   "w": "Electorate",
+   "pron": "i-lekt-ə-rat",
+   "pos": "n.",
+   "def": "Body of electors",
+   "ur": "رائے دہندگان - انتخاب کنندگان کی جماعت -",
+   "ex": []
+  },
+  {
+   "w": "Electric",
+   "pron": "i-lek-trik",
+   "pos": "adj. & n.",
+   "def": "Charged with, capable of developing",
+   "ur": "قوت کہربائی کے متعلق - برق - بجلی پیدا کرنے کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Electrical",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "برق کے متعلق - برق -",
+   "ex": []
+  },
+  {
+   "w": "Electrician",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بجلی کا کام جاننے والا - برقیات دان -",
+   "ex": []
+  },
+  {
+   "w": "Electricity",
+   "pron": "i-lek-tri-siti",
+   "pos": "n.",
+   "def": "Electric power",
+   "ur": "علم البرق - برق - بجلی - قوت کہربائی -",
+   "ex": []
+  },
+  {
+   "w": "Electrify",
+   "pron": "i-lēkt-ri-fi",
+   "pos": "v.t.",
+   "def": "Charge with electricity",
+   "ur": "برق رو دوڑانا - برق قوت پہنچانا - برقی قوت سے بھرنا - برقانا -",
+   "ex": []
+  },
+  {
+   "w": "Electrification",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بجلی کی رو پہنچانا یا دوڑانا - برقاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Electro",
+   "pron": "i-lekt-rō",
+   "pos": "Prefix",
+   "def": "pertaining to",
+   "ur": "برق سے متعلق - برقی - بجلی کا -",
+   "ex": []
+  },
+  {
+   "w": "Electro-plate",
+   "pron": "i-lekt-ro-plat",
+   "pos": "v.t.",
+   "def": "Coat with silver",
+   "ur": "برق عمل سے برتن پر چاندی چڑھانا - برقی عمل سے قلعی کرنا - جلد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Electrocution",
+   "pron": "i-lekt-ro-ku-shən",
+   "pos": "n.",
+   "def": "Death by electricity",
+   "ur": "برق قوت سے ہلاک کرنا - بجلی کے ذریعے سے مار ڈالنا - بجلی سے ہلاکت - برق قوت سے موت کا عمل -",
+   "ex": []
+  },
+  {
+   "w": "Electrocute",
+   "pron": "",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "بجلی کی کرسی پر بٹھانا - بجلی کے ذریعے موت کی سزا کی تکمیل کرنا - بجلی کے ذریعے ہلاک کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Electron",
+   "pron": "i-lek-tron",
+   "pos": "n.",
+   "def": "Invisible unit of negative electricity rotating around positive nucleus of every atom",
+   "ur": "برقیہ - منفی برقیہ جو مثبت برقیہ کے اطراف سالمہ میں چکر لگاتا رہتا ہے - منفی برقیہ -",
+   "ex": []
+  },
+  {
+   "w": "Electuary",
+   "pron": "i-lek-tu-əri",
+   "pos": "n.",
+   "def": "Medicinal powder dissolved in honey or syrup",
+   "ur": "شہد یا شربت میں حل کیا ہوا سفوف -",
+   "ex": []
+  },
+  {
+   "w": "Elegant",
+   "pron": "el-i-gənt",
+   "pos": "adj. & n.",
+   "def": "Graceful, refined",
+   "ur": "صاف - نفیس - خوش نما - خوبصورت - دلپسند - فصیح - امیرانہ -",
+   "ex": []
+  },
+  {
+   "w": "Elegance",
+   "pron": "eli-gəns",
+   "pos": "n.",
+   "def": "Grace, refinement",
+   "ur": "لطافت - نزاکت - زیبائش - فصاحت - شستگی - خوش وضعی - سلیقہ مندی - شان -",
+   "ex": []
+  },
+  {
+   "w": "Elegantly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "خوبی سے - تکلفت سے - نفاست سے -",
+   "ex": []
+  },
+  {
+   "w": "Elegiac",
+   "pron": "eli-ji-ək",
+   "pos": "adj. & n.",
+   "def": "Mournful",
+   "ur": "مرثیہ یا نوحہ کی بحر - ماتمی - غمناک - ماتمی نظم - نوحہ - مرثیہ -",
+   "ex": []
+  },
+  {
+   "w": "Elegize",
+   "pron": "eli-jiz",
+   "pos": "v.t. & i.",
+   "def": "Write an elegy",
+   "ur": "درد انگیز اشعار کہنا - مرثیہ یا نوحہ لکھنا - بروگی نظم لکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Elegy",
+   "pron": "eli-ji",
+   "pos": "n.",
+   "def": "Song of lamentation",
+   "ur": "بروگی نظم - غم کا گیت - مرثیہ - نوحہ - ماتمی بحر میں لکھی ہوئی نظم -",
+   "ex": []
+  },
+  {
+   "w": "Element",
+   "pron": "el-ə-mənt",
+   "pos": "n.",
+   "def": "Component part",
+   "ur": "جزو لا یتجزیٰ - جزو لازم - عنصر - جزو بسیط - کیمی علم یا فن کے اساسی اصول -",
+   "ex": []
+  },
+  {
+   "w": "Elemental",
+   "pron": "el-ə-mən-təl",
+   "pos": "adj.",
+   "def": "Of the powers of nature",
+   "ur": "بسیط - جوبری - عنصری -",
+   "ex": []
+  },
+  {
+   "w": "Elementary",
+   "pron": "el-ə-mənt-əri",
+   "pos": "adj.",
+   "def": "Fundamental",
+   "ur": "تمہیدی - اساسی - بنیادی - اصولی -",
+   "ex": []
+  },
+  {
+   "w": "Elench",
+   "pron": "i-lengk",
+   "pos": "n.",
+   "def": "Refutation",
+   "ur": "دھوکا دینے والی دلیل - مغالطہ دینے والی دلیل - منطقی دلائل سے تردید -",
+   "ex": []
+  },
+  {
+   "w": "Elephant",
+   "pron": "eli-fənt",
+   "pos": "n.",
+   "def": "Huge animal",
+   "ur": "فیل - ہاتھی -",
+   "ex": []
+  },
+  {
+   "w": "Elephantiasis",
+   "pron": "eli-fənti-ə-sis",
+   "pos": "n.",
+   "def": "Abnormal swelling of feet",
+   "ur": "فیل پا - ایسا مرض جس میں جلد ہاتھی کی جلد کے مشابہ ہو جاتی ہے اور پیر پھول جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Elephantine",
+   "pron": "eli-fən-tiv",
+   "pos": "adj.",
+   "def": "Of elephants, unwieldy",
+   "ur": "ہاتھی کا سا - بے ڈول - بے ہنگم - بڑا بھاری - حد سے بڑا جو سنبھالے نہ سنبھلے - بیدا -",
+   "ex": []
+  },
+  {
+   "w": "Elevate",
+   "pron": "el-i-vāt",
+   "pos": "v.t.",
+   "def": "Lift up",
+   "ur": "سرفراز کرنا - مرتبہ یا قدر بڑھانا - بلند کرنا - اونچا کرنا - خوش کرنا - مخطوط کرنا - کسی قدر غمور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Elevate-ed",
+   "pron": "el-i-vāt-d",
+   "pos": "adj.",
+   "def": "Adored",
+   "ur": "مرتفع - بلند - ممتاز - سرفراز -",
+   "ex": []
+  },
+  {
+   "w": "Elevation",
+   "pron": "el-i-vā-shən",
+   "pos": "n.",
+   "def": "Grandeur",
+   "ur": "عروج - رفعت - بلندی - ارتفاع - سر بلندی - صعود -",
+   "ex": []
+  },
+  {
+   "w": "Elevator",
+   "pron": "el-i-va-tər",
+   "pos": "n.",
+   "def": "Lift",
+   "ur": "اٹھانے والا - اوپر لے جانے والا - بلند کرنے والا - بوجھ اٹھانے والی ایک کل - لفٹ -",
+   "ex": []
+  },
+  {
+   "w": "Eleven",
+   "pron": "i-lev-n",
+   "pos": "",
+   "def": "Eleven in numbers",
+   "ur": "یازدہ - گیارہ -",
+   "ex": []
+  },
+  {
+   "w": "Eleventh",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "یازدہم - گیارہواں -",
+   "ex": []
+  },
+  {
+   "w": "Elf",
+   "pron": "elf",
+   "pos": "n.",
+   "def": "Supernatural being, dwarf",
+   "ur": "بھوت پریت - جن - پری - بھتنا - بونا - ٹھگننا -",
+   "ex": []
+  },
+  {
+   "w": "Elfish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بھوت سا - بھتنے کی طرح -",
+   "ex": []
+  },
+  {
+   "w": "Elfin",
+   "pron": "elf-in",
+   "pos": "adj. & n.",
+   "def": "Of elves",
+   "ur": "بونا - پری سا - پری کا - بھوت پریت کا -",
+   "ex": []
+  },
+  {
+   "w": "Elicit",
+   "pron": "e-lis-it",
+   "pos": "v.t.",
+   "def": "Draw out, evoke",
+   "ur": "ظاہر کر دینا - کھولنا - نکالنا - آشکارا کرنا - کسی سے جواب کہلوانا - ہونے [؟] کار لانا -",
+   "ex": []
+  },
+  {
+   "w": "Elide",
+   "pron": "i-līd",
+   "pos": "v.t.",
+   "def": "Omit vowels in pronunciation",
+   "ur": "کاٹ ڈالنا - گرا دینا - چھوڑ دینا - تلفظ میں بعض حروف چھوڑ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Eligible",
+   "pron": "el-i-ji-bl",
+   "pos": "adj.",
+   "def": "Suitable",
+   "ur": "کسی عہدے کے قابل - انتخاب - اہل - قابل - لائق -",
+   "ex": []
+  },
+  {
+   "w": "Eligibility",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مناسبت - قابلیت - لیاقت - اہلیت -",
+   "ex": []
+  },
+  {
+   "w": "Eliminate",
+   "pron": "e-lim-in-āt",
+   "pos": "v.t.",
+   "def": "Get rid of",
+   "ur": "نکال دینا - خارج کرنا - دور کرنا - الگ کرنا - نتیجہ نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Elimination",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "علیحدگی - نکاس - اخراج -",
+   "ex": []
+  },
+  {
+   "w": "Elision",
+   "pron": "eli-sən",
+   "pos": "n.",
+   "def": "Suppression of vowel in pronunciation",
+   "ur": "تلفظ میں کسی حرف علت - لفظ یا عبارت کو حذف کر دینا - حذف -",
+   "ex": []
+  },
+  {
+   "w": "Elite-elet",
+   "pron": "ā-lēt",
+   "pos": "n.",
+   "def": "Choice part",
+   "ur": "چیدہ - منتخب - بہترین حصہ -",
+   "ex": []
+  },
+  {
+   "w": "Elixir",
+   "pron": "e-liks-ər",
+   "pos": "n.",
+   "def": "Medicinal preparation for prolonging life",
+   "ur": "شربت - مرکبات یا عروق جن سے عمر بڑھ جائے - اکسیر - کیمیا - آب حیات - فلزات کو سونا بنانے والی دوا -",
+   "ex": []
+  },
+  {
+   "w": "Elk",
+   "pron": "elk",
+   "pos": "n.",
+   "def": "Large animal of the deer kind",
+   "ur": "بارہ سنگھا - گوزن -",
+   "ex": []
+  },
+  {
+   "w": "Ell",
+   "pron": "el",
+   "pos": "n.",
+   "def": "Measure of length",
+   "ur": "لمبائی ناپنے کا سوا گز کا گز جو اب متروک ہے -",
+   "ex": []
+  },
+  {
+   "w": "Give him an inch and he will take an ell",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "انگلی پکڑتے پہنچا پکڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Ellipse",
+   "pron": "el-ips",
+   "pos": "n.",
+   "def": "Regular oval",
+   "ur": "بیضوی شکل - بیضلجی [؟] شکل - وہ بندسی شکل جو مخروط کو ترچھا تراشنے سے بنتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Ellipsis",
+   "pron": "el-ips-is",
+   "pos": "n.",
+   "def": "Omission of words in a sentence",
+   "ur": "تقدیر کلام - اختصار - حذف الفاظ جن کو ملا کر جملہ میں مفہوم پیدا ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Ellipsoid",
+   "pron": "el-ipsəld",
+   "pos": "n.",
+   "def": "Solid of which all plane sections are ellipses",
+   "ur": "بیضوی شکل - بیضوی تماسکل [؟]",
+   "ex": []
+  },
+  {
+   "w": "Elm",
+   "pron": "elm",
+   "pos": "n.",
+   "def": "Tree with rough leaves",
+   "ur": "ایک جنگلی درخت جس کی پتیاں دونوں طرف کھردری اور دندانے دار ہوتی ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Elocution",
+   "pron": "el-o-kū-shən",
+   "pos": "n.",
+   "def": "Style of oral delivery",
+   "ur": "جوش بیان - خطابت - فن تقریر -",
+   "ex": []
+  },
+  {
+   "w": "Elocutionist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فن تقریر کا جاننے والا - مقرر - خطیب -",
+   "ex": []
+  },
+  {
+   "w": "Eloge",
+   "pron": "ā-lōzh",
+   "pos": "n.",
+   "def": "Discourse in honour of deceased person",
+   "ur": "مرحوم پر تقریر - مرحوم کی صفات اور خوبیوں کا بیان -",
+   "ex": []
+  },
+  {
+   "w": "Elongate",
+   "pron": "ē-long-āt",
+   "pos": "v.t., i. & adj.",
+   "def": "Prolong",
+   "ur": "کھینچ کر لمبا کرنا - بڑھانا - طول دینا - گاؤدم [؟] ہونا - نازک - لمبا - گاؤدم -",
+   "ex": []
+  },
+  {
+   "w": "Elongation",
+   "pron": "ē-long-ā-shən",
+   "pos": "n.",
+   "def": "Lengthening, angular distance",
+   "ur": "بڑھاؤ - کھچاؤ - کسی سیارے کا آفتاب تک زاویائی فاصلہ - زیادتی - دوری - درازی - بعد الشمس -",
+   "ex": []
+  },
+  {
+   "w": "Elope",
+   "pron": "i-lōp",
+   "pos": "v.i.",
+   "def": "Run away from home",
+   "ur": "کسی عورت کا کسی عاشق کے ساتھ نکل بھاگنا -",
+   "ex": []
+  },
+  {
+   "w": "Elopement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "رو پوشی - عاشق کے ساتھ فراری -",
+   "ex": []
+  },
+  {
+   "w": "Eloquence",
+   "pron": "elō-kw-ens",
+   "pos": "n.",
+   "def": "Rhetoric",
+   "ur": "جوش بیانی - لسانی - خطابت - طلاقت - فصاحت -",
+   "ex": []
+  },
+  {
+   "w": "Eloquent",
+   "pron": "elō-kw-ent",
+   "pos": "adj.",
+   "def": "Rhetorical",
+   "ur": "بڑا بولنے والا - جادو بیان - فصیح - شیریں کلام -",
+   "ex": []
+  },
+  {
+   "w": "Else",
+   "pron": "els",
+   "pos": "adj. & adv.",
+   "def": "Besides, in addition",
+   "ur": "علاوہ - مگر - اور بھی - کوئی اور - نہیں تو - اور نہیں تو - نہ - ورنہ - وگرنہ - یا -",
+   "ex": []
+  },
+  {
+   "w": "Elucidate",
+   "pron": "el(y)oo-si-dāt",
+   "pos": "v.t.",
+   "def": "Explain",
+   "ur": "آشکارا کرنا - تفصیلی طور پر بیان کرنا - کھول کر کہنا - واضح کرنا - روشن کرنا - کسی مسئلہ کو صاف بیان کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Elucidation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "رفع ابہام - تفسیر - شرح - وضاحت - تشریح - توضیح -",
+   "ex": []
+  },
+  {
+   "w": "Elude",
+   "pron": "il(y)ood",
+   "pos": "v.t.",
+   "def": "Escape from",
+   "ur": "باز پرس - یا خطرے سے بچنا - بچ نکلنا - بچنا - فہم و عقل کو چکر میں ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Elusion",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بہانا - دھوکا - فریب دہی - حیلہ سازی -",
+   "ex": []
+  },
+  {
+   "w": "Elusive",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دھوکا دینے والا - دغا باز - فریبی -",
+   "ex": []
+  },
+  {
+   "w": "Elysium",
+   "pron": "eliz(h)ləm",
+   "pos": "n.",
+   "def": "Abode of the blessed after death",
+   "ur": "(یونانی) بہشت - جنت - باغ رضوان - مسکن ارواح - انتہائی سرور کی جگہ -",
+   "ex": []
+  },
+  {
+   "w": "Elysian",
+   "pron": "e-liz(h)lən",
+   "pos": "adj.",
+   "def": "Ideal, peaceful",
+   "ur": "فرحت انگیز - آرام دہ - جنتی - فردوسی - دلپسند - روحانی سرور والی (جگہ) -",
+   "ex": []
+  },
+  {
+   "w": "Emaciate",
+   "pron": "i-ma-shi-at",
+   "pos": "v.t.",
+   "def": "Make lean",
+   "ur": "دبلا کرنا - سوکھانا - گھلانا - کمزور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Emaciate",
+   "pron": "i-ma-shi-at",
+   "pos": "adj.",
+   "def": "Lean",
+   "ur": "نحیف - لاغر - مریل - دبلا - پتلا -",
+   "ex": []
+  },
+  {
+   "w": "Emaciation",
+   "pron": "i-ma-shi-a-shən",
+   "pos": "n.",
+   "def": "",
+   "ur": "کمزوری - لاغری - دبلا پن -",
+   "ex": []
+  },
+  {
+   "w": "Emanant",
+   "pron": "e-mə-nent",
+   "pos": "adj.",
+   "def": "Issuing from",
+   "ur": "صادر ہونے والا - بہنے والا - نکلنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Emanate",
+   "pron": "emə-nat",
+   "pos": "v.i.",
+   "def": "Issue, originate",
+   "ur": "ظاہر ہونا - صادر ہونا - جاری ہونا - بہنا - نکلنا - برآمد ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Emanation",
+   "pron": "e-mə-na-shən",
+   "pos": "n.",
+   "def": "Divine Essence",
+   "ur": "صدور - ظہور - اجرا - روانی - صفات حسنہ - ذات حق کی تجلی - صفات ربانی کا ظہور -",
+   "ex": []
+  },
+  {
+   "w": "Emanatory",
+   "pron": "e-manatəri",
+   "pos": "adj",
+   "def": "Emanant",
+   "ur": "نکلنے والا - ظاہر ہونے والا - جلوہ دکھانے والا - تجلی دکھانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Emancipation",
+   "pron": "e-məns-i-pa-shen",
+   "pos": "n.",
+   "def": "Freedom, salvation",
+   "ur": "چھٹکارا - مکتی - نجات - آزادی - قانونی یا اخلاقی مجبوریوں سے آزادی -",
+   "ex": []
+  },
+  {
+   "w": "Emancipate",
+   "pron": "e-məns-i-pat",
+   "pos": "v.t.",
+   "def": "Release from restraint",
+   "ur": "چھڑانا - چھوڑ دینا - آزاد کرنا - بری کرنا - عقل یا اخلاقی محکومیت سے آزاد کرنا - نجات دینا -",
+   "ex": []
+  },
+  {
+   "w": "Emasculate",
+   "pron": "e-mas-ku-lat",
+   "pos": "adv. adj. & n.",
+   "def": "Castrated",
+   "ur": "مخنث - زنانہ - ہیجڑا - آختہ - خصی -",
+   "ex": []
+  },
+  {
+   "w": "Emasculation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "آختہ کرنا - نامردی - زنانہ پن - ہیجڑا پن -",
+   "ex": []
+  },
+  {
+   "w": "Embalm",
+   "pron": "em-bām",
+   "pos": "v.t.",
+   "def": "Preserve from decay",
+   "ur": "مردہ جسم میں مسالے اور خوشبوئیں بھرنا تاکہ لاش عرصے تک محفوظ رہے - لاش کو مسالہ لگا کر حفاظت سے رکھنا - مسالہ اور خوشبو لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Embank",
+   "pron": "em-bangk",
+   "pos": "v.t.",
+   "def": "Shut in confine",
+   "ur": "بند یا پشتہ بنانا - بند باندھ کر روکنا -",
+   "ex": []
+  },
+  {
+   "w": "Embankment",
+   "pron": "em-bangk-ment",
+   "pos": "n.",
+   "def": "Structure of earth or concrete",
+   "ur": "پشتہ بندی - بند - پشتہ -",
+   "ex": []
+  },
+  {
+   "w": "Embargo",
+   "pron": "em-bar-go",
+   "pos": "n. & v.t.",
+   "def": "Forbidding suspension",
+   "ur": "بندرگاہ میں غیر ملکی جہازوں کے داخلے کی ممانعت - بندرگاہ چھوڑنے کی ممانعت - درآمد برآمد پر پابندیاں - تجارتی جہاز تا مال [؟] کی بہ اغراض سرکار ضبطی -",
+   "ex": []
+  },
+  {
+   "w": "Embark",
+   "pron": "im-bärk",
+   "pos": "v.t. & i.",
+   "def": "Board ship",
+   "ur": "کشتی میں شریک ہونا [؟] - جہاز پر سوار ہونا یا کرنا - کوئی نیا کام شروع کرنا - لنگر اٹھانا -",
+   "ex": []
+  },
+  {
+   "w": "Embarkation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جہاز یا کشتی میں سوار ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Embarrass",
+   "pron": "em-bar-as",
+   "pos": "v.t.",
+   "def": "Encumber",
+   "ur": "مصیبت میں پھنسنا - گھبرا دینا - الجھانا - پریشان کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Embarrassment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "پریشانی - گھبراہٹ - الجھن -",
+   "ex": []
+  },
+  {
+   "w": "Embassy",
+   "pron": "em-bə-si",
+   "pos": "n.",
+   "def": "Ambassador's function or office",
+   "ur": "سفارت - ایلچی گری - وکالت - عہدہ سفارت - سفارت خانہ - قیام گاہ سفیر -",
+   "ex": []
+  },
+  {
+   "w": "Embattle",
+   "pron": "im-bat-l",
+   "pos": "v.t.",
+   "def": "Set in battle array",
+   "ur": "جنگ کے لئے صف بندی کرنا - مورچہ بندی کرنا - معرکہ کے لئے فوج کو صف آرا کرنا - آرائی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Embed",
+   "pron": "im-bed",
+   "pos": "",
+   "def": "Fix firmly",
+   "ur": "کسی چیز کو مضبوطی سے دبا دینا - کسی چیز کو گہرا ہوا [؟] رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Embellish",
+   "pron": "im-bel-ish",
+   "pos": "v.t.",
+   "def": "Beautify",
+   "ur": "حسین بنانا - آراستہ کرنا - سجانا - سنوارنا - زینت دینا - سنگارنا - بیان کو چمک پھٹا [؟] بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Embellishment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "آراستگی - سنگار - سجاوٹ - زیبائش -",
+   "ex": []
+  },
+  {
+   "w": "Ember-s",
+   "pron": "em-bər",
+   "pos": "n.",
+   "def": "Small piece of live coal",
+   "ur": "انگارہ - چنگاری - دہکتا ہوا کوئلہ -",
+   "ex": []
+  },
+  {
+   "w": "Ember days",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ایام عبادت - صوم و صلوٰۃ کے دن -",
+   "ex": []
+  },
+  {
+   "w": "Embezzle",
+   "pron": "im-bez-l",
+   "pos": "v.t.",
+   "def": "Take money fraudulently",
+   "ur": "خیانت کرنا - غبن کرنا - رقم چرا لینا - تغلب کرنا - خورد برد کرنا - امانت میں خیانت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Embezzlement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دست برد - خیانت - غبن -",
+   "ex": []
+  },
+  {
+   "w": "Embitter",
+   "pron": "im-bit-ər",
+   "pos": "v.t.",
+   "def": "Make bitter",
+   "ur": "ناک میں دم کرنا - تکلیف زیادہ کرنا - تلخ کرنا - قافیہ تنگ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Emblaze, Emblazon",
+   "pron": "im-blaz",
+   "pos": "v.t.",
+   "def": "Portray conspicuously",
+   "ur": "روشن کرنا - چمکانا - چمکدار کرنا - سجانا - آراستہ کرنا - شہرت دینا -",
+   "ex": []
+  },
+  {
+   "w": "Emblazonry",
+   "pron": "im-blaz-ən-ri",
+   "pos": "n.",
+   "def": "Heraldic device",
+   "ur": "ڈھال یا لباس پر خاندانی نشانات - تماش - دکھاوا -",
+   "ex": []
+  },
+  {
+   "w": "Emblem",
+   "pron": "em-bləm",
+   "pos": "n. & v.t.",
+   "def": "Symbol",
+   "ur": "صورت - نشان - شکل - علامت - کسی شے کو علامت یا تصویر کے ذریعے ظاہر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Emblematic",
+   "pron": "em-blə-mat-ik",
+   "pos": "adj.",
+   "def": "Serving as a type",
+   "ur": "شاندار - علامت دار - تمائندہ -",
+   "ex": []
+  },
+  {
+   "w": "Emblement",
+   "pron": "em-bli-mənt",
+   "pos": "n.",
+   "def": "Profit of sown land",
+   "ur": "زیر کاشت زمین کا نفع - سیری زمین کا منافع - پیداوار - حاصل -",
+   "ex": []
+  },
+  {
+   "w": "Embody",
+   "pron": "em-bod-i",
+   "pos": "v.t.",
+   "def": "Give concrete form to ideas",
+   "ur": "مجسم کرنا - تصورات کو عملی شکل دینا - خیالات کا ظاہری شکل میں لانا - اصولوں کو عملی شکل میں ظاہر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Embodiment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اصولوں کی عملی شکل - عملی اظہار - یکجائی -",
+   "ex": []
+  },
+  {
+   "w": "Embolden",
+   "pron": "im-bold-n",
+   "pos": "v.t.",
+   "def": "Encourage",
+   "ur": "ابھارنا - جری بنانا - ہمت دلانا - جی بڑھانا -",
+   "ex": []
+  },
+  {
+   "w": "Embolism",
+   "pron": "im-bol-izm",
+   "pos": "n.",
+   "def": "Obstruction of artery",
+   "ur": "شریانوں میں خون کا اثر جانا جس سے فالج ہو جاتا ہے - بنجمد خون کا شریان میں اٹک جانا -",
+   "ex": []
+  },
+  {
+   "w": "Embosom",
+   "pron": "im-booz-əm",
+   "pos": "v.t.",
+   "def": "Embrace",
+   "ur": "کلیجے میں جگہ دینا - دل میں رکھنا - آغوش میں لینا - گھیرنا - چھپا جانا -",
+   "ex": []
+  },
+  {
+   "w": "Emboss",
+   "pron": "im-bos",
+   "pos": "v.t.",
+   "def": "Carve in relief",
+   "ur": "پھول - بیل بوٹے کاڑھنا - گل کاری کرنا - سنبت کاری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Embossment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ابھرے ہوئے نقش - نقاشی - گلکاری -",
+   "ex": []
+  },
+  {
+   "w": "Embow",
+   "pron": "em-bow",
+   "pos": "v.t.",
+   "def": "Bend like a bow",
+   "ur": "جھکنا - محرابدار کرنا - خم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Embowel",
+   "pron": "im-bow-əl",
+   "pos": "v.t.",
+   "def": "Remove bowels from body",
+   "ur": "انتڑیوں کو جسم سے نکال دینا -",
+   "ex": []
+  },
+  {
+   "w": "Embower",
+   "pron": "im-bow-ər",
+   "pos": "v.t.",
+   "def": "Enclose as in bower",
+   "ur": "درختوں سے گھیرنا - درخت لگانا - کنج بنانا - کنج میں لے جانا -",
+   "ex": []
+  },
+  {
+   "w": "Embrace",
+   "pron": "im-bras",
+   "pos": "v.t. & n.",
+   "def": "Fold in the arms",
+   "ur": "آغوش میں لینا - بغل گیر ہونا - شوق یا تپاک سے گلے ملنا - کسی موقع یا کام کو شوق سے قبول کرنا - کسی عقیدے کو علانیہ اختیار کرنا - ہم آغوشی - بغل گیری -",
+   "ex": []
+  },
+  {
+   "w": "Embracement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ہم آغوش ہونا - بغل گیری - ہم آغوشی -",
+   "ex": []
+  },
+  {
+   "w": "Embrasure",
+   "pron": "im-bra-zhər",
+   "pos": "n.",
+   "def": "Opening for gun and observation",
+   "ur": "توپ یا بندوق چلانے کے سوراخ - موکھا - جھروکہ - روشندان -",
+   "ex": []
+  },
+  {
+   "w": "Embrocate",
+   "pron": "em-bro-kat",
+   "pos": "v.t.",
+   "def": "Bathe, foment",
+   "ur": "مالش کرنا - انضھاد کرنا - طلا لگانا - لیپ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Embrocation",
+   "pron": "em-bro-ka-shən",
+   "pos": "n.",
+   "def": "Liquid used for rubbing",
+   "ur": "ضماد - لیپ مالش کی دوا - تیل -",
+   "ex": []
+  },
+  {
+   "w": "Embroider",
+   "pron": "im-broi-dər",
+   "pos": "v.t.",
+   "def": "Ornament with needlework",
+   "ur": "کار چوبی کا کام کرنا - بیل بوٹے کاڑھنا - نقش و نگار بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Embroidery",
+   "pron": "im-broi-dəri",
+   "pos": "n.",
+   "def": "Embroidered work",
+   "ur": "کار چوبی - گل کاری - زر دوزی -",
+   "ex": []
+  },
+  {
+   "w": "Embroil",
+   "pron": "im-broil",
+   "pos": "v.t.",
+   "def": "Bring affairs in a state of confusion",
+   "ur": "واقعات یا معاملات کو گڑ بڑ میں ڈالنا - باہم ناچاق پیدا کرنا - مصیبت یا دقت میں ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Embroilment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گڑ بڑ - جھگڑا - ناچاقی -",
+   "ex": []
+  },
+  {
+   "w": "Embryo",
+   "pron": "em-bri-ō",
+   "pos": "n. & adj.",
+   "def": "Undeveloped offspring of animal before birth",
+   "ur": "جنین - کچا بچہ - وہ جس کی نشو و نما پیٹ میں نہ ہوئی ہو - ادھورا - ناقص بچہ -",
+   "ex": []
+  },
+  {
+   "w": "In embryo",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نامکمل - ادھورا -",
+   "ex": []
+  },
+  {
+   "w": "Emend",
+   "pron": "e-mend",
+   "pos": "v.t.",
+   "def": "Remove errors",
+   "ur": "ترمیم کرنا - اصلاح کرنا - اغلاط کی تصحیح کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Emendation",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سدھار - درستی - ترمیم - تصحیح -",
+   "ex": []
+  },
+  {
+   "w": "Emendatory",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ترمیمی - تادیبی - اصلاحی -",
+   "ex": []
+  },
+  {
+   "w": "Emerald",
+   "pron": "emər-əld",
+   "pos": "n.",
+   "def": "Bright green precious stone",
+   "ur": "سبزہ - زمرد - زبرجد - ایک بہت چھوٹی قسم کا ٹانپ [؟] -",
+   "ex": []
+  },
+  {
+   "w": "Emerge",
+   "pron": "e-mərj",
+   "pos": "v.i.",
+   "def": "Come into view",
+   "ur": "کھل جانا - نکلنا - ابھرنا - پانی سے نکلنا - ظاہر ہونا - مصیبت سے نجات پانا - کسی دشواری کا نمایاں ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Emergence",
+   "pron": "e-mər-jəns",
+   "pos": "n.",
+   "def": "Coming out in inquiry",
+   "ur": "آشکارا ہونا - ظاہر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Emergency",
+   "pron": "e-mər-jən-si",
+   "pos": "n.",
+   "def": "Sudden juncture demanding immediate action",
+   "ur": "اتفاقی واقعہ - فوری ضرورت - فوری کاروائی یا عمل کی ضرورت -",
    "ex": []
   }
  ],
