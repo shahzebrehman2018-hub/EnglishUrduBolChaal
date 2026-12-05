@@ -586960,6 +586960,1350 @@
    "def": "",
    "ur": "ضیق النفس کا مریض -",
    "ex": []
+  },
+  {
+   "w": "E",
+   "pron": "ē",
+   "pos": "",
+   "def": "Fifth letter of the English alphabet shortened form of Ex : Second-class ship in Lloyd's register",
+   "ur": "انگریزی حروف تہجی کا پانچواں حرف - ایک دوسرے سابقہ Ex. کا مخفف - الجبرا میں ایک عدد مخفف کرنے کے لئے یہ استعمال ہوتا ہے - لائڈ کے رجسٹر میں دوسرے درجے کا جہاز -",
+   "ex": []
+  },
+  {
+   "w": "Each",
+   "pron": "ēch",
+   "pos": "adj. & p.",
+   "def": "Every one taken separately",
+   "ur": "دو میں سے ہر ایک - ہر - ہر ایک - فی - ایک ایک -",
+   "ex": []
+  },
+  {
+   "w": "Eager",
+   "pron": "ēg-ər",
+   "pos": "adj.",
+   "def": "Full of keen desire",
+   "ur": "تمنی - شوقین - مشتاق - خواہشمند - صاحب ذوق - سرگرم - بے قرار -",
+   "ex": []
+  },
+  {
+   "w": "Eagerly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "مشتاقانہ - بے دل و جاں - سرگرمی سے - شوق سے -",
+   "ex": []
+  },
+  {
+   "w": "Eagle",
+   "pron": "ē-gl",
+   "pos": "n.",
+   "def": "Large bird of prey",
+   "ur": "ایک بڑا شکاری پرند - گدھ - عقاب -",
+   "ex": []
+  },
+  {
+   "w": "Eaglet",
+   "pron": "ē-glət",
+   "pos": "n.",
+   "def": "Young eagle",
+   "ur": "گدھ کا بچہ - عقاب کا بچہ -",
+   "ex": []
+  },
+  {
+   "w": "Ear",
+   "pron": "ēr",
+   "pos": "n.",
+   "def": "Organ of hearing Spike",
+   "ur": "قوت سامعہ - گوش - کان - اچھے برے راگ کی تمیز - اناج کی بالی - بھٹا -",
+   "ex": []
+  },
+  {
+   "w": "Ear-ache",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کان کا درد -",
+   "ex": []
+  },
+  {
+   "w": "Earmark",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جانور کے کان پر بنایا ہوا نشان جو مالک کا پتہ دے - علامت - نشانی - سرمائے یا روپیہ کو کسی خاص مقصد کے لئے مخصوص کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Prick up one's ears",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چوکنا ہو جانا - کان کھڑے کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Earing",
+   "pron": "ēr-ing",
+   "pos": "n.",
+   "def": "Small rope fastening upper corner of sail to yard",
+   "ur": "چھوٹی رسی جو بادبان کو مستول سے باندھتی ہے - جہاز کے پال کا رسہ -",
+   "ex": []
+  },
+  {
+   "w": "Earl",
+   "pron": "ə-rl",
+   "pos": "n.",
+   "def": "Noble man",
+   "ur": "انگلستان کے تیسرے درجے کا امیر (مارکوئیس اور وائی کاؤنٹ کے درمیان) -",
+   "ex": []
+  },
+  {
+   "w": "Earldom",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نوابی - ارل کا درجہ - ارل کا علاقہ -",
+   "ex": []
+  },
+  {
+   "w": "Early",
+   "pron": "erl-i",
+   "pos": "adj. & adv.",
+   "def": "Absolutely or relatively near to the beginning of time",
+   "ur": "پہلے کا - بر وقت - جلد - تڑکے - سویرے - پیش از وقت - ابتدائی - قدیم -",
+   "ex": []
+  },
+  {
+   "w": "Earn",
+   "pron": "ə-rn",
+   "pos": "v.t.",
+   "def": "Obtain",
+   "ur": "سزا وار ہونا - لائق ہونا - پیدا کرنا - کمانا - حاصل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Earnest",
+   "pron": "ər-nist",
+   "pos": "adj.",
+   "def": "Serious",
+   "ur": "جوشیلا - تمنائی - آرزومند - مشتاق - سنجیدہ - مستعد -",
+   "ex": []
+  },
+  {
+   "w": "Earnestness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سنجیدگی - مستعدی -",
+   "ex": []
+  },
+  {
+   "w": "Earnest",
+   "pron": "ər-nist",
+   "pos": "n.",
+   "def": "Money paid for confirming contract",
+   "ur": "زر پیشگی - بیعانہ - سائی - سنجیدگی - راستی -",
+   "ex": []
+  },
+  {
+   "w": "Earning",
+   "pron": "ə-rn-ing",
+   "pos": "n.",
+   "def": "Money earned",
+   "ur": "تنخواہ - اجرت - کمائی - آمدنی -",
+   "ex": []
+  },
+  {
+   "w": "Ear-ring",
+   "pron": "ēr-ring",
+   "pos": "n.",
+   "def": "Ornament for ear",
+   "ur": "انٹی - بجلی - سرکی - بالی -",
+   "ex": []
+  },
+  {
+   "w": "Earth",
+   "pron": "ərth",
+   "pos": "n.",
+   "def": "The ground, land",
+   "ur": "دھرتی - زمین - عالم - جہاں - دنیا - بھومی - خشکی - مٹی - خاک - ملک - خطہ - دریا - وطن - کرۂ ارض - ربع مسکون -",
+   "ex": []
+  },
+  {
+   "w": "Earth-worm",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "حشرات الارض - مٹی کے کیڑے - کینچوا -",
+   "ex": []
+  },
+  {
+   "w": "Earth",
+   "pron": "ərth",
+   "pos": "v.t. & i.",
+   "def": "Cover with earth",
+   "ur": "مٹی ڈالنا - زمین دوز کرنا - زیر زمین کرنا - دبانا - پودوں کی جڑوں کو مٹی سے ڈھکنا - بجو یا لومڑی کو تعاقب کر کے بھٹ میں بھگا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Earthen",
+   "pron": "erth-en",
+   "pos": "adj.",
+   "def": "Of earth",
+   "ur": "مٹیالا - سفالی - خاکی - گلی - مٹی کا -",
+   "ex": []
+  },
+  {
+   "w": "Earthenware",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ظروف گلی - مٹی کے برتن -",
+   "ex": []
+  },
+  {
+   "w": "Earthly",
+   "pron": "ər-th-li",
+   "pos": "adj.",
+   "def": "Of the earth",
+   "ur": "دنیاوی - ارضی - زمین کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Earthquake",
+   "pron": "ərth-kwāk",
+   "pos": "n.",
+   "def": "Convulsion of earth's surface",
+   "ur": "انقلاب - شق الارض - زلزلہ - بھونچال -",
+   "ex": []
+  },
+  {
+   "w": "Earthy",
+   "pron": "ər-th-i",
+   "pos": "adj.",
+   "def": "Like earth",
+   "ur": "وزنی مادے کی (چیز) زمین کا - مٹی کا -",
+   "ex": []
+  },
+  {
+   "w": "Ease",
+   "pron": "ēz",
+   "pos": "n.",
+   "def": "Freedom from trouble",
+   "ur": "راحت - آرام - چین - سکھ - آسائش - آسودگی - فراغت - فرصت - تسکین - درد سے نجات -",
+   "ex": []
+  },
+  {
+   "w": "Stand at ease",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "قواعد میں ایک حکم - آسانی سے کھڑا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Ease",
+   "pron": "ēz",
+   "pos": "v.t. & i.",
+   "def": "Relieve from pain",
+   "ur": "درد سے نجات دینا - درد دور کرنا - سکھ چین یا آرام دینا - بادبان یا رسی ڈھیلی کرنا - انجن کی رفتار سست یا کم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Easeful",
+   "pron": "ēz-ful",
+   "pos": "adj.",
+   "def": "Comfortable",
+   "ur": "آرام طلب - مسکن - آرام دہ -",
+   "ex": []
+  },
+  {
+   "w": "Easement",
+   "pron": "ēz-mənt",
+   "pos": "n.",
+   "def": "Right of way",
+   "ur": "حق آسانی - کسی دوسرے کی زمین پر راستہ کا حق - کسی دوسری عمارت کا ملحقہ مکانات سے راستہ بنانے کا حق -",
+   "ex": []
+  },
+  {
+   "w": "Easily",
+   "pron": "ēz-i-li",
+   "pos": "adv.",
+   "def": "With ease",
+   "ur": "آرام کے ساتھ - سہولت سے - آسانی سے -",
+   "ex": []
+  },
+  {
+   "w": "Easiness",
+   "pron": "ēs-i-nəs",
+   "pos": "n.",
+   "def": "Comfort",
+   "ur": "چین - سکھ - آرام - سہولت - آسانی - آسائش - بردباری - حلم - ملائمت -",
+   "ex": []
+  },
+  {
+   "w": "East",
+   "pron": "ēst",
+   "pos": "adv., n. & adj.",
+   "def": "The point where the sun rises",
+   "ur": "مشرق - پورب کی طرف - طلوع آفتاب کی سمت -",
+   "ex": []
+  },
+  {
+   "w": "East",
+   "pron": "ēst",
+   "pos": "adj.",
+   "def": "Eastern",
+   "ur": "پوربی - شرق - مشرق -",
+   "ex": []
+  },
+  {
+   "w": "Eastward",
+   "pron": "",
+   "pos": "adj. & n.",
+   "def": "",
+   "ur": "پورب کی طرف - پوربی رخ - مشرق کی جانب -",
+   "ex": []
+  },
+  {
+   "w": "Easter",
+   "pron": "ēst-ər",
+   "pos": "n.",
+   "def": "Festival of Christ's resurrection",
+   "ur": "حضرت عیسیٰ کے از سر نو زندہ ہونے کا تہوار - حضرت عیسیٰ کے قبر سے اٹھنے کا دن - عید الفصح -",
+   "ex": []
+  },
+  {
+   "w": "Easterly",
+   "pron": "ēst-ər-li",
+   "pos": "adj. & adv.",
+   "def": "In eastern direction",
+   "ur": "جانب مشرق - پروا - پوربی -",
+   "ex": []
+  },
+  {
+   "w": "Eastern",
+   "pron": "ēst-ərn",
+   "pos": "adj. & n.",
+   "def": "The east part of the world",
+   "ur": "دنیا کا مشرق حصہ - شرق - مشرق - مشرق حصہ کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Easy",
+   "pron": "ēz-i",
+   "pos": "adj., adv. & n.",
+   "def": "With comfort",
+   "ur": "بے غم - خوش - آرام سے - با آرام - آرام دہ - تسکین بخش - مندی - جنس جس کی مانگ کم ہو - نرم مزاج شخص -",
+   "ex": []
+  },
+  {
+   "w": "Easy circumstances",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خوشحالی - فارغ البالی -",
+   "ex": []
+  },
+  {
+   "w": "Take it easy",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دلجمعی سے کہنے جاؤ - گھبراؤ مت -",
+   "ex": []
+  },
+  {
+   "w": "Eat",
+   "pron": "ēt",
+   "pos": "v.t. & i.",
+   "def": "Take food, swallow",
+   "ur": "نگلنا - چبانا - تناول کرنا - کھانا کھانا - ہضم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Eat a humble pie",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ذلت اٹھا کر معذرت کرنا - خفت اٹھانا -",
+   "ex": []
+  },
+  {
+   "w": "Eat one's heart out",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دل ہی دل میں کڑھنا -",
+   "ex": []
+  },
+  {
+   "w": "Eatable",
+   "pron": "",
+   "pos": "adj. & n.",
+   "def": "",
+   "ur": "کھانا کھانے کی چیزیں - خوردنی - کھانے کے لائق -",
+   "ex": []
+  },
+  {
+   "w": "Eating",
+   "pron": "ēt-ing",
+   "pos": "n.",
+   "def": "The act of eating",
+   "ur": "تناول طعام - کھانا کھانے کا عمل -",
+   "ex": []
+  },
+  {
+   "w": "Eating house",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دار الطعام - کھانے کی جگہ - طعام خانہ -",
+   "ex": []
+  },
+  {
+   "w": "Eaves",
+   "pron": "ēvz",
+   "pos": "n.",
+   "def": "Overhanging edge of roof",
+   "ur": "اولتی - چھجا -",
+   "ex": []
+  },
+  {
+   "w": "Eavesdrop",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چھجے کے نیچے چھپ کر باتیں سننا -",
+   "ex": []
+  },
+  {
+   "w": "Eavesdropper",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جاسوس - مخبر - چھپ کر باتیں سننے والا -",
+   "ex": []
+  },
+  {
+   "w": "Ebb",
+   "pron": "eb",
+   "pos": "n. & v.t.",
+   "def": "Reflux of tide",
+   "ur": "اتار - پانی کا اتار - جذر - بہاؤ - گھاٹا - زوال - تنزل - اترنا - گھٹنا -",
+   "ex": []
+  },
+  {
+   "w": "Ebon",
+   "pron": "ebən",
+   "pos": "adj.",
+   "def": "Made of ebony",
+   "ur": "کالا - سیاہ - آبنوس کا - آبنوسی -",
+   "ex": []
+  },
+  {
+   "w": "Ebony",
+   "pron": "e-bə-ni",
+   "pos": "adj. & n.",
+   "def": "A kind of hard blackwood",
+   "ur": "آبنوسی - آبنوس -",
+   "ex": []
+  },
+  {
+   "w": "Ebriety",
+   "pron": "e-bri-i-ti",
+   "pos": "n.",
+   "def": "Drunkenness",
+   "ur": "متوالا پن - مدہوشی - سرشاری - بد مستی -",
+   "ex": []
+  },
+  {
+   "w": "Ebrious",
+   "pron": "e-bri-iəs",
+   "pos": "adj.",
+   "def": "Drunk",
+   "ur": "متوالا - شرابی - مدہوش - مستانہ -",
+   "ex": []
+  },
+  {
+   "w": "Ebullient",
+   "pron": "ə-bul-yent",
+   "pos": "adj.",
+   "def": "Boiling, exuberant",
+   "ur": "پر جوش - ابلنے والا - آپے سے باہر ہو جانے والا - جوش یا ابال کی حالت میں -",
+   "ex": []
+  },
+  {
+   "w": "Ebullition",
+   "pron": "eb-ə-lish-ən",
+   "pos": "n.",
+   "def": "Effervescence",
+   "ur": "آپے سے باہر ہونا - بھبکا - جوش - ابال -",
+   "ex": []
+  },
+  {
+   "w": "Eccentric",
+   "pron": "ek-sen-trik",
+   "pos": "adj.",
+   "def": "Not circular",
+   "ur": "مرکز سے پھرا ہوا - منحرف المرکز - بے مرکز - کج رو - نرالا - عجیب و غریب - بے قرینہ - بے عقیدہ - خارج از عقیدہ -",
+   "ex": []
+  },
+  {
+   "w": "Eccentricity",
+   "pron": "ek-sen-tri-siti",
+   "pos": "n.",
+   "def": "Irregularity",
+   "ur": "نرالا پن - بے قاعدگی - لا مرکزیت - کجروی - بے قاعدہ چال - بکر چال -",
+   "ex": []
+  },
+  {
+   "w": "Ecclesiastic",
+   "pron": "ikle-zi-a-stik",
+   "pos": "n. & adj.",
+   "def": "Clergyman",
+   "ur": "پادری - کلیسائی - خادم دین - دین مسیح - کلیسا کا عہدہ دار -",
+   "ex": []
+  },
+  {
+   "w": "Ecclesiastical",
+   "pron": "ikle-zi-a-stikəl",
+   "pos": "adj.",
+   "def": "Of the church",
+   "ur": "متبرک - آسمانی - کلیسا کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Ecclesiology",
+   "pron": "ikle-zi-a-lagi",
+   "pos": "n.",
+   "def": "Science of churches",
+   "ur": "گرجوں کی ساخت اور سجاوٹ کا علم -",
+   "ex": []
+  },
+  {
+   "w": "Ecdysis",
+   "pron": "ec-di-sis",
+   "pos": "n.",
+   "def": "Casting off Slough in serpents",
+   "ur": "کینچلی - سانپ کا کینچلی اتارنا -",
+   "ex": []
+  },
+  {
+   "w": "Echelon",
+   "pron": "e-shə-lon",
+   "pos": "n. & v.t.",
+   "def": "Formation of troops in parallel divisions",
+   "ur": "متوازی قطاروں میں فوج کی ترتیب - فوج کو اس طرح ترتیب دینا -",
+   "ex": []
+  },
+  {
+   "w": "Echinite",
+   "pron": "eki-nīt",
+   "pos": "n.",
+   "def": "Sea urchin",
+   "ur": "خار پشت -",
+   "ex": []
+  },
+  {
+   "w": "Echinus",
+   "pron": "eki-nəs",
+   "pos": "n.",
+   "def": "Animal inhabiting prickly shell",
+   "ur": "خار پشت - سیہی -",
+   "ex": []
+  },
+  {
+   "w": "Echo",
+   "pron": "ekō",
+   "pos": "n.",
+   "def": "Reflection of sound waves",
+   "ur": "صدا - گونج - صنعت رُو المعجز علی الصدر -",
+   "ex": []
+  },
+  {
+   "w": "Echo",
+   "pron": "ekō",
+   "pos": "v.i. & t.",
+   "def": "Resound",
+   "ur": "گونجنا - گونج پیدا کرنا - آواز کا لوٹنا یا لوٹانا -",
+   "ex": []
+  },
+  {
+   "w": "Eclair",
+   "pron": "a-kler",
+   "pos": "n.",
+   "def": "Finger shaped cake filled with cream",
+   "ur": "ملائی - سموسہ - مٹھائی کی لمبی قلم جس میں ملائی بھری ہو -",
+   "ex": []
+  },
+  {
+   "w": "Eclat",
+   "pron": "ā-klā",
+   "pos": "n.",
+   "def": "Conspicuous success",
+   "ur": "شان و شوکت - دھوم دھام - نمایاں کامیابی - زیب و زینت - کرو فر - تڑک و احتشام -",
+   "ex": []
+  },
+  {
+   "w": "Eclectic",
+   "pron": "ek-lik-tik",
+   "pos": "adj. & n.",
+   "def": "Borrowing ideas freely from every school",
+   "ur": "انتخاب کرنے والا - چننے والا - ہر مکتب خیال سے اخذ کرنے والا - آزاد خیال - وسیع المشرب انسان -",
+   "ex": []
+  },
+  {
+   "w": "Eclipse",
+   "pron": "i-klips",
+   "pos": "n.",
+   "def": "Interception of light of a luminous body",
+   "ur": "روشنی رک جانا - گرہن - گہن - اندھیرا - تاریکی - کسوف - خوف -",
+   "ex": []
+  },
+  {
+   "w": "Eclipse",
+   "pron": "i-klips",
+   "pos": "v.t.",
+   "def": "Intercept by coming in front",
+   "ur": "بے نور کرنا - آڑ میں لے لینا - روشنی روک دینا - بے رونق کرنا - گرہن لگانا - ماند کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Ecliptic",
+   "pron": "ik-lip-tik",
+   "pos": "adj. & n.",
+   "def": "Sun's apparent orbit",
+   "ur": "وہ دور جس سے سورج گزرتا ہوا معلوم ہوتا ہے - گہن سے متعلق - مدار الشمس - طریق الشمس -",
+   "ex": []
+  },
+  {
+   "w": "Eclogue",
+   "pron": "ek-log",
+   "pos": "n.",
+   "def": "Pastoral dialogue",
+   "ur": "دیہاتی راگ - دیہاتی مکالمہ - دیہاتی زبان میں مختصر نظم یا گیت -",
+   "ex": []
+  },
+  {
+   "w": "Economic",
+   "pron": "e-kon-ə-mik",
+   "pos": "adj. & n.",
+   "def": "On a business footing",
+   "ur": "تجارتی بنیاد پر - اقتصادی - کفایت شعارانہ - پر منفعت - صنعت و حرفت سے متعلق - منفعت - تجارت -",
+   "ex": []
+  },
+  {
+   "w": "Economical",
+   "pron": "ekon-ə-mik-əl",
+   "pos": "adj.",
+   "def": "Saving, thrifty",
+   "ur": "بچانے والا - کفایت شعار - معاشیات کے متعلق - معاشی - معاشیاتی -",
+   "ex": []
+  },
+  {
+   "w": "Economics",
+   "pron": "e-kon-ə-miks",
+   "pos": "n.",
+   "def": "Practical science of wealth",
+   "ur": "اقتصادیات - معاشیات - وہ علم جس میں پیدائش اور تقسیم دولت سے بحث کی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Economist",
+   "pron": "e-kon-ə-mist",
+   "pos": "n.",
+   "def": "Writer or teacher of political economy",
+   "ur": "اقتصادیات کا ماہر - مصنف یا معلم -",
+   "ex": []
+  },
+  {
+   "w": "Economize",
+   "pron": "e-kon-ə-mīz",
+   "pos": "v.t. & i.",
+   "def": "Use sparingly",
+   "ur": "کفایت شعاری کرنا - واجبی خرچ کرنا - خرچ میں میانہ روی اختیار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Economy",
+   "pron": "e-kon-ə-mi",
+   "pos": "n.",
+   "def": "Frugality",
+   "ur": "دولت کا نظم و نسق - کسی ریاست کی آمدنی اور خرچ کا توازن - اجتماعی تنظیم - جماعتی وسائل - کسی عقیدے کو پیش کرنے کا سلیقہ -",
+   "ex": []
+  },
+  {
+   "w": "Ecstasy",
+   "pron": "ek-stəs-i",
+   "pos": "n.",
+   "def": "Rapture",
+   "ur": "انتہائی مسرت - انبساط - از حد خوشی - شادی مرگ - وہ بیماری جس میں ایک ہی خیال ذہن پر چھا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Ecstatic",
+   "pron": "ek-stə-tik",
+   "pos": "adj.",
+   "def": "Producing ecstasy",
+   "ur": "شادی مرگ کرنے والا - وجد میں لانے والا - از حد خوش کرنے والا - دل کو لبھانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Edacious",
+   "pron": "e-da-shəs",
+   "pos": "adj.",
+   "def": "Greedy",
+   "ur": "شکم پرور - پیٹو - کھاؤ - بسیار خور - لالچی -",
+   "ex": []
+  },
+  {
+   "w": "Edacity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کھانے کا بھوکا - شکم پروری - بسیار خوری -",
+   "ex": []
+  },
+  {
+   "w": "Eddy",
+   "pron": "ed-i",
+   "pos": "n.",
+   "def": "Small whirlpool",
+   "ur": "چکر دار بہاؤ - پانی کا چکر - گرداب - بھنور -",
+   "ex": []
+  },
+  {
+   "w": "Eddy",
+   "pron": "ed-i",
+   "pos": "v.t. & i.",
+   "def": "Moving in a whirl",
+   "ur": "بھنور کی طرح چکر کھانا - بھنور بننا - دھوئیں وغیرہ کا پیچ یا چکر بننا -",
+   "ex": []
+  },
+  {
+   "w": "Eden",
+   "pron": "ē-dn",
+   "pos": "n.",
+   "def": "Abode of Adam and Eve",
+   "ur": "حضرت آدم اور حوا کی جنت - بہشت - فردوس -",
+   "ex": []
+  },
+  {
+   "w": "Edentate",
+   "pron": "ē-den-tat",
+   "pos": "adj. & n.",
+   "def": "Toothless",
+   "ur": "بے دانت کا جانور - پوپلا - بوڑھا - بے دانت -",
+   "ex": []
+  },
+  {
+   "w": "Edge",
+   "pron": "ej",
+   "pos": "n.",
+   "def": "Sharpened side of a cutting instrument",
+   "ur": "دھار - باڑہ - کنارہ - حاشیہ - نازک حالت -",
+   "ex": []
+  },
+  {
+   "w": "Edge",
+   "pron": "ej",
+   "pos": "v.t. & i.",
+   "def": "Sharpen",
+   "ur": "سنگ چٹانا - سان پر چڑھانا - دھار رکھنا - تیز کرنا - جھالر یا حاشیہ لگانا - کنارہ بنانا - کنتراتے ہوئے چلنا - بھڑکانا - ترغیب دینا - اکسانا - ہولے ہولے سرکنا یا سرکانا -",
+   "ex": []
+  },
+  {
+   "w": "Edgewise",
+   "pron": "ej-wīz",
+   "pos": "adv.",
+   "def": "With edge foremost",
+   "ur": "کنارے کنارے - دھار کی جانب -",
+   "ex": []
+  },
+  {
+   "w": "Edging",
+   "pron": "ej-ing",
+   "pos": "n.",
+   "def": "Border, fringe",
+   "ur": "مغزی - کنارہ - سنجاف - کور - حاشیہ - جھالر -",
+   "ex": []
+  },
+  {
+   "w": "Edible",
+   "pron": "ed-i-bl",
+   "pos": "adj. & n.",
+   "def": "Fit to be eaten",
+   "ur": "لذیذ - خوردنی - کھانے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Edict",
+   "pron": "e-dikt",
+   "pos": "n.",
+   "def": "Order proclaimed by authority",
+   "ur": "فرمان - حکم - بادشاہی حکم - فتوٰی -",
+   "ex": []
+  },
+  {
+   "w": "Edifice",
+   "pron": "e-di-fis",
+   "pos": "n.",
+   "def": "Large building",
+   "ur": "شاندار عمارت - حویلی - بڑی عمارت - عالی شان مکان -",
+   "ex": []
+  },
+  {
+   "w": "Edify",
+   "pron": "ed-īfī",
+   "pos": "v.t.",
+   "def": "Improve spiritually and morally",
+   "ur": "روحانی استفادہ کرنا - روحانیت بلند کرنا - تہذیب سکھانا - اخلاق حالت درست کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Edification",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اخلاق اصلاح - روحانی افادہ -",
+   "ex": []
+  },
+  {
+   "w": "Edit",
+   "pron": "ed-it",
+   "pos": "v.t.",
+   "def": "Set in order for publication",
+   "ur": "اشاعت کے لئے ترتیب دینا - ترمیم کر کے چھاپنا - درست کر کے شائع کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Edition",
+   "pron": "edi-shən",
+   "pos": "n.",
+   "def": "Form in which a literary work is published",
+   "ur": "چھاپہ - طبع - اشاعت - ترتیب - نسخہ - ایک بار اور ایک مطبع کی چھپی ہوئی -",
+   "ex": []
+  },
+  {
+   "w": "Editor",
+   "pron": "e-di-tər",
+   "pos": "n.",
+   "def": "One who edits",
+   "ur": "اخبار رسالہ کا مرتب - ایڈیٹر - مدیر -",
+   "ex": []
+  },
+  {
+   "w": "Editorial",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وہ خاص مضمون جو مدیر لکھتا ہے - اداریہ -",
+   "ex": []
+  },
+  {
+   "w": "Educate",
+   "pron": "ed-ū-kat",
+   "pos": "v.t.",
+   "def": "Provide schooling for",
+   "ur": "تعلیم دینا - سکھانا - لکھانا پڑھانا - تربیت کرنا - تہذیب کرنا - اصلاح کرنا - جانوروں کو سدھانا -",
+   "ex": []
+  },
+  {
+   "w": "Educative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "تعلیم سے متعلق - مصلحانہ - سبق آموز -",
+   "ex": []
+  },
+  {
+   "w": "Education",
+   "pron": "edū-ka-shən",
+   "pos": "n.",
+   "def": "Systematic instruction",
+   "ur": "تربیت - باقاعدہ تعلیم - لکھائی پڑھائی - باضابطہ تعلیم - جانوروں کی سدھائی -",
+   "ex": []
+  },
+  {
+   "w": "Educational",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "تعلیم و تربیت کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Educationist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فن تعلیم کا ماہر - مصلح تعلیم - ماہر تعلیم -",
+   "ex": []
+  },
+  {
+   "w": "Educe",
+   "pron": "ē-dūs",
+   "pos": "v.t.",
+   "def": "Develop, bring out",
+   "ur": "کھینچنا باہر نکالنا - نکالنا - استخراج کرنا - فرق دینا - بروئے کار لانا - مرکب کے کسی جزو کو علیحدہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Educt",
+   "pron": "ē-dukt",
+   "pos": "n.",
+   "def": "Body disengaged from another",
+   "ur": "وہ جسم جو کسی دوسرے سے علیحدہ کیا جائے - جو چیز تجربہ یا تجزیہ سے پیدا ہو - استخراج - استنباط -",
+   "ex": []
+  },
+  {
+   "w": "Eduction",
+   "pron": "ē-duk-shən",
+   "pos": "n.",
+   "def": "Educing",
+   "ur": "آمیزش سے علیحدہ کرنے کا عمل - استنباط - نکلس - عمل استخراج -",
+   "ex": []
+  },
+  {
+   "w": "Eel",
+   "pron": "el",
+   "pos": "n.",
+   "def": "A snake like fish",
+   "ur": "کمزور متلون شخص - بام مچھلی - ایک سفید کیڑا جو سرکے میں پڑ جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Eerie",
+   "pron": "ēri",
+   "pos": "adj.",
+   "def": "Superstitiously timid",
+   "ur": "وہمی - بزدل - اوہام پرست - عجیب و غریب - بھیانک -",
+   "ex": []
+  },
+  {
+   "w": "Efface",
+   "pron": "ē-fas",
+   "pos": "v.t.",
+   "def": "Wipe out",
+   "ur": "مٹا مٹ کرنا - قلم پھیرنا - محو کر دینا - مٹا دینا - فنا کر دینا - حقیر جاننا -",
+   "ex": []
+  },
+  {
+   "w": "Effacement",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فنا ہو جانا - مٹ جانا -",
+   "ex": []
+  },
+  {
+   "w": "Effect",
+   "pron": "i-fekt",
+   "pos": "n.",
+   "def": "Consequence",
+   "ur": "تاثیر - حاصل - نتیجہ - انجام - اثر - قوت اثر - زور کمال - مقصد - ارادہ مطلب غرض (جمع) اثاث البیت - مال و متاع - چیز بست -",
+   "ex": []
+  },
+  {
+   "w": "Effect",
+   "pron": "i-fekt",
+   "pos": "v.t.",
+   "def": "Accomplish",
+   "ur": "کامیاب ہونا - انجام دینا - کر لینا - کرنا - وجود میں لانا - بجا لانا - تعمیل کرنا - عمل میں لانا - پورا کرنا - پیدا کرنا - حاصل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Effective",
+   "pron": "i-fek-tiv",
+   "pos": "adj. & n.",
+   "def": "Powerful in effect",
+   "ur": "کارگر - کار گر - موثر - قوی - مجرب - تیر بہدف -",
+   "ex": []
+  },
+  {
+   "w": "Effectual",
+   "pron": "i-fek-tu-əl",
+   "pos": "adj.",
+   "def": "Answering into purpose",
+   "ur": "کارگر - با مقصد -",
+   "ex": []
+  },
+  {
+   "w": "Effectuate",
+   "pron": "i-fek-tu-āt",
+   "pos": "v.t.",
+   "def": "Bring to pass",
+   "ur": "تعمیل کرنا - بجا لانا - پورا کرنا - بروئے کار لانا -",
+   "ex": []
+  },
+  {
+   "w": "Effeminate",
+   "pron": "i-fem-in-āt",
+   "pos": "adj.",
+   "def": "Unmanly",
+   "ur": "زنانہ - بزدل - نامرد - زن صفت -",
+   "ex": []
+  },
+  {
+   "w": "Effeminate",
+   "pron": "i-fem-in-āt",
+   "pos": "v.t.",
+   "def": "Make unmanly",
+   "ur": "کمزور بنانا - نامرد بنانا - بزدل بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Effendi",
+   "pron": "e-fend-i",
+   "pos": "n.",
+   "def": "Turkish title of respect",
+   "ur": "ترکوں کا ایک تعظیمی لقب حکام اور اہل علم کیلئے -",
+   "ex": []
+  },
+  {
+   "w": "Efferent",
+   "pron": "e-fə r-ant",
+   "pos": "adj.",
+   "def": "Discharging",
+   "ur": "خارج کرنے والی - نکالنے والی -",
+   "ex": []
+  },
+  {
+   "w": "Effervesce",
+   "pron": "ef-ər-ves",
+   "pos": "v.t.",
+   "def": "Give off bubbles",
+   "ur": "ہوا کے بلبلوں کا باہر آنا - ابال آنا - جوش آنا -",
+   "ex": []
+  },
+  {
+   "w": "Effete",
+   "pron": "e-fet",
+   "pos": "adj.",
+   "def": "Exhausted",
+   "ur": "فرسودہ - ناتواں - کمزور - تھکا ہوا - بچے دینے کی عمر سے گزری ہوئی - عمر رسیدہ - ضعیف -",
+   "ex": []
+  },
+  {
+   "w": "Efficacious",
+   "pron": "ef-ika-shəs",
+   "pos": "adj.",
+   "def": "Producing desired effect",
+   "ur": "موثر - کارگر - مجرب - یقینی اثر کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Efficacy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گن - قوت - اثر - تاثیر -",
+   "ex": []
+  },
+  {
+   "w": "Efficient",
+   "pron": "i-fish-ənt",
+   "pos": "adj.",
+   "def": "Competent",
+   "ur": "پورا - کامل - لائق - لیاقت والا - قابل - تاثیر بخش - جلد اثر کرنے والا - زود اثر -",
+   "ex": []
+  },
+  {
+   "w": "Efficiency",
+   "pron": "i-fish-ənsi",
+   "pos": "n.",
+   "def": "Capability",
+   "ur": "صلاحیت - کمال - لیاقت - تاثیر - کارگزاری - کارکردگی -",
+   "ex": []
+  },
+  {
+   "w": "Effigy",
+   "pron": "efi-ji",
+   "pos": "n.",
+   "def": "Portrait, image",
+   "ur": "شبیہ - پتلا - خاکہ - بت - مورت - شکل - چہرہ -",
+   "ex": []
+  },
+  {
+   "w": "Effloresce",
+   "pron": "ef-lo-ris",
+   "pos": "v.t.",
+   "def": "Burst out into flower",
+   "ur": "پھولنا - شباب پر ہونا - بار آور ہونا - کمال کو پہنچنا - ہوا لگنے سے ریزہ ریزہ ہو جانا - سطح پر آ کر بلوریں بن جانا - نمک کے ذرات کا خم جانا - لونی لگنا -",
+   "ex": []
+  },
+  {
+   "w": "Efflorescence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "پھول کھلنا - کایاں آنا - شگفتگی -",
+   "ex": []
+  },
+  {
+   "w": "Efflorescent",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پر غنچہ - پھولوں لدا - شگفتہ -",
+   "ex": []
+  },
+  {
+   "w": "Effluence",
+   "pron": "ef-loo-əns",
+   "pos": "n.",
+   "def": "What flows out",
+   "ur": "روانی - خروج - نکاس - بہاؤ (برق روکا) روشنی کا پھیلاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Effluent",
+   "pron": "ef-loo-ənt",
+   "pos": "adj. & n.",
+   "def": "Flowing out, stream flowing from longer stream",
+   "ur": "بہتا ہوا - جاری - رواں - چشمہ - یا پانی کی دھار جو کسی بڑے چشمے سے نکلے -",
+   "ex": []
+  },
+  {
+   "w": "Effluvium",
+   "pron": "ē-floo-vi-əm",
+   "pos": "n.",
+   "def": "Exhalation affecting lungs",
+   "ur": "باہر آنے والی ہوا - باہر آنے والی سانس جو پھیپھڑوں اور قوت شامہ کو متاثر کرے -",
+   "ex": []
+  },
+  {
+   "w": "Efflux",
+   "pron": "ef-luks",
+   "pos": "n.",
+   "def": "That which flows out (liquid, air, gas)",
+   "ur": "باہر کی جانب بہاؤ ہوا گیس وغیرہ کا - ریزش -",
+   "ex": []
+  },
+  {
+   "w": "Effort",
+   "pron": "ef-ərt",
+   "pos": "n.",
+   "def": "Display of power",
+   "ur": "تکاپو - سعی - جد و جہد - قوت کا اظہار - دوڑ دھوپ - سرگرمی - قوت گویائی کی نمائش -",
+   "ex": []
+  },
+  {
+   "w": "Effrontery",
+   "pron": "e-frunt-ər-i",
+   "pos": "n.",
+   "def": "Shameless audacity",
+   "ur": "گستاخی - بے شرمی - ڈھٹائی - شوخی - دیدہ دلیری -",
+   "ex": []
+  },
+  {
+   "w": "Effulge",
+   "pron": "ē-fulj",
+   "pos": "v.t.",
+   "def": "Shine forth",
+   "ur": "دمکنا - چمکنا - چھلکنا -",
+   "ex": []
+  },
+  {
+   "w": "Effulgent",
+   "pron": "ē-fulj-ənt",
+   "pos": "adj.",
+   "def": "Radiant",
+   "ur": "منور - درخشاں - چمکدار - نورانی -",
+   "ex": []
+  },
+  {
+   "w": "Effulgence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تابانی - درخشانی - نور - دمک چمک -",
+   "ex": []
+  },
+  {
+   "w": "Effuse",
+   "pron": "e-fūz",
+   "pos": "v.t.",
+   "def": "Pour forth",
+   "ur": "خارج کرنا - انڈیلنا - گرانا - بہانا - نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Effuse",
+   "pron": "e-fūz",
+   "pos": "adj.",
+   "def": "Spreading loosely",
+   "ur": "کشادہ - دو پھلوں والا خول جس کے درمیان خلا ہو - جیسے سیپی -",
+   "ex": []
+  },
+  {
+   "w": "Effusion",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فضول گوئی - بے تکی تجویز - چھڑکاؤ - بہاؤ - ریزش -",
+   "ex": []
+  },
+  {
+   "w": "Effusive",
+   "pron": "e-fū-ziv",
+   "pos": "adj.",
+   "def": "Demonstrative",
+   "ur": "پر جوش تقریر کرنے والا - بہانے والا - پر جوش - پر زور - جذبات سے لبریز -",
+   "ex": []
+  },
+  {
+   "w": "Egad",
+   "pron": "i-gad",
+   "pos": "interj.",
+   "def": "By God",
+   "ur": "بخدا - واللہ - خدا کی قسم -",
+   "ex": []
+  },
+  {
+   "w": "Egg",
+   "pron": "eg",
+   "pos": "n.",
+   "def": "Spheroidal body produced by birds",
+   "ur": "انڈا - بیضہ -",
+   "ex": []
+  },
+  {
+   "w": "Bad egg",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ناکارہ تعمیر - ناکارہ شخص -",
+   "ex": []
+  },
+  {
+   "w": "Teach your grandmother to suck egg",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "لقمان کو حکمت سکھانا -",
+   "ex": []
+  },
+  {
+   "w": "Egg",
+   "pron": "eg",
+   "pos": "v.t.",
+   "def": "Urge (person) on",
+   "ur": "لالچ دینا - تحریض کرنا - ترغیب دینا - آمادہ کرنا - اکسانا - ابھارنا -",
+   "ex": []
+  },
+  {
+   "w": "Eglantine",
+   "pron": "eg-lən-tin",
+   "pos": "n.",
+   "def": "Sweet briar",
+   "ur": "ایک قسم کا پھول - نسرین - سیوق -",
+   "ex": []
+  },
+  {
+   "w": "Ego",
+   "pron": "e-go",
+   "pos": "n.",
+   "def": "The conscious subject",
+   "ur": "خودی - شعوری ذات - انا - میں -",
+   "ex": []
+  },
+  {
+   "w": "Egoism",
+   "pron": "e-go-izm",
+   "pos": "n.",
+   "def": "Systematic selfishness",
+   "ur": "خود غرضیت - فلسفہ - خود غرضی - خود ستائی - خودی کا اثبات - انانیت -",
+   "ex": []
+  },
+  {
+   "w": "Egoist",
+   "pron": "e-go-ist",
+   "pos": "n.",
+   "def": "Self-centred person",
+   "ur": "خود بین - خود پسند - خود غرض -",
+   "ex": []
+  },
+  {
+   "w": "Egoistic",
+   "pron": "ego-istik",
+   "pos": "adj.",
+   "def": "Selfish",
+   "ur": "خود ستایانہ - خود پسندانہ - خود غرضانہ -",
+   "ex": []
+  },
+  {
+   "w": "Egotism",
+   "pron": "e-gə-tizm",
+   "pos": "n.",
+   "def": "Self-conceit",
+   "ur": "بار بار لفظ میں کا استعمال - خود فریبی - خود بینی -",
+   "ex": []
+  },
+  {
+   "w": "Egotist",
+   "pron": "e-gə-tist",
+   "pos": "adj.",
+   "def": "Conceited",
+   "ur": "خود غرض - خود بین - خود نما - خود ستا -",
+   "ex": []
+  },
+  {
+   "w": "Egregio",
+   "pron": "i-gre-jio",
+   "pos": "adj.",
+   "def": "Surpassing",
+   "ur": "نامور - پہلے درجہ کا - اشد - بڑا -",
+   "ex": []
+  },
+  {
+   "w": "Egress",
+   "pron": "e-gres",
+   "pos": "n.",
+   "def": "Way out",
+   "ur": "باہر جانے کا راستہ - روانگی - خروج - نکاس - کسوف یا کسی جرم فلکی کا دوسرے جرم فلکی کے راہ سے گزر جانا -",
+   "ex": []
+  },
+  {
+   "w": "Egression",
+   "pron": "e-gre-shən",
+   "pos": "n.",
+   "def": "Going out",
+   "ur": "کسی جرم فلکی کا دوسرے کے قرص پر سے گزرنا - خروج - باہر نکلنا - باہر جانا - ایک جرم فلکی کا دوسرے کے مدار کو کاٹ کر گزرنا -",
+   "ex": []
+  },
+  {
+   "w": "Egret",
+   "pron": "e-gret",
+   "pos": "n.",
+   "def": "White heron",
+   "ur": "ڈنڈی میں پودے کے بیج کی روئی - ایک قسم کا بگلا -",
+   "ex": []
+  },
+  {
+   "w": "Egyptian",
+   "pron": "i-jip-shən",
+   "pos": "n.",
+   "def": "Native of Egypt",
+   "ur": "مصر کے متعلق - مصری - مصری باشندہ -",
+   "ex": []
+  },
+  {
+   "w": "Egyptology",
+   "pron": "i-jip-to-loji",
+   "pos": "n.",
+   "def": "Study of Egyptian antiquities",
+   "ur": "مصر کی قدیم تہذیب کا علم - مصریات -",
+   "ex": []
+  },
+  {
+   "w": "Eight",
+   "pron": "at",
+   "pos": "n.",
+   "def": "Eight in numbers",
+   "ur": "ہشت - آٹھ -",
+   "ex": []
   }
  ],
  "urdu_english": [
