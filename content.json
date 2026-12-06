@@ -1,5 +1,5 @@
 {
- "version": 252,
+ "version": 253,
  "sections": [
   {
    "id": "asbaq",
@@ -758427,6 +758427,6315 @@
    "pron": "",
    "pos": "n.m.",
    "def": "Illegality; absence of authority.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدم حاضری",
+   "roman": "'adam ḥāẓirī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Non-attendance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدم فرصتی",
+   "roman": "'adam furṣatī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Want of leisure; busyness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدم مداخلت",
+   "roman": "'adam mudākhalat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Non-intervention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدم واقفیت",
+   "roman": "'adam wāqifiyyat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Want of information or knowledge; unconsciousness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالعدم",
+   "roman": "kāl 'adam",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Non-existent; null and void.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالعدم کرنا",
+   "roman": "kāl 'adam karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To rescind; to quash; to make void.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالعدم ہونا",
+   "roman": "kāl 'adam honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To become extinct; to come to naught.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکِ عدم",
+   "roman": "mulk-ĕ 'adam",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Next world.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدن",
+   "roman": "'adn",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Eden; Paradise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدو",
+   "roman": "'adū",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Enemy; foe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدول",
+   "roman": "'adūl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Declining; refusing; receding; deserting; returning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدولِ حکمی کرنا",
+   "roman": "'adūl ḥukmī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To disobey orders; to refuse to obey; to be refractory.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدیل",
+   "roman": "'adīl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "One who dispenses justice. adj. Equitable; just; equal; alike; equivalent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدیم",
+   "roman": "'adīm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Not to be found; destitute (of); deprived (of); lacking; being without.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدیم الفرصت",
+   "roman": "'adīm-ul-furṣat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Very busy; having no leisure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عدیم المثال",
+   "roman": "'adīm-ul-miṣāl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Without a like or parallel; unparalleled; incomparable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذاب",
+   "roman": "'aẓāb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Pain; torment; misfortune; punishment; anguish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذاب دینا",
+   "roman": "'aẓāb denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To torture; to torment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذاب مول لینا",
+   "roman": "'aẓāb mol lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bring difficulties to oneself; to invite trouble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذاب میں پھنسنا",
+   "roman": "'aẓāb meṅ phaṅsnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be involved in difficulties; to suffer pain or punishment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذار",
+   "roman": "'aẓār",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Cheek; face.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذب البیان",
+   "roman": "'aẓbul bayān",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Sweet-tongued; eloquent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذر",
+   "roman": "'uẓr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Excuse; apology; objection; plea.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذرِ بے جا",
+   "roman": "'uẓr-ĕ be jā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Improper plea.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذر خواہ",
+   "roman": "'uẓr khwāh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Apologising; an apologist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذر خواہ ہونا",
+   "roman": "'uẓr khwāh honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To raise an objection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذر خواہی",
+   "roman": "'uẓr khwāhī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Apology.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذر دار",
+   "roman": "'uẓr dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An objector; a claimant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذر داری",
+   "roman": "'uẓr dārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Statement of objections; a cross demand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذرِ قانونی",
+   "roman": "'uẓr-ĕ qānūnī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A legal objection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذر کے قابل",
+   "roman": "'uẓr ke qābil",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Excusable; objectionable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذرِ لنگ",
+   "roman": "'uẓr-ĕ lang",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A lame excuse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عذرا",
+   "roman": "'aẓrā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A virgin; the sign Virgo.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرائض",
+   "roman": "'arā'iẓ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of عریضہ 'arīẓah) Petitions; representations.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرب",
+   "roman": "'arab",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Arabia; an Arabian.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عربدہ",
+   "roman": "'arbadah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Conflict; dispute.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عربی",
+   "roman": "'arabī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The Arabic language; adj. Arabian.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرس",
+   "roman": "'urs",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Anniversary of a saint.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرش",
+   "roman": "'arsh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A roof; a throne; a canopy; the highest sphere (where the throne of God is).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرشِ بریں، عرشِ معلی",
+   "roman": "'arsh-ĕ barīn, 'arsh-ĕ mu'allā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Empyrean; the highest heaven.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرش پر جھولنا",
+   "roman": "'arsh par jhūlnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To rise high up in rank.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرش پر چڑھانا",
+   "roman": "'arsh par charhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give one a high rank; to exalt; to praise one to the skies.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرش پر دماغ ہونا",
+   "roman": "'arsh par dimāgh honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be very self-conceited; to be proud or haughty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرش کے تارے توڑنا",
+   "roman": "'arsh ke tāre tornā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To work wonders; to achieve something unachievable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرشہ",
+   "roman": "'arshah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A ship board; a deck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرصہ",
+   "roman": "'arṣah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Time; duration; period; interval; space of time; scope; space; area; a field; a court; a plain; courtyard; chess-board.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرصہ تنگ ہونا",
+   "roman": "'arṣah tang honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have the scope limited.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرصۂ حیات",
+   "roman": "'arṣah-ĕ ḥayāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Span of life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرصۂ محشر",
+   "roman": "'arṣah-ĕ maḥshar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The plain where people will assemble on the day of resurrection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرض",
+   "roman": "'arẓ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A petition; request; solicitation; representation; exposition; breadth; latitude; width; a military muster; a review.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرض بیگی",
+   "roman": "'arẓ begī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An officer who presents letters and representations; an usher.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرضِ حال",
+   "roman": "'arẓ-ĕ ḥāl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A statement of facts; a brief narrative.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرض داشت",
+   "roman": "'arẓ dāsht",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A written petition; a memorial.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرض کنندہ",
+   "roman": "'arẓ kunindah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A petitioner; a solicitor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرض معروض",
+   "roman": "'arẓ ma'rūẓ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The purport or matter of a petition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرضاً",
+   "roman": "'arẓan",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Breadthwise; as a request; by chance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرضی",
+   "roman": "'arẓī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A petition; application; representation; memorial.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرضی دعویٰ",
+   "roman": "'arẓī da'wā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The first pleading in a suit; a petition of plaint.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرضی نویس",
+   "roman": "'arẓī nawīs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A petition-writer; scrivener; a notary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرف",
+   "roman": "'urf",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Known (by the name of); commonly called. n.m. Alias.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرفاً",
+   "roman": "'urfan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "According to common law; commonly; arbitrarily.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرفات",
+   "roman": "'arafāt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Name of a place about twelve miles from Mecca, where the pilgrims halt and perform Hajj.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرفان",
+   "roman": "'irfān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Knowledge; discernment; science; wisdom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرفہ",
+   "roman": "'arfah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The day before the Id or other festival; a vigil.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرفی",
+   "roman": "'urfī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Well known; notorious; public.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرق",
+   "roman": "'araq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Juice; essence; spirit; sop; perspiration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرق آ جانا",
+   "roman": "'araq ā jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sweat; to perspire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرق آلودہ",
+   "roman": "'araq ālūdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Sweaty; perspiring.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرق ریزی کرنا",
+   "roman": "'araq rezī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To work hard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرق عرق ہو جانا",
+   "roman": "'araq 'araq ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be drenched in perspiration; to perspire through shame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرق کھینچنا",
+   "roman": "'araq khainchnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To distil.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرق گیر",
+   "roman": "'araq gīr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Sweat-cloth (for horses); a pad; a saddle cloth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرق",
+   "roman": "'irq",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Vein; root; nerve; a blood vessel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عرق النسا",
+   "roman": "'irq-un-nisā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Sciatica; a nervous disease.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عروج",
+   "roman": "'urūj",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Ascension; rising; exaltation; height.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عروس",
+   "roman": "'urūs",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A bride.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عروسی",
+   "roman": "'urūsī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Bridal; nuptial; a marriage feast.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عروض",
+   "roman": "'urūẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Versification; prosody.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عروق",
+   "roman": "'urūq",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of عرق 'irq) Veins; nerves.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عریاں",
+   "roman": "'uryān",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Naked; bare; nude; devoid (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عریانی",
+   "roman": "'uryānī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Nakedness; nudity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عریض",
+   "roman": "'arīẓ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Broad; wide.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عریضہ",
+   "roman": "'arīẓah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A humble petition; a petition; an application.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عز",
+   "roman": "'izz",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Glory; dignity; grandeur; power; excellence; might.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزا",
+   "roman": "'azā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Mourning; condolence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزا خانہ",
+   "roman": "'azā khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "House in mourning; house of condolence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزا دار",
+   "roman": "'azā dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "In mourning. n.m. One who mourns; a lamenter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزازیل",
+   "roman": "'āzāzīl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A devil; satan; the fallen angel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزائم",
+   "roman": "'azā'im",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عزم 'azm) Resolutions; undertakings.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت",
+   "roman": "'izzat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Grandeur; glory; dignity; honour; respect; esteem; reputation; fame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت اتارنا یا بگاڑنا",
+   "roman": "'izzat utārnā yā bigāṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To disgrace; to insult; to dishonour; to defame; to violate the chastity of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت دار، والا",
+   "roman": "'izzat dār, wālā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Honourable; respectful; respected; esteemed; powerful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت دینا",
+   "roman": "'izzat denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To exalt; to dignify; to do honour; to confer honour or dignity upon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت رکھنا",
+   "roman": "'izzat rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To preserve one's honour or good name.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت رہنا",
+   "roman": "'izzat rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be held in esteem; to preserve honour or dignity or good name.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت کا لاگو ہونا، عزت کے پیچھے پڑنا",
+   "roman": "'izzat kā lāgū honā, 'izzat ke pīchhe paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be bent on ruining the honour or reputation of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت کرنا",
+   "roman": "'izzat karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pay respect; to honour; to dignify.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت لینا",
+   "roman": "'izzat lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To dishonour; to disgrace; to insult; to abuse; to put to shame; to destroy the reputation of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت مآب",
+   "roman": "'izzat maāb",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Honourable; master of all honour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزت میں بٹا لگنا یا فرق آنا",
+   "roman": "'izzat meṅ baṭṭā lagnā yā farq ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have one's reputation or character sullied.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزرائیل",
+   "roman": "'izrā'īl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The angel of death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزل",
+   "roman": "'azl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Removal from office; dismissal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزلت",
+   "roman": "'uzlat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Retirement; retiring.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزلت گزیں",
+   "roman": "'uzlat guzīṅ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A recluse; a hermit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزم",
+   "roman": "'azm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Design; resolution; intention; purpose; undertaking; determination; aim.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزیز",
+   "roman": "'azīz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Dear; beloved; darling; worthy; respected; honoured; esteemed; excellent; precious; friend; powerful; superior. n.m. A dear friend; a relative; a title of the king of Egypt; an attribute of God, meaning \"Omnipotent.\"",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزیز جاننا یا رکھنا",
+   "roman": "'azīz jānnā yā rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To love; to hold dear; to esteem or value highly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عزیمت",
+   "roman": "'azīmat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Resolution; determination; charm; spell; power of compelling spirits to attend on one; an obligatory ordinance of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عساکر",
+   "roman": "'asākir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عسکر 'askar) Armies; troops.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عسر، عسرت",
+   "roman": "'usr, 'usrat",
+   "pron": "",
+   "pos": "n.m. & n.f. (A)",
+   "def": "Difficulty; distress; hardship; poverty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عسکر",
+   "roman": "'askar",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An army; force; troop.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عسکری",
+   "roman": "'askarī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A soldier. adj. Relating to the army; military.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عسل",
+   "roman": "'asal",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Honey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عسیر",
+   "roman": "'asīr",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Difficult; hard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشاق",
+   "roman": "'ushshāq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عاشق 'āshiq) Lovers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشا",
+   "roman": "'ishā'",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The first watch of the night.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشا کی نماز",
+   "roman": "'ishā' kī namāz",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The prayer of the first watch of the night.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشا",
+   "roman": "'ashā'",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The evening meal; supper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشاءِ ربانی",
+   "roman": "āshā'-ĕ rabbānī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The sacrament of the Lord's supper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشائیہ",
+   "roman": "'ashā'iyah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Supper; dinner.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشبہ",
+   "roman": "'ushbah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sarsaparilla.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشر",
+   "roman": "'ashar",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Ten.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشر",
+   "roman": "'ushr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A tenth part; a tithe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشرِ عشیر",
+   "roman": "'ushr-ĕ 'ashīr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "The tenth of a tenth; a hundredth part; very little.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشرت",
+   "roman": "'ishrat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Pleasure; enjoyment; delight; mirth; society; pleasant and familiar conversation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشرت خانہ یا کدہ",
+   "roman": "'ishrat khānah yā kadah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A pleasure house; a place of entertainment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشرہ",
+   "roman": "'ashrah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The first ten days of Muḥarram; ten days; a decade.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشرۂ کاملہ",
+   "roman": "'ashrah-ĕ kāmilah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ten days of fasting before and after the pilgrimage if sacrifice is not offered at Ka'abah.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشرۂ مبشرہ",
+   "roman": "'ashrah-ĕ mubasharah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The most pious ten companions of the Holy Prophet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عش عش کرنا",
+   "roman": "'ash 'ash karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be greatly pleased with; to admire greatly; to praise; to rejoice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشق",
+   "roman": "'ishq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Over great love; excessive passion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشق باز",
+   "roman": "'ishq bāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A lover; a gallant; amorous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشق بازی",
+   "roman": "'ishq bāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Gallantry; amour; love-making.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشق پیچاں",
+   "roman": "'ishq pechah, pechaṅ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "[؟] American jasmine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشقی",
+   "roman": "'ishqī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Amatory; erotic; relating to love.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشوہ",
+   "roman": "'ishwah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Coquetry; blandishment; ogling; amorous; playfulness; a beacon; a fire seen from a distance; a confused and dubious affair; a dangerous affair; the beginning of darkness at night.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشوہ ساز، گر",
+   "roman": "'ishwah sāz, gar",
+   "pron": "",
+   "pos": "",
+   "def": "Coquette; amorously playful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشوہ گری",
+   "roman": "'ishwah garī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Coquetry; ogling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عشیر",
+   "roman": "'ashīr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A tenth part; one-tenth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصا",
+   "roman": "'aṣā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A club; a staff; a sceptre; a stick.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصا بردار",
+   "roman": "'aṣā bardār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A mace-bearer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصاے پیری",
+   "roman": "'aṣā-ĕ pīrī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An old man's son; an old man's staff.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصب",
+   "roman": "'aṣab",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A tendon; a nerve; a ligament; muscle; sinew.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصبانی",
+   "roman": "'aṣabānī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Nervous; mad; angry; restless; frenzied.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصبیّت",
+   "roman": "'aṣabiyyat",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Bigotry; prejudice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصر",
+   "roman": "'aṣr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Time; age; extract; essence; pith; gist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصر کی نماز",
+   "roman": "'aṣr kī namāz",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Afternoon prayer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہم عصر",
+   "roman": "ham 'aṣr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A contemporary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصرانہ",
+   "roman": "'aṣrānah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Afternoon tea; a tea party.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصفور",
+   "roman": "'uṣfūr",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A sparrow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصمت",
+   "roman": "'iṣmat, 'aṣmat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Defence; protection (from sin); chastity; honour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عصیاں",
+   "roman": "'iṣyān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sin; transgression; violence; rebellion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عضلہ",
+   "roman": "'uẓlah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Muscle; tissue; part of the body (plu. عضلات 'uẓlāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عضو",
+   "roman": "'uẓv",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Member; limb; joint.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عضوِ تناسل",
+   "roman": "'uẓv-ĕ tanāsul",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Generative organ.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عضوِ معطل",
+   "roman": "'uẓv-ĕ mu'aṭṭal",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A useless limb; a good-for-nothing fellow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطا",
+   "roman": "'aṭā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A gift; present; favour; bounty; endowment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطا کرنا",
+   "roman": "'aṭā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To confer; to bestow; to grant; to accord.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطار",
+   "roman": "'aṭṭār",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A druggist; an apothecary; a perfumer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطارد",
+   "roman": "'aṭṭārad",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The planet Mercury.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطاری",
+   "roman": "'aṭṭārī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The business of a perfumer or druggist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطائی",
+   "roman": "'aṭā'ī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A self-taught or self-made man; one who possesses natural gifts; an amateur; a quack.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطر",
+   "roman": "'iṭr, 'aṭr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Perfume; essence; extract; fragrance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطر دان",
+   "roman": "'iṭr dān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Perfume box; scent-case.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطر کھینچنا",
+   "roman": "'iṭr khainchnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To extract the essence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطر لگانا",
+   "roman": "'iṭr lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To apply perfume; to rub scent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطش",
+   "roman": "'aṭash",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Thirst.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطف",
+   "roman": "'aṭf",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Kindness; favour; bounty; affection; a present; inclination; a connective.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عطیہ",
+   "roman": "'aṭiyyah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A grant; assignment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عظام",
+   "roman": "'uẓām",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "(plu. of عظیم 'aẓīm) Great (persons).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عظمت",
+   "roman": "'aẓmat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Greatness; magnitude; magnificence; pomp; haughtiness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عظمیٰ",
+   "roman": "'uẓmā",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Greatest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عظیم",
+   "roman": "'aẓīm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Great; high in dignity; large.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عظیم الشان",
+   "roman": "'aẓīm-ush-shān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of high station or dignity; magnificent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عفت",
+   "roman": "'iffat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Purity; chastity; modesty; decency; virtue; abstinence; continence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عفریت",
+   "roman": "'ifrīt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Anything frightful or horrible; a demon; spectre; an ogre.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عفو",
+   "roman": "'afū",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Absolution; forgiveness; pardon; remission of sins; excess; surplus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عفونت",
+   "roman": "'afūnat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Stinking; stink; corruption; infection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عفیف",
+   "roman": "'afīf",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Chaste; virtuous; modest; decorous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عفیفہ",
+   "roman": "'afīfah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A chaste woman; a modest woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقاب",
+   "roman": "'iqāb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Chastisement; punishment; torture.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقاب",
+   "roman": "'uqāb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An eagle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقائد",
+   "roman": "'aqā'id",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عقیدہ 'aqīdah) Articles of faith; religious tenets.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقب",
+   "roman": "'aqab",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Behind; after; slow. n.m. The rear; the heel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقبیٰ",
+   "roman": "'uqbā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "End; conclusion; accomplishment; futurity; future state; the next world.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقد",
+   "roman": "'aqd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A knot; the marriage knot; marriage; agreement; a covenant; a collar; a necklace; a string.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقد کرنا",
+   "roman": "'aqd karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To wed; to marry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقد نامہ",
+   "roman": "'aqd nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Marriage contract.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقد ہونا",
+   "roman": "'aqd honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be married.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقدہ",
+   "roman": "'uqdah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A knot; a problem; an excrescence at the joints; a mystery; an enigma; an entanglement; an impediment in speech; perplexed affairs; confused words.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقدہ کشا",
+   "roman": "'uqdah kushā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Resolvent of perplexities or difficulties.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقدہ کشائی",
+   "roman": "'uqdah kushā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The untying or opening of knots or removing of difficulties.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقرب",
+   "roman": "'aqrab",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A scorpion; the sign Scorpio; a quarrelsome person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقرقرحا",
+   "roman": "'aqar qarḥā",
+   "pron": "",
+   "pos": "",
+   "def": "See عاقر قرحا ('āqar qarḥā).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل",
+   "roman": "'aql",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Opinion; wisdom; sense; understanding; intellect; reason; knowledge; intelligence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقلِ انسانی",
+   "roman": "'aql-ĕ insānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Reason; intellect.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل پر پردہ پڑ جانا",
+   "roman": "'aql par pardah paṛ jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be out of one's wits; to be confused and not to know right from wrong.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل چکرانا",
+   "roman": "'aql chakrānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To wonder at; to be astonished; to be confused and distracted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقلِ حیوانی",
+   "roman": "'aql-ĕ ḥaiwānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Animal instinct.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل دنگ ہونا",
+   "roman": "'aql dang honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be astonished.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل دوڑانا",
+   "roman": "'aql dauṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To use one's head; to exercise one's intelligence; to think; to guess.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل سے باہر",
+   "roman": "'aql se bāhar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Inconceivable; unreasonable; non-sensical; beyond comprehension.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل کا دشمن",
+   "roman": "'aql kā dushman",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A fool; a blockhead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقلِ کل",
+   "roman": "'aql-ĕ kul",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The sole counsellor; the angel Gabriel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل کے گھوڑے دوڑانا",
+   "roman": "'aql kĕ ghoṛe dauṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To exercise one's intellect; to use one's sense.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل کے ناخن لو",
+   "roman": "'aql ke nākhun lo",
+   "pron": "",
+   "pos": "intj.",
+   "def": "Sharpen your wits! be wise!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل ماری جانا",
+   "roman": "'aql mārī jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose one's wits.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل مند",
+   "roman": "'aql mand",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Wise; intelligent; sensible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل مندی",
+   "roman": "'aql mandī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Intelligence; sagacity; ingenuity; wisdom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل میں آنا",
+   "roman": "'aql meiṅ ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To understand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقل میں فتور آنا",
+   "roman": "'aql meiṅ futūr ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose one's intelligence; to be out of wit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقلا",
+   "roman": "'uqalā",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "(plu. of عاقل 'āqil) The wise; the prudent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقلاً",
+   "roman": "'aqlan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Reasonably; prudently; by inference; by guess.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقلی",
+   "roman": "'aqlī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Rational; mental, intellectual; judicious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقوبت",
+   "roman": "'uqūbat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Punishment; torture; torment; chastisement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقیدت",
+   "roman": "'aqīdat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Faith; firm belief; a creed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقیدہ",
+   "roman": "'aqīdah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A creed; a doctrine; tenet, a fundamental article of faith.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقیق",
+   "roman": "'aqīq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A cornelian.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقیقہ",
+   "roman": "'aqīqah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The Muslim ceremony of shaving the head of a newly born child on the sixth day after birth and a sacrifice made on that day; a feast given on that day.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقیل",
+   "roman": "'aqīl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A wise and intelligent man; a sensible man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقیلہ",
+   "roman": "'aqīlah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A wise woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عقیم",
+   "roman": "'aqīm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Barren; having no children; childless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عکاس",
+   "roman": "'akkās",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A photographer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عکاسی",
+   "roman": "'akkāsī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Photography.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عکس",
+   "roman": "'aks",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Reflection; inversion; photograph; a shadow or reflected image; counterpart; reverse; converse of a proposition in Geometry; spite; opposition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بر عکس",
+   "roman": "bar 'aks",
+   "pron": "",
+   "pos": "adv.",
+   "def": "On the reverse of; contrary to; contrarily; in opposition to; on the contrary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عکسی",
+   "roman": "'aksī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Reflective; photographic; illustrated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عکسی تصویر",
+   "roman": "'aksī taṣvīr",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A photograph.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علا",
+   "roman": "'alā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Glory; exaltation; sublimity; superiority.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عُلا",
+   "roman": "'ulā",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "High.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علاتی",
+   "roman": "'allātī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Step-brother or sister from the mother's side.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علاج",
+   "roman": "'ilāj",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Medical treatment; medicine; cure; antidote; relief.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علاج بالضد",
+   "roman": "'ilāj-biz-zidd",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Allopathy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علاج بالمثل",
+   "roman": "'ilāj-bil-miṣl",
+   "pron": "",
+   "pos": "",
+   "def": "Homoeopathy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علاج کرنا",
+   "roman": "'ilāj karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To treat medically; to cure; to remedy; to apply a remedy; to find out ways and means of doing a thing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا علاج",
+   "roman": "lā 'ilāj",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Incurable; irremediable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علاقہ",
+   "roman": "'ilāqah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Jurisdiction; an estate; region; division; area; circle; tenure; intercourse; connection; affinity; dependency; interest; relation; concern; friendship; business, tape; lace.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علالت",
+   "roman": "'alālat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Ailment; malady; infirmity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علام",
+   "roman": "'allām",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Most-knowing; all-knowing; omniscient (God); very scientific; very learned.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علام الغیوب",
+   "roman": "'allām-ul-ghayyūb",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Knowing all mysteries; an epithet of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علامات",
+   "roman": "'alāmāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of علامت 'alāmat) Signs; marks; symptoms; flags; standards; ensigns.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علامت",
+   "roman": "'alāmat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A mark; a sign; a symptom; a symbol; an index; a badge; a device; a standard; a flag; coat of arms; ensign; emblem; a signal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علامتِ استفہام",
+   "roman": "'alāmat-ĕ istifhām",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sign of interrogation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علامتِ بلوغت",
+   "roman": "'alāmat-ĕ bulūghat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sign of maturity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علامہ",
+   "roman": "'allāmah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Very learned person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علانیہ",
+   "roman": "'alāniyah",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Openly; publicly; aloud.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علاوہ",
+   "roman": "'ilāwah",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Besides; moreover.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علاوہ ازیں",
+   "roman": "'ilāwah azīṅ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In addition to this; notwithstanding this; moreover.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علائق",
+   "roman": "'alā'iq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of علاقہ 'ilāqah) Relations; connections; disputes; quarrels; intricacies of life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علت",
+   "roman": "'illat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Fault; defect; bad habit; disease; sickness; malady; infirmity; cause; pretence; pretent [؟]; excuse; basis; the ground of a charge or accusation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علتِ صوری",
+   "roman": "'illat-ĕ ṣūrī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Formal cause; apparent cause.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علتِ غائی",
+   "roman": "'illat-ĕ ghā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Final cause; the real reason.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علتِ مادی",
+   "roman": "'illat-ĕ māddī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Material cause.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علت و معلول",
+   "roman": "'illat-ŏ ma'lūl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Cause and effect.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علت لگا لینا",
+   "roman": "'illat lagā lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To become an addict; to get used to a vice or a bad habit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علتی",
+   "roman": "'illatī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Having a fault or vice; of bad habits.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علل",
+   "roman": "'ilal",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of علت 'illat) Causes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علم",
+   "roman": "'ilm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Knowledge; science; literature; learning; doctrine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ آب",
+   "roman": "'ilm-ĕ āb",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Hydrostatics.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ آواز",
+   "roman": "'ilm-ĕ āwāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Acoustics.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ اخلاق",
+   "roman": "'ilm-ĕ akhlāq",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Moral philosophy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ ادب",
+   "roman": "'ilm-ĕ adab",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ethics; moral science; literature.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علم الارض",
+   "roman": "'ilm-ul-arẓ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Geography.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ الٰہی",
+   "roman": "'ilm-ĕ ilāhī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Theology.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ بلاغت، بیان، کلام، معانی",
+   "roman": "'ilm-ĕ balāghat, bayān, kalām, ma'ānī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Rhetoric; oratory; eloquence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ جان یا اجسامِ حیوانات",
+   "roman": "'ilm-ĕ-jān yā ajsām-ĕ ḥaiwānāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Physiology.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ جمادات",
+   "roman": "'ilm-ĕ-jamādāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Mineralogy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ حفظِ صحت",
+   "roman": "'ilm-ĕ ḥifẓ-ĕ ṣiḥḥat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Hygiene.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ حیوانات",
+   "roman": "'ilm-ĕ ḥaiwānāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Zoology.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ دین",
+   "roman": "'ilm-ĕ dīn",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The science of religion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ رمل",
+   "roman": "'ilm-ĕ ramal",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Geomancy; cleromancy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ روشنی",
+   "roman": "'ilm-ĕ raushanī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Photology.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ ریاضی",
+   "roman": "'ilm-ĕ riyāẓī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Mathematics.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ شعاع",
+   "roman": "'ilm-ĕ shu'ā'",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Optics; photography; radiology.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ طبعیات",
+   "roman": "'ilm-ĕ ṭab'iyāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Natural philosophy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ طبقات الارض",
+   "roman": "'ilm-ĕ ṭabqāt-ul-arẓ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Geology.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ عروض",
+   "roman": "'ilm-ĕ 'urūẓ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Prosody; versification.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ غیب",
+   "roman": "'ilm-ĕ ghaib",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The occult sciences; divination; fore-knowledge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ قیافہ",
+   "roman": "'ilm-ĕ qayāfah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Physiognomy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ کیمیا",
+   "roman": "'ilm-ĕ kīmiyā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Chemistry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ لدنی",
+   "roman": "'ilm-ĕ ladunnī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Inspired knowledge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ مساحت",
+   "roman": "'ilm-ĕ masāḥat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Mensuration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ مقناطیس",
+   "roman": "'ilm-ĕ miqnāṭīs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Magnetism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ موجودات",
+   "roman": "'ilm-ĕ maujūdāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Natural science.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ موسیقی",
+   "roman": "'ilm-ĕ mausīqī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Science of music.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ نباتات",
+   "roman": "'ilm-ĕ nabātāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Botany.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ نجوم یا ہیئت",
+   "roman": "'ilm-ĕ nujūm yā hai'at",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Astronomy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علم و فضل",
+   "roman": "'ilm-ŏ faẓl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Knowledge and virtue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ ہندسہ",
+   "roman": "'ilm-ĕ hindsah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Geometry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمِ ہوا",
+   "roman": "'ilm-ĕ hawā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Aerology.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علم",
+   "roman": "'alam",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A standard; a banner; a spear; a proper noun (Gram.).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علم بردار",
+   "roman": "'alam bardār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Standard bearer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علما",
+   "roman": "'ulamā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عالم 'ālim) The learned; doctors of law and religion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمی",
+   "roman": "'ilmī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Scientific; literary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علمیت",
+   "roman": "'ilmiyyat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Learning; scholarship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علو",
+   "roman": "'uluw",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Eminence; height; sublimity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علوم",
+   "roman": "'ulūm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of علم 'ilm) Sciences.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علومِ جدید یا مروجہ",
+   "roman": "'ulūm-ĕ jadīd yā murawwajah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Modern sciences.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علومِ قدیم",
+   "roman": "'ulūm-ĕ qadīm",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ancient sciences.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علوم متعارفہ",
+   "roman": "'ulūm-ĕ-muta'ārifah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Axioms.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علوم مشرقی",
+   "roman": "'ulūm-ĕ mashriqī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Oriental sciences.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علوم مغربی",
+   "roman": "'ulūm-ĕ maghribī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Western or European sciences.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علوم و فنون",
+   "roman": "'ulūm-ŏ-funūn",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Arts and sciences.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علوی",
+   "roman": "'alawī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A descendent or follower of Hazrat Ali.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علیحدگی",
+   "roman": "'alāḥidagī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Separation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علیحدہ",
+   "roman": "'alāḥidah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Separate; apart. adv. Separately; apiece; distinct; disconnected; asunder; being apart.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علیحدہ رکھنا",
+   "roman": "'alāḥidah rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To set apart.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علی",
+   "roman": "'alī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "High in rank; eminent; noble. n.m. Son-in-law of the Holy Prophet, and the fourth Caliph.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علیک سلیک",
+   "roman": "'alaik salaik",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Acquaintance; familiarity; cap [؟] acquaintance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علیہ",
+   "roman": "'alaihi",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "On him.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علیہ الرحمة",
+   "roman": "'alaih-ir-raḥmat",
+   "pron": "",
+   "pos": "intj.",
+   "def": "On him (be) the mercy (of God).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علیہ السلام",
+   "roman": "'alaih-is-salām",
+   "pron": "",
+   "pos": "intj.",
+   "def": "Peace be upon him; God's blessings be on him.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علیہم",
+   "roman": "'alaihim",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "On them.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علیل",
+   "roman": "'alīl",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Indisposed; sick; weak; out of sorts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "علیم",
+   "roman": "'alīm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Wise; learned. n.m. One who knows everything; an epithet applied to God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عم",
+   "roman": "'amm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An uncle; father's brother.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عماد",
+   "roman": "'imād",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A lofty pillar; confidence; reliance; trust; support.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمارات",
+   "roman": "'imārāt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عمارت 'imārat) Buildings; structures; edifices.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمارت",
+   "roman": "'imārat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A building; a structure; an edifice; a fortification; habitation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عماری",
+   "roman": "'amārī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A litter or rider's seat with a canopy on an elephant or camel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمال",
+   "roman": "'ummāl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عامل 'āmil) Agents; rulers; governors; collectors of revenue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمامہ",
+   "roman": "'imāmah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A turban; a tiara.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمائد",
+   "roman": "'amā'id",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عمدہ 'umdat) Pillars; supports.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمائدِ سلطنت",
+   "roman": "'amā'id-ĕ salṭanat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Pillars of the state; ministers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمد",
+   "roman": "'amd yā 'amad",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Intention; resolution.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمداً",
+   "roman": "'amdan yā 'amadan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Deliberately; designedly; intentionally; purposely; wilfully; in cold blood.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمدہ",
+   "roman": "'umdat",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A prop; a stay; a support; trust; a pillar; a grandee; confidence; reliance; a title bestowed on people of high rank.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمدۃ الملک",
+   "roman": "'umdat-ul-mulk",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A minister; an officer of high rank.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمدگی",
+   "roman": "'umdagī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Greatness; excellence; worth; dignity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمدہ",
+   "roman": "'umdah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Great; fine; nice; noble; major; grand; sumptuous; excellent; important.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمر",
+   "roman": "'umr",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Age; life-time; period of life; the span of life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمر پٹہ",
+   "roman": "'umr paṭṭah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A lease for life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمر دراز ہو",
+   "roman": "'umr darāz ho",
+   "pron": "",
+   "pos": "intj.",
+   "def": "May (you) live long! may (your) life be long!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمر رسیدہ",
+   "roman": "'umr rasīdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One advanced in years.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمرِ طبعی",
+   "roman": "'umr-ĕ ṭaba'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Natural or normal age.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمرِ نوح",
+   "roman": "'umr-ĕ nūḥ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Long life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمرہ",
+   "roman": "'umrah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Pilgrimage to Mecca on days other than the Hajj days.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمق",
+   "roman": "'umuq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Depth; profundity; intensity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمل",
+   "roman": "'amal",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Action; effect; practice; administration; government; jurisdiction; rule; operation; deed; charm; spell; process; time (of day); an enema; an intoxicating drink; habit of taking intoxicants.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمل پڑھنا",
+   "roman": "'amal paṛhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To mutter a spell or charm; to practice a spell.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمل داری",
+   "roman": "'amal dārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Government; reign; collectorship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمل دخل",
+   "roman": "'amal dakhl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Rule; possession; sway.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمل در آمد کرنا",
+   "roman": "'amal dar āmad karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To act upon; to enforce.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمل در آمد ہونا",
+   "roman": "'amal dar āmad honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be acted upon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عملاً",
+   "roman": "'amalan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Practically; in fact; truly; indeed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عملہ",
+   "roman": "'amalah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Operators; staff; establishment; administrators; governors; collectors of revenue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عملہ فعلہ",
+   "roman": "'amalah f'ilah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Office staff; office establishment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عملی",
+   "roman": "'amalī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Practical; artificial; addicted to drugs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمود",
+   "roman": "'amūd yā 'umūd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A perpendicular; pole; a pillar; a cudgel; a mace.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عموم",
+   "roman": "'umūm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Common; general; universal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بالعموم یا عموماً",
+   "roman": "bil-'umūm yā 'umūman",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Generally; commonly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمومیت",
+   "roman": "'umūmiyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Generalisation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمیق",
+   "roman": "'amīq",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Deep; profound; intense; thorough; intellectually deep; deeply felt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عمیم",
+   "roman": "'amīm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Full; perfect; reaching everything; all comprehensive; universal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عناب",
+   "roman": "'unnāb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The jujube tree and its fruit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنابی",
+   "roman": "'unnābī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of the colour of the jujube; of red colour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عناد",
+   "roman": "'inād",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Enmity; obstinacy; perverseness; resistance; stubbornness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنادل",
+   "roman": "'anādil",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of عندلیب 'andalīb) Nightingales.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عناصر",
+   "roman": "'anāṣir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عنصر 'unṣur) Elements.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنان",
+   "roman": "'inān",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A bridle; a rein.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنایت",
+   "roman": "'ināyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Favour; bounty; kindness; support; gift; present.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنب",
+   "roman": "'inab",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The grapes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنبر",
+   "roman": "'ambar",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Ambergris.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنبرِ اشہب",
+   "roman": "'ambar-ĕ ashhab",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Black ambergris.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عند",
+   "roman": "'ind",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Near; before; with; about; at; on; according to.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عند الاستفسار",
+   "roman": "'ind-al-istifsār",
+   "pron": "",
+   "pos": "adv.",
+   "def": "On or during interrogation; upon enquiry or investigation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عند الضرورت",
+   "roman": "'ind-az-zurūrat",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In time of need; when required.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عند الطلب",
+   "roman": "'ind-aṭ-ṭalab",
+   "pron": "",
+   "pos": "adv.",
+   "def": "On demand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عند اللہ",
+   "roman": "'ind-allah",
+   "pron": "",
+   "pos": "adv.",
+   "def": "With or before God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عند الملاقات",
+   "roman": "'ind-al-mulāqāt",
+   "pron": "",
+   "pos": "adv.",
+   "def": "During the interview.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عند الوصول",
+   "roman": "'ind-al-waṣūl",
+   "pron": "",
+   "pos": "adv.",
+   "def": "On receipt; on arrival.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عند الوقوع",
+   "roman": "'ind-al-wuqū'",
+   "pron": "",
+   "pos": "adv.",
+   "def": "At the occurrence of the event; in such an event.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عندلیب",
+   "roman": "'andalīb",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A nightingale; a thrush.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عندیہ",
+   "roman": "'indiyah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(One's own) opinion; Intention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عندیہ پانا، لینا، معلوم کرنا",
+   "roman": "'indiyah pānā, lenā, m'alūm karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To ascertain the opinion of; to gauge the view (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنصر",
+   "roman": "'unṣar, 'unṣur",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Element; origin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنصری",
+   "roman": "'unṣurī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Elementary; original.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنفوان",
+   "roman": "'unfuwān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The beginning (of) vigour; a flower of youth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنفوانِ شباب",
+   "roman": "'unfuwān-ĕ shabāb",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The prime or bloom of youth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنقا",
+   "roman": "'anqā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A fabulous bird; the phoenix. adj. Rare; wonderful; curious; hard to find.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنقا ہونا",
+   "roman": "'anqā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be rare.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنکبوت",
+   "roman": "'ankabūt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A spider.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عنوان",
+   "roman": "'unwān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Heading; title; title of a book; preface; something whereby another thing is known; a pointer; mode; manner.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عوارض",
+   "roman": "'awāriẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عارضہ 'āriẓah) Diseases; troubles; obstacles; charges; tones [؟].",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عواقب",
+   "roman": "'awāqib",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عاقبت 'āqibat) Consequences; results.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عوام",
+   "roman": "'awāmm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عام 'ām) The vulgar; the common people; populace; the public.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عوام الناس",
+   "roman": "'awāmm-un-nās",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The public; the populace at large; mankind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عوامل",
+   "roman": "'awāmil",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عاملہ 'āmilah) Governing words in grammar; rulers; governors; collectors of revenue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عود",
+   "roman": "'ūd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Timber; wood; aloes wood; a staff; a stick; a lute or harp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عود سوز",
+   "roman": "'ūd soz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A vessel in which عود ('ūd) is burnt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عود",
+   "roman": "'aud",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Returning; relapsing; a man of abilities, experience and prudence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عود کرنا",
+   "roman": "aud karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To return; to relapse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عورت",
+   "roman": "'aurat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Nakedness; nudity; a woman; a wife; a female (plu. عورات 'aurāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عورت ذات",
+   "roman": "'aurat ẓāt",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Woman-kind; the female sex.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عوض",
+   "roman": "'iwaẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Reward; retribution; retaliation; substitution of one thing for another; exchange; recompense; compensation. adv. Instead; for.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عوض معاوضہ",
+   "roman": "'iwaẓ mu'āwiẓah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Bartering; tit for tat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عوضانہ",
+   "roman": "'iwaẓānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Exchange; compensation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عوضی",
+   "roman": "'iwaẓī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A substitute; a person acting for another; locum tenens. adj. Officiating.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عوضی دینا",
+   "roman": "'iwaẓī denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To supply substitute.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عوضی کرنا",
+   "roman": "'iwaẓī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To officiate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہد",
+   "roman": "'ahd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Time; season; reign; contract; obligation; promise; treaty; vow; oath; mandate; injunction; engagement; stipulation; covenant; agreement; will; testament.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہد باندھنا",
+   "roman": "'ahd bāndhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a vow; to take an oath, to make a promise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہد توڑنا",
+   "roman": "'ahd toṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To break one's promise; to back out.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہد شکن",
+   "roman": "'ahd shikan",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Faithless to one's word or engagement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہد شکنی",
+   "roman": "'ahd shikanī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Breach of faith, contract or engagement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہد کرنا",
+   "roman": "'ahd karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a promise; to give one's word: to promise; to make a vow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہد نامہ",
+   "roman": "'ahd nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A covenant; a charter; a treaty; articles of peace.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہد و پیمان",
+   "roman": "'ahd-ŏ paimān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Agreement; treaty; articles of agreement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہد و پیمان کرنا",
+   "roman": "'ahd-ŏ paimān karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To covenant; to bargain.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہدہ",
+   "roman": "'uhdah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A commission; an obligation; office; post; appointment; employment; duty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہدہ برا",
+   "roman": "'uhdah barā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Performing an engagement; being able to accomplish an undertaking; being successful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہدہ برا ہونا",
+   "roman": "'uhdah barā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To come out successful; to achieve the object.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہدہ برائی",
+   "roman": "'uhdah barā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Discharge of a duty; completion of an engagement; performance; success.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عہدہ دار",
+   "roman": "'uhdah dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An officer; one employed; an office holder; an official; a civil or military authority.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیادت",
+   "roman": "'iyādat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Visiting of the sick; enquiring after a sick person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیاذاً باللہ",
+   "roman": "'iyāẓ-an-billah",
+   "pron": "",
+   "pos": "intj. (A)",
+   "def": "May God avert! God protect!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیار",
+   "roman": "'ayār yā 'iyār",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A mark; proof; test; standard; touch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیار",
+   "roman": "'aiyyār",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Cunning; sly; shrewd; artful; crafty. n.m. A knave; an impostor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیاری",
+   "roman": "'aiyyārī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Cunningness; deception; imposture; craftiness; knavery; slyness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیاش",
+   "roman": "'aiyyāsh",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Luxurious; voluptuous; rakish; addicted to pleasure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیاشی",
+   "roman": "'aiyyāshī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Luxury; joviality.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیال",
+   "roman": "'ayāl yā 'iyāl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Family; children; household; domestics.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیال دار",
+   "roman": "'ayāl dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Having a family. n.m. A family man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیال داری",
+   "roman": "'ayāl dārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Family or worldly affairs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیاں",
+   "roman": "'ayāṅ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Clear; manifest; conspicuous; visible; apparent; evident.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیاں کرنا",
+   "roman": "'ayāṅ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make clear or manifest; to lay bare or open.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیب",
+   "roman": "'aib",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Fault; defect; vice; blemish; sin; infirmity; disgrace, infamy; imperfection; faultiness; unsoundness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیب بین",
+   "roman": "'aib bīn",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fault-finder; severely critical; a caviller.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیب پوش",
+   "roman": "'aib posh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A screener of faults or defects; one who connives at the faults of others.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیب جو",
+   "roman": "'aib jū",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A fault-finder; censorious; malicious; a carper; one who seeks faults of others, a critic; malignant; caviller.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیب جوئی",
+   "roman": "'aib jū'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Fault finding; criticism; cavil.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیب چیں",
+   "roman": "'aib chīn",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fault-finder; a critic; a caviller.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیب چینی",
+   "roman": "'aib chīnī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Picking out faults; culling errors.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیب دار",
+   "roman": "'aib dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Defective; faulty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیب لگانا",
+   "roman": "'aib lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To defame; to speak ill of; to accuse; to stigmatize; to asperse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیب نکالنا",
+   "roman": "'aib nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pick holes; to find fault with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیبی",
+   "roman": "'aibī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Defective; faulty; vicious; squint-eyed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عید",
+   "roman": "'īd",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A festival; a holy day; a feast day; the Muslim festival of Id.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عید الفطر",
+   "roman": "'īd-ul-fiṭr",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A Muslim festival, observed on the first of Shawwāl.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عید قربان، عید الاضحیٰ، عید الضحیٰ",
+   "roman": "'īd-ĕ-qurbān, 'īd-ĕ-aẓḥā, 'īd-uẓ-ẓuḥā",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A Muslim festival, observed on the tenth of Zulḥijjah just after the performance of pilgrimage in commemoration of Abraham's offering his son Ismail for sacrifice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عید گاہ",
+   "roman": "'īd gāh",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A place or a mosque where Muslims assemble for prayers on Id day.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیدی",
+   "roman": "'īdī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A present which is usually made on 'Id day.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیسائی",
+   "roman": "'īsā'ī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Christian.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیسیٰ",
+   "roman": "'īsā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Jesus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیسیٰ مسیح",
+   "roman": "'īsā masīḥ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Jesus Christ.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیسوی",
+   "roman": "'īsawī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Belonging to or concerning Jesus; Christian.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیش",
+   "roman": "'aish",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Pleasure; delight; luxury; a life of pleasure and enjoyment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیش کرنا",
+   "roman": "'aish karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To enjoy oneself.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیش و عشرت",
+   "roman": "'aish-ō 'ishrat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Pleasantness of life; luxurious enjoyment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عین",
+   "roman": "'ain",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The eye; sight; fountain; spring; the sun; the very essence; the original thing. adj. Very; exact; intrinsic; real; just.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عین بعین",
+   "roman": "'ain-ba-'ain",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Exact copy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عین الیقین",
+   "roman": "'ain-ul-yaqīn",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Believing at sight only; certainty; positive knowledge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بعینہٖ",
+   "roman": "'ba'ainihī",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In his very presence; exactly; truly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عینک",
+   "roman": "'ainak",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Spectacles; glasses to aid the eye.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عینی",
+   "roman": "'ainī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Of or relating to the eye.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عینی گواہ",
+   "roman": "'ainī gawāh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An eye-witness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیوب",
+   "roman": "'uyūb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عیب 'aib) Vices; defects; faults.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عیون",
+   "roman": "'uyūn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of عین 'ain) Springs; fountains; eyes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غ",
+   "roman": "ghain",
+   "pron": "",
+   "pos": "",
+   "def": "called ghain-ĕ mu'jamah, is the nineteenth letter of the Arabic, twenty-second of the Persian and twenty-fifth of the Urdu alphabet. Its numerical value, according to abjad, is 1000.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غار",
+   "roman": "ghār",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A cavern; a pit; a den or lair (of a wild beast); a deep gush or wound.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غارت",
+   "roman": "ghārat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Plunder; ravage; devastation; pillage; calamity; raid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غارت کرنا",
+   "roman": "ghārat karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To plunder; to ravage; to spoil; to lay waste.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غارت گر",
+   "roman": "ghārat gar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A raider; a plunderer; an oppressor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غارت گری",
+   "roman": "ghārat garī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Pillage; destruction; plundering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غارت ہونا",
+   "roman": "ghārat honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be ruined; to be destroyed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غازہ",
+   "roman": "ghāzah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Red coloured powder with which women paint their faces; rouge; a face-powder; perfumed powder for the hair and skin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غازہ کاری",
+   "roman": "ghāzah kārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Painting the face with red colour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غازی",
+   "roman": "ghāzī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A conqueror; a hero; one who fights against infidels.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غاصب",
+   "roman": "ghāṣib",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A plunderer; a usurper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غافل",
+   "roman": "ghāfil",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Negligent; neglectful; remiss; inattentive; indolent; imprudent; thoughtless; unmindful; unconscious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غالب",
+   "roman": "ghālib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Overcoming; overpowering; victorious; predominant; excelling; superior; triumphant. adv. Often; very often; likely; most probable; most likely.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غالب آنا یا ہونا",
+   "roman": "ghālib ānā yā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To overcome; to surmount; to conquer; to excel; to surpass; to subdue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غالباً",
+   "roman": "ghāliban",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Probably; most probably; apparently; certainly; most likely; chiefly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غالی",
+   "roman": "ghālī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Dear; high priced; precious; passing prescribed limits.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غالیچہ",
+   "roman": "ghālīchah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A small carpet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غائب",
+   "roman": "ghā'ib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Absent; concealed; invisible; unapparent. n.m. The invisible; the future; the third person (Gram.).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غائب کرنا",
+   "roman": "ghā'ib karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To remove stealthily; to make away with; to secrete.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غائب ہونا",
+   "roman": "ghā'ib honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To vanish; to disappear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غائبانہ",
+   "roman": "ghā'ibānah",
+   "pron": "",
+   "pos": "adv. (A & P)",
+   "def": "In the absence of; invisibly; secretly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غائر",
+   "roman": "ghā'ir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Descending; deep.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غائی",
+   "roman": "ghā'ī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Final.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غایت",
+   "roman": "ghāyat",
+   "pron": "",
+   "pos": "adj. & adv. (A)",
+   "def": "Superlative; excessive; extreme; uttermost; excessively; extremely; chiefly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غبار",
+   "roman": "ghubār",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Clouds of dust; dust; a dust storm; impurity; foulness; vapour; fog; mist; vexation; affliction; perplexity; the smallest Arabic or Persian handwriting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غبار آلودہ",
+   "roman": "ghubār ālūdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Covered or polluted with dust; dusty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غبارِ خاطر",
+   "roman": "ghubār-ĕ khāṭir",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Affliction; trouble of mind; vexation; displeasure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غبار نکالنا",
+   "roman": "ghubār nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give vent to ill-feeling; to be in a temper; to take revenge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غبارا",
+   "roman": "ghubārā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A balloon; a fire-balloon; a mortar for throwing shells.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غبغب",
+   "roman": "ghabghab",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A dewlap; a double chin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غبن",
+   "roman": "ghabn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Cheating; defrauding; fraud; deceit; loss (of money &c); misappropriation; defalcation; embezzlement; unlawful abstraction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غبن کرنا",
+   "roman": "ghabn karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To misappropriate; to embezzle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غبی",
+   "roman": "ghabī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Weak in mind; having little intelligence; imprudent; dull; forgetful; negligent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غت ربود [؟]",
+   "roman": "ghaṭ rabūd",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Confused; jumbled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غٹاغٹ",
+   "roman": "ghiṭāghaṭ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sound made in drinking quickly; gulping down.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غٹر غوں",
+   "roman": "ghuṭar ghūṅ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Cooing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غچا",
+   "roman": "ghachchā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Deceit; fraud.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غچا دینا",
+   "roman": "ghachchā denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To deceive; to defraud.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غدار",
+   "roman": "ghaddār",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Treacherous; perfidious; disloyal; fraudulent; sly. n.m. A traitor; a cheat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غدر",
+   "roman": "ghadar",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Mutiny; disorder; sedition; disturbance; riot; confusion; perfidy; disloyalty; villainy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غدود",
+   "roman": "ghudūd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of غدہ ghaddah) Glands; granulous swelling; hard lumps formed in the flesh; tumor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غدیر",
+   "roman": "ghadīr",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A lake or pool; the festival of the succession of Hazrat Ali, as the Prophet's successor, celebrated by the Shi'ah.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غذا",
+   "roman": "ghizā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Food; diet; victuals; provisions; aliment; nutriment; sustenance; support; fare; nourishment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غذائے ثقیل",
+   "roman": "ghizā-ĕ ṣaqīl",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Heavy food; rich food; oily, greasy food; food hard to digest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غذائے لطیف",
+   "roman": "ghizā-ĕ laṭīf",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Light food; easily digestible food.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غذائی",
+   "roman": "ghizā'ī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Nutritious; nourishing; alimental.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غذائیت",
+   "roman": "ghizā'iyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Aliment; nutrition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرا",
+   "roman": "gharrā",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Splendid; shining; conspicuous; noble; illustrious; resplendent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرابت",
+   "roman": "gharābat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Strangeness; newness; foreignness; remoteness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرارہ",
+   "roman": "gharārah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A large sack; gargle; a parted skirt worn by Pakistani women.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غراں",
+   "roman": "gharrāṅ, ghurrāṅ",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Rapacious; fierce; roaring.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرانا",
+   "roman": "ghurrānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To growl; to roar; to frown.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرائب",
+   "roman": "gharā'ib",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of غریبہ gharībah) Wonderful things; strange things; curiosities.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرب",
+   "roman": "ghurb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The setting of the sun; the west; a bucket.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غربال",
+   "roman": "ghirbāl",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A sieve; a riddle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرباء",
+   "roman": "ghurabā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of غریب gharīb) The poor; strangers; paupers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غربت",
+   "roman": "ghurbat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Poverty; humility; lowliness; wretchedness; foreign travel; travelling; emigration; being far from one's country and friends.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غربت زدہ",
+   "roman": "ghurbat zadah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Oppressed; wretched; impoverished.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غربی",
+   "roman": "gharbī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Western; occidental.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرض",
+   "roman": "gharaẓ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Intention; object; aim; purpose; end; business; meaning; design; wish; view; occasion; use; want; interest; selfishness; motive; concern; necessity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرض آشنا",
+   "roman": "gharaẓ āshnā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Selfish; interested.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرض آلودہ",
+   "roman": "gharaẓ ālūdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Interested; selfish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرض کا دیوانہ",
+   "roman": "gharaẓ kā dīwānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A slave to one's desires or passions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرض کا یار",
+   "roman": "gharaẓ kā yār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A self-seeking person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرض مند",
+   "roman": "gharaẓ mand",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Needy; interested; desirous of; wishing for; selfish; designing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرض نکالنا",
+   "roman": "gharaẓ nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have one's end served.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "الغرض",
+   "roman": "al-gharaẓ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In short; in a word; briefly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرغرہ",
+   "roman": "ghargharah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Gargling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرق",
+   "roman": "gharq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Drowning; immersion; sinking. adj. Drowned; immersed; sunk.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرقاب",
+   "roman": "gharqāb",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Drowned. n.m. Very deep water; a whirlpool.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غروب",
+   "roman": "ghurūb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Setting (of the sun, moon etc.); sunset.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرور",
+   "roman": "ghurūr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Pride; haughtiness; vanity; vain glory.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرور کا سر نیچا",
+   "roman": "ghurūr kā sar nīchā",
+   "pron": "",
+   "pos": "prov.",
+   "def": "Pride goeth before a fall.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرور کرنا",
+   "roman": "ghurūr karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be proud; to boast.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غرہ",
+   "roman": "gharrah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Haughty; proud; cross; deluded. n.m. Pride; vanity; haughtiness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریب",
+   "roman": "gharīb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A foreigner; a stranger; a traveller. adj. Poor; destitute; mild; humble; needy; strange; foreign; wonderful; innocent; indigent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریب پرور",
+   "roman": "gharīb parwar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Cherisher of the poor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریب خانہ",
+   "roman": "gharīb khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A humble dwelling; my house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریب الوطن، غریب الدیار",
+   "roman": "gharīb-ul-waṭan, gharīb-ud-diyār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A foreigner; a stranger in a foreign land.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریب غرباء",
+   "roman": "gharīb ghurabā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Poor people; paupers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریب مار",
+   "roman": "gharīb mār",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Oppression of the poor; troubling the poor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریب نواز",
+   "roman": "gharīb nawāz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Kind to the poor; hospitable; courteous to strangers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریب نوازی",
+   "roman": "gharīb nawāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Hospitality; kindness to the poor; courtesy or attention to strangers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریبانہ",
+   "roman": "gharībānāh",
+   "pron": "",
+   "pos": "adj. (A & P)",
+   "def": "Fit for the poor; in a humble way. adv. Like a poor man; humbly; like a stranger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریبی",
+   "roman": "gharībī",
+   "pron": "",
+   "pos": "n.f. (A & P)",
+   "def": "Poverty; indigence; humility; mildness; meekness; the state of being a foreigner; foreignness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریبی آنا",
+   "roman": "gharībī ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be reduced to poverty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریق",
+   "roman": "gharīq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A drowning person. adj. Immersed; drowned.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غریقِ رحمت",
+   "roman": "gharīq-ĕ raḥmat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Overwhelmed with mercy; submerged in the grace of God; dead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غڑاپ",
+   "roman": "ghaṛāp",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The sound of something falling into the water.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غڑاپ سے",
+   "roman": "ghaṛāp se",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In a crack [؟]; suddenly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غزال، غزالہ",
+   "roman": "ghazāl, ghazālah",
+   "pron": "",
+   "pos": "n.m.f. (A)",
+   "def": "A young deer; a fawn; a gazelle; the sun; a delicate young person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غزل",
+   "roman": "ghazal",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "An ode; an amatory poem.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غزل کہنا",
+   "roman": "ghazal kehnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To compose an ode.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غزوہ",
+   "roman": "ghazwah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A war against infidels, in which the Holy Prophet himself took part (plu. غزوات ghazwāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غسال",
+   "roman": "ghassāl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "One whose business is to wash dead bodies before burial; a washer of the dead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غسالہ",
+   "roman": "ghusālah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A female washer of the dead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غسل",
+   "roman": "ghusl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Bathing; ablution.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غسلِ آفتابی",
+   "roman": "ghusl-ĕ āftābī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A sun bath.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غسل خانہ",
+   "roman": "ghusl khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A bath; bath room; bagnio.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غسلِ صحت",
+   "roman": "ghusl-ĕ siḥḥat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Bathing after recovery from illness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غسلِ میت",
+   "roman": "ghusl-ĕ maiyyat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Washing the dead body.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غش",
+   "roman": "ghash",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Stupor; fainting; a faint; swoon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غش آنا، پڑنا، کھانا",
+   "roman": "ghash ānā, paṛnā, khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To faint; to swoon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غشی",
+   "roman": "ghashī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Fainting; swooning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غصب",
+   "roman": "ghaṣb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Violence; force; oppression; ravishing; plunder; usurpation; embezzlement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غصب کرنا",
+   "roman": "ghaṣb karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To usurp; to take by force.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غصہ",
+   "roman": "ghuṣṣah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Anger; passion; rage; anxiety; grief; suffocation (with grief or anger).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غصہ اتارنا، نکالنا",
+   "roman": "ghuṣṣah utārnā, nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To retaliate; to be angry or in a passion (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غصہ پی جانا یا مارنا",
+   "roman": "ghuṣṣah pī jānā yā mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To suppress one's anger; to grieve; to worry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غصہ دلانا",
+   "roman": "ghuṣṣah dilānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To enrage; to offend; to irritate; to put out of temper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غصہ کرنا",
+   "roman": "ghuṣṣah karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be angry; to be enraged; to be in a passion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غصہ ناک پر ہونا",
+   "roman": "ghuṣṣah nāk par honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get angry for nothing; to be easily offended; to be very irritable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غصے میں بھر جانا",
+   "roman": "ghuṣṣe meṅ bhar jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To become enraged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غصیل، غصیلا",
+   "roman": "ghuṣṣail, ghuṣīlā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Wrathful; passionate; choleric; furious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غضب",
+   "roman": "ghazab",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Violence; oppression; compulsion; passion; rage; fury; wrath; anger; calamity; outrage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غضب آلودہ",
+   "roman": "ghazab ālūdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Wrathful; indignant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غضب توڑنا",
+   "roman": "ghazab toṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To wreak one's vengeance on.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غضب ٹوٹنا",
+   "roman": "ghazab ṭūṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To meet with misfortune; to be overtaken by a calamity; to be visited by wrath of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غضب ڈھانا",
+   "roman": "ghazab ḍhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To tyrannise (over); to practise cruel oppression (on); to commit an impropriety.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غضب کرنا",
+   "roman": "ghazab karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be enraged or indignant; to tyrannise (over); to oppress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غضب ناک",
+   "roman": "ghazab nāk",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Full of rage; indignant; enraged; furious; wrathful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غضنفر",
+   "roman": "ghazanfar",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A lion; a hero; a brave man; a powerful man; big-bodied man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غفار",
+   "roman": "ghaffār",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Very forgiving; merciful; an epithet applied to God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غفران",
+   "roman": "ghufrān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Forgiveness; pardon; remission of sins; absolution.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غفلت",
+   "roman": "ghaflat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Carelessness; negligence; remissness; unmindfulness; unconsciousness; drowsiness; stupor; insensibility; swoon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غفور",
+   "roman": "ghafūr",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Forgiving; clement; merciful; the forgiving one; God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غفیر",
+   "roman": "ghafīr",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Great; large; numerous; many; huge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غل",
+   "roman": "ghul",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Noise; din; outcry; tumult.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غل غپاڑا",
+   "roman": "ghul ghapāṛā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Clamour; disturbance; brawl; shouts; roar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غل کرنا، مچانا",
+   "roman": "ghul karnā, machānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a noise; to hoot; to bawl; to shout; to raise a tumult.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلاظت",
+   "roman": "ghilāzat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Filth; dirt; night-soil; offal; thickness; coarseness; hardness; roughness; bulkiness; rudeness; churlishness; roughness of language or manners.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلاف",
+   "roman": "ghilāf",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A case; a cover; a sheath; a pillow case; an envelope; a scabbard; the foreskin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلام",
+   "roman": "ghulām",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A boy or youth; a young man who has attained maturity; a slave; a bondsman; a servant; the knave at cards.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلام گردش",
+   "roman": "ghulām gardish",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A shed for servants to sit under; an enclosed varandah of tent or house to keep the air cool.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلامی",
+   "roman": "ghulāmī",
+   "pron": "",
+   "pos": "n.f. (A & P)",
+   "def": "Servitude; slavery; vassalage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلبہ",
+   "roman": "ghalabah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Victory; conquest; overcoming; superiority; advantage; invasion; tyranny; assault; strength; influence; mastery; excess.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلبہ پانا",
+   "roman": "ghalabah pānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get the upper hand; to obtain mastery over; to get the better (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلبہ کرنا",
+   "roman": "ghalabah karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To overpower; to overcome; to conquer; to get the upper hand; to come out victorious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلبۂ رائے",
+   "roman": "ghalabah-ĕ rā'e",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Majority of votes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلط",
+   "roman": "ghalat",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Wrong; untrue; erroneous; inaccurate; incorrect. n.m. Error; mistake.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلط العام",
+   "roman": "ghalat-ul-'āmm",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A common mistake (in language); a fallacy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلط العوام",
+   "roman": "ghalat-ul-'awām",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A vulgar error.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلط ٹھہرانا",
+   "roman": "ghalat ṭhahrānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To hold to be wrong or erroneous; to show the fallacy of; to expose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلط فہمی",
+   "roman": "ghalat fahmī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Misunderstanding; misapprehension; misconception.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلط کار",
+   "roman": "ghalat kār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Delusive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلط کاری",
+   "roman": "ghalat kārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Delusion; deception.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلط گو",
+   "roman": "ghalat go",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One who spreads falsehood; a narrator of falsehoods.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلط نامہ",
+   "roman": "ghalat nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Errata.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلطاں",
+   "roman": "ghalṭān",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Rolling; wallowing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلطاں پیچاں",
+   "roman": "ghalṭān pechān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Wallowing; rolling; involved; confounded; absorbed in thought.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلطی",
+   "roman": "ghalatī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A mistake; an error; fallacy; inaccuracy; an oversight; a slip (of the pen &c); miscalculation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلغلہ",
+   "roman": "ghulghulah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Noise; tumult; a kind of dish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلمان",
+   "roman": "ghilmān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of غلام ghulām) Handsome boys who will attend on the virtuous in Paradise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلو",
+   "roman": "ghulū",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Excess; transgression; exaggeration; commotion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلہ",
+   "roman": "ghallah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The produce of the earth; grain; corn; the sale proceeds of the day and the box in which they are kept.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلہ بھرنا",
+   "roman": "ghallah bharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To store up grain.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلہ فروش",
+   "roman": "ghallah farosh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A grain merchant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلہ، غلیلہ",
+   "roman": "ghullah, ghulela",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A pellet; a bullet; a marble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلیظ",
+   "roman": "ghalīz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Dirty; filthy; thick; gross; rude; coarse; obscene.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غلیل",
+   "roman": "ghulel",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A catapult; a pellet bow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم",
+   "roman": "gham yā ghamm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Grief; sorrow; woe; mourning; lamentation; sadness; concern; care.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم خوار",
+   "roman": "gham khwār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Condoling; pitying; sympathising; comforter; an intimate friend; afflicted; sad.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم خواری",
+   "roman": "gham khwārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sympathy; condolence; affliction; commiseration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم دیدہ، رسیدہ، زدہ",
+   "roman": "gham dīdah, rasīdah, zadah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Afflicted; grieved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم غلط کرنا",
+   "roman": "gham ghalat karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To forget one's grief or sorrow; to solace; to divert one's mind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم کدہ",
+   "roman": "gham kadah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "House of sorrow or trouble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم کرنا",
+   "roman": "gham karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To grieve; to lament.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم کھانا",
+   "roman": "gham khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To suffer grief; to feel or show sympathy for another; to have patience.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم گسار",
+   "roman": "gham gusār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One who consoles; a comforter; an intimate friend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم گین",
+   "roman": "gham gīn",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Sorrowful; depressed; grieved; sad; woeful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم گینی",
+   "roman": "gham gīnī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sadness; sorrowfulness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غم ناک",
+   "roman": "gham nāk",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Sorrowful; sad; woeful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غماز",
+   "roman": "ghammāz",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A back-biter; a tale-bearer; an informer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غمازی",
+   "roman": "ghammāzī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Back-biting; tale-bearing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غمزہ",
+   "roman": "ghamzah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A wink; an amorous glance; coquetry; ogling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غمی",
+   "roman": "ghamī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Grief; sorrow; mourning; death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنا",
+   "roman": "ghinā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Singing; vocal music; a song; a tune.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنا",
+   "roman": "ghanā'",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Riches; wealth; sufficiency; content.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنائم",
+   "roman": "ghanā'im",
+   "pron": "",
+   "pos": "n.m./f. (A)",
+   "def": "(plu. of غنیمت ghanīmat) Plunder; booty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنچہ",
+   "roman": "ghunchah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A bud; a rose-bud.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنچہ دہن",
+   "roman": "ghunchah dahan",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Having a mouth like a rose-bud; a beloved; a sweetheart.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنڈہ",
+   "roman": "ghuṇḍah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A bully; a rascal; a vagabond.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنغنانا",
+   "roman": "ghunghunānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To mutter; to grumble; to speak through the nose; to sing through the nose; to buzz; to hum.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنودگی",
+   "roman": "ghanūdgī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Drowsiness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنہ",
+   "roman": "ghunnah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A sound through the nose; buzzing of flies. adj. Quiescent; nasal (the letter ن).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنی",
+   "roman": "ghanī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Rich; wealthy; opulent; independent. n.m. A rich person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنیم",
+   "roman": "ghanīm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An enemy; an adversary; a foe; a plunderer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غنیمت",
+   "roman": "ghanīmat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Plunder; a prize; abundance; good fortune; a blessing; a boon; a God-send.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غواص",
+   "roman": "ghawwāṣ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A diver; one who dives into the sea in search of pearls.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غواصی",
+   "roman": "ghawwāṣī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Sea diving for pearls; the art or business of a diver.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوامض",
+   "roman": "ghawāmiz",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of غامض ghāmiz) Obscure matters; abstruse questions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوث",
+   "roman": "ghaus",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A title of Muslim saints who spend most of their time in God-worship and it is commonly believed that their heads and limbs fall asunder.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غور",
+   "roman": "ghaur",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Deep thought; reflection; meditation; deliberation; close attention; consideration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غورِ کامل",
+   "roman": "ghaur-ĕ kāmil",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Full consideration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غور کرنا",
+   "roman": "ghaur karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To consider; to reflect; to investigate; to fathom by consideration or investigation; to think; to consider thoughtfully; to regard with attention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غور و پرداخت",
+   "roman": "ghaur-ō pardākht",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Attendance on; attention to; maintenance of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوری",
+   "roman": "ghaurī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A plate; a kind of porcelain. adj. Relating or belonging to غور ghaur, a province in Afghanistan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوطہ",
+   "roman": "ghoṭah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A dip; a dive; plunge (into water); dipping; diving; immersion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوطہ باز، غوطہ خور",
+   "roman": "ghoṭah bāz, ghoṭah khor",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A diver; one who plunges into water.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوطہ دینا",
+   "roman": "ghoṭah denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To dip; to plunge under water; to duck under water.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوطہ کھانا",
+   "roman": "ghoṭah khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be dipped; to dive; to be deceived; to be cheated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوطہ مارنا",
+   "roman": "ghoṭah mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To plunge; to dive; to dip.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوغا",
+   "roman": "ghaughā",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Noise; disturbance; uproar; clamour; alarm; brawl; hubbub.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوغائی",
+   "roman": "ghaughā'ī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Noisy; clamorous; false; nonsensical. n.m. A noisy or turbulent fellow; a disturber.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غوک",
+   "roman": "ghūk",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A frog; a toad; a butt for archers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غول",
+   "roman": "ghool",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A company; band; herd; crowd; throng; mob; gang.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غولِ بیابانی",
+   "roman": "ghool-ĕ bayābānī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A demon that haunts woods or deserts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غول کے غول",
+   "roman": "ghool ke ghool",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Crowds; whole crowds.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیاث",
+   "roman": "ghiyāṣ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Deliverance from difficulty; redress; aid; assistance; succour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیب",
+   "roman": "ghaib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Concealed; invisible; hidden; absent; latent; mysterious. n.m. Invisibility; mystery; absence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیب دان",
+   "roman": "ghaib dān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Having knowledge of hidden things; a prophet; a seer; diviner; the omniscient Being.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیب دانی",
+   "roman": "ghaib dānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Knowledge of hidden things or mysteries.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیبت",
+   "roman": "ghībat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Speaking ill of someone behind his back; slander; back-biting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیبت",
+   "roman": "ghaibat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Absence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیبی",
+   "roman": "ghaibī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Absent; invisible; of the invisible world; heavenly; divine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر",
+   "roman": "ghair",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A stranger; a foreigner; an outsider; another person. adj. Other; different; strange; foreign; bad. adv. Besides; different from. prep./adv. & negative prefix. Without; beside; except, save; but; other than; different from; contrary to; the reverse of; not; un; in; ir; &c.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر اختیاری",
+   "roman": "ghair ikhtiyārī",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Done without exercise of the will; unintentionally; involuntary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر سمجھنا",
+   "roman": "ghair samajhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To regard one as a stranger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر متاثر",
+   "roman": "ghair mutāṣṣir",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Ineffective; ineffectual.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر مترقبہ",
+   "roman": "ghair mutarraqbah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unexpected.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر متناسب",
+   "roman": "ghair mutanāsib",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unproportional.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر متناہی",
+   "roman": "ghair mutanāhī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unending; limitless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر محدود",
+   "roman": "ghair maḥdūd",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unlimited; boundless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر مشروط",
+   "roman": "ghair mashrūṭ",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unconditional.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر مطلوب",
+   "roman": "ghair maṭlūb",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unwanted; undesirable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر معتبر",
+   "roman": "ghair mu'tabar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Incredible; unreliable; deceitful; dubious; not trustworthy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر معمولی",
+   "roman": "ghair ma'mūlī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unusual; extraordinary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر معین",
+   "roman": "ghair mu'aiyan",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Undetermined; fluctuating; undefined; uncertain; unstable; vague; unsettled; indefinite; unfixed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر مکمل",
+   "roman": "ghair mukammal",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Imperfect; incomplete.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر ملکی",
+   "roman": "ghair mulkī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Exotic; foreign.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر مناسب",
+   "roman": "ghair munāsib",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unsuitable; unbecoming.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر منقولہ",
+   "roman": "ghair manqūlah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Immovable; fixed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر منکوحہ",
+   "roman": "ghair mankūḥah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unmarried; illegitimate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیرت",
+   "roman": "ghairat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Care of what is sacred and inviolable; sense of honour; honour; courage; modesty; bashfulness; shame; envy; indignation; enmity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیرت کھانا",
+   "roman": "ghairat khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To experience shame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیرت مند",
+   "roman": "ghairat mand",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Modest; bashful; jealous; emulous; envious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بے غیرتی",
+   "roman": "be ghairatī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Shamelessness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بے غیرتی پر کمر باندھنا",
+   "roman": "be ghairatī par kamar bāndhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be lost to all sense of shame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیریت",
+   "roman": "ghairiyyat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Strangeness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیظ",
+   "roman": "ghaiz",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Rage; fury; anger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیظ و غضب",
+   "roman": "ghaiz-ō ghazab",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Rage and fury.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غین ہونا",
+   "roman": "ghain honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be dead drunk.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیور",
+   "roman": "ghayyūr",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Very jealous in point of honour; high-minded. n.m. An epithet of God.",
    "ur": "",
    "ex": []
   }
