@@ -1,5 +1,5 @@
 {
- "version": 258,
+ "version": 259,
  "sections": [
   {
    "id": "asbaq",
@@ -594351,6 +594351,1286 @@
    "pos": "n.",
    "def": "State of hostility",
    "ur": "مخالفت - عداوت - دشمنی - خصومت - نفرت -",
+   "ex": []
+  },
+  {
+   "w": "Ennoble",
+   "pron": "i-no-bl",
+   "pos": "v.t.",
+   "def": "Elevate",
+   "ur": "امیر یا نواب بنانا - معزز کرنا - ممتاز کرنا - سرفراز کرنا - جواہرِ شرافت پیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Ennui",
+   "pron": "an-nuvi",
+   "pos": "n.",
+   "def": "Mental weariness",
+   "ur": "بیزاری - سستی - اداسی - آلکسی -",
+   "ex": []
+  },
+  {
+   "w": "Enormity",
+   "pron": "i-nor-miti",
+   "pos": "n.",
+   "def": "Monstrous wickedness",
+   "ur": "سخت بد اخلاق - گناہ کبیرہ - سنگین جرم - بد اسلوبی - خرابی - زیادتی -",
+   "ex": []
+  },
+  {
+   "w": "Enormous",
+   "pron": "i-nor-məs",
+   "pos": "adj.",
+   "def": "Huge",
+   "ur": "قوی ہیکل - دیو سا - بہت سا - بہت بڑا - بہت سارا - بے اندازہ -",
+   "ex": []
+  },
+  {
+   "w": "Enough",
+   "pron": "i-nuf",
+   "pos": "adj., n. & adv.",
+   "def": "The required number or quantity",
+   "ur": "جس قدر چاہے - کافی - بس - بہت - خاطر خواہ - معقول مقدار -",
+   "ex": []
+  },
+  {
+   "w": "I have had enough of him",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "میں اس سے بیزار ہو گیا ہوں - میں اس سے عاجز آ گیا ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Enough of this folly",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بس بس - اب خاموش رہو -",
+   "ex": []
+  },
+  {
+   "w": "Enounce",
+   "pron": "i-nowns",
+   "pos": "v.t.",
+   "def": "Enunciate",
+   "ur": "زبان سے ادا کرنا - کوئی مسئلہ، اصول یا نظریہ پیش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "En passant",
+   "pron": "in-pas-ənt",
+   "pos": "adv.",
+   "def": "By the way",
+   "ur": "ضمناً - بر سبیل تذکرہ -",
+   "ex": []
+  },
+  {
+   "w": "Enquire",
+   "pron": "in-kwir",
+   "pos": "v.t.",
+   "def": "Inquire",
+   "ur": "دیکھو",
+   "ex": []
+  },
+  {
+   "w": "Enquiry",
+   "pron": "in-kwiri",
+   "pos": "n.",
+   "def": "Inquiry",
+   "ur": "دیکھو",
+   "ex": []
+  },
+  {
+   "w": "Enrage",
+   "pron": "in-rāj",
+   "pos": "v.t.",
+   "def": "Make furious",
+   "ur": "بھڑکانا - طیش میں لانا - غضبناک کرنا - غصہ دلانا -",
+   "ex": []
+  },
+  {
+   "w": "Enrapture",
+   "pron": "in-rāp-tyer",
+   "pos": "v.t.",
+   "def": "Delight intensely",
+   "ur": "نہایت خوش کرنا - باغ باغ کرنا - خوشی سے حالت وجد طاری کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Enrich",
+   "pron": "in-rich",
+   "pos": "v.t.",
+   "def": "Make rich",
+   "ur": "زمین کو زرخیز بنانا - توانگر بنانا - مالا مال کرنا - نہال کرنا - زیب دینا - آراستہ کرنا - سکھانا پڑھانا - تعلیم دینا - تربیت دینا -",
+   "ex": []
+  },
+  {
+   "w": "Enrichment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زمین کی زرخیزی - توانگری - امیری -",
+   "ex": []
+  },
+  {
+   "w": "Enrobe",
+   "pron": "in-rōb",
+   "pos": "v.t.",
+   "def": "Put a robe upon",
+   "ur": "آرامدہ پہراستہ کرنا - کپڑے، لباس، پوشاک پہنانا - خلعت پہنانا - ملبوس کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enrol-ll",
+   "pron": "in-rōl",
+   "pos": "v.t.",
+   "def": "Write name in the list",
+   "ur": "درج رجسٹر کرنا - بھرتی کرنا - فخر و مباہات سے تحریر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enrolment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فرد و فہرست - فرد میں نام کی شرکت - رجسٹر میں اندراج - بھرتی -",
+   "ex": []
+  },
+  {
+   "w": "En route",
+   "pron": "in-root",
+   "pos": "adv.",
+   "def": "On the way",
+   "ur": "راہ میں - دورانِ سفر میں -",
+   "ex": []
+  },
+  {
+   "w": "Ensanguine",
+   "pron": "in-sang-gwin",
+   "pos": "adj. & v.t.",
+   "def": "Bleed, blood-stain",
+   "ur": "لہو سے بھرنا - لہو لہان کرنا - خون آلودہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Ensanguined",
+   "pron": "in-sang-gwind",
+   "pos": "adj.",
+   "def": "Blood-stained",
+   "ur": "خونا خون - خون آلودہ -",
+   "ex": []
+  },
+  {
+   "w": "Ensemble",
+   "pron": "an-sam-bl",
+   "pos": "n.",
+   "def": "An entity, thing as a whole",
+   "ur": "سب - سارا - کل - تمام - مجموعی چیز - چیز مجموعی حیثیت سے - مجموعی اثر - وہ چیز جس میں کل متعلقہ چیزوں کا ذکر ہو -",
+   "ex": []
+  },
+  {
+   "w": "Enshrine",
+   "pron": "in-shrīn",
+   "pos": "v.t.",
+   "def": "Enclose in a shrine",
+   "ur": "متبرک سمجھ کر محفوظ کرنا - کسی درگاہ میں آثار و تبرکات کو حفاظت سے رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Enshroud",
+   "pron": "en-shrowd",
+   "pos": "v.t.",
+   "def": "Cover completely",
+   "ur": "ڈھانک دینا - لپیٹنا - ڈھانکنا - چھپا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Ensign",
+   "pron": "en-sīn",
+   "pos": "n.",
+   "def": "Badge, banner",
+   "ur": "پھرہرا - نشان - جھنڈا - ایسا جھنڈا جس پر یونین جیک ہوتا ہے - علم بردار - علم بردار فوجی افسر -",
+   "ex": []
+  },
+  {
+   "w": "Enslave",
+   "pron": "en-slav",
+   "pos": "v.t.",
+   "def": "Make person a slave",
+   "ur": "حلقہ بگوش کرنا - غلام بنانا - اوہام کا غلام بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Enslavement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "حلقہ بگوشی - پابندی - غلامی -",
+   "ex": []
+  },
+  {
+   "w": "Ensnare",
+   "pron": "in-snār",
+   "pos": "v.t.",
+   "def": "Entrap",
+   "ur": "دام میں گرفتار کرنا - جال میں پھانسنا -",
+   "ex": []
+  },
+  {
+   "w": "Ensue",
+   "pron": "in-sū",
+   "pos": "v.i. & t.",
+   "def": "Happen afterwards",
+   "ur": "پیچھا کرنا - پیچھے چلنا - تعاقب کرنا - پیروی کرنا - ہونا - آنا - برپا ہونا - صادر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Ensure",
+   "pron": "in-shoor",
+   "pos": "v.t.",
+   "def": "Make certain",
+   "ur": "یقین دلانا - اطمینان کرنا - پکا یا ٹھیک کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Entail",
+   "pron": "en-tāl",
+   "pos": "n.",
+   "def": "Settlement of succession of landed estate",
+   "ur": "وقف علی الاولاد - جائداد جس کے ہبا یا بیع کا حق ورثہ کو نہ ہو - مشروط ہبا - ناقابل انتقال وراثت یا ورثہ -",
+   "ex": []
+  },
+  {
+   "w": "Entail",
+   "pron": "en-tāl",
+   "pos": "v.t.",
+   "def": "Settle land with conditions",
+   "ur": "جائداد مشروط طور پر ہبا کرنا - عائد کرنا - بار ڈالنا - محنت یا مصارف کا لازمی ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Entangle",
+   "pron": "en-tang-gl",
+   "pos": "v.t.",
+   "def": "Involve in difficulties",
+   "ur": "الجھانا - پھنسا نا - دشواری میں ڈالنا - گھیرا دینا - حیران یا پریشان کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Entanglement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "پریشانی - دشواری - جھگڑا - الجھاؤ - پیچ -",
+   "ex": []
+  },
+  {
+   "w": "Enter",
+   "pron": "en-tər",
+   "pos": "v.i. & t.",
+   "def": "Go, come, in",
+   "ur": "آ ملنا - داخل ہونا - گھسنا - اندر آنا - اندر جانا - آ جانا - ناٹک میں اسٹیج پر آنا - جماعت یا انجمن میں داخل ہونا - داخل کرنا - شریک کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enteric",
+   "pron": "en-tə-rik",
+   "pos": "adj. & n.",
+   "def": "Of the intestines, typhoid",
+   "ur": "آنتوں کے متعلق - موتی جھیرا [؟] - ٹائفائڈ -",
+   "ex": []
+  },
+  {
+   "w": "Enteritis",
+   "pron": "en-tə-ri-tis",
+   "pos": "n.",
+   "def": "Burning sensation in the intestines",
+   "ur": "انتڑیوں کی سوزش",
+   "ex": []
+  },
+  {
+   "w": "Enterprise",
+   "pron": "en-tər-prīz",
+   "pos": "n.",
+   "def": "Undertaking",
+   "ur": "فراخ حوصلگی - جوکھوں - کارِ عظیم - اہم - معرکے کا کام - اولوالعزمی - ہمت - ارادہ -",
+   "ex": []
+  },
+  {
+   "w": "Enterprising",
+   "pron": "en-tər-prīz-ing",
+   "pos": "adj.",
+   "def": "Showing courage",
+   "ur": "دلیر - جانباز - مَن چلا - مہم جو - باہمت -",
+   "ex": []
+  },
+  {
+   "w": "Entertain",
+   "pron": "in-tər-tān",
+   "pos": "v.t.",
+   "def": "Amuse",
+   "ur": "ذہن میں رکھنا - خوش کرنا - بات چیت میں لگانا - دل بہلانا - دل میں جگہ دینا - نوکر رکھنا - پرورش کرنا - مقرر کرنا - مہمانداری کرنا - خاطر مدارات کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Entertaining",
+   "pron": "in-tər-tān-ing",
+   "pos": "adj.",
+   "def": "Amusing",
+   "ur": "دل بہلانے والا - پُر لطف - دلچسپ - فرحت انگیز -",
+   "ex": []
+  },
+  {
+   "w": "Entertainment",
+   "pron": "in-tər-tān-mənt",
+   "pos": "n.",
+   "def": "Amusement",
+   "ur": "دعوت - ضیافت - خاطر تواضع - آؤ بھگت - دل لگی - لطف - تفریح - کھیل - تماشا -",
+   "ex": []
+  },
+  {
+   "w": "Enthral",
+   "pron": "in-thrawl",
+   "pos": "v.t.",
+   "def": "Enslave",
+   "ur": "گرویدہ کرنا - غلام بنانا - اسیر کرنا - حلقہ بگوش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enthrone",
+   "pron": "in-thron",
+   "pos": "v.t.",
+   "def": "Place on throne",
+   "ur": "اعلیٰ رتبہ حاصل کرنا - بادشاہ بنانا - تخت نشین کرنا - سجادہ نشین کرنا - بادری کو گدی پر بٹھانا -",
+   "ex": []
+  },
+  {
+   "w": "Enthuse",
+   "pron": "in-th(y)oo-s",
+   "pos": "v.i.",
+   "def": "Show enthusiasm (بول چال)",
+   "ur": "جوش میں آنا - جوش دلانا -",
+   "ex": []
+  },
+  {
+   "w": "Enthusiasm",
+   "pron": "in-thoo-zia-zm",
+   "pos": "n.",
+   "def": "Ardent zeal",
+   "ur": "سرگرمی - جوش و خروش - ولولہ - جوش - جذبہ -",
+   "ex": []
+  },
+  {
+   "w": "Enthusiast",
+   "pron": "in-thoo-zi-ast",
+   "pos": "n.",
+   "def": "One who is full of enthusiasm",
+   "ur": "جوشیلا - سرگرم انسان - مجذوب عاشق -",
+   "ex": []
+  },
+  {
+   "w": "Enthusiastical",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پُرتباک [؟] - پُرجوش - سرگرم -",
+   "ex": []
+  },
+  {
+   "w": "Enthymeme",
+   "pron": "en-thi-mem",
+   "pos": "n.",
+   "def": "Syllogism in which one premiss is suppressed",
+   "ur": "قیاس استثنائی جس میں ایک قضیہ محذوف ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Entice",
+   "pron": "in-tīs",
+   "pos": "v.t.",
+   "def": "Allure",
+   "ur": "للچانا - ورغلانا - پھسلانا - ترغیب دینا -",
+   "ex": []
+  },
+  {
+   "w": "Enticement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "لالچ - ترغیب - بہکاوا - دلفریبی - تحریص -",
+   "ex": []
+  },
+  {
+   "w": "Entire",
+   "pron": "in-tīr",
+   "pos": "adj. & n.",
+   "def": "Whole, complete",
+   "ur": "کامل - بے کم و کاست - پورا - تمام - جوں کا توں - غیر آختہ [؟] - اندو - پورا پورا -",
+   "ex": []
+  },
+  {
+   "w": "Entirely",
+   "pron": "in-tīr-li",
+   "pos": "adv.",
+   "def": "Wholly",
+   "ur": "سب - سراسر - یک قلم - پورے کا پورا - بالکل -",
+   "ex": []
+  },
+  {
+   "w": "Entirety",
+   "pron": "in-tīr-iti",
+   "pos": "n.",
+   "def": "Completeness",
+   "ur": "اتمام - کلیت -",
+   "ex": []
+  },
+  {
+   "w": "Entitle",
+   "pron": "en-tī-tl",
+   "pos": "v.t.",
+   "def": "Give the title",
+   "ur": "نام رکھنا - لقب یا خطاب دینا - موسوم کرنا - مستحق کرنا - حقدار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Entity",
+   "pron": "en-ti-ti",
+   "pos": "n.",
+   "def": "Thing that exists",
+   "ur": "ہستی - وجود - ذات - اصلیت - موجودات - موجودگی -",
+   "ex": []
+  },
+  {
+   "w": "Entomb",
+   "pron": "in-toom",
+   "pos": "v.t.",
+   "def": "Place in a tomb",
+   "ur": "قبر پر مقبرہ بنانا - دفن کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Entombment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مقبرے میں رکھنا - تدفین - تجہیز و تکفین -",
+   "ex": []
+  },
+  {
+   "w": "Entomo",
+   "pron": "in-tō-mō",
+   "pos": "adj.",
+   "def": "Pertaining to insects",
+   "ur": "جز ترکیبی - بمعنی کیڑوں کا - کیڑے مکوڑے -",
+   "ex": []
+  },
+  {
+   "w": "Entomology",
+   "pron": "in-tō-mo-lagi",
+   "pos": "n.",
+   "def": "Study of insects",
+   "ur": "کیڑے مکوڑوں کا علم - علم الحشرات - حشرات -",
+   "ex": []
+  },
+  {
+   "w": "Entomologist",
+   "pron": "in-tō-mo-lə-gist",
+   "pos": "n.",
+   "def": "One who makes study of insects",
+   "ur": "ماہر حشریات - کیڑے مکوڑوں کے علم کا عالم -",
+   "ex": []
+  },
+  {
+   "w": "Entrails",
+   "pron": "en-tralz",
+   "pos": "n. & pl.",
+   "def": "Intestines",
+   "ur": "زمین کے اندرونی حصے - احشاء - انتڑیاں - آنتیں -",
+   "ex": []
+  },
+  {
+   "w": "Entrammel",
+   "pron": "in-tram-l",
+   "pos": "v.t.",
+   "def": "Entangle",
+   "ur": "گرفتار کرنا - پکڑنا - پھندے میں ڈالنا - پھانسنا -",
+   "ex": []
+  },
+  {
+   "w": "Entrance",
+   "pron": "in-trans",
+   "pos": "n.",
+   "def": "Door, passage",
+   "ur": "رسائی - باریابی - رستہ - دروازہ - ادا کار کا اسٹیج پر آنا - داخل ہونے کا حق - فیس داخلہ - ڈیوڑھی - دہلیز -",
+   "ex": []
+  },
+  {
+   "w": "Entrance",
+   "pron": "en-trans",
+   "pos": "v.t.",
+   "def": "Throw into a trance",
+   "ur": "آپے سے باہر کر دینا - بے خود کر دینا - بے ہوش کرنا - وارفتہ کر دینا - غافل کر دینا - زیر اثر لانا - نہایت خوش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Entrant",
+   "pron": "en-trant",
+   "pos": "n.",
+   "def": "One who enters",
+   "ur": "کسی مقام یا پیشہ میں داخل ہونے والا -",
+   "ex": []
+  },
+  {
+   "w": "Entrap",
+   "pron": "in-trap",
+   "pos": "v.t.",
+   "def": "Catch in as in trap",
+   "ur": "شکنجے میں پھنسا نا - جال میں پھانسنا - الجھانا - پھندے یا جال میں پھانسنا -",
+   "ex": []
+  },
+  {
+   "w": "Entreat",
+   "pron": "in-tret",
+   "pos": "v.t.",
+   "def": "Ask earnestly",
+   "ur": "درخواست یا التماس کرنا - التجا کرنا - منت سماجت کرنا - عرض پرداز ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Entreaty",
+   "pron": "in-treti",
+   "pos": "n.",
+   "def": "Earnest request",
+   "ur": "عرض - درخواست - التجا - گزارش",
+   "ex": []
+  },
+  {
+   "w": "Entree",
+   "pron": "on-tra",
+   "pos": "n.",
+   "def": "Right of admission",
+   "ur": "حق داخلہ - بازیابی - داخلہ - کھانا کھلاتے وقت جو کھانا درمیان میں دیا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Entrench",
+   "pron": "in-trench",
+   "pos": "v.t. & i.",
+   "def": "Surround with trench",
+   "ur": "کسی شہر کو خندق سے محفوظ کر لینا -",
+   "ex": []
+  },
+  {
+   "w": "Entrench upon",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دخل دینا - مداخلت بیجا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Entrepot",
+   "pron": "an-trə-po",
+   "pos": "n.",
+   "def": "Store-house",
+   "ur": "تجارتی مرکز - توشہ خانہ - بھنڈارا - گودام -",
+   "ex": []
+  },
+  {
+   "w": "Entrust",
+   "pron": "in-trust",
+   "pos": "v.t.",
+   "def": "Confide",
+   "ur": "رکھانا - تفویض کرنا - سپرد کرنا - امانت رکھانا -",
+   "ex": []
+  },
+  {
+   "w": "Entry",
+   "pron": "en-tri",
+   "pos": "n.",
+   "def": "Coming or going in, recording",
+   "ur": "باریابی - رسائی - داخلہ - اندراج - تحریر - قبضہ - دخل - داخل ہونے کا مقام - رجسٹر میں اندراج - کھاتے میں لکھنا - گھوڑ دوڑ میں شریک ہونے والے گھوڑوں کی فہرست -",
+   "ex": []
+  },
+  {
+   "w": "Entwine",
+   "pron": "in-twin",
+   "pos": "v.t.",
+   "def": "Interweave",
+   "ur": "سروڑنا - لپیٹنا - بل دینا - بٹ دینا - چمٹ جانا - لپٹ جانا - بل پڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Enucleate",
+   "pron": "in-u-kli-at",
+   "pos": "v.t.",
+   "def": "Explain",
+   "ur": "تشریح کرنا - توضیح کرنا - مادہ خارج کرنا (گٹھی یا دمیل کا)",
+   "ex": []
+  },
+  {
+   "w": "Enumerate",
+   "pron": "i-nu-mər-at",
+   "pos": "v.t.",
+   "def": "Count",
+   "ur": "تفصیل وار بیان کرنا - تعین کرنا - شمار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enumeration",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خلاصہ تحریر - بیان مجمل - حساب - گنتی - شمار -",
+   "ex": []
+  },
+  {
+   "w": "Enunciate",
+   "pron": "i-nun-s (h) i-at",
+   "pos": "v.t.",
+   "def": "Express definitely",
+   "ur": "اعلان کرنا - ظاہر کرنا - بیان کرنا - تشہیر کرنا - دعویٰ کرنا - نظریہ پیش کرنا - ادا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enunciation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تلفظ - دعویٰ - تشہیر - اظہار - بیان - اعلان",
+   "ex": []
+  },
+  {
+   "w": "Envelop",
+   "pron": "in-vel-əp",
+   "pos": "v.t.",
+   "def": "Wrap up",
+   "ur": "محاصرہ کرنا - گھیرنا - لپیٹنا - لفافے میں بند کرنا - ملفوف کرنا - چھپانا - کسی چیز کو ڈھک لینا -",
+   "ex": []
+  },
+  {
+   "w": "Envelope",
+   "pron": "in-vel-əp",
+   "pos": "n.",
+   "def": "Covering",
+   "ur": "سٹی کا پشتہ [؟] - پوشش - غلاف - لفافہ -",
+   "ex": []
+  },
+  {
+   "w": "Envenom",
+   "pron": "in-ven-om",
+   "pos": "v.t.",
+   "def": "Put poison into",
+   "ur": "زہر میں بجھانا - زہر آلود کرنا - تلخ کرنا - عداوت پیدا کرنا - کسی کی طرف سے دل میلا کر دینا - فساد ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Envious",
+   "pron": "an-vi-əs",
+   "pos": "adj.",
+   "def": "Calculated to excite envy",
+   "ur": "قابل رشک - محمود - دلپسند - حسد انگیز -",
+   "ex": []
+  },
+  {
+   "w": "Enviable",
+   "pron": "en-vi-əbl",
+   "pos": "adj.",
+   "def": "Full of envy,",
+   "ur": "رشک کرنے والا - بداندیش - بد خواہ - کینہ ور - حاسد",
+   "ex": []
+  },
+  {
+   "w": "Environ",
+   "pron": "in-vi-rən",
+   "pos": "v.t.",
+   "def": "Form a ring",
+   "ur": "لپیٹنا - احاطہ کرنا - محاصرہ کرنا - گھیرنا - حلقہ میں لے لینا - محصور کر لینا -",
+   "ex": []
+  },
+  {
+   "w": "Environment",
+   "pron": "in-vi-rən-mənt",
+   "pos": "n.",
+   "def": "Surrounding,",
+   "ur": "پڑوس - نواح - گردونواح - ماحول - گردوپیش - گردوپیش کے حالات -",
+   "ex": []
+  },
+  {
+   "w": "Environs",
+   "pron": "in-vi-rəns",
+   "pos": "n.",
+   "def": "District Surrounding town",
+   "ur": "قرب و جوار - اطراف - حوالی - گردونواح - مضافات - سواد",
+   "ex": []
+  },
+  {
+   "w": "Envisage",
+   "pron": "in-viz-ij",
+   "pos": "v.t.",
+   "def": "Look in the face of",
+   "ur": "آمنے سامنے ہونا - آنکھیں چار کرنا - خطرات کا مقابلہ کرنا - کسی خاص نقطہ نگاہ سے غور کرنا",
+   "ex": []
+  },
+  {
+   "w": "Envoy",
+   "pron": "en-voi",
+   "pos": "n.",
+   "def": "Representative",
+   "ur": "قاصد - نائب - سفیر - ایلچی -",
+   "ex": []
+  },
+  {
+   "w": "Envy",
+   "pron": "en-vi",
+   "pos": "n.",
+   "def": "Grudging contemplation",
+   "ur": "بغض - عداوت - حسد - جلن -",
+   "ex": []
+  },
+  {
+   "w": "Envy",
+   "pron": "in-vi",
+   "pos": "v.t.",
+   "def": "Feel jealous of",
+   "ur": "رشک کرنا - عداوت کرنا - جلنا - حسد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enwrap",
+   "pron": "in-rap",
+   "pos": "v.t.",
+   "def": "Enfold",
+   "ur": "ڈھانکنا - تہہ کرنا - لپیٹنا -",
+   "ex": []
+  },
+  {
+   "w": "Epact",
+   "pron": "e-pakt",
+   "pos": "n.",
+   "def": "Difference in solar and lunar month",
+   "ur": "قمری اور شمسی مہینے کا فرق - یکم جنوری کو قمری مہینے کی تاریخ - ایام کبیسہ -",
+   "ex": []
+  },
+  {
+   "w": "Epaulet-lette",
+   "pron": "ep-əl-et",
+   "pos": "n.",
+   "def": "Ornamental shoulder-piece of uniform",
+   "ur": "جیہا [؟] جو سپاہیوں یا افسروں کی وردی میں شانہ پر لگا ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Ephemera",
+   "pron": "ef-em-ər-a",
+   "pos": "n.",
+   "def": "Insect living only one day",
+   "ur": "ایک کیڑا جسکی زندگی ایک دن کی ہے - عارضی شے - ایک روز کا بخار -",
+   "ex": []
+  },
+  {
+   "w": "Ephemeral",
+   "pron": "ef-em-ər-əl",
+   "pos": "adj.",
+   "def": "Lasting only one day",
+   "ur": "ایک دن کا - یک روزہ - چند روزہ - سریع الزوال",
+   "ex": []
+  },
+  {
+   "w": "Ephemeris",
+   "pron": "ef-em-ə-ris",
+   "pos": "n.",
+   "def": "Astronomical almanac",
+   "ur": "روزنامچہ سیارگان - تقویم - فلکیاتی جنتری -",
+   "ex": []
+  },
+  {
+   "w": "Epic",
+   "pron": "ep-ik",
+   "pos": "n. & adj.",
+   "def": "Narration of heroes",
+   "ur": "جنگ نامہ - رزمیہ نظم - وہ نظم جس میں سورماؤں کے کارنامے بیان کئے جائیں - رزمیہ -",
+   "ex": []
+  },
+  {
+   "w": "Epicene",
+   "pron": "ep-i-sen",
+   "pos": "adj. & n.",
+   "def": "Denoting either sex",
+   "ur": "مشترک الجنس - تذکیر و تانیث میں مشترک -",
+   "ex": []
+  },
+  {
+   "w": "Epicure",
+   "pron": "ep-i-kūr",
+   "pos": "n.",
+   "def": "One who is dainty in eating and drinking",
+   "ur": "خوش خوراک - لذیذ کھانوں اور شرابوں کا شوقین - عیش پسند - شہوت پرست -",
+   "ex": []
+  },
+  {
+   "w": "Epicurean",
+   "pron": "ep-i-kūr-yən",
+   "pos": "adj. & n.",
+   "def": "Follower of Epicurus",
+   "ur": "یونانی حکیم ایپیکیورس کا پیرو - اُس نے حصول لذات کو غایت حیات قرار دیا تھا - لذتیہ - عیش پسند -",
+   "ex": []
+  },
+  {
+   "w": "Epicureanism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ایپیکیورس کا فلسفہ لذتیت -",
+   "ex": []
+  },
+  {
+   "w": "Epidemic",
+   "pron": "ep-i-dem-ik",
+   "pos": "adj. & n.",
+   "def": "Disease prevailing among community",
+   "ur": "وبا - وبائی مرض - کثیر آبادی میں پھیلنے والا - متعدی -",
+   "ex": []
+  },
+  {
+   "w": "Epidermis",
+   "pron": "ep-i-der-mis",
+   "pos": "n.",
+   "def": "Outer layer of skin",
+   "ur": "اُوپری جلد - اُوپری کھال - جلد کا اُپر کا پرت -",
+   "ex": []
+  },
+  {
+   "w": "Epigram",
+   "pron": "ep-i-gram",
+   "pos": "n.",
+   "def": "Short witty poem",
+   "ur": "چٹکلہ - نکتہ - لطیفہ - منظوم لطیفہ -",
+   "ex": []
+  },
+  {
+   "w": "Epigrammatic",
+   "pron": "ep-i-gram-ə-tik",
+   "pos": "adj.",
+   "def": "Witty",
+   "ur": "پُرلطف - لطیف - مزاحیہ - ظرافت آمیز -",
+   "ex": []
+  },
+  {
+   "w": "Epigraph",
+   "pron": "ep-i-graf",
+   "pos": "n.",
+   "def": "Inscription on stone",
+   "ur": "مقولہ - کلام - لوح مزار - لوح - کتبہ - وہ عبارت جو کسی عمارت، قبر یا سکے پر لکھی جائے -",
+   "ex": []
+  },
+  {
+   "w": "Epilepsy",
+   "pron": "ep-i-lep-si",
+   "pos": "n.",
+   "def": "Nervous disease in which patient falls unconscious",
+   "ur": "مرگی - صرع - اس مرض میں مریض بےہوش ہو کر گر پڑتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Epileptic",
+   "pron": "ep-i-lep-tik",
+   "pos": "adj.",
+   "def": "Subject to epilepsy",
+   "ur": "مصروع - مرگی کا - مرگی کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Epilogue",
+   "pron": "ep-i-log",
+   "pos": "n.",
+   "def": "Concluding part of literary work",
+   "ur": "تماشے کے ختم پر جو بیان سامعین سے مخاطب ہو کر دیا جاتا ہے - مضمون کا آخری حصہ تقریر - مختصر نظم -",
+   "ex": []
+  },
+  {
+   "w": "Episcopacy",
+   "pron": "epis-kə-pəsi",
+   "pos": "n.",
+   "def": "Government of Church by bishops",
+   "ur": "حکومت اسقفی - اسقف کی حکومت - اسقفیہ پادریوں کی جماعت -",
+   "ex": []
+  },
+  {
+   "w": "Episcopal",
+   "pron": "ep-is-kə-pəl",
+   "pos": "adj.",
+   "def": "Of bishops",
+   "ur": "اسقف کے ماتحت یا اختیار میں - اسقفی -",
+   "ex": []
+  },
+  {
+   "w": "Episode",
+   "pron": "ep-i-sod",
+   "pos": "n.",
+   "def": "Incidental narrative, series of events",
+   "ur": "داستان در داستان - ضمنی بیان یا قصہ - درمیانی واقعہ -",
+   "ex": []
+  },
+  {
+   "w": "Episodic",
+   "pron": "ep-i-sodik",
+   "pos": "adj.",
+   "def": "Incidental",
+   "ur": "قصے سے متعلق - درمیانی واقعے سے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Epistle",
+   "pron": "i-pis-l",
+   "pos": "n.",
+   "def": "Letter of an apostle of Christ",
+   "ur": "خط - رقعہ - چٹھی - نامہ - حضرت عیسیٰ کے حواریوں کے خطوط جو انجیل میں شامل ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Epistolary",
+   "pron": "i-pis-ol-ari",
+   "pos": "adj.",
+   "def": "Suited to letters",
+   "ur": "خطوط کے متعلق - مکتوبی - انشائی -",
+   "ex": []
+  },
+  {
+   "w": "Epitaph",
+   "pron": "epi-taf",
+   "pos": "n.",
+   "def": "Words inscribed on tomb",
+   "ur": "کتبہ مزار - کتبہ لوح مزار - قبر کا کتبہ -",
+   "ex": []
+  },
+  {
+   "w": "Epithalamium",
+   "pron": "epi-thala-mi-əm",
+   "pos": "n.",
+   "def": "Nuptial song or poem",
+   "ur": "سہاگ کے گیت - ترانہ مسرت - شادیانہ -",
+   "ex": []
+  },
+  {
+   "w": "Epithet",
+   "pron": "ep-i-thet",
+   "pos": "n.",
+   "def": "Significant appellation",
+   "ur": "نام - لقب - خاصہ - صفت - وصف -",
+   "ex": []
+  },
+  {
+   "w": "Epitome",
+   "pron": "e-pit-ə-me",
+   "pos": "n.",
+   "def": "Summary",
+   "ur": "چھوٹی چیز جو بڑی چیز کا نمونہ ہو - لب لباب - خلاصہ - انتخاب -",
+   "ex": []
+  },
+  {
+   "w": "Epitomize",
+   "pron": "e-pito-mīz",
+   "pos": "v.t.",
+   "def": "Condense",
+   "ur": "انتخاب کرنا - خلاصہ کرنا - اختصار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Epoch",
+   "pron": "ep-ok",
+   "pos": "n.",
+   "def": "Period of history marked by special events",
+   "ur": "زمانہ - عہد - دور - تاریخ کا مخصوص دور - تاریخ - علوم حیات کا جدید باب - عصر -",
+   "ex": []
+  },
+  {
+   "w": "Epode",
+   "pron": "ep-ōd",
+   "pos": "n.",
+   "def": "Form of lyric poem",
+   "ur": "غنائی نظم - قطعہ - قصیدہ - شاعری کی وہ صنف جو ہوریس نے استعمال کی -",
+   "ex": []
+  },
+  {
+   "w": "Epopee",
+   "pron": "ep-o-pe",
+   "pos": "n.",
+   "def": "Epic poem or poetry",
+   "ur": "رزمیہ شاعری - ساکھا - رزمیہ نظم -",
+   "ex": []
+  },
+  {
+   "w": "Epsom-salt",
+   "pron": "ep-səm-salt",
+   "pos": "n.",
+   "def": "Magnesium sulphate",
+   "ur": "معدنی نمک جو ضلع سرے میں پیدا ہوتا ہے اور بطور سہل استعمال ہوتا ہے - ایپسم نمک -",
+   "ex": []
+  },
+  {
+   "w": "Equability",
+   "pron": "ek-we-bl-iti",
+   "pos": "n.",
+   "def": "Uniformity",
+   "ur": "برابری - ایک سی چال - ہمواری - یکسانیت -",
+   "ex": []
+  },
+  {
+   "w": "Equable",
+   "pron": "ek-we-bl",
+   "pos": "adj.",
+   "def": "Uniform",
+   "ur": "سلیم الطبع - یکساں - ہموار - مساوی -",
+   "ex": []
+  },
+  {
+   "w": "Equal",
+   "pron": "e-kwel",
+   "pos": "adj.",
+   "def": "The same in number, size, value, degree",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "Equal",
+   "pron": "e-kwel",
+   "pos": "v.t.",
+   "def": "Be equal to",
+   "ur": "پورا کرنا - ایک ٹکر کا ہونا - برابر یا یکساں ہونا - برابر کرنا - مساوی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Equality",
+   "pron": "e-kwel-iti",
+   "pos": "n.",
+   "def": "Condition of being equal",
+   "ur": "برابری - ہمواری - یکسانیت - مساوات -",
+   "ex": []
+  },
+  {
+   "w": "Equalize",
+   "pron": "e-kwel-īz",
+   "pos": "v.t. & i.",
+   "def": "Make equal",
+   "ur": "ایک دوسرے کے برابر ہونا - ہموار کرنا - برابر کرنا - برابری پر کھیل ختم ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Equally",
+   "pron": "e-kwel-i",
+   "pos": "adv.",
+   "def": "In an equal degree",
+   "ur": "اسی قدر - یکساں - برابر برابر - ویسا ہی - اجتماعی -",
+   "ex": []
+  },
+  {
+   "w": "Equanimity",
+   "pron": "e-kwə-nim-iti",
+   "pos": "n.",
+   "def": "Evenness of mind or temper",
+   "ur": "سکون قلب - سلامت طبع - تحمل - استقلال -",
+   "ex": []
+  },
+  {
+   "w": "Equate",
+   "pron": "e-kwət",
+   "pos": "v.t.",
+   "def": "Treat as equivalent",
+   "ur": "مساوی تقسیم کرنا - برابر کرنا - مساوی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Equation",
+   "pron": "e-kwə-shən",
+   "pos": "n.",
+   "def": "Making equal",
+   "ur": "مساوی تقسیم - برابری - مساوات -",
+   "ex": []
+  },
+  {
+   "w": "Equator",
+   "pron": "e-kwə-tər",
+   "pos": "n.",
+   "def": "A great circle of the earth, equidistant from poles",
+   "ur": "خط استوا - خط استوائے فلکی - درمیانی خط - درمیانی دائرہ جو قطبین سے مساوی فاصلے پر ہے -",
+   "ex": []
+  },
+  {
+   "w": "Equatorial",
+   "pron": "e-kwə-to-riyəl",
+   "pos": "adj.",
+   "def": "Of near the equator",
+   "ur": "خط استوا کے متعلق - خط استوا کے نزدیک -",
+   "ex": []
+  },
+  {
+   "w": "Equerry",
+   "pron": "ek-wə-ri",
+   "pos": "n.",
+   "def": "Officer incharge of horses",
+   "ur": "میر اصطبل - گھوڑوں کا داروغہ - شاہی محل انگلستان کا ایک عہدہ دار -",
+   "ex": []
+  },
+  {
+   "w": "Equestrian",
+   "pron": "e-kwes-tri-ən",
+   "pos": "adj. & n.",
+   "def": "Of horse riding",
+   "ur": "شہ سواری کے بابت - گھوڑوں کے متعلق - چابک سوار - شہ سوار - سواری کے کرتب دکھانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Equiangular",
+   "pron": "ekwi-lan-gu-lər",
+   "pos": "adj.",
+   "def": "Of equal angles",
+   "ur": "برابر زاویے والے - مساوی الزاویہ -",
+   "ex": []
+  },
+  {
+   "w": "Equidistant",
+   "pron": "ekwi-des-tənt",
+   "pos": "adj.",
+   "def": "Separated by equal distance",
+   "ur": "برابر فاصلے والے - ہم فاصلہ -",
+   "ex": []
+  },
+  {
+   "w": "Equilateral",
+   "pron": "ekwi-lat-rəl",
+   "pos": "adj.",
+   "def": "Having all the sides equal",
+   "ur": "سب ضلع برابر - مساوی الاضلاع -",
+   "ex": []
+  },
+  {
+   "w": "Equilibrate",
+   "pron": "ek-wi-lib-rat",
+   "pos": "v.t. & n.",
+   "def": "Cause to balance, balance",
+   "ur": "توازن پیدا کرنا یا ہونا - ہم پلہ کرنا - ہم وزن ہونا - دو چیزوں کا وزن برابر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Equilibrium",
+   "pron": "ekwe-lib-ri-əm",
+   "pos": "n.",
+   "def": "State of balance",
+   "ur": "فیصلہ وغیرہ میں غیر جانبداری - برابری - مساوات -",
+   "ex": []
+  },
+  {
+   "w": "Equimultiple",
+   "pron": "ekwi-mult-iple",
+   "pos": "n.",
+   "def": "Number having a common factor with another",
+   "ur": "اعداد جن کا مضروب فیہ ایک ہو - قدر مشترک -",
+   "ex": []
+  },
+  {
+   "w": "Equinoctial",
+   "pron": "ek-wi-nok-ti-əl",
+   "pos": "adj. & n.",
+   "def": "Of equal day and night",
+   "ur": "منسوب بہ اعتدال - معتدل النہار - اعتدال اللیل و النہار کے قریب - اس نقطے کے قریب جہاں خط استوائی اور طریق الشمس کا تقاطع ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Equinox",
+   "pron": "ek-wi-noks",
+   "pos": "n.",
+   "def": "Time at which Sun crosses equator",
+   "ur": "وہ وقت جب آفتاب استوا کو قطع کرتا ہے اور دن اور رات برابر ہوتے ہیں - اعتدالین - نقطہ اعتدال -",
+   "ex": []
+  },
+  {
+   "w": "Equip",
+   "pron": "i-kwip",
+   "pos": "v.t.",
+   "def": "Furnish with requisites",
+   "ur": "ساز و سامان سے لیس کرنا - مسلح کرنا - تیار کرنا - فوج یا جہاز کو ٹھیک ٹھاک کرنا - درست کرنا - سجانا -",
+   "ex": []
+  },
+  {
+   "w": "Equipment",
+   "pron": "",
+   "pos": "n.",
+   "def": "Necessary provision",
+   "ur": "آراستگی - سجاوٹ - بناوٹ - ساز و سامان -",
+   "ex": []
+  },
+  {
+   "w": "Equipage",
+   "pron": "i-kwip-əj",
+   "pos": "n.",
+   "def": "Outfit for journey",
+   "ur": "رخت سفر - لوازمات سفر - لشکر کا ساز و سامان -",
+   "ex": []
+  },
+  {
+   "w": "Equipoise",
+   "pron": "ek-wi-poiz",
+   "pos": "n. & v.t.",
+   "def": "Equilibrium",
+   "ur": "دھڑا باندھنا - پاسنگ کرنا - ہم وزن - توازن - کسی ایک جانب مائل نہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Equipollent",
+   "pron": "ek-wi-pol-ənt",
+   "pos": "adj.",
+   "def": "Equal in power",
+   "ur": "مساوی قوت والے - ہم قوت -",
+   "ex": []
+  },
+  {
+   "w": "Equiponderant",
+   "pron": "ekwi-pon-də-rənt",
+   "pos": "adj. & n.",
+   "def": "Equally divided",
+   "ur": "ہم وزن - مساوی تقسیم کیا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Equiponderate",
+   "pron": "ek-wi-pon-də-rat",
+   "pos": "v.t.",
+   "def": "Counterbalance",
+   "ur": "ادھر کی کسر اُدھر نکال دینا - تعدیل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Equitable",
+   "pron": "ek-wit-əbl",
+   "pos": "adj.",
+   "def": "Fair, just",
+   "ur": "درست - واجبی - بلا رعایت - انصافاً جائز - منصفانہ -",
+   "ex": []
+  },
+  {
+   "w": "Equitation",
+   "pron": "ek-wi-tə-shən",
+   "pos": "n.",
+   "def": "Horsemanship",
+   "ur": "گھوڑے کی سواری - چابک سواری - شہ سواری -",
+   "ex": []
+  },
+  {
+   "w": "Equity",
+   "pron": "ek-wi-ti",
+   "pos": "n.",
+   "def": "Fairness",
+   "ur": "سچا دعویٰ - داد رسی - حق - انصاف - اصول عدالت جن سے قانون کی کوتاہی دور کی جاتی ہے - دعویٰ از روئے حق -",
+   "ex": []
+  },
+  {
+   "w": "Equivalence",
+   "pron": "ek-viv-ə-lens",
+   "pos": "n.",
+   "def": "Equality of value",
+   "ur": "ہم قدری - برابری - مساوات -",
    "ex": []
   }
  ],
