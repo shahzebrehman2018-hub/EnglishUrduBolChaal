@@ -1,5 +1,5 @@
 {
- "version": 247,
+ "version": 248,
  "sections": [
   {
    "id": "asbaq",
@@ -591927,6 +591927,1350 @@
    "pos": "n.",
    "def": "Sudden juncture demanding immediate action",
    "ur": "اتفاقی واقعہ - فوری ضرورت - فوری کاروائی یا عمل کی ضرورت -",
+   "ex": []
+  },
+  {
+   "w": "Emergent",
+   "pron": "e-mər-jənt",
+   "pos": "adj.",
+   "def": "Immediate",
+   "ur": "اشد ضروری -",
+   "ex": []
+  },
+  {
+   "w": "Emerods",
+   "pron": "emə-rod-z",
+   "pos": "n.",
+   "def": "Haemorrhoids",
+   "ur": "بواسیر - کے مسے - مسے -",
+   "ex": []
+  },
+  {
+   "w": "Emersion",
+   "pron": "e-mer-shən",
+   "pos": "n.",
+   "def": "Reappearance",
+   "ur": "پانی سے نکلنا - گرہن سے نکلنا - سورج - چاند - ستاروں کا دوبارہ ظاہر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Emery",
+   "pron": "e-mər-i",
+   "pos": "n.",
+   "def": "Coarse corundum for polishing",
+   "ur": "کرند - کریچ - ایک طرح کا نرم پتھر جس سے جلا دی جاتی ہے اور سلیاں بنائی جاتی ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Emetic",
+   "pron": "i-met-ik",
+   "pos": "adj. & n.",
+   "def": "Medicine that causes vomiting",
+   "ur": "قے آور دوا -",
+   "ex": []
+  },
+  {
+   "w": "Emigrant",
+   "pron": "e-mi-grant",
+   "pos": "adj. & n.",
+   "def": "Leaving one country for another",
+   "ur": "دوسرے دیس میں جانے والا - ترکِ وطن کرنے والا - ہجرت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Emigrate",
+   "pron": "emi-grat",
+   "pos": "v.t. & i.",
+   "def": "Change place of abode",
+   "ur": "ہجرت کرنا - اپنا وطن چھوڑنا - ترکِ وطن کرنا - دوسرے دیس میں جا بسنا -",
+   "ex": []
+  },
+  {
+   "w": "Emigration",
+   "pron": "emi-gra-shən",
+   "pos": "n.",
+   "def": "Leaving one country for another",
+   "ur": "ترکِ وطن - ہجرت - جلا وطنی - دوسرے ملک میں منتقل ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Eminence",
+   "pron": "emi-nəns",
+   "pos": "n.",
+   "def": "Distinguished superiority",
+   "ur": "چوٹی - بلندی - ناموری - بزرگی - امتیاز - توقیر - برتری - کارڈینل کا خطاب -",
+   "ex": []
+  },
+  {
+   "w": "Eminent",
+   "pron": "emi-nənt",
+   "pos": "adj.",
+   "def": "Exalted",
+   "ur": "قابلِ احترام - اعلیٰ - بزرگ - ممتاز - بلند -",
+   "ex": []
+  },
+  {
+   "w": "Emissary",
+   "pron": "em-is-ə-ri",
+   "pos": "n. & adj.",
+   "def": "Person sent on a mission",
+   "ur": "سفیر - ایلچی - قاصد - خبری یا جاسوسی کرنے والا - جاسوس - مخبر - بھیجا گیا -",
+   "ex": []
+  },
+  {
+   "w": "Emission",
+   "pron": "emi-shən",
+   "pos": "n.",
+   "def": "Giving off or out",
+   "ur": "انزال - اخراج - نکاس - جو شے خارج ہو -",
+   "ex": []
+  },
+  {
+   "w": "Emit",
+   "pron": "e-mit",
+   "pos": "v.t.",
+   "def": "Give out, send forth",
+   "ur": "نکلنا - نکالنا - جاری کرنا - چھوڑنا - صادر کرنا - رائج کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Emmet",
+   "pron": "em-it",
+   "pos": "n.",
+   "def": "Ant",
+   "ur": "مکوڑا - چیونٹی - چیونٹا -",
+   "ex": []
+  },
+  {
+   "w": "Emollient",
+   "pron": "i-mol-yent",
+   "pos": "adj. & n.",
+   "def": "That softens living animal texture",
+   "ur": "ملائم کرنے والی دوا - ملیں - کھال کو نرم کرنے والی مالش کی دوا -",
+   "ex": []
+  },
+  {
+   "w": "Emolument",
+   "pron": "e-mol-u-mənt",
+   "pos": "n.",
+   "def": "Salary",
+   "ur": "منافع - فائدہ - آمدنی - مشاہرہ -",
+   "ex": []
+  },
+  {
+   "w": "Emotion",
+   "pron": "e-mo-shən",
+   "pos": "n.",
+   "def": "Feeling",
+   "ur": "قومی احساس [؟] - ولولہ - جوشِ دل - جوش - جذبہ -",
+   "ex": []
+  },
+  {
+   "w": "Emotional",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جذباتی - جلد جوش میں آنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Emotionalism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جذبات کا اتباع - جذباتی مغلوبیت -",
+   "ex": []
+  },
+  {
+   "w": "Empale",
+   "pron": "em-pāl",
+   "pos": "v.t.",
+   "def": "Surround with a border",
+   "ur": "چوب بندی کرنا - باڑہ سے گھیرنا - سولی دینا -",
+   "ex": []
+  },
+  {
+   "w": "Empalement",
+   "pron": "em-pāl-mənt",
+   "pos": "n.",
+   "def": "Enclosed space",
+   "ur": "باڑا - گھیرا - ٹی [؟] - سولی -",
+   "ex": []
+  },
+  {
+   "w": "Empanel",
+   "pron": "im-pa-nəl",
+   "pos": "v.t. & n.",
+   "def": "Enter on panel",
+   "ur": "جیوری کی فہرست میں نام داخل کرنا - اہلِ جیوری میں مندرج کرنا - فہرست جیوری -",
+   "ex": []
+  },
+  {
+   "w": "Emperor",
+   "pron": "em-pə-rər",
+   "pos": "n.",
+   "def": "Sovereign",
+   "ur": "قیصر - فغفور - خاقان شہنشاہ - سلطان -",
+   "ex": []
+  },
+  {
+   "w": "Emphasis",
+   "pron": "em-fə-sis",
+   "pos": "n.",
+   "def": "Stress laid on certain words",
+   "ur": "تاکید - زور - دباؤ - تاکیدِ لفظی - کسی عبارت یا الفاظ پر خاص زور - کسی شے کی اہمیت -",
+   "ex": []
+  },
+  {
+   "w": "Emphasize",
+   "pron": "em-fə-sīz",
+   "pos": "v.t.",
+   "def": "Lay stress upon",
+   "ur": "کسی خاص واقعے کی اہمیت کو نمایاں کرنا - کسی خاص لفظ پر زور دینا -",
+   "ex": []
+  },
+  {
+   "w": "Emphatic",
+   "pron": "em-fə-tik",
+   "pos": "adj.",
+   "def": "Forcibly expressive",
+   "ur": "زور دار - پر زور - تاکید - مؤثر - قوی - پر معنی -",
+   "ex": []
+  },
+  {
+   "w": "Emphatically",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "پر زور طریقے پر -",
+   "ex": []
+  },
+  {
+   "w": "Empire",
+   "pron": "em-pir",
+   "pos": "n.",
+   "def": "Supreme and wide dominion",
+   "ur": "مملکت - قلمرو - حکومت - شہنشاہی - فرمانروائی -",
+   "ex": []
+  },
+  {
+   "w": "Empiric",
+   "pron": "em-pi-rik",
+   "pos": "adj.",
+   "def": "Based on experiment",
+   "ur": "تجربہ کار - تجرباتی - مشاہداتی -",
+   "ex": []
+  },
+  {
+   "w": "Empiricism",
+   "pron": "em-pi-ri-sizm",
+   "pos": "n.",
+   "def": "Belief in experiments",
+   "ur": "تجربہ کاری - تجربیت -",
+   "ex": []
+  },
+  {
+   "w": "Emplacement",
+   "pron": "im-plas-mənt",
+   "pos": "n.",
+   "def": "Situation, placing",
+   "ur": "توپیں رکھنے کا چبوترا - موقع محل -",
+   "ex": []
+  },
+  {
+   "w": "Emplane",
+   "pron": "im-plān",
+   "pos": "v.t. & i.",
+   "def": "Go or put in a plane",
+   "ur": "ہوائی جہاز میں سوار کرنا یا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Employ",
+   "pron": "im-ploy",
+   "pos": "v.t. & i.",
+   "def": "Use services of",
+   "ur": "روزگار سے لگانا - استعمال کرنا - کام میں لانا یا لگانا - کسی کی خدمات سے کام لینا - کسی کو اپنی خدمت میں رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Employer",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آجر - نوکر رکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Employee",
+   "pron": "im-ploy-ee",
+   "pos": "n.",
+   "def": "One who is employed",
+   "ur": "مزدور - نوکر - ملازم -",
+   "ex": []
+  },
+  {
+   "w": "Employment",
+   "pron": "im-ploy-mənt",
+   "pos": "n.",
+   "def": "Service, business",
+   "ur": "شغل - ملازمت - کاروبار - کام - دھندا - نوکری - چاکری - مستقل روزگار - پیشہ -",
+   "ex": []
+  },
+  {
+   "w": "Empoison",
+   "pron": "im-poi-zn",
+   "pos": "v.t.",
+   "def": "Put poison into",
+   "ur": "کان بھرنا - زہر آلود کرنا - زہر ملانا - کسی کے خلاف زہر اگلنا - کسی کو کسی کا مخالف کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Emporium",
+   "pron": "em-po-ri-əm",
+   "pos": "n.",
+   "def": "Centre of commerce",
+   "ur": "دوکان - تجارت گاہ - بازار - منڈی - دیساور -",
+   "ex": []
+  },
+  {
+   "w": "Empower",
+   "pron": "em-pow-ər",
+   "pos": "v.t.",
+   "def": "Authorise",
+   "ur": "مالک یا مختار کرنا - اختیار یا طاقت دینا -",
+   "ex": []
+  },
+  {
+   "w": "Empress",
+   "pron": "em-pres",
+   "pos": "n.",
+   "def": "Woman governing an empire, wife of emperor",
+   "ur": "ملکہ - سلطانہ - قیصرہ - شہنشاہ بیگم -",
+   "ex": []
+  },
+  {
+   "w": "Emptiness",
+   "pron": "emp-ti-nes",
+   "pos": "n.",
+   "def": "Being devoid of",
+   "ur": "خلا - کھوکھلا پن - خالی پن -",
+   "ex": []
+  },
+  {
+   "w": "Empty",
+   "pron": "emp-ti",
+   "pos": "adj. & n.",
+   "def": "Containing nothing",
+   "ur": "کھوکھلا - خالی - تہی - سنسان - بے مغز - بے معنی -",
+   "ex": []
+  },
+  {
+   "w": "Empty",
+   "pron": "emp-ti",
+   "pos": "v.t. & i.",
+   "def": "Remove contents of",
+   "ur": "دریا کا گرنا [؟] - انڈیلنا - تہی کرنا - خالی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Empty-handed",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خالی ہاتھ",
+   "ex": []
+  },
+  {
+   "w": "Empty-headed",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کوڑ مغز - بے مغز آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Empurple",
+   "pron": "em-purp-l",
+   "pos": "v.t.",
+   "def": "Redden",
+   "ur": "سرخ کرنا - ارغوانی کرنا - سرخ رنگنا -",
+   "ex": []
+  },
+  {
+   "w": "Empyreal-rean",
+   "pron": "em-pire-əl",
+   "pos": "adj.",
+   "def": "Of heaven",
+   "ur": "کرہ ناری کا - روشنی کا - فلکی - عرشی -",
+   "ex": []
+  },
+  {
+   "w": "Empyrean",
+   "pron": "em-pire-ən",
+   "pos": "n.",
+   "def": "Highest heaven",
+   "ur": "فلک الافلاک - عرش بریں - عرش -",
+   "ex": []
+  },
+  {
+   "w": "Emulate",
+   "pron": "em-u-lat",
+   "pos": "v.t.",
+   "def": "Imitate zealously",
+   "ur": "رشک کرنا - برابری کرنا - تقلید کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Emulation",
+   "pron": "em-ū-lā-shən",
+   "pos": "n.",
+   "def": "Rivalry",
+   "ur": "برابری - ریس - رشک - سباقت -",
+   "ex": []
+  },
+  {
+   "w": "Emulous",
+   "pron": "em-u-ləs",
+   "pos": "adj.",
+   "def": "Zealous, actuated by rivalry",
+   "ur": "حریف - رقیب - سبقت خواہ - ہمسری کا آرزو مند -",
+   "ex": []
+  },
+  {
+   "w": "Emulsion",
+   "pron": "em-ul-shən",
+   "pos": "n.",
+   "def": "Milky liquid with oil",
+   "ur": "دودھ کے رنگ کی روغنی دوا - شیرہ جو روغنی اشیا کے میل سے بنایا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Enable",
+   "pron": "in-a-bl",
+   "pos": "v.t.",
+   "def": "Empower",
+   "ur": "اختیار یا طاقت دینا - لائق یا قابل ہونا - مجاز کرنا - کسی کو کسی کام کے ذرائع مہیا کرنا - کام کے قابل بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Enact",
+   "pron": "in-akt",
+   "pos": "v.t.",
+   "def": "Ordain",
+   "ur": "تمثیل دکھانا - تدوین کرنا - قانون بنانا - حکم جاری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enactment",
+   "pron": "in-akt-mənt",
+   "pos": "n.",
+   "def": "Passing of law",
+   "ur": "قانون کا اجرا یا نفاذ - مسودہ قانون - کو قانون بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Enamel",
+   "pron": "in-am-əl",
+   "pos": "v.t.",
+   "def": "Adorn with varied colours",
+   "ur": "مینا کاری کرنا - مختلف رنگوں سے آراستہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enamour",
+   "pron": "in-am-ər",
+   "pos": "v.t.",
+   "def": "Inspire with love",
+   "ur": "گرویدہ کرنا - فریفتہ کرنا - شیفتہ کرنا - موہ لینا - لبھانا - مسحور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enamoured",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "گرویدہ - شیدا - مفتون -",
+   "ex": []
+  },
+  {
+   "w": "Encage",
+   "pron": "in-kaj",
+   "pos": "v.t.",
+   "def": "Put in a cage",
+   "ur": "اسیر کرنا - پنجرے یا قفس میں بند کرنا - قید کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Encamp",
+   "pron": "in-kamp",
+   "pos": "v.t. & i.",
+   "def": "Be in a camp, lodge",
+   "ur": "خیمہ زن ہونا - ڈیرہ ڈالنا - پڑاؤ ڈالنا - ڈیرہ یا لشکر ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Encampment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کیمپ گاہ - چھاؤنی - لشکر گاہ - پڑاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Encase",
+   "pron": "in-kas",
+   "pos": "v.t.",
+   "def": "Put into a case",
+   "ur": "لفافے میں ڈالنا - صندوق میں رکھنا - غلاف میں رکھنا - گھیرے میں رکھنا - کسی چیز کو اس کے خانے میں رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Encash",
+   "pron": "in-kash",
+   "pos": "v.t.",
+   "def": "Convert into cash",
+   "ur": "چیک یا ہنڈی کا روپیہ لینا - نوٹ کا چھلر لینا - ریزگاری لینا - خوردہ کرنا - نوٹ بھنانا -",
+   "ex": []
+  },
+  {
+   "w": "Encashment",
+   "pron": "in-kash-mənt",
+   "pos": "n.",
+   "def": "",
+   "ur": "سکارنا - چیک یا ہنڈی کا روپیہ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Encaustic",
+   "pron": "en-kaws-tik",
+   "pos": "adj. & n.",
+   "def": "Painting by burning",
+   "ur": "رنگ کی بھٹی میں ڈالنا - رنگ آمیز - مٹی کی چیزوں پر مومی رنگ چڑھانا - مٹ چھپا کا کام [؟] - کاسی کاری - آگ سے رنگ چڑھانا -",
+   "ex": []
+  },
+  {
+   "w": "Enchafe",
+   "pron": "en-chaf",
+   "pos": "v.t.",
+   "def": "Irritate",
+   "ur": "ستانا - دق کرنا - خفا کرنا - چھیڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Enchain",
+   "pron": "in-chan",
+   "pos": "v.t.",
+   "def": "Put in chains",
+   "ur": "پاجولاں کرنا - بیڑیاں ڈالنا - زنجیر سے جکڑنا - زنجیر سے مقید کرنا - جذبات یا توجہ کو قابو میں رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Enchant",
+   "pron": "in-chant",
+   "pos": "v.t.",
+   "def": "Bewitch, charm",
+   "ur": "دل موہ لینا - سحر کرنا - جادو کرنا - لبھانا - نہایت خوش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enchanter",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دل لبھانے والا - ساحر - دلبر - من موہن -",
+   "ex": []
+  },
+  {
+   "w": "Enchantment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جادو - سحر - دلفریبی - دلربائی -",
+   "ex": []
+  },
+  {
+   "w": "Encircle",
+   "pron": "in-sirk-il",
+   "pos": "v.t.",
+   "def": "Surround",
+   "ur": "احاطہ کرنا - حلقے میں لینا - محاصرہ کرنا - گھیرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enclasp",
+   "pron": "in-klâsp",
+   "pos": "v.t.",
+   "def": "Embrace",
+   "ur": "آغوش میں لینا - بغلگیر ہونا - لپٹا لینا - گلے لگا لینا -",
+   "ex": []
+  },
+  {
+   "w": "Enclose",
+   "pron": "in-klōz",
+   "pos": "v.t.",
+   "def": "Shut in",
+   "ur": "لفافے میں بند کرنا - باڑہ لگانا - احاطہ بندی کرنا - احاطہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enclosure",
+   "pron": "in-klōz-ər",
+   "pos": "n.",
+   "def": "Enclosed place",
+   "ur": "ملفوف کاغذات - احاطہ بندی - احاطہ - قطعہ اراضی کی احاطہ بندی -",
+   "ex": []
+  },
+  {
+   "w": "Enclothe",
+   "pron": "in-klōdh",
+   "pos": "v.t.",
+   "def": "Clothe",
+   "ur": "کپڑے پہنانا -",
+   "ex": []
+  },
+  {
+   "w": "Encloud",
+   "pron": "in-clowd",
+   "pos": "v.t.",
+   "def": "Envelop in cloud",
+   "ur": "ابر سے ڈھک جانا - ابر میں چھپ جانا -",
+   "ex": []
+  },
+  {
+   "w": "Encomiast",
+   "pron": "en-ko-mi-ast",
+   "pos": "n.",
+   "def": "Flatterer",
+   "ur": "ثنا خوان - مدح سرا - قصیدہ گو - بھاٹ - خوشامدی -",
+   "ex": []
+  },
+  {
+   "w": "Encomiastic",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مدحیہ - خوشامدانہ -",
+   "ex": []
+  },
+  {
+   "w": "Encomium",
+   "pron": "en-ko-mi-əm",
+   "pos": "n.",
+   "def": "High-flown praise",
+   "ur": "مدح - تحسین - تعریف - ثنا -",
+   "ex": []
+  },
+  {
+   "w": "Encompass",
+   "pron": "in-kum-pəs",
+   "pos": "v.t.",
+   "def": "Surround, contain",
+   "ur": "گھیر لینا - گھیرنا - احاطہ کرنا - شامل کرنا - محاصرہ کرنا - روک دینا -",
+   "ex": []
+  },
+  {
+   "w": "Encounter",
+   "pron": "in-kownt-ər",
+   "pos": "v.t. & i.",
+   "def": "Meet hostilely",
+   "ur": "مڈ بھیڑ - مقابلہ - لڑائی - جنگ و جدل - مجادلہ - اتفاقی ملاقات - دو چار ہونا - مقابلہ کرنا - لڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Encourage",
+   "pron": "en-kur-ij",
+   "pos": "v.t.",
+   "def": "Embolden",
+   "ur": "ہمت بندھانا - حوصلہ افزائی کرنا - جرأت دلانا - کسی کام کے کرنے پر آمادہ کرنا - سہارا دینا - حمایت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Encouragement",
+   "pron": "en-kur-ij-mənt",
+   "pos": "n.",
+   "def": "Assistance",
+   "ur": "ترغیب - حوصلہ افزائی - اعانت - حمایت - دلاسا - تسلی -",
+   "ex": []
+  },
+  {
+   "w": "Encroach",
+   "pron": "in-krōch",
+   "pos": "v.i.",
+   "def": "Intrude usurpingly",
+   "ur": "مداخلت بیجا کرنا - دخل دینا - اپنی حد سے تجاوز کرنا - غصب کرنا - محل ہونا [؟] -",
+   "ex": []
+  },
+  {
+   "w": "Encroachment",
+   "pron": "in-krōch-mənt",
+   "pos": "n.",
+   "def": "Usurpation",
+   "ur": "دست اندازی - قبضہ ناجائز - مداخلت بیجا -",
+   "ex": []
+  },
+  {
+   "w": "Encumber",
+   "pron": "in-kum-bər",
+   "pos": "v.t.",
+   "def": "Hamper",
+   "ur": "روکنا - اٹکانا - مزاحمت کرنا - حائل ہونا - حیران کرنا - متروض کرنا - قرضے کا بار ڈالنا - زیر بار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Encumbrance",
+   "pron": "in-kum-bər-əns",
+   "pos": "n.",
+   "def": "Annoyance",
+   "ur": "جھنجھٹ - بوجھ - مزاحمت - روک - رکاوٹ - جائیداد پر قرض کا بار - چھاتی پر پتھر - پاؤں کی بیڑی -",
+   "ex": []
+  },
+  {
+   "w": "Encyclopaedia",
+   "pron": "en-sī-klō-pe-dī-ə",
+   "pos": "",
+   "def": "Book giving information on all branches of knowledge",
+   "ur": "مجمع العلوم - قاموس العلوم - وہ کتاب جس میں علم و فنون کے متعلق جامع معلومات ہوں -",
+   "ex": []
+  },
+  {
+   "w": "End",
+   "pron": "end",
+   "pos": "n.",
+   "def": "Limit",
+   "ur": "اختتام - خاتمہ - آخر - انجام - انتہا - حد - کنارہ - سرا - آخری حصہ - ہلاکت - موت - نتیجہ - غرض - مقصد - علت غائی -",
+   "ex": []
+  },
+  {
+   "w": "At one's wits end",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حیران و ششدر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Is at the end of his tether",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حد مقدور تک کرنا - اس سے زیادہ نہ اس کے علم میں ہے نہ اختیار میں -",
+   "ex": []
+  },
+  {
+   "w": "Make both ends meet",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آمدنی اور خرچ برابر رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "To gain one's ends",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اپنے مقاصد کے حصول کے لیے -",
+   "ex": []
+  },
+  {
+   "w": "End",
+   "pron": "end",
+   "pos": "v.t. & i.",
+   "def": "Put an end to",
+   "ur": "ٹھکانے لگانا - ہلاک کرنا - ختم کرنا - تمام کرنا یا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "End up",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ختم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "To end in smoke",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کچھ نتیجہ نہ نکلنا - بے فائدہ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Endanger",
+   "pron": "in-dan-jər",
+   "pos": "v.t.",
+   "def": "Cause danger to",
+   "ur": "جوکھوں میں ڈالنا - خطرے میں ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Endear",
+   "pron": "in-der",
+   "pos": "v.t.",
+   "def": "Render dear",
+   "ur": "اپنے آپ کو کسی کی نظر میں مقبول بنانا - پیارا - لاڈلا یا عزیز بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Endearment",
+   "pron": "in-der-mənt",
+   "pos": "n.",
+   "def": "Being dear",
+   "ur": "شیفتگی - راز و نیاز - لگاؤ - پیار -",
+   "ex": []
+  },
+  {
+   "w": "Endeavour",
+   "pron": "in-dev-ər",
+   "pos": "n.",
+   "def": "Attempt",
+   "ur": "دوڑ دھوپ - جد و جہد - کوشش - سعی -",
+   "ex": []
+  },
+  {
+   "w": "Endeavour",
+   "pron": "in-dev-ər",
+   "pos": "v.t. & i.",
+   "def": "Strive after",
+   "ur": "جد و جہد یا دوڑ دھوپ کرنا - کوشش یا سعی کرنا - ہاتھ پاؤں مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Endemic, Endemical",
+   "pron": "en-dem-ik",
+   "pos": "adj. & n.",
+   "def": "Regularly found",
+   "ur": "کسی خاص قوم یا علاقہ کے متعلق - صفات جو کسی قوم یا علاقہ سے مخصوص ہوں - بیماری جو کسی خاص ملک میں مخصوص ہو -",
+   "ex": []
+  },
+  {
+   "w": "Endermic",
+   "pron": "en-dər-mik",
+   "pos": "adj.",
+   "def": "Acting on the skin",
+   "ur": "جلد پر اثر کرنے والی - جلدی -",
+   "ex": []
+  },
+  {
+   "w": "Ending",
+   "pron": "end-ing",
+   "pos": "n.",
+   "def": "Finish, last part",
+   "ur": "خاتمہ - آخر کار - کسی قصہ کا آخری جز -",
+   "ex": []
+  },
+  {
+   "w": "Endive",
+   "pron": "en-div",
+   "pos": "n.",
+   "def": "Species of chicory",
+   "ur": "کاسنی -",
+   "ex": []
+  },
+  {
+   "w": "Endless",
+   "pron": "end-les",
+   "pos": "adj.",
+   "def": "Eternal",
+   "ur": "ازلی - ابدی - غیر محدود - لامتناہی - لا انتہا - ہمیشہ رہنے والا - دائم و قائم -",
+   "ex": []
+  },
+  {
+   "w": "Endorse",
+   "pron": "in-dors",
+   "pos": "v.t.",
+   "def": "Write on the back of",
+   "ur": "ہنڈی یا چیک کی پشت پر لکھنا - پشت پر لکھنا - کسی رائے - بیان یا واقعہ کی تصدیق کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Endorsement",
+   "pron": "in-dors-mənt",
+   "pos": "n.",
+   "def": "Confirmation",
+   "ur": "تصدیق - فرد حساب یا چیک کی پشت کی تحریر - تصدیق ظہری - پشت پر فروخت کی تحریر -",
+   "ex": []
+  },
+  {
+   "w": "Endow",
+   "pron": "in-dow",
+   "pos": "v.t.",
+   "def": "Bequeath",
+   "ur": "وقف کرنا - بخشنا - دینا - مرحمت کرنا - حقوق و مراعات دینا - جہیز دینا - محاسن سے مزین کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Endowment",
+   "pron": "in-dow-mənt",
+   "pos": "n.",
+   "def": "Donation, bequeathal",
+   "ur": "چندہ - ہبہ - وقف - قابلیت - لیاقت - استعداد - عقل خدا داد -",
+   "ex": []
+  },
+  {
+   "w": "Endue",
+   "pron": "in-dū",
+   "pos": "v.t.",
+   "def": "Furnish",
+   "ur": "کپڑے پہنانا - عنایت کرنا - بخشنا - عطا کرنا - دینا - ملبوس کرنا - کسی شخص کو علم فن سے آراستہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Endurance",
+   "pron": "in-dūr-əns",
+   "pos": "n.",
+   "def": "Power of enduring",
+   "ur": "برداشت - صبر - بردباری - تحمل - تحمل کی قوت - پائیداری - استمرار - قیام -",
+   "ex": []
+  },
+  {
+   "w": "Endure",
+   "pron": "in-dūr",
+   "pos": "v.t. & i.",
+   "def": "Submit to, bear",
+   "ur": "گوارا کرنا - بھگتنا - برداشت کرنا - سہنا - جھیلنا - ضبط کرنا - دیرپا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Endurable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دیرپا - قابل ضبط - قابل برداشت -",
+   "ex": []
+  },
+  {
+   "w": "Endways-wise",
+   "pron": "end-was-viz",
+   "pos": "adv.",
+   "def": "End to end, with the end turned uppermost or foremost",
+   "ur": "کنارے کے رخ پر - اس سرے سے اس سرے تک - عمودی وضع سے -",
+   "ex": []
+  },
+  {
+   "w": "Enema",
+   "pron": "en-i-mā",
+   "pos": "n.",
+   "def": "Injection of liquid into the rectum",
+   "ur": "پچکاری - شافہ - حقنہ - عمل -",
+   "ex": []
+  },
+  {
+   "w": "Enemy",
+   "pron": "en-i-mi",
+   "pos": "n.",
+   "def": "Hostile person",
+   "ur": "مخالف فوج - دشمن - مخالف - حریف - مخالفت جہاز [؟] - مخالف قوم کا کوئی شخص - شیطان - ابلیس - خبیث - عزازیل -",
+   "ex": []
+  },
+  {
+   "w": "Energetic-al",
+   "pron": "en-er-ji-tik-cal",
+   "pos": "adj. & n.",
+   "def": "Vigorous",
+   "ur": "صاحب عمل - زبردست - پھرتیلا - چست چالاک - سرگرم - مستعد - متین - زور دار -",
+   "ex": []
+  },
+  {
+   "w": "Energise",
+   "pron": "en-ər-jīz",
+   "pos": "v.t. & i.",
+   "def": "Infuse energy into",
+   "ur": "کسی کام یا فرد میں روح پھونکنا - آمادہ عمل کر دینا - عمل کا جوش بھر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Energy",
+   "pron": "en-ər-ji",
+   "pos": "n.",
+   "def": "Force, vigour",
+   "ur": "استعداد - ہمت - عزم - طاقت - قوت - زور - سرگرمی - عمل -",
+   "ex": []
+  },
+  {
+   "w": "Conservation of energy",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "قوت کا تحفظ -",
+   "ex": []
+  },
+  {
+   "w": "Enervate",
+   "pron": "en-ər-vāt",
+   "pos": "v.t.",
+   "def": "Weaken",
+   "ur": "ضعیف و ناتواں کرنا - کمزور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enervation",
+   "pron": "en-ər-vā-shən",
+   "pos": "n.",
+   "def": "Weakness",
+   "ur": "ضعف - کمزوری -",
+   "ex": []
+  },
+  {
+   "w": "Enface",
+   "pron": "en-fās",
+   "pos": "v.t.",
+   "def": "Write, stamp on bill",
+   "ur": "بل وغیرہ پر لکھنا - چھاپنا یا مہر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enfeeble",
+   "pron": "in-fē-bl",
+   "pos": "v.t.",
+   "def": "Make feeble",
+   "ur": "دبلا کرنا - کمزور کرنا - ضعیف ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Enfeeblement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کمزوری - ضعف -",
+   "ex": []
+  },
+  {
+   "w": "Enfilade",
+   "pron": "en-fi-lad",
+   "pos": "n. & v.t.",
+   "def": "Gun fire",
+   "ur": "ایک سرے سے دوسرے سرے تک سب صاف کر دینا - گولہ باری کرنا - ایسی گولہ باری جو ایک سرے سے دوسرے سرے تک دشمن کا صفایا کر دے -",
+   "ex": []
+  },
+  {
+   "w": "Enfold",
+   "pron": "in-fōld",
+   "pos": "v.t.",
+   "def": "Clasp",
+   "ur": "عبور کرنا - دبانا - تہ کرنا - بغل گیر ہونا - لپٹانا -",
+   "ex": []
+  },
+  {
+   "w": "Enforce",
+   "pron": "in-fors",
+   "pos": "v.t.",
+   "def": "Urge",
+   "ur": "جاری کرنا - نافذ کرنا - جبر کرنا - زبردستی کرنا - مجبور کرنا - عمل درآمد کرانا - تعمیل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enforcement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عمل درآمد - تعمیل - نفاذ - اجرا -",
+   "ex": []
+  },
+  {
+   "w": "Enframe",
+   "pron": "in-frām",
+   "pos": "v.t.",
+   "def": "Set in frame",
+   "ur": "تصویر وغیرہ کو چوکھٹے میں لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Enfranchise",
+   "pron": "in-fran-chiz",
+   "pos": "v.t.",
+   "def": "Admit to electoral right",
+   "ur": "آزاد کرنا - رہا کرنا - حق رائے دہی دینا - فہرست رائے دہندگان میں شریک کرنا - حقوق بلدیت ادا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enfranchisement",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "رائے دہی کا حق -",
+   "ex": []
+  },
+  {
+   "w": "Engage",
+   "pron": "in-gaj",
+   "pos": "v.t. & i.",
+   "def": "Bind, hire, pledge",
+   "ur": "معاہدہ کرنا - قول و قرار کرنا - نسبت یا منگنی کرنا - نوکر رکھنا - ملازم رکھنا - مائل کرنا - متوجہ کرنا - خدمت لینا - فوج کو لڑانا - بر سر پیکار ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Engagement",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وعدہ - اقرار - عہد و پیمان - معروفیت - منگنی - نسبت - پابندی - ذمہ داری -",
+   "ex": []
+  },
+  {
+   "w": "Engaging",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خوش ادا - دلکش - دلآویز - دلفریب -",
+   "ex": []
+  },
+  {
+   "w": "Engender",
+   "pron": "in-jin-der",
+   "pos": "v.t.",
+   "def": "Beget, bring about",
+   "ur": "وجود میں لانا - حاضر کرنا - پیدا کرنا - بچہ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Engine",
+   "pron": "en-jin",
+   "pos": "n.",
+   "def": "Mechanical contrivance",
+   "ur": "انجن - کل - ہتھیار - آلہ حرب - اوزار -",
+   "ex": []
+  },
+  {
+   "w": "Engineer",
+   "pron": "en-ji-nyer",
+   "pos": "n.",
+   "def": "One who designs and constructs",
+   "ur": "انجینئر - ماہر فن - معمار - کل ساز - عمارات، پل، نہر بنانے والا - مہندس -",
+   "ex": []
+  },
+  {
+   "w": "Engineer",
+   "pron": "en-ji-nyer",
+   "pos": "v.t.",
+   "def": "Construct",
+   "ur": "تعمیری منصوبہ بنانا - انجینئر کا کام کرنا - تعمیر کرنا - بنانا - (بول چال) بروئے کار لانا - تدبیر کرنا - چارہ کار کرنا - منصوبہ بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Engineering",
+   "pron": "en-ji-nyer-ing",
+   "pos": "n.",
+   "def": "Art of making things",
+   "ur": "کل سازی کا علم - تعمیری علم - انجینئری -",
+   "ex": []
+  },
+  {
+   "w": "Engineery",
+   "pron": "en-ji-nyeri",
+   "pos": "u.",
+   "def": "Engines, machinery",
+   "ur": "توپ خانے کا اہتمام - مشینیں، کائیں وغیرہ [؟] -",
+   "ex": []
+  },
+  {
+   "w": "English",
+   "pron": "ing-glish",
+   "pos": "adj. & n.",
+   "def": "Of England",
+   "ur": "انگریز - انگریزی - انگریزی زبان - انگلستان کا -",
+   "ex": []
+  },
+  {
+   "w": "The king's English",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ٹکسالی انگریزی زبان - فصیح انگریزی زبان -",
+   "ex": []
+  },
+  {
+   "w": "Engraft",
+   "pron": "in-grâft",
+   "pos": "v.t.",
+   "def": "Insert scion of one tree into another",
+   "ur": "پیوند باندھنا - قلم لگانا - دل میں کسی عقیدے کو بٹھانا - شامل کرنا - اضافہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Engrain",
+   "pron": "in-grān",
+   "pos": "v.t.",
+   "def": "Cause dye to sink deeply",
+   "ur": "گہرا رنگ چڑھانا -",
+   "ex": []
+  },
+  {
+   "w": "Engrave",
+   "pron": "in-grāv",
+   "pos": "v.t.",
+   "def": "Inscribe",
+   "ur": "کھودنا - کندہ کرنا - قلم کاری کرنا - نقاشی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "An engraved rogue",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چھپا ہوا بدمعاش -",
+   "ex": []
+  },
+  {
+   "w": "Engraving",
+   "pron": "in-grāv-ing",
+   "pos": "n.",
+   "def": "Inscription",
+   "ur": "کندہ کی ہوئی تصویر - کندہ کاری - نقاشی -",
+   "ex": []
+  },
+  {
+   "w": "Engross",
+   "pron": "in-grōs",
+   "pos": "v.t.",
+   "def": "Write in large letters",
+   "ur": "جلی خط میں لکھنا - بڑے حروف میں لکھنا - سب کا سب خرید لینا - پورا ڈھیر خریدنا - منہمک ہونا - کسی کی توجہ جذب کر لینا -",
+   "ex": []
+  },
+  {
+   "w": "Engulf",
+   "pron": "in-gulf",
+   "pos": "v.t.",
+   "def": "Plunge into",
+   "ur": "نگلنا - جذب کرنا - خلیج یا خندق میں دھکیل دینا -",
+   "ex": []
+  },
+  {
+   "w": "Enhance",
+   "pron": "in-hâns",
+   "pos": "v.t.",
+   "def": "Heighten",
+   "ur": "قدر بڑھانا - زیادہ کرنا - گراں کرنا - مول بڑھانا - اضافہ کرنا - سنگین کرنا - سخت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enhancement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بڑھوتری - زیادتی - بیشی - اضافہ -",
+   "ex": []
+  },
+  {
+   "w": "Enigma",
+   "pron": "in-igmâ",
+   "pos": "n.",
+   "def": "Riddle, puzzle",
+   "ur": "چیستان - پہیلی - معمہ - پیچیدہ بات - ایسی بات یا شخص جو سمجھ میں نہ آئے -",
+   "ex": []
+  },
+  {
+   "w": "Enigmatic",
+   "pron": "in-igmə-tik",
+   "pos": "adj.",
+   "def": "Puzzling",
+   "ur": "معمے کی طرح کا - پیچیدہ - دقیق - رمز آمیز -",
+   "ex": []
+  },
+  {
+   "w": "Enjoin",
+   "pron": "in-join",
+   "pos": "v.t.",
+   "def": "Command, impose",
+   "ur": "تاکید کرنا - حکم دینا - ہدایت جاری کرنا - مجبور کرنا - نصیحت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enjoy",
+   "pron": "in-joi",
+   "pos": "v.t.",
+   "def": "Take delight",
+   "ur": "عیش کرنا - خوش ہونا - مزے کرنا - لطف اٹھانا -",
+   "ex": []
+  },
+  {
+   "w": "Enjoyment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "استفادہ - لذت - خوشی - حظ - لطف -",
+   "ex": []
+  },
+  {
+   "w": "Enlarge",
+   "pron": "in-larj",
+   "pos": "v.t. & i.",
+   "def": "Increase, extend",
+   "ur": "وسیع کرنا - بڑا کرنا - بڑھانا - کشادہ کرنا - حجم بڑھانا - چھوڑنا - رہا کرنا - آزاد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Enlargement",
+   "pron": "in-larj-ment",
+   "pos": "n.",
+   "def": "Extension",
+   "ur": "وسعت - کشادگی - توسیع - پھیلاؤ - کلام کی طوالت - طول کلاسی [؟] -",
+   "ex": []
+  },
+  {
+   "w": "Enlighten",
+   "pron": "in-līt-n",
+   "pos": "v.t.",
+   "def": "Give light to",
+   "ur": "واقف کرنا - منور کرنا - روشن کرنا - چمکانا - معلوم کرانا - تربیت کرنا - سکھانا - ذہن نشین کرنا - روشن خیال بنانا - کسی کے لیے مشعل راہ بننا -",
+   "ex": []
+  },
+  {
+   "w": "Enlighten",
+   "pron": "in-līt-n",
+   "pos": "adj.",
+   "def": "Blessed",
+   "ur": "صاحب کمال - اہل بصیرت - اہل دل -",
+   "ex": []
+  },
+  {
+   "w": "Enlightment",
+   "pron": "in-lit-mənt",
+   "pos": "n.",
+   "def": "Shedding of light",
+   "ur": "روشن خیال - تہذیب نفس - تربیت - بصیرت -",
+   "ex": []
+  },
+  {
+   "w": "Enlist",
+   "pron": "in-list",
+   "pos": "v.t. & i.",
+   "def": "Engage (for military service)",
+   "ur": "بھرتی کرنا - نوکر رکھنا - رجسٹر میں نام چڑھانا - اشخاص - علوم یا قوتوں فطرت سے امداد لینا -",
+   "ex": []
+  },
+  {
+   "w": "Enlistment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تائید - رجسٹر میں اندراج - بھرتی -",
+   "ex": []
+  },
+  {
+   "w": "Enliven",
+   "pron": "in-līv-n",
+   "pos": "v.t.",
+   "def": "Brighten",
+   "ur": "ہمت دلانا - روشن کرنا - جان ڈالنا - روح پھونکنا - زندگی پیدا کرنا - تجارت وغیرہ کو فروغ دینا -",
+   "ex": []
+  },
+  {
+   "w": "En masse",
+   "pron": "in-mas",
+   "pos": "adv.",
+   "def": "Collectively",
+   "ur": "اکٹھا - مجموعی طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Enmity",
+   "pron": "en-miti",
+   "pos": "n.",
+   "def": "State of hostility",
+   "ur": "مخالفت - عداوت - دشمنی - خصومت - نفرت -",
    "ex": []
   }
  ],
