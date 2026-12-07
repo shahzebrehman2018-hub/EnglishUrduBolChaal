@@ -1,5 +1,5 @@
 {
- "version": 273,
+ "version": 274,
  "sections": [
   {
    "id": "asbaq",
@@ -776902,6 +776902,6279 @@
    "pron": "",
    "pos": "n.f. (A)",
    "def": "A great slayer; a killer; a very beautiful woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتل",
+   "roman": "qatl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Slaughter; killing; homicide; murder, assassination; massacre; execution; bloodshed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتلِ انسان",
+   "roman": "qatl-ĕ insān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Homicide; murder.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتلِ برادر",
+   "roman": "qatl-ĕ barādar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Fratricide.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتلِ پدر",
+   "roman": "qatl-ĕ pidar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Patricide.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتلِ سلطان",
+   "roman": "qatl-ĕ sulṭān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Regicide.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتلِ عام",
+   "roman": "qatl-ĕ 'āmm",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "General massacre.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتلِ عمد",
+   "roman": "qatl-ĕ 'amd",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Wilful murder; homicide.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتل گاہ",
+   "roman": "qatl gāh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A place of slaughter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتلِ مادر",
+   "roman": "qatl-ĕ mādar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Matricide.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتلا",
+   "roman": "qatlā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A piece; a slice; a cutlet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتیل",
+   "roman": "qatil",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Killed; murdered.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قحبہ",
+   "roman": "qaḥbah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A whore; a prostitute.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قحط",
+   "roman": "qaḥṭ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Famine; dearth; scantiness; scarcity; failure of the harvest; want; lack; drought.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قحط پڑنا",
+   "roman": "qaḥṭ paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Appearance of famine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قحط زدہ",
+   "roman": "qaḥṭ zadah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Famine-stricken; famished; starving; overwhelmed with dearth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قحط سالی",
+   "roman": "qaḥṭ sālī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Famine; drought; dearth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قد",
+   "roman": "qadd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Stature; size; height; figure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدِ آدم",
+   "roman": "qadd-ĕ ādam",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of the height of man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قد آور",
+   "roman": "qadd āwar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Tall, commanding stature.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قد و قامت",
+   "roman": "qadd-ŏ qāmat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Stature; figure (of a person); build; personal appearance; posture.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدامت",
+   "roman": "qadāmat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Antiquity; priority; ancientness; seniority; excellence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدامت پسند",
+   "roman": "qadāmat pasand",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Conservative; averse to change and progress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدح",
+   "roman": "qadaḥ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A goblet; glass; bowl; cup.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدح کش، خوار، نوش",
+   "roman": "qadaḥ kash, khwār, nosh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A debauchee; a libertine; a drunkard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدح",
+   "roman": "qadḥ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Refutation; reproach; satire; lampoon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدح کرنا",
+   "roman": "qadḥ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To refute; to cross question.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدر",
+   "roman": "qadr",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Dignity; honour; rank; merit; position; fate; destiny; price; value; importance; quantity; size; measure; worth; portion; appreciation; estimation; bulk; degree.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدر دان",
+   "roman": "qadr dān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One who gives due appreciation; an appreciator; one who knows the worth of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدر دانی",
+   "roman": "qadr dānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Appreciation of merit; due regard to the worth (of); patronage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدر شناس",
+   "roman": "qadr shinās",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Knowing the worth of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدرِ مشترک",
+   "roman": "qadr-ĕ mushtarak",
+   "pron": "",
+   "pos": "n.",
+   "def": "Common value.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدر و منزلت",
+   "roman": "qadr-ŏ-manzilat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Rank; dignity; honour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدرت",
+   "roman": "qudrat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Power; vigour; ability; potency; force; authority; divine power; omnipotence; the creation; the universe; nature.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدرت رکھنا",
+   "roman": "qudrat rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have the power (of or over); to be able (to).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدرتی",
+   "roman": "qudratī",
+   "pron": "",
+   "pos": "adj. (A&P)",
+   "def": "Natural; divine; not made or produced by man; inhabited.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدرتی اسباب",
+   "roman": "qudratī asbāb",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Natural causes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدرتی علامات",
+   "roman": "qudratī 'alāmātī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Natural features; phenomena.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدرے",
+   "roman": "qadre",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Somewhat; a little; in some measure; to some extent; partially.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدس، قدوس",
+   "roman": "quds, qudus",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Holiness; sanctity; Jerusalem; the angel Gabriel. adj. Holy; pure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدسی",
+   "roman": "qudsī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Holy. n.m. The angel Gabriel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدسیہ",
+   "roman": "qudsiyyah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Holy; celestial.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدغن",
+   "roman": "qadghan",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Prohibition; injunction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدغن کرنا، لگانا",
+   "roman": "qadghān karnā, lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To prohibit; to enjoin; to forbid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدم",
+   "roman": "qadam",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A pace; a step; a footstep; a foot; sole of the foot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدم اکھڑنا",
+   "roman": "qadam ukhaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be unable to walk properly; not to be able to bear the strains; to retreat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدم بقدم",
+   "roman": "qadam baqadam",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Step by step; by degrees; slowly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدم بوس",
+   "roman": "qadam bos",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Showing respect; prostrating.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدم بوسی",
+   "roman": "qadam bosī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Kissing the feet; obeisance; homage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدم چھونا",
+   "roman": "qadam chhūnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To show respect by touching the feet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدم رنجہ فرمانا",
+   "roman": "qadam ranjah farmānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take the trouble of coming.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدم قدم پر",
+   "roman": "qadam qadam par",
+   "pron": "",
+   "pos": "adv.",
+   "def": "At every step.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدم لینا",
+   "roman": "qadam lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To acknowledge the superiority (of); to show respect (to); to keep pace.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدم",
+   "roman": "qidam",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Antiquity; oldness; eternity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدماء",
+   "roman": "qudamā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(Plu. of قدیم qadīm) The ancients.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدمچہ",
+   "roman": "qadamchah",
+   "pron": "",
+   "pos": "n.m. (A&P)",
+   "def": "A footboard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدوس",
+   "roman": "quddūs",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Holy; pure; an epithet of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدوم",
+   "roman": "qudūm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Arrival; approach; accession; advent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدوم میمنت لزوم",
+   "roman": "qudūm-ĕ-maimanat luzūm",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Auspicious arrival (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدیر",
+   "roman": "qadīr",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Powerful; an epithet of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدیم",
+   "roman": "qadīm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Old; ancient; antiquated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قدیمی",
+   "roman": "qadīmī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Old; ancient; former; bygone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرابا دین",
+   "roman": "qarābā dīn",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Materia medica; pharmacopoeia; compounded medicines; antidote.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرابت",
+   "roman": "qarābat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Relationship; nearness; kin; vicinity; connections; affinity; kindred.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرابت دار",
+   "roman": "qarābat dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A kinsman; a relative.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرابت داری",
+   "roman": "qarābat dārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Relationship; affinity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرابتی",
+   "roman": "qarābatī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Related to; akin; relative. n.m. A relative; a relation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرابہ",
+   "roman": "qarābah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A large glass; a jar, a bottle; a flagon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرابین",
+   "roman": "qarābīn",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "A carbine; a short light musket.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرأت",
+   "roman": "qir'at",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Pronunciation; reading.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرار",
+   "roman": "qarār",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Residence; settling; resting; permanence; rest; repose; patience; tranquillity; firmness; stability; steadiness; consistency; quietness; satisfaction; waiting; fixedness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرار آنا",
+   "roman": "qarār ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be at rest or ease; to become still or quiet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرار پانا",
+   "roman": "qarār pānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be tranquil; to receive satisfaction; to grow calm; to be agreed upon; to be decided.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرار داد",
+   "roman": "qarār dād",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Resolution; engagement; agreement; contract; settlement; confirmation; convention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قراردادِ مقاصد",
+   "roman": "qarār dād-ĕ maqāṣid",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Objectives resolution; containing objects to be achieved; statement of objects and reasons.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرار دینا",
+   "roman": "qarār denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To establish; to settle; to decide; to admit; to determine; to adjudge; to resolve.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرار واقعی",
+   "roman": "qarār wāqa'ī",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Positively; definitely; rightly; accurately; affectionately; effectually; truly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قراقر",
+   "roman": "qarāqur",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Grumbling (of the bowels); colic pain; griping.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قران",
+   "roman": "qirān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Conjunction of the planets; contiguity; nearness in time; neighbourhood; kindred.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرآن",
+   "roman": "qurān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Revealed book of the Muslims.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرآن اٹھانا",
+   "roman": "qurān uṭhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To swear by the Quran; to take an oath on the Quran.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قراول",
+   "roman": "qarāwal",
+   "pron": "",
+   "pos": "n.m. (T)",
+   "def": "Advanced guard of an army; a sentinel; a picket; a gunner; a hunter; a game-keeper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرائن",
+   "roman": "qarā'in",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قرینہ qarīnah) Conditions; circumstances; conjectures; presumptions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرب",
+   "roman": "qurb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Vicinity; proximity; nearness; relationship; kindred; neighbourhood; approach.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرب و جوار",
+   "roman": "qurb-ŏ jawār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Environs; suburbs; vicinity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قربان",
+   "roman": "qurbān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A sacrifice; victim; an offering; the sling of a quiver.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قربان گاہ",
+   "roman": "qurbān gāh",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "An altar; a place for offering sacrifice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قربانی",
+   "roman": "qurbānī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A sacrifice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قربانی کا بکرا",
+   "roman": "qurbānī kā bakrā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Scapegoat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قربت",
+   "roman": "qurbat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Nearness; relationship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قربیٰ",
+   "roman": "qurbā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Affinity; relationship; near relation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرحہ",
+   "roman": "qarḥah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A wound; a sore; an ulcer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرشی",
+   "roman": "qarashī, qarshī",
+   "pron": "",
+   "pos": "",
+   "def": "See قریشی quareshī.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرص",
+   "roman": "qurṣ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The disc of the sun or moon; an orb; a round loaf of bread; a tablet; a pallet; a ball of paste; a wafer; a small silver coin worth about two annas.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرض",
+   "roman": "qarẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A debt; a loan; money borrowed at interest; credit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرض اٹھانا، لینا",
+   "roman": "qarẓ uṭhānā, lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To borrow; to take a loan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرض چکانا",
+   "roman": "qarẓ chukānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pay off a debt; to discharge a debt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرضِ حسنہ",
+   "roman": "qarẓ-ĕ ḥasanah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The better kind of loan; loan without interest and repayable when the debtor is in a position to repay.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرض خواہ",
+   "roman": "qarẓ khwāh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A creditor; one who gives a loan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرض دار",
+   "roman": "qarẓ dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A debtor; one in debt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرض دہندہ",
+   "roman": "qarẓ dihindah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A lender; one who lends money.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرضہ",
+   "roman": "qarẓah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A loan; a debt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرطاس",
+   "roman": "qirṭās",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Paper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرطاسِ ابیض",
+   "roman": "qirṭās-ĕ abyaz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "White paper; blank paper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرعہ",
+   "roman": "qur'ah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Die; a cast or throw of dice; a wager; drawing lots; a raffle; a ballot; a petty lottery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرعہ اندازی",
+   "roman": "qur'ah andāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Division by lots.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرعہ ڈالنا",
+   "roman": "qur'ah ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To draw lots; to divide by lots.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرق",
+   "roman": "qurq",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Attached; forfeited; confiscated; distrained. n.m. An embargo; confiscation; seizure; attaching; enclosure; hinderance; prevention of access.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرق امین",
+   "roman": "qurq amīn",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A bailiff.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرقی",
+   "roman": "qurqī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Attachment; seizure; confiscation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرقی نامہ",
+   "roman": "qurqī nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A warrant of attachment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرمز",
+   "roman": "qirmiz",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Crimson; cochineal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرمزی",
+   "roman": "qirmizī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Crimson coloured; scarlet; red.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرن",
+   "roman": "qarn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An age; a period of 10 to 120 years; conjunction of the planets; horn (of an animal).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرنا، قرنائی",
+   "roman": "qarnā, qarnā'ī",
+   "pron": "",
+   "pos": "n.f. (A&P)",
+   "def": "A trumpet; a horn (musical); a bugle; a clarion; a cornet; clarionet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرنبیق",
+   "roman": "qaranbīq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An elembic; a still; a retort.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرنفل",
+   "roman": "qaranfal",
+   "pron": "",
+   "pos": "n.m. (G)",
+   "def": "A clove.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرولی",
+   "roman": "qaraulī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A hunting knife; a picquet; grand guard; a hunt; a chase.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قریب",
+   "roman": "qarīb",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Near; adjacent; relative; akin; neighbouring; approaching; drawing near. adv. Almost; about; near.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قریب الاختتام",
+   "roman": "qarīb-ul-ikhtitām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Near the end; on the point of completion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قریب الفہم",
+   "roman": "qarīb-ul-fahm",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Within the reach of understanding; comprehensive; conceivable; comprehensible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قریب مرگ",
+   "roman": "qarīb marg",
+   "pron": "",
+   "pos": "adj.",
+   "def": "On the point of death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "عن قریب",
+   "roman": "'an qarīb",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Very soon; shortly; nearly; in the near future; imminent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قریباً",
+   "roman": "qarīban",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Shortly; in a short while; nearly; approximately; close upon; about.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قریش",
+   "roman": "quraish",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A famous tribe of Arabia to which the Holy Prophet belonged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قریشی",
+   "roman": "Quareshī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Belonging to the tribe of قریش Quraish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرین",
+   "roman": "qarīn",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Connected; adjoining; akin; next; contiguous; allied. n.m. Associate; friend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرینِ قیاس",
+   "roman": "qarīn-ĕ qayās",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Conceivable; believable; within the range of possibility.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرینِ مصلحت",
+   "roman": "qarīn-ĕ maṣlaḥat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Advisable; proper; expedient.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرینہ",
+   "roman": "qarīnah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Context; symmetry; conjecture; similarity; analogy; connection; regularity; order; arrangement; manner; cause; way, mode; system.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قرینے سے لگانا، کرنا",
+   "roman": "qarīnah se lagānā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To put in order; to arrange; to do things in a systematical way.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قریہ",
+   "roman": "qaryah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A village; a town.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قزاق",
+   "roman": "qazzāq",
+   "pron": "",
+   "pos": "n.m. (T)",
+   "def": "A robber; a free-booter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قزاقِ اجل",
+   "roman": "qazzāq-ĕ ajal",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The angel of death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قزاقی",
+   "roman": "qazzāqī",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "The profession of a robber; robbery; free-booting; brigandage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قزلباش",
+   "roman": "qizlbāsh",
+   "pron": "",
+   "pos": "n.m. (T)",
+   "def": "An Irani soldier, so-called because they wore red cap, as a distinctive mark.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسام",
+   "roman": "qassām",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A divider; a distributor; an apportioner.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسامِ ازل",
+   "roman": "qassām-ĕ azal",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قساوت",
+   "roman": "qasāwat",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Cruelty; grief; anguish; pain; chagrin; hardness; anxiety; melancholy; stinginess.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قساوتِ قلبی",
+   "roman": "qasāwat-ĕ qalbī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Hardness of heart; hard-heartedness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسط",
+   "roman": "qisṭ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Instalment; portion; partition; tax; dividend; justice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسط باندھنا",
+   "roman": "qisṭ bāndhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pay instalment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسط بندی",
+   "roman": "qisṭ bandī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Settling payment by instalment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسط کرنا",
+   "roman": "qisṭ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To agree to pay by instalments.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسم",
+   "roman": "qasam",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An oath.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسم توڑنا",
+   "roman": "qasam toṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To violate an oath; to perjure oneself; to abjure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسم دینا",
+   "roman": "qasam denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To adjure; to put one under an oath; to administer an oath.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسم دلانا",
+   "roman": "qasam dilānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make one swear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسم کھانا",
+   "roman": "qasam khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To swear; to take an oath.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسم لینا",
+   "roman": "qasam lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To administer an oath.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسما قسمی",
+   "roman": "qasmā qasmī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Swearing on both sides; swearing both parties.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسم",
+   "roman": "qism",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Division; part; portion; kind; sort; species; description; nature.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسم وار",
+   "roman": "qism wār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Classified; according to the description or quality of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت",
+   "roman": "qismat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Fate; fortune; lot; destiny; share; portion; district; division; section; head; category; part; distribution.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت آزمائی",
+   "roman": "qismat āzmā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Trying one's luck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت الٹ جانا، پلٹ جانا، پھر جانا",
+   "roman": "qismat ulaṭ jānā, palaṭ jānā, phir jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To come under an unlucky star; to fall into adversity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت پھرنا، جاگنا، چمکنا",
+   "roman": "qismat phirnā, jāgnā, chamaknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be fortunate or prosperous; to be in luck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت سے",
+   "roman": "qismat se",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Fortunately; luckily; by chance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت کا دھنی",
+   "roman": "qismat kā dhanī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fortunate; a lucky person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت کا لکھا",
+   "roman": "qismat kā likhā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Apportioned by destiny; as destined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت کا ہیٹا",
+   "roman": "qismat kā heṭā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "An unfortunate person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت لڑنا",
+   "roman": "qismat laṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have favourable chances; to have a run of luck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت والا",
+   "roman": "qismat wālā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fortunate; lucky; prosperous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمت پذیر",
+   "roman": "qismat pazīr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Divisible; that which can be divided.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسمیہ",
+   "roman": "qasmiyyah",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "On an oath; under an oath.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسیس",
+   "roman": "qissīs",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A Christian priest; a bishop; a presbyter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قسیم",
+   "roman": "qasīm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "One who distributes; one who divides.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قشر",
+   "roman": "qishr, qashr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Peel; skin; bark; husk; rind; shell; crust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قشقہ",
+   "roman": "qashqah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A mark made by Hindus on their forehead indicating the sect to which they belong.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصاب",
+   "roman": "qaṣṣāb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A butcher.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصابہ",
+   "roman": "qaṣābah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A handkerchief tied round the head by women.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصابہ",
+   "roman": "qaṣṣābah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A female butcher.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصاص",
+   "roman": "qiṣāṣ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The law of retaliation; punishment for murder.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصاص لینا",
+   "roman": "qiṣāṣ lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To retaliate; to punish appropriately; to punish with life-taking.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصائد",
+   "roman": "qaṣā'id",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قصیدہ qaṣīdah) Laudatory poems; odes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصائی",
+   "roman": "qaṣā'ī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A butcher; a merciless person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصباتی",
+   "roman": "qaṣbātī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Belonging to a قصبہ qaṣbah; urban.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصبہ",
+   "roman": "qaṣbah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A small town; (plu. قصبات qaṣbāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصد",
+   "roman": "qaṣd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Intention, design; aim; object; resolve; inclination; purpose; project; attempt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصد کرنا",
+   "roman": "qaṣd karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To intend; to resolve; to strive; to pursue; to design; to proceed; to make an attempt; to make one's object or aim; to undertake a journey; to form a design against.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصداً",
+   "roman": "qaṣdan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Intentionally; deliberately; voluntarily; purposely; expressly; willingly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصر",
+   "roman": "qaṣr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Diminution; a defect; evening twilight; an edifice; a palace; a citadel; a mansion; a building; an elegant villa.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصص",
+   "roman": "qiṣaṣ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قصہ qiṣṣah) Stories; tales; fables.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصور",
+   "roman": "quṣūr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Defect; fault; deficiency; omission; want; failure; blame; sin; incorrectness. (plu. of قصر qaṣr) Palaces; palatial houses.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصور کرنا",
+   "roman": "quṣūr karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To commit a fault; to fail; to be deficient.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصور وار",
+   "roman": "quṣūr wār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Blame-worthy; at fault.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصہ",
+   "roman": "qiṣṣah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A tale; a story; a fable; a romance; a quarrel; a dispute.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصہ پاک کرنا",
+   "roman": "qiṣṣah pāk karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To settle a dispute; to put to death; to kill; to murder; to wipe out of existence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصہ پاک ہونا",
+   "roman": "qiṣṣah pāk honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be wiped out of existence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصہ خواں",
+   "roman": "qiṣṣah khwān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A story teller; a reciter of tales.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصہ خوانی",
+   "roman": "qiṣṣah khwānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Story-telling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصہ کوتاہ",
+   "roman": "qiṣṣah kotāh",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In short; briefly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصہ کوتاہ کرنا",
+   "roman": "qiṣṣah kotāh karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cut the long matter short.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصہ کہانی",
+   "roman": "qiṣṣah kahānī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Myths and legends.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قصیدہ",
+   "roman": "qaṣīdah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Laudatory poem; an ode; elogium; encomium.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضا",
+   "roman": "qaẓā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Fate; destiny; decree; chance; death; fatality; administration of justice; judicature; jurisdiction; mandate; judgment; saying a prayer after due time.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضائے الٰہی سے مرنا",
+   "roman": "qaẓā ĕ-ilāhī se marnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To die a natural death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضائے حاجت",
+   "roman": "qaẓā ĕ-ḥājat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Going to the necessary call of nature.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضا را یا قضا کار",
+   "roman": "qaẓā rā yā qaẓā kār",
+   "pron": "",
+   "pos": "adv.",
+   "def": "By chance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضائے عمری",
+   "roman": "qaẓā-ĕ 'umrī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Saying prayers missed in life; saying extra prayers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضا کرنا",
+   "roman": "qaẓā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To die; to omit saying prayer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضائے مبرم",
+   "roman": "qaẓā-ĕ mubram",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Inevitable fate; death for which a time is fixed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضائے ناگہانی",
+   "roman": "qaẓā-ĕ nāgahānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sudden death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضا و قدر",
+   "roman": "qaẓā-ŏ qadr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Fate; predestination; destiny.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضات",
+   "roman": "quzzāt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قاضی qāẓī) Judges; justices.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضایا",
+   "roman": "qaẓāyā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قضیہ qaẓiyah) Quarrels; disputes; cases.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضیب",
+   "roman": "qaẓīb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A long and slender branch; a rod; a small sword; penis.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضیہ",
+   "roman": "qaẓiyah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A case; a proposition; a dispute; debate; quarrel; broil, litigation; law suit; history; narrative; declaration; determination; a syllogism; death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قضیہ مول لینا",
+   "roman": "qaẓiyah mol lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To interfere without cause in the disputes of another.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قط",
+   "roman": "qaṭṭ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Cutting transversely; cutting the nib of a pen; making a pen; mending a pen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قط زن، گیر",
+   "roman": "qaṭṭ zan, gīr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A piece of wood or bone on which the nib of a pen is cut; a stamp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطار",
+   "roman": "qiṭār, qaṭār",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A line; a row; rank; order; series; range; file; train; queue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطار باندھنا",
+   "roman": "qaṭār bāndhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To stand in a line; to form a queue; to set in a row; to arrange in a series.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطامہ",
+   "roman": "qaṭṭāmah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A strumpet; an adultress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطب",
+   "roman": "quṭb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The iron spindle or axis on which a millstone turns; the polar star; a title or degree of rank among religious mendicants; a pivot; a lord; a chief.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطبِ جنوبی",
+   "roman": "quṭb-ĕ junūbī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The south pole.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطبِ شمالی",
+   "roman": "quṭb-ĕ shimālī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The north pole.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطب نما",
+   "roman": "quṭb numā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The mariner's compass.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطب الاقطاب",
+   "roman": "quṭb ul-aqṭāb",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The lord of lords (among religious mendicants).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطبی",
+   "roman": "quṭbī",
+   "pron": "",
+   "pos": "adj. (A&P)",
+   "def": "Polar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطر",
+   "roman": "quṭr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A diameter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطرِ دائرہ",
+   "roman": "quṭr-ĕ-dā'erah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Diameter of a circle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطرہ",
+   "roman": "qaṭrah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Drop; a minim; (plu. قطرات qaṭrāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطرہ قطرہ",
+   "roman": "qaṭrah qaṭrah",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Drop by drop; by drops.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطع",
+   "roman": "qaṭa'",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Cutting (off); crossing; intersection; segment; a portion; fashion; model; section; division; style; breaking off; intercepting; passing; crossing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطعِ تعلق",
+   "roman": "qaṭa'-ĕ ta'alluq",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Separation; abandonment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطع تعلق کرنا",
+   "roman": "qaṭa' ta'alluq karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To abandon; to desert; to break off all connections (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطعِ دائرہ",
+   "roman": "qaṭa'-ĕ dā'erah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Segment of a circle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطع کرنا",
+   "roman": "qaṭa' karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cut; to cut short; to perform (a journey); to form; to fashion; to cross; to pass.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطعِ کرہ",
+   "roman": "qaṭa'-ĕ-kurrah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Segment of a sphere.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطعِ کلام کرنا",
+   "roman": "qaṭa'-ĕ kalām karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To interrupt the speech of; to put in a word; to cut in.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطعِ نظر",
+   "roman": "qaṭa'-ĕ naẓar",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Irrespective of; independent of; exclusive; besides; except; save; in disregard of; at all events.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطع و برید",
+   "roman": "qaṭa'-ŏ burīd",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Cutting and clipping.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطع ہونا",
+   "roman": "qaṭa' honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be cut short; to be cut; to be deducted; to be traversed; to be passed over.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطعاً",
+   "roman": "qaṭ'an",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Positively; definitely.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطعہ",
+   "roman": "qiṭ'ah yā qaṭ'ah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A piece; a part; a fragment; a section; a cutting; a kind of verse, a stanza; a plot of land.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطعہ بند",
+   "roman": "qiṭ'ah band",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A kind of verse in which the meaning of the first verse of each stanza is completed in the last.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطعی",
+   "roman": "qaṭa'ī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Final; imperative; decisive; conclusive. adv. Altogether; entirely; absolutely; finally; conclusively.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطعی گز",
+   "roman": "qaṭa'ī gaz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A tailor's measure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قطمیر",
+   "roman": "qiṭmīr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The thin pellicle on a date-stone; name of the dog which accompanied the Seven Sleepers in the Cave.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قعدہ",
+   "roman": "qa'dah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sitting; sitting on knees in the prayer; kneeling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قعر",
+   "roman": "qa'r",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A gulf; an abyss; the bottom; depth; a hollow cavity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قعرِ دریا",
+   "roman": "qa'r-ĕ daryā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The deepest place in a river; middle of the river; the depth of a river.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قعود",
+   "roman": "qu'ūd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The act of sitting; sitting down; remaining in one place.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قفس",
+   "roman": "qafas",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A cage; a lattice; a network; the body.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قفل",
+   "roman": "qufl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A lock; a bolt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قفل توڑنا",
+   "roman": "qufl toṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To break open a lock.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قفل لگانا",
+   "roman": "qufl lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lock up.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قفلی",
+   "roman": "quflī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A mould (for ice jelly); a small saucer-shaped earthen vessel; a hookah snake.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قل",
+   "roman": "qul",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Reading of the sūrah of the Quran at religious feasts held in commemoration of deceased persons, hence conclusion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قل اعوذیہ",
+   "roman": "qul a'ūziyah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A beggar; a sycophant; one who lives on alms.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قل ہو جانا",
+   "roman": "qul ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To come to an end; to be all over; to be dead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلا بازی",
+   "roman": "qalābāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A somersault.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلا بازی کھانا",
+   "roman": "qalābāzī khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take a somersault.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلابہ",
+   "roman": "qulābah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A hook; a buckle; hinge; link; hasp; a staple; a handle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلادہ",
+   "roman": "qilādah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A collar; a necklace.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلاش، قلاچ",
+   "roman": "qallāsh, qallāch",
+   "pron": "",
+   "pos": "adj. (T)",
+   "def": "Shrewd; cunning; malicious; wretched; friendless; poor; addicted to drinking; drunkard. n.m. A rogue; a knave; a clown; a cheat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلاقند",
+   "roman": "qallāqand",
+   "pron": "",
+   "pos": "n.f./m.",
+   "def": "A kind of sweetmeat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلانچ",
+   "roman": "qullānch",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A jump; a spring.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلب",
+   "roman": "qalb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The heart; mind; soul; understanding; the intellect; kernel; marrow; pith; turning; inversion; inverse; counterfeit coin; the centre or main body of an army. adj. Inverted; adulterated body; strongly fortified; impregnable; counterfeit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلب ساز",
+   "roman": "qalb sāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The maker of counterfeit coins.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلبہ",
+   "roman": "qulbah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A plough.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلبہ رانی",
+   "roman": "qublah rānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Ploughing; driving the plough.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلبی",
+   "roman": "qalbī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Cordial; hearty; adulterated; counterfeit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلت",
+   "roman": "qillat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Shortage; want; deficiency; scarcity; difficulty; dearness; littleness; paucity; indigence; penury; scantiness; insufficiency.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلزم",
+   "roman": "qulzum",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Clysma, from which this word springs is a town in Egypt near Mount Sinai; a sea.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بحیرہِ قلزم",
+   "roman": "buḥerah-ĕ-qulzum",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The Red Sea.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلع قمع",
+   "roman": "qala' qama'",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Destruction; extirpation; ruination; annihilation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلعہ",
+   "roman": "qil'ah yā qal'ah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A fort.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلعہ دار",
+   "roman": "qilah dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Commandant of a garrison in a fort; the governor of fort.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلعی",
+   "roman": "qala'ī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Tin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلعی کرنا",
+   "roman": "qala'ī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To tin; to give a coating of tin to pots; to electroplate; to white wash.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلعی کا کشتہ",
+   "roman": "qala'ī kā kushtah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Calx of tin; putty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلعی کھلنا",
+   "roman": "qala'ī khulnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be found out; to be discovered or betrayed; exposure of a man in his true colours.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلعی کھولنا",
+   "roman": "qala'ī kholnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To expose a person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلعی گر",
+   "roman": "qala'ī gar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A tinner of pots; a tin-man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلعی گری",
+   "roman": "qala'ī garī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The business of tinning pots.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلفی",
+   "roman": "qulfī",
+   "pron": "",
+   "pos": "",
+   "def": "See قفلی quflī.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلق",
+   "roman": "qalaq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Anxiety; regret; discomfort; disquietude; commotion; perturbation; trouble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلق رہنا",
+   "roman": "qalaq rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To rankle in the mind; a regret of a thing to remain in mind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلق گزرنا",
+   "roman": "qalaq guzarnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To feel anxiety or pain; to regret.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلق ہونا",
+   "roman": "qalaq honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To feel sorrow; to feel pain; to pine after.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلقل",
+   "roman": "qulqul",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Gurgling; the noise made by water in the neck of a bottle when pouring out.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم",
+   "roman": "qalam",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A reed; a pen; handwriting; a mode of writing characters. n.f. Cuttings of trees for planting; a slip; graft; a kind of firework; the upper part of the beard; authority.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم بنانا",
+   "roman": "qalam banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To mend a pen; to set the upper part of the beard near the temples.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم بند",
+   "roman": "qalam band",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Hand-written.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم بند کرنا",
+   "roman": "qalam band karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To write; to take down; to take a note of; to commit to writing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم پاک",
+   "roman": "qalam pāk",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A pen-wiper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم تراش",
+   "roman": "qalam tarāsh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Pen-knife.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم دان",
+   "roman": "qalam dān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A pen-case; inkstand; writing case.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم رو",
+   "roman": "qalam rau",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Empire; dominion; kingdom; jurisdiction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم زدگی",
+   "roman": "qalam zadagī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Cancellation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم زن کرنا",
+   "roman": "qalam zan karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To draw the pen across; to cancel; to write off; to delete.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم کار",
+   "roman": "qalam kār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A painter; engraver; figured calico.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم کاری",
+   "roman": "qalam kārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Engraving; workmanship; painting; writing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم کرنا",
+   "roman": "qalam karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cut off; to prune.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم کشی",
+   "roman": "qalam kashī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Writing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلم لگانا",
+   "roman": "qalam lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To graft; to plant cuttings.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلمِ مو",
+   "roman": "qalam-ĕ mū",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A paint brush.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک قلم",
+   "roman": "yak qalam",
+   "pron": "",
+   "pos": "adv.",
+   "def": "At once; immediately; forthwith; totally; entirely; altogether.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلماقنی",
+   "roman": "qilmāqanī",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "A female armed attendant on a lady.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلمی",
+   "roman": "qalamī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Hand-written; grafted; crystallised; a sheet with long straight lines.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلمی نسخہ",
+   "roman": "qalamī nuskhah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A manuscript; a hand-written book.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلمی آم",
+   "roman": "qalamī 'ām",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Grafted mangoes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلمی شورہ",
+   "roman": "qalamī shorah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Crystallised saltpetre.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلندر",
+   "roman": "qalandar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A Muslim sect of fakirs who shave off the head and the beard and abandon worldly possessions, friends and relatives and travel from place to place worshipping the one God; a bear-dancer; a monkey-dancer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلوب",
+   "roman": "qulūb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قلب qalb) Hearts; minds.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلہ",
+   "roman": "qullah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The top; the summit; the peak; a sort of a cap round which turban is tied.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلی",
+   "roman": "qulī",
+   "pron": "",
+   "pos": "n.m. (T)",
+   "def": "A porter; a coolie; a labourer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلیان",
+   "roman": "qalyān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A small and simple tobacco pipe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلیل",
+   "roman": "qalīl",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Small; little; few; deficient; scanty; moderate; rare.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قلیہ",
+   "roman": "qalyah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Boiled meat dressed with anything; curry; potash from which soda is made.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قمار",
+   "roman": "qimār",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Dice; any game of chance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قمار باز",
+   "roman": "qimār bāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A gambler.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قمار خانہ",
+   "roman": "qimār khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A gambling den.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قماش",
+   "roman": "qumāsh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Piecegoods; trifles; things of no value; breeding; manners.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قمچی",
+   "roman": "qamchī",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "A twig; a horse-whip; a cane; a switch; a bamboo stick.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قمر",
+   "roman": "qamar",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The moon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قمری",
+   "roman": "qamarī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Lunar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قمری",
+   "roman": "qumrī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A ring-dove; turtledove.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قمقمہ",
+   "roman": "qumqumah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A jug; a pitcher; a globe; a round shade or lantern; electric bulb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قمیص",
+   "roman": "qamīṣ",
+   "pron": "",
+   "pos": "(A)",
+   "def": "A shirt; chemise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قنات",
+   "roman": "qanāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The side of a tent; an external screen of canvas surrounding a tent; a screen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قناديل",
+   "roman": "qanādīl",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of قندیل qindīl) Candles; lamps; chandeliers; lanterns.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قناعت",
+   "roman": "qanā'at",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Contentment; tranquillity; abstinence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قند",
+   "roman": "qand",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sugar; loaf sugar; white crystallised sugar; sugar candy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قندیل",
+   "roman": "qindīl",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A candle; a lamp; a lantern; a chandelier; a shade.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قنوت",
+   "roman": "qunūt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Obedience to God; devotion; piety.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قنوط",
+   "roman": "qunūṭ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Despair.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قنوطیت",
+   "roman": "qunūṭiyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Defeatism; frustration; passiveism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قنصل",
+   "roman": "qanṣal",
+   "pron": "",
+   "pos": "",
+   "def": "See قونصل qaunṣal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قویٰ",
+   "roman": "quwā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قوت quwwat) Powers; forces; virtues.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قواعد",
+   "roman": "qawā'id",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قاعدہ qā'idah) Rules; regulations; principles; the rules of grammar; drill; military exercise; parade.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قواعد دان",
+   "roman": "qawā'id dān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Well versed in rules and regulations; a drill master; a grammarian.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوال",
+   "roman": "qawwāl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Professional singer on saints' tombs; a musician; one who speaks well or fluently.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوالی",
+   "roman": "qawwālī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Singing and playing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوام",
+   "roman": "qiwām",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Materials; ingredients; syrup; essence; substance; that on which anything rests; straightness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوانین",
+   "roman": "qawānīn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قانون qānūn) Laws; ordinances; statutes; rules; regulations.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوت",
+   "roman": "qūt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Food; aliment; livelihood; subsistence; victuals.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوت",
+   "roman": "quwwat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Power; virtue; authority; faculty; strength; vigour; energy; support.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ باصرہ",
+   "roman": "quwwat-ĕ bāṣirah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sight; power of vision.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ باہ",
+   "roman": "quwwat-ĕ bāh",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Virility; lust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ جاذبہ",
+   "roman": "quwwat-ĕ jāzibah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Power of absorption; power of attraction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ حافظہ",
+   "roman": "quwwat-ĕ ḥāfiẓah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Faculty of memory.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ دافعہ",
+   "roman": "quwwat-ĕ dāfe'ah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Power of expulsion or resistance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ ذائقہ",
+   "roman": "quwwat-ĕ zā'iqah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sense of taste.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ سامعہ",
+   "roman": "quwwat-ĕ sāme'ah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The faculty of hearing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ شامہ",
+   "roman": "quwwat-ĕ shāmmah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The sense of smelling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ لامسہ",
+   "roman": "quwwat-ĕ lāmisah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sense of touch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ ماسکہ",
+   "roman": "quwwat-ĕ māsikah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Power of retention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ متخیلہ",
+   "roman": "quwwat-ĕ mutakhaiyyilah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The power of imagination; the thinking faculty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ مدرکہ",
+   "roman": "quwwat-ĕ mudrikah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The power of apprehension; faculty of intellect or conception.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوتِ ممیزہ",
+   "roman": "quwwat-ĕ mumaiyyzah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Distributive power; discrimination.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قورمہ",
+   "roman": "qormah",
+   "pron": "",
+   "pos": "n.m. (T)",
+   "def": "A highly spiced and tasty curry without turmeric with very little gravy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوس",
+   "roman": "qaus",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A bow; the arc of a circle; the sign Sagittarius.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوسِ اندرونی",
+   "roman": "qaus-ĕ andarūnī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The concave side.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوسِ بیرونی",
+   "roman": "qaus-ĕ bairūnī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The convex side.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوسِ قزح",
+   "roman": "qaus-ĕ quzaḥ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The rainbow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوسی",
+   "roman": "qausī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Bow-shaped; curved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قول",
+   "roman": "qaul",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Word; saying; speech; assertion; promise; consent; vow; agreement; contract; affirmation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قول توڑنا",
+   "roman": "qaul toṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To break one's word.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قول دینا",
+   "roman": "qaul denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give word; to promise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قولِ صالح",
+   "roman": "qaul-ĕ ṣāliḥ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A solemn promise; solemn declaration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قولِ فیصل",
+   "roman": "qaul-ĕ faiṣal",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Final consent or decision; last word.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قول و قرار",
+   "roman": "qaul-ŏ qarār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Mutual agreement; treaty; convention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قول و قرار کرنا",
+   "roman": "qaul-ŏ qarār karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To covenant; to bind by contract; to back one's word; to stipulate; to make terms.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قول کا پورا",
+   "roman": "qaul kā pūrā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "True to one's word; a man of words.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قول و فعل",
+   "roman": "qaul-ŏ fi'l",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Word and deed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قول ہارنا",
+   "roman": "qaul hārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give one's word; to promise; to agree; to make terms.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قولنج",
+   "roman": "qūlanj yā qūlinj",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Colic; gripes; griping pain in the bowels.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوم",
+   "roman": "qaum",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Nation; a people; a race; a tribe; a sect.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قومہ",
+   "roman": "qaumah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Standing erect after bending in prayer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قومی",
+   "roman": "qaumī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Tribal; racial; national.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قومی حکومت",
+   "roman": "qaumī ḥukūmat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "National government.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قومی مجلس",
+   "roman": "qaumī majlis",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "National assembly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قومیانہ",
+   "roman": "qaumiyānah",
+   "pron": "",
+   "pos": "v.",
+   "def": "To nationalize.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قومیت",
+   "roman": "qaumiyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Nationality.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قونصل",
+   "roman": "qaunṣal",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Consul; ambassador.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوی",
+   "roman": "qawī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Strong, powerful; vigorous; firm; mighty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوی الجثہ",
+   "roman": "qawī-ul-juṣṣah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of mighty frame; gigantic; robust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قوی ہیکل",
+   "roman": "qawī haikal",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of huge or mighty form or size; robust; strong bodied.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہار",
+   "roman": "qahhār",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Powerful; imperious; avenging; conqueror; an attribute of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہر",
+   "roman": "qahr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Severity; chastisement; rage; fury; indignation; vengeance; judgment; calamity; punishment. adj. Excessive; great; vehement; very great. Fig. firebrand; incendiary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہرِ الٰہی",
+   "roman": "qahr-ĕ ilāhī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Divine wrath; divine punishment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہر توڑنا",
+   "roman": "qahr toṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To rage; to be furious; to frown and fret.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہرِ درویش بر جانِ درویش",
+   "roman": "qahr-ĕ darvesh bar jān-ĕ darvesh",
+   "pron": "",
+   "pos": "prov.",
+   "def": "A poor man's rage hurts none but himself.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہراً",
+   "roman": "qahran",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "By force.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہقریٰ، قہقرا",
+   "roman": "qahqarī, qahqarā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Retrograde motion; retreat; moving or walking backwards.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہقہہ",
+   "roman": "qahqahah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A loud laugh; a horse laugh.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہقہہ مارنا",
+   "roman": "qahqahah mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To laugh loud and long; to laugh out aloud.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہوہ",
+   "roman": "qahwah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Coffee.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قہوہ خانہ",
+   "roman": "qahwah khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A coffee house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قے",
+   "roman": "qae",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Vomiting; vomit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قے آنا",
+   "roman": "qae ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To feel nausea; to be disgusted; to be sick of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قے آور",
+   "roman": "qae āwar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "An emetic; that which causes vomiting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قے کرنا",
+   "roman": "qae karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To vomit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیادت",
+   "roman": "qiyādat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Leadership; guidance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیاس",
+   "roman": "qiyās",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Measuring; comparing; analogy; rule; judgment; opinion; supposition; thought; guess; theory; syllogism; presumption; conjecture.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیاس سے باہر",
+   "roman": "qiyās se bāhar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Inconceivable; beyond presumption or conception.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیاس کرنا، لگانا",
+   "roman": "qiyās karnā, lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To think; to suppose; to guess; to estimate; to conceive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیاساً",
+   "roman": "qiyāsan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "By analogy; by conjecture.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیاسی",
+   "roman": "qiyāsī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Imaginary; theoretical; conjectural; analogous; presumptive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیافہ",
+   "roman": "qiyāfah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Guess; conjecture; countenance; semblance; imitation; likeness; manners; mode; look; physiognomy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیافہ شناس",
+   "roman": "qiyāfah shinās",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A physiognomist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیام",
+   "roman": "qiyām",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Standing erection; stay; resurrection; stability; permanence; durability; residence; settlement; existence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیام پذیر",
+   "roman": "qiyām pazīr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Stationary; at rest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیام کرنا",
+   "roman": "qiyām karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lodge; to rest; to halt; to reside; to rise; to stand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیامت",
+   "roman": "qiyāmat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The general resurrection; the Last Day; commotion; the scene of trouble or distress; confusion; tumult; calamity; excess; oppression. adj. Excessively great; extremely; excessive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیامت برپا کرنا",
+   "roman": "qiyāmat barpā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To raise a tumult; to practise oppression.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قید",
+   "roman": "qaid",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Imprisonment; confinement; restraint; obstacle; control; bondage; a bond; an obligation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قید با مشقت",
+   "roman": "qaid-ĕ bā mushaqqat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Rigorous imprisonment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قید بھرنا، کاٹنا",
+   "roman": "qaid bharnā, kāṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To undergo the full term of imprisonment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیدِ تنہائی",
+   "roman": "qaid-ĕ tanhā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Solitary confinement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قید خانہ",
+   "roman": "qaid khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Prison; jail.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قید لگانا",
+   "roman": "qaid lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To apply restrictions (to); to limit; to attach conditions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیدِ محض",
+   "roman": "qaid-ĕ maḥẓ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Simple imprisonment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیدی",
+   "roman": "qaidī",
+   "pron": "",
+   "pos": "n.m. (A&P)",
+   "def": "A prisoner; a captive; a convict.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیر",
+   "roman": "qīr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Pitch; tar; besmear with tar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیراط",
+   "roman": "qīrāṭ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A carot; the twenty-fourth part of an ounce; weight of four barley seeds.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیف",
+   "roman": "qīf",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "A funnel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیل و قال",
+   "roman": "qīl-ŏ qāl",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Conversation; altercation; chit chat; dialogue; controversy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیلولہ",
+   "roman": "qailūlah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sleeping at midday; a midday nap.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیم",
+   "roman": "qaiyyim",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "True; standing erect. n.m. Nature; convener; president.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیمت",
+   "roman": "qīmat",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Price; value; cost; worth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیمت پانا",
+   "roman": "qīmat pānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be sold at a good price; to fetch a high price.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیمت چکانا",
+   "roman": "qīmat chukānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To settle a price.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیمتاً",
+   "roman": "qīmatan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "On payment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیمتی",
+   "roman": "qīmatī",
+   "pron": "",
+   "pos": "adj. (A&P)",
+   "def": "Valuable; precious; costly; high priced.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیمہ",
+   "roman": "qīmah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Minced meat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیمہ کرنا",
+   "roman": "qīmah karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make mincemeat (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قینچی",
+   "roman": "qaiṅchī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A pair of scissors; a truss.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قینچی سی زبان چلانا",
+   "roman": "qaiṅchī sī zabān chalānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To talk very fast.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیود",
+   "roman": "quyūd",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of قید qaid); Restrictions; limitations; conditions; obligations.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قیوم",
+   "roman": "qaiyūm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Everlasting; permanent; lasting; stately; fixed; an epithet of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ک",
+   "roman": "kāf",
+   "pron": "",
+   "pos": "",
+   "def": "is the twenty-second letter of the Arabic, twenty-fifth of the Persian and the twenty-eighth of the Urdu alphabet. In abjad it stands for 20.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کا",
+   "roman": "kā",
+   "pron": "",
+   "pos": "prep. (H)",
+   "def": "Of; belonging (to); concerning; adjectival termination.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کابک",
+   "roman": "kābuk",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A pigeon-house; a dovecot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کابلہ",
+   "roman": "kāblah",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A bolt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کابلی",
+   "roman": "kābulī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Belonging to Kabul; a native of Kabul; a paṭhān.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کابلی چنے",
+   "roman": "kābulī chane",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Big white gram, the seed of which is said to have been imported from Kabul.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کابوس",
+   "roman": "kābūs",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The nightmare.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کابین",
+   "roman": "kābīn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Dowry; a marriage portion or settlement on a wife; a dower.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کابین نامہ",
+   "roman": "kābīn nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A deed of dowry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کابینہ",
+   "roman": "kābīnah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "(corr. from English) Cabinet; the council of ministers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاتب",
+   "roman": "kātib",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A writer; a copyist; a clerk; a scribe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاتک",
+   "roman": "kātak",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Name of the seventh Hindu month, corresponding to October-November.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاتنا",
+   "roman": "kātnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To spin; to twist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹ",
+   "roman": "kāṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Cutting; a cut; incision; wound; a clip; separation; deduction; amendment; slack; bite; dissection; a chip; part.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹ چھانٹ کرنا",
+   "roman": "kāṭ chhāṅṭ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cut and clip; to deduct; to correct; to prune; to make deductions from.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹ ڈالنا",
+   "roman": "kāṭ ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cut off; to amputate; to hew; to strike off; to mow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹ کرنا",
+   "roman": "kāṭ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To wound; to cut; to cut a passage for; to corrode; to contradict.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹ کھانا",
+   "roman": "kāṭ khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹ کھانے کو دوڑنا",
+   "roman": "kāṭ khāne ko dauṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fly at one; to be in attacking position; to look daggers at one.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹنا",
+   "roman": "kāṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cut; to saw; to clip; to bite; to sever; to cleave; to mow; to reap; to clear; to dissect; to mutilate; to strike out; to corrode; to exclude; to interrupt; to disjoin; to extract; to pass (days, time).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹنے کو دوڑنا",
+   "roman": "kāṭne ko dauṛnā",
+   "pron": "",
+   "pos": "",
+   "def": "See کاٹ کھانے کو دوڑنا kāṭ khāne ko dauṛnā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹھ",
+   "roman": "kāṭh",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Wood; timber; stock; block; a pair of stocks; scabbard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹھ پتلی، کٹھ پتلی",
+   "roman": "kāṭh putlī, kaṭh putlī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A puppet; a toy; a wooden doll.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹھ کا الو",
+   "roman": "kāṭh kā ullū",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A great blockhead; a very stupid person. adj. Impenetrable; blockhead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹھ کا گھوڑا",
+   "roman": "kāṭh kā ghoṛā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A wooden horse; a lame-man's crutches.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹھ کباڑ",
+   "roman": "kāṭh kabāṛ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Wooden articles; a heap of broken furniture.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹھ کی گھوڑی",
+   "roman": "kāṭh kī ghoṛī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A bier; a coffin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹھ کے گھوڑے دوڑانا",
+   "roman": "kāṭh ke ghoṛe dauṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To spin yarns; to talk nonsense; to make false promises.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹھ کی ہنڈیا بار بار نہیں چڑھتی",
+   "roman": "kāṭh kī hanḍyā bār bār nahīṅ chaṛhtī",
+   "pron": "",
+   "pos": "prov.",
+   "def": "Once a traitor always a traitor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاٹھی",
+   "roman": "kāṭhī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Wood; timber; a saddle; structure; frame; body; shape.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاج",
+   "roman": "kāj",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Business; affair; work; action; occupation; a feast (given on the death of an old person); a button hole.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاجل",
+   "roman": "kājal",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Lamp black; soot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاجل لگانا",
+   "roman": "kājal lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To apply lampblack to the eye.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاجو",
+   "roman": "kājū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The cashew nut.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاجی",
+   "roman": "kājī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Active; assiduous; industrious; busy; employed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاچ",
+   "roman": "kāch",
+   "pron": "",
+   "pos": "",
+   "def": "See کانچ kānch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاچھا",
+   "roman": "kāchhā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A waist cloth; a pair of very short drawers; the upper part of the thigh.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاچھی",
+   "roman": "kāchhī",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A gardener or cultivator who cultivates and sells pot-herbs and vegetables.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاخ",
+   "roman": "kākh",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "An upper storey; balcony; turret; a palace; a tower; a villa; battlements.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاذب",
+   "roman": "kāzib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "False; liar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار",
+   "roman": "kār",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Affair; work; labour; action; operation; profession; business; function; duty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار آزمودہ",
+   "roman": "kār āzmūdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Experienced; practical; expert; veteran.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار آمد",
+   "roman": "kār āmad",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Useful; serviceable; conducive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار برآری",
+   "roman": "kār barārī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Accomplishment of one's desires; performance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار بند",
+   "roman": "kār band",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Obedient; dutiful; acting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار بند ہونا",
+   "roman": "kār band honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To act up to; to comply with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار پرداز",
+   "roman": "kār pardāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Manager; agent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار پردازی",
+   "roman": "kār pardāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Management; agency.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کارِ ثواب",
+   "roman": "kār-ĕ ṣawāb",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A good deed; a good turn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار چوب",
+   "roman": "kār chob",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Embroiderer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار چوبی",
+   "roman": "kār chobī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Embroidery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار خانہ",
+   "roman": "kār khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Factory; workshop; laboratory; a great work.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار خانہِ الٰہی",
+   "roman": "kār khānah-ĕ ilāhī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "God's work; nature.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار خانہ دار",
+   "roman": "kār khānah dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A factory owner; a steward; a butler.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کارِ خیر",
+   "roman": "kār-ĕ khair",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A good deed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار دار",
+   "roman": "kār dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A manager.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار روائی",
+   "roman": "kār rawā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Working; proceeding; conduct, process; action; management.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار روائی سرسری",
+   "roman": "kār rawā'ī sarsarī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Summary procedure or trial.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار روائی کرنا",
+   "roman": "kār rawā'ī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To deal with; to discharge a duty; to hold proceedings; to carry on a business.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار زار",
+   "roman": "kār zār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Battle; engagement; war; conflict.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار ساز",
+   "roman": "kār sāz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Adroit, dexterous. n.m. Doer; maker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار سازِ حقیقی",
+   "roman": "kār sāz-ĕ ḥaqīqī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The real doer; God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار سازی",
+   "roman": "kār sāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Cleverness; dexterity; artifice; trick.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کارستانی",
+   "roman": "kārastānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Artifice; trick; policy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار سنج",
+   "roman": "kār sanj",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Appraiser of good work; estimator of worth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار فرما",
+   "roman": "kār farmā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An administrator; a supervisor; any one vested with power.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار کردگی",
+   "roman": "kār kardagī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Work; labour; good work; remuneration; labour charges.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار کردہ",
+   "roman": "kār kardah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Experienced in business.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار کن",
+   "roman": "kār kun",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Director; manager; attorney. adj. Worker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار گاہ",
+   "roman": "kār gāh",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A workshop; place where one's work lies.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار گر",
+   "roman": "kār gar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Efficacious; effective; operative; active (medicine); moving; stirring (action).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار گر ہونا",
+   "roman": "kār gar honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be effective; to be productive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار گزاری",
+   "roman": "kār guzārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Despatch of business; performance of work; good service; agency; urgent business or affairs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار مند",
+   "roman": "kār mand",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An employee; a worker in an office.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کار نامہ",
+   "roman": "kār nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A record of good deeds; a great work; a record or a book of war; a history.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کارِ نمایاں",
+   "roman": "kār-ĕ numāyāṅ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A prominent action; a bold action.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کارو بار",
+   "roman": "kāro bār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Business; trade; employment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کارتوس",
+   "roman": "kārtūs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A cartridge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کارن",
+   "roman": "kāran",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Cause; behalf; motive; reason; account; occasion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کارندہ",
+   "roman": "kārindah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A manager; an agent; an officer; a representative; a worker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاروان",
+   "roman": "kārwān",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A caravan; a large company of travellers or merchants or pilgrims united for mutual protection on a journey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاروان سرائے",
+   "roman": "kārwān sarā'e",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A caravanserai; an inn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاری",
+   "roman": "kārī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Effective; penetrating; working; fatal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاری زخم",
+   "roman": "kārī zakhm",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A deep wound; a mortal wound.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاریز",
+   "roman": "kārez",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A water course; a conduit; a subterranean or underground canal; a sewer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاریگر",
+   "roman": "kārīgar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A workman; an artist; an artisan; a labourer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاری گری",
+   "roman": "kārī garī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Skill; workmanship; artistic work.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاڑھنا",
+   "roman": "kāṛhnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To draw; to draw off; to take out; to delineate; to point; to embroider; to find; to detect; to break in; to work figures; to work flowers on cloth; to borrow; to bring out; to scratch out.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاست",
+   "roman": "kāst",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Diminution; loss; damage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاسر",
+   "roman": "kāsir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Breaker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاسنی",
+   "roman": "kāsnī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A plant called endive. adj. Lilac; of light purple colour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاسہ",
+   "roman": "kāsah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A cup; a goblet; a bowl; a plate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاسہ پشت",
+   "roman": "kāsah pusht",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A tortoise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاسہِ زانو",
+   "roman": "kāsah-ĕ zānū",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The knee-cap.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاسہِ سر",
+   "roman": "kāsah-ĕ sar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The skull.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاسہِ گدائی",
+   "roman": "kāsah-ĕ gadā'ī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A beggar's bowl.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاسہ لیس",
+   "roman": "kāsah les",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A pot-licker; a parasite; a flatterer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاسہ لیسی",
+   "roman": "kāsah lesī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Pot-licking; flattering; boot-licking.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاش",
+   "roman": "kāsh",
+   "pron": "",
+   "pos": "intj. (P)",
+   "def": "Would that! God grant!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاشکے",
+   "roman": "kāshkeh",
+   "pron": "",
+   "pos": "intj.",
+   "def": "May it so happen! God send!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاشانہ",
+   "roman": "kāshānah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A house; a dwelling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاشت",
+   "roman": "kāsht",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Cultivation; tillage; cultivated land or tract; field; farm; holding; tenure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاشت کار",
+   "roman": "kāsht kār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A cultivator; an agriculturist; a farmer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاشت کاری",
+   "roman": "kāsht kārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Agriculture; cultivation; tillage; farming; husbandry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بے کاشت",
+   "roman": "be kāsht",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Uncultivated; fallow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاشتہ",
+   "roman": "kāshtah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Tilled; cultivated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاشف",
+   "roman": "kāshif",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Discoverer; detective; revealer; explorer; explainer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاشی",
+   "roman": "kāshī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A glazed tile; a glazed vessel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاظم",
+   "roman": "kāzim",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Restraining anger; controlling rage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاغذ",
+   "roman": "kāghaz",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Paper; a letter; document (plu. کاغذات kāghazāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاغذ سیاہ کرنا",
+   "roman": "kāghaz siyāh karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To scribble; to write on paper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاغذِ لفاف",
+   "roman": "kāghaz-ĕ laffāf",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A wrapping paper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاغذ کی ناؤ",
+   "roman": "kāghaz kī nāo",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A paper boat; a frail thing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاغذ کے گھوڑے دوڑانا",
+   "roman": "kāghaz ke ghoṛe dauṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To keep up an active or brisk correspondence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاغذی",
+   "roman": "kāghazī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Delicate; soft; thin; made of paper; relating to paper; brittle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاغذی بادام",
+   "roman": "kāghazī bādām",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An almond having thin or brittle crust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاغذی کار روائی",
+   "roman": "kāghazī kār rawā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Red-tapism; official correspondence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کافر",
+   "roman": "kāfir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An infidel; an impious person; a sweetheart; a mistress. adj. Impious; ungrateful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کافرانہ",
+   "roman": "kāfirānah",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Like an infidel; impiously.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کافری",
+   "roman": "kāfirī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Infidelity; unbelief.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کافور",
+   "roman": "kāfūr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Camphor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کافور ہو جانا",
+   "roman": "kāfūr ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To run away; to disappear; to scamper off; to vanish; to evaporate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کافوری",
+   "roman": "kāfūrī",
+   "pron": "",
+   "pos": "adj. (A&P)",
+   "def": "Camphorate; white; pure; transparent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کافہ",
+   "roman": "kāffah",
+   "pron": "",
+   "pos": "adj. & n.m. (A)",
+   "def": "The whole; universal; all; a tribe; a multitude.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کافۃ الناس، کافہ انام",
+   "roman": "kāffah-tun-nās, kāffah anām",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "All mankind; all people.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کافی",
+   "roman": "kāfī",
+   "pron": "",
+   "pos": "adj. (P&A)",
+   "def": "Sufficient; adequate; enough.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کافی و وافی",
+   "roman": "kāfī-ŏ wāfī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Enough and to spare.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاکا",
+   "roman": "kākā",
+   "pron": "",
+   "pos": "n.m. (P & H)",
+   "def": "Elder brother; a slave. A paternal uncle; a small boy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاکڑا",
+   "roman": "kākṛā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of leather; a kind of measles.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاکڑا سنگی",
+   "roman": "kākṛā singī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Name of a medicine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاکل",
+   "roman": "kākul",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A curl; a lock; a ringlet; a tuft of hair.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاکی",
+   "roman": "kākī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Aunt; a small girl.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کاگ",
+   "roman": "kāg",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A crow; a raven; the uvula.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کال",
+   "roman": "kāl",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Death; angel of death; time; season; age; famine; dearth; calamity; a snake.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کال پڑنا",
+   "roman": "kāl paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Coming of a Famine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کال کا مارا",
+   "roman": "kāl kā mārā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Famine-stricken; a victim of famine; starveling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کال کوٹھڑی",
+   "roman": "kāl koṭhrī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A black-hole; a dungeon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا",
+   "roman": "kālā",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Goods; commodity; stuff; merchandise; chattels; household furniture; effects; things; a silk cloth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا",
+   "roman": "kālā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Black; dark; large; great; terrible. n.m. A black snake.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا بھجنگ",
+   "roman": "kālā bhujang",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Black as snake; very black; jet black.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا پانی",
+   "roman": "kālā pānī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Beyond the sea; transportation across the sea.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا پن",
+   "roman": "kālā pan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Blackness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا پہاڑ",
+   "roman": "kālā pahāṛ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Black mountain or hill; an elephant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا چور",
+   "roman": "kālā chor",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A great thief; an unknown condemned person; a dark horse; name of a snake.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا دانہ",
+   "roman": "kālā dānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Name of a purgative seed; indigo seed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا دیو",
+   "roman": "kālā dev",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A black demon; a great devil; a very black man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا زیرہ",
+   "roman": "kālā zīrah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Seeds of nigella indica.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا کرنا",
+   "roman": "kālā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To blacken; to blot; to scribble; to deface by scribbling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا کلوٹا",
+   "roman": "kālā kaloṭā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Very black; coal black; jet black.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا کوا",
+   "roman": "kālā kawwā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A black crow; a raven; a very black man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا کوئلہ",
+   "roman": "kālā ko'elā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Very black; coal-black.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا منہ کرنا",
+   "roman": "kālā muṅh karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To blacken the face; to disgrace; to bring disgrace (on); to copulate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا منہ ہونا",
+   "roman": "kālā muṅh honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be disgraced; to do a shameful act.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالا ناگ",
+   "roman": "kālā nāg",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A black cobra.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالے کوس",
+   "roman": "kāle kos",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Long distances; unending journey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالانعام",
+   "roman": "kālān'ām",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Like beasts; animal-like.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالبد",
+   "roman": "kālbud",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "The body of a man or animal; the human body; the frame; form; model.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالبدِ خاکی",
+   "roman": "kālbud-ĕ-khākī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A clay model; the human body.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالبوت",
+   "roman": "kālbūt",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A shoemaker's last; a shoe-last; a boot-tree.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالک، کالک",
+   "roman": "kālak, kālik",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Blackness; soot; ink; lamp-black; cloudiness; a female crow; disgrace; black part of the eye; a kind of grain; black spot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالک کا ٹیکا",
+   "roman": "kālik kā ṭīkā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A black spot; a stain; a stigma; disgrace.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی",
+   "roman": "kālī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Black. n.f. Black colour; ink; black spot; a Hindu goddess; name of a snake with a hundred and ten hoods.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی آندھی",
+   "roman": "kālī āndhī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Black storm; hurricane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی بلا",
+   "roman": "kālī balā",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A great evil; a plague; an old hog.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی پیلی آنکھیں کرنا",
+   "roman": "kālī pīlī āṅkheṅ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To turn red with rage; to look very angry and threatening.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی تلسی",
+   "roman": "kālī tulsī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Basil (ocymum sanctum).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی زبان",
+   "roman": "kālī zabān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Black-tongue; inauspicious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی زیری",
+   "roman": "kālī zīrī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Verus-nico [؟], a medicine; black cummin seed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی سیم",
+   "roman": "kālī sem",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A bean.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی کلوٹی",
+   "roman": "kālī kaloṭī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Very black (woman).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی کھانسی",
+   "roman": "kālī khāṅsī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Whooping cough.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی گھٹا",
+   "roman": "kālī ghaṭā",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Black clouds.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی مرچ",
+   "roman": "kālī mirch",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Black pepper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کالی ہڑ",
+   "roman": "kālī haṛ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Black myrobalan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام",
+   "roman": "kām",
+   "pron": "",
+   "pos": "n.m. (H & P & S)",
+   "def": "Work; task; feat; tactics; workmanship; embroidery; service; office duty; affair; business; occupation; action; deed; labour; employment; function; matter; thing; interest; a hard task; a difficult matter; object; end; purport; needle-work; desire; wish; inclination; the god of love; cupid; lust; pocket; mail; post-bag. Palate; desire; object; end; purport; design; intention. Desire; affection; love; wish; passion; inclination; lust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام آنا",
+   "roman": "kām ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be of use; to be used; to be slain (in battle &c); to be wanted; to be consumed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام بگاڑنا",
+   "roman": "kām bigāṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To spoil or mar the work of; to baffle; to foil; to make a mess of; to put a spoke in one's wheel; to ruin one's reputation or credit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام بگڑنا",
+   "roman": "kām bigaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fail in one's business; to be bankrupt; to be spoiled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام بنانا",
+   "roman": "kām banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To succeed; to be successful; to do a job.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام بن جانا",
+   "roman": "kām ban jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To succeed; to gain one's end.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام بھگتانا",
+   "roman": "kām bhugtānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To execute a job; to do one's work well.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام پر لگانا",
+   "roman": "kām par lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To put to work; to engage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام پڑنا",
+   "roman": "kām paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have business with; to have occasion for; to come to use; to be of use; to prove of service.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام تمام کرنا",
+   "roman": "kām tamām karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To finish a job; to accomplish; to kill.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام چلانا",
+   "roman": "kām chalānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To carry on business; to manage; to keep work going; to advance work or business.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام چلاؤ",
+   "roman": "kām chalā'ū",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Serviceable; sufficient to go on with; answering as a make-shift; enough for the purpose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام چلنا",
+   "roman": "kām chalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have the work going on; to have the business established.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام چمکنا",
+   "roman": "kām chamaknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have a flourishing business.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام چوپٹ ہو جانا",
+   "roman": "kām chaupaṭ ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Collapsing of a business; business being ruined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام چور",
+   "roman": "kām chor",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A shirker; an idler; a skulker; work-sly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام دار",
+   "roman": "kām dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A man having business; manager; agent. adj. Embroidered.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام دینا",
+   "roman": "kām denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give one work to do; to make over charge; to render good service; to be serviceable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام سے کام ہونا",
+   "roman": "kām se kām honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To mind one's own business.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام کاج",
+   "roman": "kām kāj",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Labour; industry; activity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام لینا",
+   "roman": "kām lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get work; to undertake a job; to take over charge of an office; to make one work; to enact work; to make use of; to use.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام میں لانا",
+   "roman": "kām meṅ lānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make use of; to use; to bring into use; to employ; to expend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام نکالنا",
+   "roman": "kām nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get one's purpose served; to accomplish one's desire; to effect one's purpose; to get one's work done.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کامران",
+   "roman": "kāmrān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Successful in every attempt; fortunate; happy; blessed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کامرانی",
+   "roman": "kāmrānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Success; happiness; good fortune; prosperity; felicity; complete attainment of all one's wishes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام گار",
+   "roman": "kām gār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Obtaining whatever is desired; absolute; powerful; fortunate; successful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام گاری",
+   "roman": "kām gārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Prosperity; success; happiness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام یاب",
+   "roman": "kām yāb",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Prosperous; happy; successful; satisfied; obtaining one's object or all that one desires.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کامیابی",
+   "roman": "kāmyābī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Success; happiness; prosperity; attainment of one's wishes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کام دیو",
+   "roman": "kām dev",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The god of love; cupid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کامل، کاملہ",
+   "roman": "kāmil, kāmilah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Perfect; complete; accomplished; learned; entire; decisive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کامنی",
+   "roman": "kāmnī",
+   "pron": "",
+   "pos": "n.f. (S)",
+   "def": "A loving or affectionate woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کامود",
+   "roman": "kāmūd",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Name of a musical mode sung at night.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کامی",
+   "roman": "kāmī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Lustful; loving; busy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان",
+   "roman": "kan",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A mine or quarry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کن",
+   "roman": "kān kan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A miner; a quarryman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کنی",
+   "roman": "kān kanī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Mining; excavation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانِ نمک",
+   "roman": "kān-ĕ namak",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A salt mine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانِ ملاحت",
+   "roman": "kān-ĕ malāḥat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Rich brown complexion; beautiful; elegant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان",
+   "roman": "kān",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The ear; the organ of hearing; the handle of a vessel; helm or rudder of a ship; twist; defect; hypothenuse (of a triangle); heed; regard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان آشنا ہونا",
+   "roman": "kān āshnā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be aware of; to be in the know of; to have heard (of) previously.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان اڑے یا پھٹے جانا",
+   "roman": "kan uṛe yā phaṭe jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be deafened by noise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان اینٹھنا یا ایٹھنا",
+   "roman": "kān ainṭhnā yā aiṭhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pull or wring the ears; to twist the ears; to reprove; to chastise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان بجنا",
+   "roman": "kān bajnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have a ringing in the ear; to fancy that one hears a sound.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان بچیانا یا دبانا",
+   "roman": "kān bāchiyānā yā dabānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To turn back the ears as horse does when preparing to bite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان بندھوانا",
+   "roman": "kān bindhwānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have ears bored.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان بہرا کرنا",
+   "roman": "kān bahrā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To turn a deaf ear (to); to shut one's ears (to).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان بھرنا",
+   "roman": "kān bharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To back-bite; to poison the ears of; to encite a quarrel by tale bearing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان بہنا",
+   "roman": "kān bahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Oozing of pus from the ear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان پر جوں نہ چلنا یا رینگنا",
+   "roman": "kān par jūṅ nah chalnā yā rīṅgnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be utterly heedless; to pay no attention at all.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان پر ہاتھ دھرنا",
+   "roman": "kān par hāth dharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To deny; to refuse; to disclaim.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان پڑنا",
+   "roman": "kān paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be heard; to be audible; to catch the ear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان پڑی آواز سنائی نہ دینا",
+   "roman": "kān paṛī āwāz sunā'ī nah denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be in the midst of a deafening noise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان پکڑنا",
+   "roman": "kān pakaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To vow never to do the same thing again; to lay hold of the ear by way of contrition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان پھاڑنا",
+   "roman": "kān phāṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a deafening noise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان پھوٹنا",
+   "roman": "kān phūṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be deaf.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان پھوڑنا",
+   "roman": "kān phoṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a great noise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان چھیدنا",
+   "roman": "kān chhednā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bore the ears.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان دھرنا",
+   "roman": "kān dharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To hear; to listen; to attend; to be attentive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کا آلہ",
+   "roman": "kān kā ālah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ear-trumpet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کا بالا",
+   "roman": "kān kā bālā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ear-ring.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کا پردہ",
+   "roman": "kān kā pardah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The drum of the ear; the tympanum.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کاٹنا",
+   "roman": "kān kāṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get the better of; to surpass; to overcome; to outwit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کا کچا",
+   "roman": "kān kā kachchā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A credulous person; readily believing hearsay.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کا میل",
+   "roman": "kān kā mail",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ear-wax; cerumen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کھانا",
+   "roman": "kān khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To worry by constant chattering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کھڑے کرنا",
+   "roman": "kān khaṛe karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be alarmed; to be on the alert; to prick up one's ears.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کھڑے ہونا",
+   "roman": "kān khaṛe honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be alarmed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان کھولنا",
+   "roman": "kān kholnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To open one's ears; to warn; to caution; to make one understand the implications; to send away with a flea in one's ears.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان لگانا",
+   "roman": "kān lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To listen; to overhear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان لگنا",
+   "roman": "kān lagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get into one's confidence (of); to have a sore ear; to be attentive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان ملنا",
+   "roman": "kān malnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To twist the ear; to punish; to admonish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان میں آواز پڑنا",
+   "roman": "kān men āwāz paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To happen to hear; to catch the sound of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان میں انگلی دے رکھنا",
+   "roman": "kān men unglī de rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be deaf to what is said; to turn a deaf ear (to).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان میں بات کہنا",
+   "roman": "kān men bāt kahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To whisper; to utter softly in the ear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان میں پارہ بھرنا",
+   "roman": "kān men pārah bharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pretend not to listen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان میں تیل ڈال کے سو رہنا",
+   "roman": "kān men tel ḍāl ke so rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pay no heed at all.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان میں ڈالنا",
+   "roman": "kān meṅ ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To inform; to warn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان میں روئی دینا",
+   "roman": "kān men rū'ī denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pay no attention; to disregard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان نہ ہلانا",
+   "roman": "kān nah hilānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To remain silent; to be tamed or docile; not to raise one's little finger; to assent quietly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کان ہونا",
+   "roman": "kān honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To understand; to comprehend; to be warned; to take a lesson (from).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانا",
+   "roman": "kānā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Blind of one-eye; one-eyed; fruit which has no kernel or has a rotten kernel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانا پھوسی",
+   "roman": "kānā phūsī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Whispering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانا پھوسی کرنا",
+   "roman": "kānā phūsī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To whisper; to speak ill of; to backbite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانپ",
+   "roman": "kānp",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The curved stick in a paper-kite; rod of the umbrella.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانپ اٹھنا",
+   "roman": "kānp uṭhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To tremble with fear; to shake.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانپنا",
+   "roman": "kānpnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To shiver; to tremble; to quake; to shake.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانٹا",
+   "roman": "kāṅṭā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A thorn; spine; fork; a spur; the tongue of a balance; fishing-hook; a fishing-bone; a quill; proof; a hooked instrument; a pricker; a thorn in the side; a hateful person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانٹا چبھونا",
+   "roman": "kāṅṭā chubhonā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To prick a thorn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کانٹا سا کھٹکنا",
+   "roman": "kāṅṭā sā khaṭaknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To prick as a thorn; to rankle (in); to be regarded as troublesome.",
    "ur": "",
    "ex": []
   }
