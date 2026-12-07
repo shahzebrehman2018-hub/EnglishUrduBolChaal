@@ -1,5 +1,5 @@
 {
- "version": 266,
+ "version": 267,
  "sections": [
   {
    "id": "asbaq",
@@ -596959,6 +596959,1246 @@
    "pos": "n.",
    "def": "Equality of value",
    "ur": "ہم قدری - برابری - مساوات -",
+   "ex": []
+  },
+  {
+   "w": "Equivalent",
+   "pron": "ek-viv-ə-lent",
+   "pos": "adj. & n.",
+   "def": "Equal in value",
+   "ur": "برابر کا - ہم پایہ - ہم قیمت - مساوی - مساوی - شے - مرادف -",
+   "ex": []
+  },
+  {
+   "w": "Equivocal",
+   "pron": "i-kniv-əkl",
+   "pos": "adj.",
+   "def": "Ambiguous",
+   "ur": "ذومعنی - مشتبہ - مشکوک - مبہم -",
+   "ex": []
+  },
+  {
+   "w": "Equivocate",
+   "pron": "e-kwivo-kāt",
+   "pos": "v.i.",
+   "def": "Use ambiguous words",
+   "ur": "گول یا پہلو دار بات کہنا - مبہم بات کہنا - گول مول جواب دینا - ٹال دینا - لفظی پیر پھیر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Equivocation",
+   "pron": "ekwi-vo-ka-shən",
+   "pos": "n.",
+   "def": "Confusion of words",
+   "ur": "گول مول بات - ابہام - پیر پھیر - لفظی پیر پھیر -",
+   "ex": []
+  },
+  {
+   "w": "Era",
+   "pron": "e-ra",
+   "pos": "n.",
+   "def": "System of chronology",
+   "ur": "تاریخی دور - سالوں کے شمار کا طریقہ - سن - سن عیسوی - ہجری - شمسی وغیرہ - تاریخی دور کا آغاز -",
+   "ex": []
+  },
+  {
+   "w": "Eradicate",
+   "pron": "e-rad-i-kāt",
+   "pos": "v.t.",
+   "def": "Tear up by roots",
+   "ur": "جڑ سے اکھاڑنا - اکھاڑنا - مٹانا - ستیاناس کرنا - نیست و نابود کرنا - استیصال کرنا - قلع قمع کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Eradication",
+   "pron": "e-rad-ikə-shən",
+   "pos": "n.",
+   "def": "Uprooting",
+   "ur": "قلع قمع - استیصال - بربادی - بیخ کنی -",
+   "ex": []
+  },
+  {
+   "w": "Erase",
+   "pron": "i-rāz",
+   "pos": "v.t.",
+   "def": "Rub out",
+   "ur": "رگڑ ڈالنا - چھیل ڈالنا - گھس دینا - محو کر دینا - مٹا ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Eraser",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "رگڑ کا ٹکڑا - محو کرنے والا - مٹا دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Erasure",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "رگڑے ہوئے حرفوں کا نشان - مٹایا جانا - کاٹ چھانٹ - قطع و برید -",
+   "ex": []
+  },
+  {
+   "w": "Ere",
+   "pron": "ar",
+   "pos": "prep. & conj.",
+   "def": "Before, before long",
+   "ur": "پیش ازیں - قبل ازیں - اس سے پہلے - قبل - قبل اس کے کہ - بہت پہلے -",
+   "ex": []
+  },
+  {
+   "w": "Erebus",
+   "pron": "er-i-bəs",
+   "pos": "n.",
+   "def": "Place of darkness between earth and Hades",
+   "ur": "تحت الثریٰ - پاتال - دوزخ - جہنم - ظلمات -",
+   "ex": []
+  },
+  {
+   "w": "Erect",
+   "pron": "i-rekt",
+   "pos": "v.t.",
+   "def": "Set upright",
+   "ur": "قائم کرنا - ایستادہ کرنا - اٹھانا - کھڑا کرنا - نصب کرنا - تعمیر کرنا - بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Erect",
+   "pron": "i-rekt",
+   "pos": "adj.",
+   "def": "Upright",
+   "ur": "مستقیم - اونچا - راست - ایستادہ - سیدھا -",
+   "ex": []
+  },
+  {
+   "w": "Erectile",
+   "pron": "i-rekt-il",
+   "pos": "adj.",
+   "def": "That can be erected",
+   "ur": "کھڑا ہونے کے قابل - اونچا ہونے کے لائق - استادنی -",
+   "ex": []
+  },
+  {
+   "w": "Erection",
+   "pron": "i-rek-shən",
+   "pos": "n.",
+   "def": "Building",
+   "ur": "خیزش - استادگی - عمارت - مکان - انہان -",
+   "ex": []
+  },
+  {
+   "w": "Erelong",
+   "pron": "ar-long",
+   "pos": "adv.",
+   "def": "In near time",
+   "ur": "چند روز میں - تھوڑے عرصے میں - عنقریب -",
+   "ex": []
+  },
+  {
+   "w": "Eremite",
+   "pron": "eri-mit",
+   "pos": "n.",
+   "def": "Hermit",
+   "ur": "رشی منی - جوگی - زاہد - گوشہ نشیں -",
+   "ex": []
+  },
+  {
+   "w": "Erewhile",
+   "pron": "ar-whil",
+   "pos": "adv.",
+   "def": "Before this",
+   "ur": "کچھ عرصہ گزرا - قبل ازیں -",
+   "ex": []
+  },
+  {
+   "w": "Ergo",
+   "pron": "ər-go",
+   "pos": "adv.",
+   "def": "Therefore",
+   "ur": "پس - اس لیے - اس واسطے - لہذا -",
+   "ex": []
+  },
+  {
+   "w": "Ergot",
+   "pron": "ər-got",
+   "pos": "n.",
+   "def": "Disease of rye",
+   "ur": "ایک روگ جو غلہ میں کیڑا لگنے سے پیدا ہو جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Ermine",
+   "pron": "ər-min",
+   "pos": "n.",
+   "def": "Animal of weasel tribe",
+   "ur": "گلہری کا سا ایک جانور جس کا سمور امرا اور ججوں کے لباس میں استعمال ہوتا ہے یہ گرمیوں میں بھورا اور جاڑوں میں سفید رہتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Erode",
+   "pron": "e-rōd",
+   "pos": "v.t.",
+   "def": "Wear out",
+   "ur": "(تیزاب) کسی چیز کو کھا جانا یا ختم کر دینا - کاٹ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Erosive",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "کھا جانے والا - کاٹنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Erodent",
+   "pron": "e-rōd-ənt",
+   "pos": "n.",
+   "def": "Acid",
+   "ur": "جلانے والا مادہ - تیزاب -",
+   "ex": []
+  },
+  {
+   "w": "Erosion",
+   "pron": "e-rō-zhən",
+   "pos": "n.",
+   "def": "Destruction",
+   "ur": "کھانے سے خاتمہ - بٹ جانا - رگڑ - کاٹ -",
+   "ex": []
+  },
+  {
+   "w": "Erotic-cal",
+   "pron": "erot-ik",
+   "pos": "adj.",
+   "def": "Of love, amatory",
+   "ur": "محبت کا - غزل کا - عاشقانہ -",
+   "ex": []
+  },
+  {
+   "w": "Erotomania",
+   "pron": "e-rōt-o-mania",
+   "pos": "n.",
+   "def": "Madness arising from love",
+   "ur": "جنون عشق - سودائے عشق - وارفتگی - عاشقانہ خود فراموشی -",
+   "ex": []
+  },
+  {
+   "w": "Err",
+   "pron": "er",
+   "pos": "v.i.",
+   "def": "Make mistakes",
+   "ur": "قصور کرنا - خطا کرنا - غلطی کرنا - بھولنا - غلط ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Errand",
+   "pron": "er-ənd",
+   "pos": "n.",
+   "def": "Short journey for carrying message",
+   "ur": "قلیل مسافت - پیام - پیغام - نامہ - خبر - جہاں نوکر پیام لے کر جائے -",
+   "ex": []
+  },
+  {
+   "w": "Errand-boy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نامہ بر لڑکا - چھوکرا - نامہ بر - پیادہ قاصد -",
+   "ex": []
+  },
+  {
+   "w": "Errant",
+   "pron": "er-ənt",
+   "pos": "adj. & n.",
+   "def": "Deviating from correct standard",
+   "ur": "آوارہ - گمراہ - جہاں گرد - گمراہی - کجروی -",
+   "ex": []
+  },
+  {
+   "w": "Errantry",
+   "pron": "er-ənt-ri",
+   "pos": "n.",
+   "def": "Condition of an errant",
+   "ur": "سرگردانی - گمراہی - آوارگی -",
+   "ex": []
+  },
+  {
+   "w": "Errata",
+   "pron": "er-ā-tä",
+   "pos": "n. & pl.",
+   "def": "Errors in printing or writing",
+   "ur": "غلطی نامہ - صحت نامہ - ایک فہرست جو کتاب کے آخر میں غلطیوں کے صحت نامہ کے طور پر لکائی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Erratic",
+   "pron": "er-â-tik",
+   "pos": "adj.",
+   "def": "Of irregular conduct",
+   "ur": "سرگرداں - ڈانواں ڈول - آوارہ - خیالات میں غیر مستقل - بھکا ہوا - بھٹکا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Erroneous",
+   "pron": "i-rō-ni-əs",
+   "pos": "adj.",
+   "def": "Mistaken",
+   "ur": "بے ڈھب - بے قاعدہ - نادرست - غلط -",
+   "ex": []
+  },
+  {
+   "w": "Error",
+   "pron": "er-ər",
+   "pos": "n.",
+   "def": "Mistake",
+   "ur": "بھول چوک - غلطی - سہو - خطا - فرو گذاشت -",
+   "ex": []
+  },
+  {
+   "w": "Erst-erstwhile",
+   "pron": "ər-st",
+   "pos": "adj.",
+   "def": "Formerly",
+   "ur": "سابقاً - پیشتر - اس سے پہلے - پہلے - آگے -",
+   "ex": []
+  },
+  {
+   "w": "Eruct-tate",
+   "pron": "i-rukt",
+   "pos": "v.t.",
+   "def": "Belch out",
+   "ur": "آتش فشاں دھانے سے گرم ہوا کا نکلنا - ڈکار لینا -",
+   "ex": []
+  },
+  {
+   "w": "Eructation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "آتش فشاں دھانے یا زمین سے ہوا کا زور سے نکلنا - ڈکار -",
+   "ex": []
+  },
+  {
+   "w": "Erudite",
+   "pron": "er(y)oo-dit",
+   "pos": "adj.",
+   "def": "Learned",
+   "ur": "عالم - فاضل - محققانہ - فاضلانہ - عالمانہ -",
+   "ex": []
+  },
+  {
+   "w": "Erudition",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "لیاقت - فضیلت - علمیت -",
+   "ex": []
+  },
+  {
+   "w": "Erupt",
+   "pron": "i-rupt",
+   "pos": "v.i.",
+   "def": "Break through gums",
+   "ur": "کوہ آتش فشاں کا پھٹنا - دانت نکلنا - پھوڑے پھنسی کا نکلنا -",
+   "ex": []
+  },
+  {
+   "w": "Eruption",
+   "pron": "i-rup-shən",
+   "pos": "n.",
+   "def": "Outbreak",
+   "ur": "کوہ آتش فشاں کا پھٹنا - مرض - جنگ کا آغاز - خارش - پھوڑے - پھنسی یا دانتوں کا نکلنا -",
+   "ex": []
+  },
+  {
+   "w": "Eruptive",
+   "pron": "i-rup-tiv",
+   "pos": "adj.",
+   "def": "Bursting forth",
+   "ur": "پھوٹ نکلنے والا - ابھر کر نکلنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Erysipelas",
+   "pron": "er-i-sip-i-ləs",
+   "pos": "n.",
+   "def": "Disease producing deep red colour on skin",
+   "ur": "زہر باد - سرخ بادہ -",
+   "ex": []
+  },
+  {
+   "w": "Escalade",
+   "pron": "es-kə-lad",
+   "pos": "n.",
+   "def": "Scaling of walls with ladders",
+   "ur": "قلعہ کی دیوار پر چڑھنا - سیڑھیاں لگا کر چڑھنا - کندھ کے ذریعے چڑھنا -",
+   "ex": []
+  },
+  {
+   "w": "Escallop",
+   "pron": "es-kal-əp",
+   "pos": "n.",
+   "def": "Scallop",
+   "ur": "دیکھو Scallop",
+   "ex": []
+  },
+  {
+   "w": "Escapade",
+   "pron": "es-kap-əd",
+   "pos": "n.",
+   "def": "Breaking loose from restraint",
+   "ur": "قید سے بھاگ نکلنا - فرار - پابندی سے گریز -",
+   "ex": []
+  },
+  {
+   "w": "Escape",
+   "pron": "is-kap",
+   "pos": "v.t. & i.",
+   "def": "Get free from",
+   "ur": "گریز کرنا - نکل جانا - بھاگ جانا - فرار ہونا - بچ نکلنا - کسی شخص کی زبان سے بے اختیار کچھ نکل جانا - یاد نہ رہنا -",
+   "ex": []
+  },
+  {
+   "w": "Escape",
+   "pron": "is-kap",
+   "pos": "n.",
+   "def": "Act of escaping",
+   "ur": "خلاصی - بچاؤ - فرار - گریز - بال بال بچنا - کسی شخص کا مصیبت سے آزاد ہو جانا - باغ کے پودوں کا جنگلی ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Escapement",
+   "pron": "is-kap-ment",
+   "pos": "n.",
+   "def": "Outlet",
+   "ur": "مفر - گریز - گھڑی کا وہ پرزہ جس سے حرکت باقاعدہ ہوتی ہے - گھڑی میں ریگولیٹر اور کانٹے کو ملانے والا پرزہ -",
+   "ex": []
+  },
+  {
+   "w": "Escarp",
+   "pron": "is-kärp",
+   "pos": "n. & v.t.",
+   "def": "Steep bank below rampart",
+   "ur": "کھائی کی ڈھال - قدرتی نشیب - ڈھال بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Escheat",
+   "pron": "is-chet",
+   "pos": "n.",
+   "def": "Lapsing of property to crown",
+   "ur": "انتقال جائداد - ضبطی - اگر کوئی شخص لاوارث ہو تو اس کے انتقال پر اس کی جائداد بہ حق سرکار منتقل ہو جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Escheat",
+   "pron": "is-chēt",
+   "pos": "v.t. & i.",
+   "def": "Confiscate",
+   "ur": "ضبطی میں لانا - لاوارث جائداد کی ضبطی کرنا - جائداد ضبط شدہ کسی کے حوالے کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Eschew",
+   "pron": "is-choo",
+   "pos": "v.t.",
+   "def": "Avoid",
+   "ur": "کنارہ کرنا - بار دینا - بچنا - ترک کرنا - پرہیز کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Escort",
+   "pron": "es-kort",
+   "pos": "n.",
+   "def": "Body of men acting as guards",
+   "ur": "محافظ - بدرقہ - نگہبان - دستہ محافظین - محافظت - راہ کا نگہبان -",
+   "ex": []
+  },
+  {
+   "w": "Escort",
+   "pron": "es-kort",
+   "pos": "v.t.",
+   "def": "Act as a guard",
+   "ur": "نگران ہونا - بدرقہ ہونا - راہ کی حفاظت کے لئے سپاہیوں کا ساتھ جانا -",
+   "ex": []
+  },
+  {
+   "w": "Escritoire",
+   "pron": "es-kre-twar",
+   "pos": "n.",
+   "def": "Writing desk with drawers",
+   "ur": "لکھنے کی خانہ دار میز -",
+   "ex": []
+  },
+  {
+   "w": "Esculent",
+   "pron": "es-ku-lənt",
+   "pos": "adj. & n.",
+   "def": "Fit for food",
+   "ur": "کھانے کی چیز - خوردنی - کھانے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Escutcheon",
+   "pron": "es-kuch-ən",
+   "pos": "n.",
+   "def": "Shield with armorial bearings",
+   "ur": "ڈھال جس پر خاندانی نشان ہوں - ڈھال جس پر ہتھیاروں کے نقش ہوں - تمغہ دار سپر - جہاز کا وسطی حصہ جہاں جہاز کا نام لکھا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Esoteric",
+   "pron": "es-o-ter-ik",
+   "pos": "adj.",
+   "def": "Confidential",
+   "ur": "دقیق - چھپا ہوا - خفی - پوشیدہ - فلسفہ یا دینیات کے دقیق مسائل جو پوشیدہ رکھے جائیں -",
+   "ex": []
+  },
+  {
+   "w": "Espalier",
+   "pron": "es-pal-yer",
+   "pos": "n.",
+   "def": "Lattice-work on which trees are trained",
+   "ur": "ٹٹی یا بندوا جس پر درختوں کی بیل چڑھائی جاتی ہے - درخت جن کی بیل چڑھائی جائے -",
+   "ex": []
+  },
+  {
+   "w": "Especial",
+   "pron": "is-pesh-l",
+   "pos": "adj.",
+   "def": "Exceptional",
+   "ur": "غیر معمولی - افضل - اعلیٰ - مخصوص - خاص -",
+   "ex": []
+  },
+  {
+   "w": "Especially",
+   "pron": "is-pesh-li",
+   "pos": "adj.",
+   "def": "Chiefly",
+   "ur": "خاص کر - بالخصوص - خصوصاً -",
+   "ex": []
+  },
+  {
+   "w": "Espionage",
+   "pron": "es-pi-nij",
+   "pos": "n.",
+   "def": "Practice of spying",
+   "ur": "خبری - جاسوسی - خفیہ طور پر تجسس سے معلوم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Esplanade",
+   "pron": "es-plə-nad",
+   "pos": "n.",
+   "def": "Level piece of ground",
+   "ur": "گھاس کا تختہ یا قطعہ - قلعہ کے سامنے کا میدان - کھلا میدان جس میں لوگ چہل قدمی کے لئے جاتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Espousal",
+   "pron": "is-pow-zəl",
+   "pos": "n.",
+   "def": "Marriage or betrothal",
+   "ur": "شادی - سگائی - منگنی - نسبت - حمایت - کسی معاملہ کی حمایت یا وکالت -",
+   "ex": []
+  },
+  {
+   "w": "Espouse",
+   "pron": "is-powz",
+   "pos": "v.t.",
+   "def": "Marry or give in marriage",
+   "ur": "بیاہ کرنا - سگائی کرنا - منگنی کرنا - عورت کو کسی سے بیاہ دینا - کسی اصول یا معاملہ کی حمایت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Espy",
+   "pron": "es-pi",
+   "pos": "v.t.",
+   "def": "Catch sight of",
+   "ur": "تاکنا - نگاہ کرنا - دور سے دیکھنا - دور سے جھلک دیکھنا - عیب یا نقص نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Esquire",
+   "pron": "es-kwir",
+   "pos": "n.",
+   "def": "Title appended to the name of a gentleman",
+   "ur": "تعظیم کا لقب جو نام کے بعد لکھا جاتا ہے - مد ظلہ -",
+   "ex": []
+  },
+  {
+   "w": "Essay",
+   "pron": "es-a",
+   "pos": "v.t., i. & n.",
+   "def": "Try, test, literary composition",
+   "ur": "کوشش کرنا - سعی کرنا - جد و جہد کرنا - مختصر مضمون یا مقالہ -",
+   "ex": []
+  },
+  {
+   "w": "Essayist",
+   "pron": "es-a-ist",
+   "pos": "n.",
+   "def": "Literary composer",
+   "ur": "منشی - انشا پرواز - مضمون نگار -",
+   "ex": []
+  },
+  {
+   "w": "Essence",
+   "pron": "es-əns",
+   "pos": "n.",
+   "def": "Existence, extract",
+   "ur": "ہست - روح - جوہر - ذات -",
+   "ex": []
+  },
+  {
+   "w": "Essential",
+   "pron": "es-ən-shi-əl",
+   "pos": "adj.",
+   "def": "Indispensable",
+   "ur": "بہت ضروری - لازمی - اصلی - ذاتی - معطر - خوشبودار - لطیف - اصل بیماری کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Essential",
+   "pron": "es-ən-shi-əl",
+   "pos": "n.",
+   "def": "Indispensable element",
+   "ur": "اہم جز - اصلی عنصر - ذاتی یا اصلی چیز -",
+   "ex": []
+  },
+  {
+   "w": "Essentially",
+   "pron": "es-en-shi-əli",
+   "pos": "adv.",
+   "def": "Unavoidably",
+   "ur": "فی نفسہ - حقیقت میں - فی الحقیقت - فی الواقع - بنیادی طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Establish",
+   "pron": "es-tab-lish",
+   "pos": "v.t.",
+   "def": "Set up",
+   "ur": "بنا رکھنا - مضبوط کرنا - مقرر کرنا - قائم کرنا - جاری کرنا - بحال یا برقرار رکھنا - حکومت یا کاروبار کو مستقل بنیاد پر قائم کرنا - کسی واقعہ کو مسلمہ قرار دینا - کسی عہدہ پر مستقل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Establishment",
+   "pron": "es-tab-lish-ment",
+   "pos": "n.",
+   "def": "Institution",
+   "ur": "استحکام - کارخانہ - محکمہ - ادارہ - تقرر - عملہ - نظام - نوکر چاکر -",
+   "ex": []
+  },
+  {
+   "w": "Estate",
+   "pron": "es-tat",
+   "pos": "n.",
+   "def": "Landed property",
+   "ur": "جاگیر - ریاست - جائداد - املاک - کاروباری اثاثہ -",
+   "ex": []
+  },
+  {
+   "w": "Esteem",
+   "pron": "es-tem",
+   "pos": "n. & v.t.",
+   "def": "Think highly of",
+   "ur": "عزت کرنا - بڑا ماننا - عزیز رکھنا - عزت - تعظیم - اچھی رائے -",
+   "ex": []
+  },
+  {
+   "w": "Esthetics",
+   "pron": "es-the-tiks",
+   "pos": "n.",
+   "def": "Aesthetics",
+   "ur": "دیکھو Aesthetics",
+   "ex": []
+  },
+  {
+   "w": "Estimable",
+   "pron": "es-tim-əbl",
+   "pos": "adj.",
+   "def": "Worthy of esteem",
+   "ur": "بیش قیمت - قیمتی - قابل قدر - قابل عزت -",
+   "ex": []
+  },
+  {
+   "w": "Estimate",
+   "pron": "es-ti-mət",
+   "pos": "n.",
+   "def": "Forecast of expenditure",
+   "ur": "اندازہ - تخمینہ - موازنہ - لاگت کا تخمینی حساب - ٹھیکیدار کا پیش کردہ پیشگی حساب -",
+   "ex": []
+  },
+  {
+   "w": "Estimate",
+   "pron": "es-ti-mət",
+   "pos": "v.t.",
+   "def": "Form an estimate",
+   "ur": "جانچنا - موازنہ کرنا - اندازہ کرنا - اندازہ سے تعداد مقرر کرنا - رائے قائم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Estimation",
+   "pron": "es-ti-mə-shən",
+   "pos": "n.",
+   "def": "Judgment of worth",
+   "ur": "موازنہ - تخمینہ - اندازہ - گنتی - رائے - تجویز - قدر - منزلت - عزت - حرمت - ساکھ -",
+   "ex": []
+  },
+  {
+   "w": "Estop",
+   "pron": "es-top",
+   "pos": "v.t.",
+   "def": "Bar",
+   "ur": "تمادی عارض کرنا - اٹکنا - روکنا -",
+   "ex": []
+  },
+  {
+   "w": "Estoppel",
+   "pron": "es-top-əl",
+   "pos": "n.",
+   "def": "The being precluded from a course by previous action of one's own",
+   "ur": "عذر عارض - امر عارض - امر امتناعی - عذر امتناعی - ایسا عذر جو قول یا عمل سابق کے خلاف ہو -",
+   "ex": []
+  },
+  {
+   "w": "Estrange",
+   "pron": "is-tranj",
+   "pos": "v.t.",
+   "def": "Alienate in feeling from another",
+   "ur": "بیگانہ کرنا - دو آدمیوں میں جذباتی افتراق کرنا - برا یا دور کرنا - من پھیر لینا - دل توڑ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Estrangement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مفارقت - بے مہری - دل برداشتگی - کشیدگی - بے گانگی -",
+   "ex": []
+  },
+  {
+   "w": "Estray",
+   "pron": "e-stra",
+   "pos": "n.",
+   "def": "Domesticated animal",
+   "ur": "لاوارث - پالتو جانور -",
+   "ex": []
+  },
+  {
+   "w": "Estreat",
+   "pron": "e-stret",
+   "pos": "n. & v.t.",
+   "def": "Take out record of bail, fine",
+   "ur": "عدالت سے مثل نکلوانا اور پھر واپس کرنا - مقدمہ دائر کرنے کے لئے روداد مثل دیکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Estuary",
+   "pron": "es-tu-ər-i",
+   "pos": "n.",
+   "def": "Tidal mouth of river",
+   "ur": "بڑے دریا کا دہانہ جہاں مد و جزر ہوتا ہے - کھاڑی - سمندر کی شاخ -",
+   "ex": []
+  },
+  {
+   "w": "Esurient",
+   "pron": "es-u-ri-ənt",
+   "pos": "adj.",
+   "def": "Hungry, needy",
+   "ur": "بھوکا - محتاج - حریص -",
+   "ex": []
+  },
+  {
+   "w": "Estuate",
+   "pron": "es-tu-ət",
+   "pos": "v.t.",
+   "def": "Burn, boil",
+   "ur": "مد و جزر ہونا - اُبلنا - جوش میں آنا - کھولنا -",
+   "ex": []
+  },
+  {
+   "w": "Etcetera",
+   "pron": "et-set-ər-a",
+   "pos": "adv.",
+   "def": "The rest, and so on",
+   "ur": "علی ہذا القیاس - وغیرہ وغیرہ -",
+   "ex": []
+  },
+  {
+   "w": "Etch",
+   "pron": "ech",
+   "pos": "v.t. & i.",
+   "def": "Reproduce",
+   "ur": "کسی دھات کی تختی پر تیزاب ڈال کر نقش و نگار بنانا - تانبے یا کسی اور دھات کی تختی پر موم لگا کر کھودنا پھر تیزاب چھڑک کر نقش و نگار بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Etching",
+   "pron": "ech-ing",
+   "pos": "n.",
+   "def": "Copy from etched plate",
+   "ur": "تیزابی نقش نگار - ٹھپا - داب - چھاپا - ٹھپے سے چھاپنا یا چھپائی -",
+   "ex": []
+  },
+  {
+   "w": "Etching needle",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اوزار یا سوئی جو نقش و نگار بنانے میں کام آتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Eternal",
+   "pron": "e-tər-nl",
+   "pos": "adj. & n.",
+   "def": "That ever exists",
+   "ur": "دائم - قدیم - ازلی - ابدی - لازوال - جاوید - غیر فانی -",
+   "ex": []
+  },
+  {
+   "w": "These eternal bickerings",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "روز کی تو تو میں میں -",
+   "ex": []
+  },
+  {
+   "w": "Eternally",
+   "pron": "e-tər-nəli",
+   "pos": "adv.",
+   "def": "For ever",
+   "ur": "علی الدوام - دوامی طور پر - ہمیشہ کے لئے - دوام - ہمیشہ -",
+   "ex": []
+  },
+  {
+   "w": "Eternity",
+   "pron": "e-tər-niti",
+   "pos": "n.",
+   "def": "Infinite time",
+   "ur": "ابدیت - دوام - قدامت - ہمیشگی - خلود - لامحدود - لازمانی - بقا -",
+   "ex": []
+  },
+  {
+   "w": "Ether",
+   "pron": "ē-thər",
+   "pos": "n.",
+   "def": "Upper regions, a medium that permeates space",
+   "ur": "صاف آسمان - خلا - ایتھر - ایک لطیف مادہ جو کرہ باد کے اوپر ہے - ایتھر ایک بے رنگ شے جو الکحل پر ایسڈ کے عمل سے پیدا ہوتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Etherial",
+   "pron": "e-thə-riyəl",
+   "pos": "adj.",
+   "def": "Light, airy",
+   "ur": "ہوا کا سا - ہلکا - نہایت لطیف - ایتھری -",
+   "ex": []
+  },
+  {
+   "w": "Etherealize",
+   "pron": "e-th-ri-yeliz",
+   "pos": "v.t.",
+   "def": "Make airy",
+   "ur": "کسی مریض کو ایتھر کے زیر اثر لانا - ایتھر کی سی لطیف شے بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Ethic",
+   "pron": "e-th-ik",
+   "pos": "adj.",
+   "def": "Relating to morals",
+   "ur": "اخلاق - اخلاقیاتی - اصول اخلاق کے متعلق - علم الاخلاق کے بارے میں -",
+   "ex": []
+  },
+  {
+   "w": "Ethics",
+   "pron": "eth-iks",
+   "pos": "n.",
+   "def": "",
+   "ur": "علم الاخلاقیات کے اصول - اخلاقیات -",
+   "ex": []
+  },
+  {
+   "w": "Ethiopian",
+   "pron": "e-thi-o-piən",
+   "pos": "n. & adj.",
+   "def": "Of Ethiopia",
+   "ur": "حبش کا باشندہ - حبش کا - حبشی -",
+   "ex": []
+  },
+  {
+   "w": "Ethnic",
+   "pron": "eth-nik",
+   "pos": "adj.",
+   "def": "Pertaining to race",
+   "ur": "انسانی گروہوں کے متعلق - نسلی - عام الانسان کے متعلق - بت پرست - مشرک - غیر ملکی کا -",
+   "ex": []
+  },
+  {
+   "w": "Ethnography",
+   "pron": "eth-no-grafi",
+   "pos": "n.",
+   "def": "Scientific description of races of man",
+   "ur": "علم نسل انسانی - مختلف انسانی نسلوں کا تحقیقی بیان - علم الاقوام -",
+   "ex": []
+  },
+  {
+   "w": "Ethnographer",
+   "pron": "et-no-grə-fər",
+   "pos": "n.",
+   "def": "Research scholar of human races",
+   "ur": "علم الاقوام کا ماہر - نسل انسانی کے حالات کا عالم -",
+   "ex": []
+  },
+  {
+   "w": "Ethnologic",
+   "pron": "eth-no-logik",
+   "pos": "adj.",
+   "def": "About races of man",
+   "ur": "انسانی نسلوں کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Ethnology",
+   "pron": "eth-no-logi",
+   "pos": "n.",
+   "def": "Science of races and their relations",
+   "ur": "علم الانسان - انسانی نسلوں کی خصوصیات اور ان کے باہمی تعلقات کا علم -",
+   "ex": []
+  },
+  {
+   "w": "Etiquette",
+   "pron": "et-i-qet",
+   "pos": "n.",
+   "def": "Conventional rules of behaviour",
+   "ur": "آداب مجلس - آداب معاشرت - تعظیم و تکریم - تکلفات -",
+   "ex": []
+  },
+  {
+   "w": "Etymological",
+   "pron": "eti-mo-log-ikl",
+   "pos": "adj.",
+   "def": "Relative to formation of words",
+   "ur": "علم صرف کے متعلق - اشتقاق -",
+   "ex": []
+  },
+  {
+   "w": "Etymologist",
+   "pron": "eti-mo-log-ist",
+   "pos": "n.",
+   "def": "One who is a scholar of language",
+   "ur": "علم صرف کا عالم - صرفی - الفاظ اور زبان کی ساخت کا عاشق -",
+   "ex": []
+  },
+  {
+   "w": "Etymology",
+   "pron": "eti-mo-logi",
+   "pos": "n.",
+   "def": "Account of formation and meaning of word",
+   "ur": "علم اللسان - لسانیات - علم زبان کی وہ شاخ جس میں الفاظ کی ساخت اور ان کے معنی سے بحث ہوتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Eucalyptus",
+   "pron": "u-kə-lip-təs",
+   "pos": "n.",
+   "def": "A kind of tree which gives disinfecting oil",
+   "ur": "ایک درخت جس کا روغن تیز اور خوشبودار ہوتا ہے اور بطور دوا استعمال ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Eucharist",
+   "pron": "u-kə-rist",
+   "pos": "n.",
+   "def": "Lord's supper",
+   "ur": "مقدس - متبرک اجزا - خصوصاً روٹی - عشائے ربانی -",
+   "ex": []
+  },
+  {
+   "w": "Euclid",
+   "pron": "u-klid",
+   "pos": "n.",
+   "def": "Alexandrian mathematician",
+   "ur": "حکیم اقلیدس اس کی تصنیف - علم اقلیدس - علم ہندسہ -",
+   "ex": []
+  },
+  {
+   "w": "Eugenic",
+   "pron": "u-jen-ik",
+   "pos": "adj. & n.",
+   "def": "Of the production of fine offspring",
+   "ur": "عمدہ نسل انسانی پیدا کرنے کے متعلق - اصلاح و ترقی نسل کا علم - نسلیات -",
+   "ex": []
+  },
+  {
+   "w": "Eulogize",
+   "pron": "u-lə-jīz",
+   "pos": "v.t.",
+   "def": "Extol, praise",
+   "ur": "تعریف - ثنا یا مدح کرنا - بڑھانا چڑھانا -",
+   "ex": []
+  },
+  {
+   "w": "Eulogy",
+   "pron": "u-ləgi",
+   "pos": "n.",
+   "def": "Speech, writing, in praise of a person",
+   "ur": "تعریف - ثنا - صفت - قصیدہ مدحیہ -",
+   "ex": []
+  },
+  {
+   "w": "Eulogist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تعریف یا ثنا کرنے والا - مداح -",
+   "ex": []
+  },
+  {
+   "w": "Eunuch",
+   "pron": "u-nək",
+   "pos": "n.",
+   "def": "Castrated male person",
+   "ur": "ہیجڑا - زنخا - مخنث - خواجہ سرا -",
+   "ex": []
+  },
+  {
+   "w": "Euphemism",
+   "pron": "u-fem-izm",
+   "pos": "n.",
+   "def": "Substitution of mild or vague expression for harsh or blunt one",
+   "ur": "بری بات اس طرح کہنا کہ کوئی ناراض نہ ہو - کڑوی بات کو نرم الفاظ میں ادا کرنا - نرم گوئی سے شائستہ بات کو گوارا بنا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Euphemistic",
+   "pron": "u-fem-is-tik",
+   "pos": "adj.",
+   "def": "Words or manner of removing the harshness",
+   "ur": "سخت بات کی ناگوری کو دور کرنے والے الفاظ یا انداز -",
+   "ex": []
+  },
+  {
+   "w": "Euphony",
+   "pron": "u-fə-ni",
+   "pos": "n.",
+   "def": "Pleasing sound",
+   "ur": "خوش آواز - حسن تکلم - سروں کا میل -",
+   "ex": []
+  },
+  {
+   "w": "Euphrasy",
+   "pron": "u-frə-si",
+   "pos": "n.",
+   "def": "Cheerfulness",
+   "ur": "زندہ دلی - خوش مزاجی -",
+   "ex": []
+  },
+  {
+   "w": "Euphuism",
+   "pron": "u-fu-izm",
+   "pos": "n.",
+   "def": "Artificial style of writing",
+   "ur": "پر تکلف طرز تحریر - انشاء مرصع -",
+   "ex": []
+  },
+  {
+   "w": "Eurasian",
+   "pron": "ur-a-zh(y)ən",
+   "pos": "adj. & n.",
+   "def": "Person of mixed European and Asian parentage",
+   "ur": "وہ شخص جس کا باپ یورپی اور ماں ایشیائی ہو - یوریشیائی - مخلوط النسل -",
+   "ex": []
+  },
+  {
+   "w": "Eureka",
+   "pron": "ū-rē-kä",
+   "pos": "n. & interj.",
+   "def": "Exulting expression \"I have found it\"",
+   "ur": "کسی شے کی دریافت پر نعرہ مسرت \"میں نے پا لیا\" یا \"مل گیا\" -",
+   "ex": []
+  },
+  {
+   "w": "Europe",
+   "pron": "u-ro-p",
+   "pos": "n.",
+   "def": "Continent of Europe",
+   "ur": "فرنگستان - ولایت - براعظم یورپ -",
+   "ex": []
+  },
+  {
+   "w": "European",
+   "pron": "u-rop-eyen",
+   "pos": "adj.",
+   "def": "Of Europe",
+   "ur": "یورپی باشندہ - یورپ کے متعلق - یورپی -",
+   "ex": []
+  },
+  {
+   "w": "Evacuate",
+   "pron": "e-vak-ū-at",
+   "pos": "v.t.",
+   "def": "Withdraw from a dangerous place",
+   "ur": "چھوڑ دینا - خالی کرنا - ترک کرنا - خارج کرنا - نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Evacuation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ترک - قے - دست - موقوفی - اخراج -",
+   "ex": []
+  },
+  {
+   "w": "Evade",
+   "pron": "e-vād",
+   "pos": "v.t.",
+   "def": "Escape from, avoid",
+   "ur": "کنارہ کشی کرنا - کنارہ کرنا - بچنا - بھاگنا - نکل جانا - کھسکنا - ٹال جانا - ٹال مٹول کرنا - لیت و لعل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Evaluate",
+   "pron": "e-val-ū-at",
+   "pos": "v.t.",
+   "def": "Ascertain amount of",
+   "ur": "قیمت لگانا - اندازہ کرنا - آنکنا - دام معلوم کرنا - تشخیص کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Evanescent",
+   "pron": "ev-ən-es-ənt",
+   "pos": "adj.",
+   "def": "Quickly fading",
+   "ur": "مٹ جانے والا - گزر جانے والا - نقش بر آب - فانی - محو ہو جانے والا - مٹ جانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Evanescence",
+   "pron": "ev-ən-es-əns",
+   "pos": "n.",
+   "def": "Disappearance",
+   "ur": "حدوث - زوال - فنا -",
+   "ex": []
+  },
+  {
+   "w": "Evangel",
+   "pron": "i-van-jəl",
+   "pos": "n.",
+   "def": "The Gospel, any of the four",
+   "ur": "انجیل - چار میں سے کوئی ایک انجیل - عیسائی عقیدہ یا اصول -",
+   "ex": []
+  },
+  {
+   "w": "Evangelic",
+   "pron": "i-van-jəlik",
+   "pos": "adj.",
+   "def": "According to the teaching of the Gospel",
+   "ur": "انجیلی - انجیل کی تعلیمات کے مطابق - پروٹسٹنٹ فرقہ کے اس عقیدے کے مطابق کہ نجات کا دار و مدار ایمان پر ہے نہ کہ اعمال پر -",
+   "ex": []
+  },
+  {
+   "w": "Evangelist",
+   "pron": "i-van-jəlist",
+   "pos": "n.",
+   "def": "One of the writers of four Gospels",
+   "ur": "حضرت عیسیٰ کی تعلیمات کو قلم بند کرنے والا - انجیل کو شائع اور مشتہر کرنے والا - وہ شخص جو بلا معاوضہ تعلیم کا کام کرتا ہو - مبلغ -",
+   "ex": []
+  },
+  {
+   "w": "Evaporate",
+   "pron": "i-vap-ər-āt",
+   "pos": "v.t. & i.",
+   "def": "Turn into vapour",
+   "ur": "بخار بن کر اڑ جانا - بھاپ ہو جانا - بخارات میں تبدیل کرنا - بخار بن جانا -",
+   "ex": []
+  },
+  {
+   "w": "Evaporation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بخارات - بھاپ - تبخیر -",
+   "ex": []
+  },
+  {
+   "w": "Evasion",
+   "pron": "i-va-zhən",
+   "pos": "n.",
+   "def": "Shuffling excuse",
+   "ur": "حیلہ بازی - لیت و لعل - ٹال مٹول - حیلہ - فریب -",
+   "ex": []
+  },
+  {
+   "w": "Evasive",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ٹالنے کے لیے - ٹال مٹول کرنے والا - حیلہ باز -",
+   "ex": []
+  },
+  {
+   "w": "Eve",
+   "pron": "ev",
+   "pos": "n.",
+   "def": "The first woman",
+   "ur": "عورت - حضرت آدم کی بیوی - ماما حوا - ماں حوا -",
+   "ex": []
+  },
+  {
+   "w": "Evection",
+   "pron": "e-vek-shən",
+   "pos": "n.",
+   "def": "Inequality in moon's longitude",
+   "ur": "چاند کا اتار چڑھاؤ - قمر کے طول البلد کی تبدیلی -",
+   "ex": []
+  },
+  {
+   "w": "Even",
+   "pron": "ev-n",
+   "pos": "n.",
+   "def": "Evening prayer",
+   "ur": "کسی سانحہ کے پہلے کا واقعہ - شام - نماز مغرب -",
+   "ex": []
+  },
+  {
+   "w": "Even",
+   "pron": "ev-n",
+   "pos": "adj.",
+   "def": "Uniform",
+   "ur": "متوازی - سیدھا - برابر - یکساں - ہموار - ہم سطح - رو رعایت - ٹھیک ٹھیک - پر مزاج - جفت - زوج - جوڑا -",
+   "ex": []
+  },
+  {
+   "w": "Even",
+   "pron": "ev-n",
+   "pos": "adv.",
+   "def": "Neither more nor less",
+   "ur": "اسی انداز سے - ویسا ہی - حتیٰ کہ - تیز - جونہی - فی الفور - خاص کر - خصوصاً -",
+   "ex": []
+  },
+  {
+   "w": "Even",
+   "pron": "ev-n",
+   "pos": "v.t.",
+   "def": "Make even or return",
+   "ur": "ہموار کرنا - مساوی کرنا - برابر کرنا - بے باق کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Evening",
+   "pron": "ev-ning",
+   "pos": "adj & n.",
+   "def": "Close of day",
+   "ur": "زوال کے وقت کا - شام کا - شام - زوال کا وقت - آخر دن -",
    "ex": []
   }
  ],
