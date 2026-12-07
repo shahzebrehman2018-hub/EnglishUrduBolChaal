@@ -1,5 +1,5 @@
 {
- "version": 267,
+ "version": 268,
  "sections": [
   {
    "id": "asbaq",
@@ -768624,6 +768624,5820 @@
    "pron": "",
    "pos": "adj. (A)",
    "def": "Very jealous in point of honour; high-minded. n.m. An epithet of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ف",
+   "roman": "fe",
+   "pron": "",
+   "pos": "",
+   "def": "is the twentieth letter of the Arabic, the twenty-third of the Persian and the twenty-sixth of the Urdu alphabet. Numerically it stands for 80.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاتح",
+   "roman": "fātiḥ",
+   "pron": "",
+   "pos": "adj./n.m. (A)",
+   "def": "Opening; conquering; one who opens; a conqueror.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاتحہ",
+   "roman": "fātiḥah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Commencement; opening chapter; introduction; the opening sūrah or chapter of the Qurān; prayers for the dead or the saints.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاتحہ پڑھنا",
+   "roman": "fātiḥah paṛhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pray for the dead; to give up a thing as lost.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاتحہ دینا",
+   "roman": "fātiḥah denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make offerings to saints with prayers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاتر",
+   "roman": "fātir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Weak; sluggish; idle; infirm; unsound; disturbed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاتر العقل",
+   "roman": "fātir-ul-'aql",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Having unsound mind; an unintelligent person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاجر",
+   "roman": "fājir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A fornicator; an adulterer; a sinner; a whore-monger. adj. Sinful; unchaste; libertine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاجرہ",
+   "roman": "fājirah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Adultress; unchaste woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاجعہ",
+   "roman": "fāji'ah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Tragedy. adj. Tragic.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاحش",
+   "roman": "fāḥish",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Obscene; indecent; impudent; shameless; immodest; foul; evil; nefarious; enormous; excessive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاحشہ",
+   "roman": "fāḥishah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A harlot; a prostitute; anything abominable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاختہ",
+   "roman": "fākhtah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A dove; a ringed turtle-dove.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاختہ اڑانا",
+   "roman": "fākhtah uṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be prosperous; to be free from care and anxiety. وہ دن گئے جب خلیل خان فاختہ اڑایا کرتے تھے (wuh din ga'e jab khalīl khān fākhtah uṛāyā karte the), prov. Gone is the goose that lay the golden eggs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاختئی",
+   "roman": "fākhta'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Dove-colour; fawn colour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاخر",
+   "roman": "fākhir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A boaster; one who takes delight in boasting. adj. Excellent; precious; honourable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاخرہ",
+   "roman": "fākhirah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Elegant; splendid; showy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فارس",
+   "roman": "fāris",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A horseman; a cavalier.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فارس",
+   "roman": "fārs",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Persia.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فارسی",
+   "roman": "fārsī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "The Persian language.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فارسی بگھارنا",
+   "roman": "fārsī baghārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To speak a Persian of one's own; to speak high Dutch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فارغ",
+   "roman": "fārigh",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Disengaged; unoccupied; free; at leisure; absolved; contented; at ease; discharged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فارغ البال",
+   "roman": "fārigh-ul-bāl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Independent; in easy circumstances; free from care; unrestrained; unchecked.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فارغ البالی",
+   "roman": "fārigh-ul-bālī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Easy circumstances; freedom from care and anxiety.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فارغ خطی",
+   "roman": "fārigh khaṭṭī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A deed of release or discharge; a deed of dissolution of partnership; written acquittance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاروق",
+   "roman": "fārūq",
+   "pron": "",
+   "pos": "adj. & n.m. (A)",
+   "def": "One who distinguishes between right and wrong; the title of Hazrat 'Umar, the second Caliph of Islam.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاسخ",
+   "roman": "fāsikh",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Breaker; violator.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاسد، فاسدہ",
+   "roman": "fāsid, fāsidah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Corrupt; vicious; depraved; perverse; wicked; wrong; malignant; guilty; culpable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاسق",
+   "roman": "fāsiq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Transgressor; sinner; a fornicator; a worthless fellow. adj. Impious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاسقہ",
+   "roman": "fāsiqah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "An adultress; a wanton woman. adj. Lewd; wanton; immoral.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاش",
+   "roman": "fāsh",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Apparent; manifest; known; notorious; gross; serious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاش غلطی کرنا",
+   "roman": "fāsh ghalaṭī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To commit a gross or serious mistake.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاش کرنا",
+   "roman": "fāsh karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To disclose; to lay bare; to lay open; to let out; to divulge; to reveal; to discover; to betray.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاصل",
+   "roman": "fāṣil",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Separator; divider.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاصلہ",
+   "roman": "fāṣilah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Distance; space; intermediate space; interval; break; discontinuity; separation; duration; gap.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاضل",
+   "roman": "fāẓil",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Superfluous; over and above; more than enough; accomplished person; proficient; abundant; in excess; remainder. n.m. Surplus; excess revenue; residue; an accomplished person; a scholar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاضل اجل",
+   "roman": "fāẓil-ĕ ajall",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A highly talented man; an ocean of learning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاضل باقی",
+   "roman": "fāẓil bāqī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Balance in favour; surplus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاضل باقی نکالنا",
+   "roman": "fāẓil bāqī nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To strike the balance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاطمی",
+   "roman": "fāṭimī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Descendants of Hazrat Fatimah, the daughter of the Holy Prophet; the Fatemite dynasty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاعل",
+   "roman": "fā'il",
+   "pron": "",
+   "pos": "adj. & n.m. (A)",
+   "def": "Doing; operating; making; doer; maker; performer; operator; agent; a sodomite; (Gram.) subject; nominative.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاعلِ حقیقی",
+   "roman": "fā'il-ĕ ḥaqīqī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The actual performer; God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاعلِ مختار",
+   "roman": "fā'il-ĕ mukhtār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Free to do as one pleases; a free agent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاعل و مفعول",
+   "roman": "fā'il-ŏ maf'ūl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The subject and the object.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاعلی",
+   "roman": "fā'ilī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Active; operative; efficient; effective.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "حالتِ فاعلی",
+   "roman": "ḥālat-ĕ fā'ilī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Nominative case.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاقہ",
+   "roman": "fāqah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Starvation; fasting; want; poverty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاقہ کرنا",
+   "roman": "fāqah karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To go without food; to fast.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاقہ کش",
+   "roman": "fāqah kash",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A famished person; one who fasts from want of food.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاقہ کشی",
+   "roman": "fāqah kashī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Fasting from necessity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاقہ مست",
+   "roman": "fāqah mast",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One who starves, but conceals his distress; one who is cheerful in poverty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاقہ مستی",
+   "roman": "fāqah mastī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Cheerfulness in adversity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاقوں مرنا",
+   "roman": "fāqoṅ marnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To starve; to die of hunger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فاقوں کا مارا",
+   "roman": "fāqoṅ kā mārā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A famished person; one perishing of hunger; a starveling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فال",
+   "roman": "fāl",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Augury; omen; presage; spell; enchantment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فال کھلوانا",
+   "roman": "fāl khulwānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cause events to be foretold.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فال کھولنا",
+   "roman": "fāl kholnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To foretell by reference to magical or holy books.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فال گو",
+   "roman": "fāl go",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "One who foretells events; an augur; a soothsayer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فال نامہ",
+   "roman": "fāl nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A book of omens.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فالتو",
+   "roman": "fāltū",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Spare; surplus; extra; over and above.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فالج",
+   "roman": "fālij",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Paralysis; the palsy; hemiplegia.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فالج گرنا",
+   "roman": "fālij girnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be stricken with palsy; to be palsied or paralysed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فالسہ",
+   "roman": "fālsah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A sub-acid fruit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فالسئی",
+   "roman": "fālsa'ī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Purple.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فالودہ",
+   "roman": "fālūdah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A kind of flummery pressed through a sieve and mixed with sugar and milk. adj. Smooth; clear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فالیز",
+   "roman": "fālez",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A field of melons.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فام",
+   "roman": "fām",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Colour; complexion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فانوس",
+   "roman": "fānūs",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A glass shade of a candlestick; a lantern; a chandelier.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فانوسِ خیال",
+   "roman": "fānūs-ĕ khayāl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A magic lantern.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فانہ",
+   "roman": "fānah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A wedge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فانی",
+   "roman": "fānī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Mortal; perishable; frail; transitory; inconsistent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فائدہ",
+   "roman": "fā'idah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Gain; profit; advantage; outturn; yield; benefit; interest; use; importance; result; utility.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فائدہ اٹھانا",
+   "roman": "fā'idah uṭhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To reap benefit; to utilise; to gain; to make a profit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فائدہ مند",
+   "roman": "fā'idah mand",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Profitable; advantageous; useful; efficacious; favourable to.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فائز",
+   "roman": "fā'iz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Attaining; acquiring; reaching; obtaining.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فائز المرام",
+   "roman": "fā'iz-ul-marām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Successful; prosperous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فائض",
+   "roman": "fā'iz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Liberal; beneficent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فائق",
+   "roman": "fā'iq",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Superior; excelling; excellent; surpassing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فبہا",
+   "roman": "fabihā",
+   "pron": "",
+   "pos": "interj. (A)",
+   "def": "Very well! excellent! bravo!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتاح",
+   "roman": "fattāḥ",
+   "pron": "",
+   "pos": "n.m. & adj. (A)",
+   "def": "One who opens; one who resolves difficulties; one who awards victory; an epithet of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتاویٰ",
+   "roman": "fatāwā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فتویٰ fatwā) Written verdicts of a Muslim law officer; Muslim case law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتح",
+   "roman": "fatḥ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Victory; success; conquest; an aperture; opening.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتح پانا",
+   "roman": "fatḥ pānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To obtain a victory; to be victorious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتح کا نقارہ یا ڈنکا",
+   "roman": "fatḥ kā naqqārah yā ḍaṅkā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The beat or flourish of drums after victory has been won.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتح مند یا یاب",
+   "roman": "fatḥ mand yā yāb",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Victorious; triumphant; successful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتح مندی",
+   "roman": "fatḥ mandī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Victory; triumph.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتحہ",
+   "roman": "fatḥah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The vowel point (زبر zabar); the beard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتراک",
+   "roman": "fitrāk",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Saddle-straps.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتق",
+   "roman": "fatq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A rupture; hernia.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتن",
+   "roman": "fitan",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فتنہ fitnah) Seditions; revolts; evils; factions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتنہ",
+   "roman": "fitnah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sedition; revolt; mutiny; pest; mischief; perfidy; temptation. adj. Naughty; wicked.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتنہ اٹھانا یا برپا کرنا",
+   "roman": "fitnah uṭhānā yā barpā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To create disturbance; to raise a tumult; to revolt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتنہ انگیز یا پرداز",
+   "roman": "fitnah angez yā pardāz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Mischievous; seditious; turbulent. n.m. A mischief maker; an incendiary; seditious person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتنہ جو",
+   "roman": "fitnah jū",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Quarrelsome; seditious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتوح",
+   "roman": "futūḥ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فتح fatḥ) Victories; conquests; abundance; easy circumstances.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتوحات",
+   "roman": "futūḥāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of فتوح futūḥ) Victories; conquests.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتوحی یا فتوحی",
+   "roman": "fatūḥī yā fatoḥī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A jacket without sleeves.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتور",
+   "roman": "futūr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Defect; unsoundness; riot; disorder; weakness; infirmity; quarrelling; discord.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتور برپا کرنا",
+   "roman": "futūr barpā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cause disturbance; to sow discord between; to create dissension.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتورِ عقل",
+   "roman": "futūr-ĕ 'aql",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Unsoundness of mind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتورِ ہضم",
+   "roman": "futūr-ĕ haẓm",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Indigestion; dyspepsia.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتوری، فتوریا",
+   "roman": "futūrī, fatoriyā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Factious; riotous; contentious; deceitful; treacherous. n.m. A rebel; a mutineer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتویٰ",
+   "roman": "fatwā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sentence delivered by a قاضی Qāẓī; a judicial decree; judgment; sentence; decision; award.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتویٰ دینا",
+   "roman": "fatwā denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give a verdict; to pass judgment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتیلہ",
+   "roman": "fatīlah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A match; a wick.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فتیلہ سوز",
+   "roman": "fatīlah soz",
+   "pron": "",
+   "pos": "",
+   "def": "A candlestick; a brass or tin lamp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فجار",
+   "roman": "fujjār",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فاجر fājir) Wicked persons; unchaste and adulterous persons.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فجر",
+   "roman": "fajr",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Early morning; day break; dawn of day.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فجور",
+   "roman": "fujūr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Wickedness; adultery; debauchery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فحش",
+   "roman": "fuḥsh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Obscenity; grossness; bawdy. adj. Obscene; indecent; bawdy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فحش بکنا",
+   "roman": "fuḥsh baknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To use foul language; to vilify; to revile.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فحویٰ",
+   "roman": "faḥwā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Style; contents; signification; sense; drift; meaning; intended sense.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فحویٰ کلام",
+   "roman": "faḥwā-ĕ kalām",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Signification; scope; spirit; tenor of the speech or discourse; sense; meaning; contents.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فخر",
+   "roman": "fakhr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Glory; ostentation; pride; a thing to be proud of; boasting; egotism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فخر سمجھنا",
+   "roman": "fakhr samajhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take pride in.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فخر کرنا",
+   "roman": "fakhr karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be proud of; to glory (in); to boast (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فخریہ",
+   "roman": "fakhriyyah",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "With just pride; boastfully. n.m. Ostentation; boasting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فدا",
+   "roman": "fidā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sacrifice; devotion; consecration; redemption; devoting one's self to save another; ransom; exchange. adj. Devoted to; dying for.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فدا کرنا",
+   "roman": "fidā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sacrifice; to devote oneself or a thing (for or to).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فدا ہونا",
+   "roman": "fidā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be sacrificed; to be devoted (to); to love.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فدائی",
+   "roman": "fidā'ī",
+   "pron": "",
+   "pos": "n.m. (A&P)",
+   "def": "A lover; one who willingly hazards his life for any one or in an act.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فدوی",
+   "roman": "fidwī",
+   "pron": "",
+   "pos": "adj. (A & P)",
+   "def": "Devoted. n.m. Subject or vassal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فدیہ",
+   "roman": "fidyah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Ransom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فر",
+   "roman": "far, farr",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Pomp; dignity; splendour; glory; lustre; beauty; grace; magnificence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "کر و فر",
+   "roman": "karr-ŏ farr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Pomp and show; pomp and pride; splendour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرات",
+   "roman": "furāt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The river Euphrates.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراٹا",
+   "roman": "farrāṭā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A rush; rustling; a puff; running over a page; fluttering in the air.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراٹے بھرنا",
+   "roman": "farrāṭe bharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To run fast; to read fast; to run a race; to fly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراخ",
+   "roman": "farākh",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Ample; spacious; wide; large; plentiful; extensive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراخ چشم",
+   "roman": "farākh chashm",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Satisfied; contented.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراخ حوصلہ",
+   "roman": "farākh ḥauṣalah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Large-minded; high-minded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراخ دل",
+   "roman": "farākh dil",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Open-hearted; large-hearted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراخی",
+   "roman": "farākhī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Abundance; cheapness; largeness; wideness; amplitude; roominess; prosperity; happiness; girth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرار",
+   "roman": "firār",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Flight; running away.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرار ہونا",
+   "roman": "firār honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To run away; to flee; to abscond.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراری یا فراری",
+   "roman": "firārī yā farrārī",
+   "pron": "",
+   "pos": "adj. (A & P)",
+   "def": "Absconded; escaped; fugitive; runaway; fled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراری مجرم",
+   "roman": "firārī mujrim",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An escaped convict; an absconder.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراز",
+   "roman": "farāz",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Ascent; acclivity; height; elevation. adj. High; aloft; exalted; lofty; exalting; elevating; ascending.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرازی",
+   "roman": "farāzī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Highness; exaltation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراست",
+   "roman": "firāsat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Physiognomy; perception; discernment; penetration; sagacity; understanding; insight; acuteness; going deep (with); sounding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراش",
+   "roman": "farrāsh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A chamberlain; a bed-maker; a servant whose business is to spread the carpets, and prepare the lamps etc.; a tent-pitcher.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراش خانہ",
+   "roman": "farrāsh khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The room where carpets &c are kept.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراشی",
+   "roman": "farrāshī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The business of a فراش farrāsh; spreading carpets.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراغ",
+   "roman": "farāgh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Cessation; disengagement; competency; completion; leisure; repose; ease; freedom from care or from business.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراغت",
+   "roman": "farāghat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Cessation from labour; respite; breathing time; interval of rest; ease; comfort; convenience; competency; sufficiency; disengagement; leisure; repose; call of nature; abundance; affluence; happiness; easy circumstances.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراغت پانا",
+   "roman": "farāghat pānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To obtain freedom; to have leisure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراغت سے بیٹھنا",
+   "roman": "farāghat se baiṭhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sit at ease; to sit easy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراق",
+   "roman": "firāq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Separation; anxiety; grief; absence; departing; distance; distinction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراق زدہ",
+   "roman": "firāq zadah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Afflicted by separation; separated; distressed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراموش",
+   "roman": "farāmosh",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Forgotten; neglected.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراموشی",
+   "roman": "farāmoshī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Forgetfulness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرامین",
+   "roman": "farāmīn",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "(plu. of فرمان farmān) Orders; commands; mandates; precepts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرانسیسی",
+   "roman": "frānsīsī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "French. n.m. A Frenchman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراوان",
+   "roman": "firāwān",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Abundant; copious; sufficient; opulent; plenty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراوانی",
+   "roman": "firāwānī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Abundance; plentifulness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراہم",
+   "roman": "farāham",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Collected; gathered; brought together; accumulated; amassed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فراہمی",
+   "roman": "farāhamī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Collecting or assembling together.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرائض",
+   "roman": "farā'iz",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فریضہ farīẓah) Divine precepts; obligations; duties; the knowledge of dividing inheritances agreeable to law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرائضِ منصبی",
+   "roman": "farā'iz-ĕ manṣabī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Official duties.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فربہ",
+   "roman": "farbah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Fat; plump; stout and strong; corpulent; fleshy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فربہ اندام",
+   "roman": "farbah andām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fleshy; plumpy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فربہی",
+   "roman": "farbahī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Fatness; corpulence; flesh.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرتوت",
+   "roman": "fartūt",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Old and decrepit; good for nothing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرج",
+   "roman": "farj, furj",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Vulva; the orifice of the external organs of generation of the female; vagina; a fissure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرجام",
+   "roman": "farjām",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "End; conclusion; issue; happiness; prosperity; utility; profit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرح",
+   "roman": "faraḥ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Joy; gladness; cheerfulness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرحان",
+   "roman": "farḥān",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Glad; joyful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرحت",
+   "roman": "farḥat",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Delight; pleasure; joy; cheerfulness; amusement; recreation; diversion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرحت افزا",
+   "roman": "farḥat afzā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Increasing delight; entertaining.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرحت انجام",
+   "roman": "farḥat anjām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of happy end; successful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرحت بخش",
+   "roman": "farḥat bakhsh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Refreshing; pleasant; pleasure-giving; entertaining.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرخ",
+   "roman": "farrukh",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Happy; fortunate; auspicious; beautiful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرخندہ",
+   "roman": "farkhandah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Happy; fortunate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرخندہ طالع، فرخندہ بخت، فرخندہ فال",
+   "roman": "farkhandah ṭāli', farkhandah bakht, farkhandah fāl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Lucky; fortunate; of happy augury; auspicious; prosperous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرد",
+   "roman": "fard",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A sheet of paper; list; roll; piece; fragment; verse; a couplet; an individual; one; single; unique; incomparable; the outer fold of a quilt; register; record; statement; account; catalogue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فردِ بشر",
+   "roman": "fard-ĕ bashar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Human being.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فردِ باقیات",
+   "roman": "fard-ĕ bāqiyāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Balance sheet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فردِ جرم",
+   "roman": "fard-ĕ jurm",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Calendar of crimes; charge sheet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فردا",
+   "roman": "fardā",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Tomorrow; the day of resurrection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرداً فرداً",
+   "roman": "fardan fardan",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Individually; singly; severally; one by one.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فردوس",
+   "roman": "firdaus",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A garden; paradise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرزانگی",
+   "roman": "farzānagī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Wisdom; science; excellence; learning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرزانہ",
+   "roman": "farzānah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Wise; intelligent; excellent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرزند",
+   "roman": "farzand",
+   "pron": "",
+   "pos": "n. (P)",
+   "def": "A child (son or daughter).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرزندِ ناخلف",
+   "roman": "farzand-ĕ nākhalaf",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An undutiful son.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرزندِ رشید",
+   "roman": "farzand-ĕ rashīd",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A good child.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرزندی",
+   "roman": "farzandī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "The state or condition of a child; childhood; the relation of a son to a parent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرزین",
+   "roman": "farzīn",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "The queen at chess. adj. Wise; learned.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرس",
+   "roman": "faras",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A horse; the knight at chess.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرسا",
+   "roman": "farsā",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "(used in compos.) Wearing; rubbing; obliterating.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرستادہ",
+   "roman": "firistādah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Sent; one who is sent. n.m. A messenger; an ambassador; an envoy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرسنگ",
+   "roman": "farsang",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A league.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرسودگی",
+   "roman": "farsūdagī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Decay; wear and tear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرسودہ",
+   "roman": "farsūdah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Worn; torn; spoiled by age; obliterated; rubbed; effaced; decayed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرش",
+   "roman": "farsh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Floor; pavement; carpet; mattress; a floor-cloth; a cushion; mat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرش بچھانا، کرنا",
+   "roman": "farsh bichhānā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To spread; to cover with a carpet; to pave; to fell; to knock down.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرش فروش",
+   "roman": "farsh furūsh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Beds and carpets.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرشتہ",
+   "roman": "farishtah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "An angel; an apostle; prophet; messenger (plu. فرشتگاں farishtagān).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرشتہ صفت",
+   "roman": "farishtah ṣifat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Angelic; angel tempered; heavenly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرشی",
+   "roman": "farshī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Belonging to a floor or carpet; flat bottomed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرصت",
+   "roman": "furṣat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Leisure; freedom; opportunity; rest; leave; recovery; relief.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرصت پانا، ملنا",
+   "roman": "furṣat pānā, milnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have time or leisure for; to be at leisure; to find an opportunity; to obtain leave; to be discharged; to be dismissed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرصت دینا",
+   "roman": "furṣat denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To allow time, occasion or opportunity for; to give leave.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرصت ہونا",
+   "roman": "furṣat honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be at leisure; to recover from illness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرض",
+   "roman": "farẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Divine command; duty; responsibility; moral obligation; a statute; an ordinance; supposition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرض ادا کرنا",
+   "roman": "farẓ adā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To discharge one's duty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرض کرنا",
+   "roman": "farẓ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To impose a duty or obligation; to suppose; to assume; to take for granted; to admit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرض کرو",
+   "roman": "farẓ karo",
+   "pron": "",
+   "pos": "imper.",
+   "def": "Suppose it was so; take it for granted; assume as a hypothesis.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرضِ محال",
+   "roman": "farẓ-ĕ muḥāl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An impossible or absurd hypothesis; (though it is not possible but even if it were so).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرضِ کفایہ",
+   "roman": "farẓ-ĕ kifāyah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A duty enjoined on all Muslims but if it is performed by one member of a family it is regarded to have been performed by all the family members (as نمازِ جنازہ namāz-ĕ janāzah, prayer for a deceased).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرضاً",
+   "roman": "farẓan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "For instance; granting; on the supposition that; hypothetically.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرضی",
+   "roman": "farẓī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Incumbent; obligatory; indispensable; imperative; supposed; fictitious; not real or essential; nominal; assumed, hypothetical.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرضی نام",
+   "roman": "farẓī nām",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A fictitious or assumed name; pseudonym.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرط",
+   "roman": "farṭ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Excess; abundance; mastery; superfluity; predominance; a guide post; the top of a hill.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرطِ شوق",
+   "roman": "farṭ-ĕ shauq",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Excess of eagerness or desire; deep longing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرطِ محبت",
+   "roman": "farṭ-ĕ maḥabbat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Excess of love; great affection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرع",
+   "roman": "fara'",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A branch; a bough; a side issue; a sub-division; a sub-head; a doctrine when put to practice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرعون",
+   "roman": "fir'aun",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The Pharoah (king of Egypt); a despot; a proud and arrogant person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرعونِ بے سامان",
+   "roman": "fir'aun-ĕ be sāmān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One who is proud despite poverty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرعونی، فرعونیت",
+   "roman": "fir'aunī, fir'auniyat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Pride; arrogance; despotism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرغل",
+   "roman": "farghul",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A wrapper; a great coat; cloak; a quilted cloak; a mantle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرفر",
+   "roman": "farfar",
+   "pron": "",
+   "pos": "adv. (P)",
+   "def": "Fast; fluently; quickly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرفر پڑھنا",
+   "roman": "farfar paṛhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To read fluently.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرق",
+   "roman": "farq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Difference; distance; distinction; separation; interruption; dispersion; partition; intervening space; interval; defect; deficiency; the head; the top of anything; summit. adj. Distant; separate; distinct. intj. Away! aside!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرق آ جانا",
+   "roman": "farq ā jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To deteriorate; to degenerate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرق پڑنا",
+   "roman": "farq paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Arising of a misunderstanding; to be discordent; to have a misunderstanding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرق دلوں میں آنا",
+   "roman": "farq diloṅ meṅ ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have a misunderstanding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرقان",
+   "roman": "furqān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Distinguishing truth from falsehood; the Qurān.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرقت",
+   "roman": "furqat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Separation; distinction; absence (of lovers); disunion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرقدان، فرقدین",
+   "roman": "farqdān, farqdain",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Two bright stars near the pole.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرقہ",
+   "roman": "firqah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A tribe; a sect; a class; society; kind; company; troop.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرقہ بندی",
+   "roman": "firqah bandī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Classification; caste system.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرقہ پرست",
+   "roman": "firqah parast",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Sectarian.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرما",
+   "roman": "farmā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "(corr. from the English) The pages of type or stereotype plates arranged and fastened in an iron frame for printing purposes; a forme; a form; a mould.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمان",
+   "roman": "farmān",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A mandate; order; command; edict; a royal patent; grant; charter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمان بردار",
+   "roman": "farmān bardār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Obedient; complying; subject to orders; charged with orders; compliant. n.m. An employee; an attendant; retainer; vassal; a subject.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمان برداری",
+   "roman": "farmān bardārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Obedience; execution of orders; fealty subjection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمان پذیر",
+   "roman": "farmān paẓīr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Obedient; compliant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمان روا",
+   "roman": "farmān rawā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "One entitled to command; a commander; a sovereign.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمان روائی",
+   "roman": "farmān rawā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sovereignty; authority; lordship; sway; rule.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمانا",
+   "roman": "farmānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To command; to order; to say; to declare; to affirm; to grant; to vouchsafe; to make or do; to deign.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمائش",
+   "roman": "farmā'ish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Order or commission for goods; a requisition; command; will; pleasure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمائش کرنا",
+   "roman": "farmā'ish karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give an order; to place an order with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمائشی",
+   "roman": "farmā'ishī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "As ordered; as desired; made to order; strong; good; excellent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمائشی پڑنا یا کھانا",
+   "roman": "farmā'ishī paṛnā yā khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get a sound shoe-beating; to get the deserved punishment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمائشی قہقہہ",
+   "roman": "farmā'ishī qahqahah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A loud laugh; a horse laugh; homeric laughter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرمودہ",
+   "roman": "farmūdah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Order; command; precept. adj. Ordered; uttered; said.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرنگ",
+   "roman": "farang",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Europe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرنگستان",
+   "roman": "farangistān",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Europe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرنگی",
+   "roman": "farangī",
+   "pron": "",
+   "pos": "(P)",
+   "def": "European. n.m. An European.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرنی",
+   "roman": "firnī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A sort of a pudding of ground rice and milk; a dish resembling hasty pudding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرنی اور فالودہ ایک بھاؤ نہیں ہوتے",
+   "roman": "firnī aur fālūdah ek bhāo nahīṅ hote",
+   "pron": "",
+   "pos": "prov.",
+   "def": "All things in this world have a value of their own.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرو یا فیرو",
+   "roman": "faro yā firo",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Down; below, under.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروتن",
+   "roman": "faro tan",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Humble; lowly; submissive; depressed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروتنی",
+   "roman": "faro tanī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Humility; submission; lowliness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرو کرنا",
+   "roman": "faro karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To quell; to suppress; to curb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروکش ہونا",
+   "roman": "faro kash honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To alight; to lodge; to stay; to put up (at).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرو گذاشت",
+   "roman": "faro guẓāsht",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Omission; overlooking; remissness; connivance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرو گذاشت کرنا",
+   "roman": "faro guẓāsht karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To omit; to leave out; to pass over; to overlook; to neglect; to fail to take notice (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروماندگی",
+   "roman": "faro māndagī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Fatigue; helplessness; weakness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروماندہ",
+   "roman": "faro māndah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Dejected; tired, depressed; fatigued; weary; weak; helpless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرومایگی",
+   "roman": "faro māyagī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Poverty meanness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرومایہ",
+   "roman": "faro māyah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Worthless; poor; ignoble; abject; low; sordid; mean.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرو ہونا",
+   "roman": "faro honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To subside; to be extinguished; to be put out.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروخت",
+   "roman": "farokht",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Sale; disposal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروخت کرنا",
+   "roman": "farokht karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sell.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروخت شدہ",
+   "roman": "farokht shudah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Sold; disposed off.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرود",
+   "roman": "farod",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Descending; alighting; stopping; halting; arrival and deposit of goods within prescribed limits. prep./adv. Down; beneath.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرود گاہ",
+   "roman": "farod gāh",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A halting or landing place; a camping or landing ground; a rest house; a circuit house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروزاں",
+   "roman": "furozāṅ",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Shining; luminous; inflaming; resplendent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروش",
+   "roman": "farosh",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Selling; seller (used in compos as حلوا فروش ḥalwā farosh, Sweetmeat seller; a confectioner).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروشندہ",
+   "roman": "faroshindah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "A seller; a vendor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروشی",
+   "roman": "faroshī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "(in compos.) Selling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروع",
+   "roman": "furū'",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فرع fara') Branches; summits; tops; heads or chiefs of a family; off-shoots; practical parts of religious doctrine; distant relatives.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروعی",
+   "roman": "furū'ī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Indirect; additional. n.f. Revenue from other sources; additional income.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروغ",
+   "roman": "farogh",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Brightness; light; illumination; splendour; glory; fame; honour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فروغ پانا",
+   "roman": "farogh pānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get a name; to rise; to become accomplished; to shine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرہنگ",
+   "roman": "farhang",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A dictionary; a glossary; wisdom; science; learning; excellence; good breeding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریاد",
+   "roman": "faryād",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Complaint; charge and suit; crying out for help.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریاد رس",
+   "roman": "faryād ras",
+   "pron": "",
+   "pos": "adj. & n.m.",
+   "def": "A redresser of grievances; a helper, a defender; one who administers unadulterated justice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریاد رسی",
+   "roman": "faryād rasī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Redress; succour; help.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریاد کرنا",
+   "roman": "faryād karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To complain; to file a suit against one; to sue; to cry out for help.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریاد لانا",
+   "roman": "faryād lānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lodge a complaint.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریادی",
+   "roman": "faryādī",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A complainant; a plaintiff.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریب",
+   "roman": "fareb",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Deceit; trick; deception; fraud; allure. adj. Deceiving; cheating; alluring; captivating (used in comp. as دل فریب dil fareb, heart captivating).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریب آمیز",
+   "roman": "fareb āmez",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Deceitful; cunning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریب دہی",
+   "roman": "fareb dihī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Cheating; swindling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریب دینا، کرنا",
+   "roman": "fareb denā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cheat; to deceive; to defraud; to allure; to beguile.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریب کھانا، فریب میں آنا",
+   "roman": "fareb khānā, fareb meṅ ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be deceived; to be cheated; to be deluded by; to be misled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریبی",
+   "roman": "farebī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Dishonest; deceitful; delusive; cunning. n.m. A fraud; a cheat; an impostor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فرید",
+   "roman": "farīd",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Singular; precious; having no equal; incomparable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریضہ",
+   "roman": "farīẓah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Divine command; duty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریضہ ادا کرنا",
+   "roman": "farīẓah adā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To act up to commandments; to perform one's duty; to offer prayers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریفتہ",
+   "roman": "fareftah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Enamoured; fascinated; charmed; deluded; seduced, infatuated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریفتہ کرنا",
+   "roman": "fareftah karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fascinate; to charm; to delude.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریفتہ ہونا",
+   "roman": "fareftah honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be fascinated; to fall in love (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریق",
+   "roman": "farīq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Division; department; section; troop; company; squadron; corps; a party to a suit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فریقین",
+   "roman": "farīqain",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The two parties concerned in a suit; both parties.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فزوں، فزوں",
+   "roman": "fazūṅ, fuzūṅ",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Increasing; many; much.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فزع",
+   "roman": "faza'",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Lamentation; wailing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فساد",
+   "roman": "fasād",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Brawl; outbreak; dissension; intrigue; mischief; disturbance; discord; quarrelling; sedition; inequity; wickedness; violence; war; horror; rebellion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فساد برپا کرنا یا اٹھانا یا مچانا یا کرنا",
+   "roman": "fasād barpā karnā yā uṭhānā yā machānā yā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To create or excite a disturbance; to raise a tumult; to riot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فساد کی جڑ",
+   "roman": "fasād kī jaṛ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Cause of all troubles; a mischief maker; a fermentor of trouble; a bone of contention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسادی",
+   "roman": "fasādī",
+   "pron": "",
+   "pos": "adj. (A & P)",
+   "def": "Mischievous; seditious; rebellious; quarrelsome; factious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسانہ",
+   "roman": "fasānah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A romance; a tale; a fable; a fiction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسخ",
+   "roman": "faskh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Breach; violation; infraction; infringement; dislocation; dissolving; cancellation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسخ کرنا",
+   "roman": "faskh karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To break off; to cancel; to undo; to annul; to break a contract.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسردگی",
+   "roman": "fasurdagī",
+   "pron": "",
+   "pos": "",
+   "def": "See افسردگی afsurdagī.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسردہ",
+   "roman": "fasurdah",
+   "pron": "",
+   "pos": "",
+   "def": "See افسردہ afsurdah.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسطائی",
+   "roman": "fisṭā'ī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Fascist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسطائیت",
+   "roman": "fisṭā'iyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Fascism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسق",
+   "roman": "fisq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Adultery; obscenity; impudence; inequity; sin; impiety; falsehood; insubordination.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسق و فجور",
+   "roman": "fisq-ŏ fujūr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Adultery; wickedness; impiety.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسوں",
+   "roman": "fusūṅ",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Enchantment, incantation; a spell; fascination; sorcery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسوں ساز، گر",
+   "roman": "fusūṅ sāz, gar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An enchanter; sorcerer; magician.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسوں سازی",
+   "roman": "fusūṅ sāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Enchantment, fascination.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فسوں کرنا",
+   "roman": "fusūṅ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To enchant; to use spells or incantations.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فشاں",
+   "roman": "fishāṅ",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Strewing; scattering; shedding; spreading; diffusing (used in comp. as آتش فشاں ātash fishāṅ, Scattering fire; a volcano).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فشانی",
+   "roman": "fishānī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Spreading; scattering; strewing; shedding (used in comp.)",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فشردہ",
+   "roman": "fushurdah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Squeezed; pressed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصاحت",
+   "roman": "faṣāḥat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Eloquence; fluency of speech; pure or good language.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصاد",
+   "roman": "faṣṣād",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A surgeon; a phlebotomist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصادی",
+   "roman": "faṣṣādī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Phlebotomy; surgery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصحاء",
+   "roman": "fuṣaḥā",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "(plu. of فصیح faṣīḥ) The eloquent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصد",
+   "roman": "faṣd",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Opening of a vein; bleeding; phlebotomy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصد کھولنا",
+   "roman": "faṣd kholnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bleed; to open a vein.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصل",
+   "roman": "faṣl",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Separation; division; a section; article; clause; chapter; time; season; reaping season; crops; harvest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصلِ استادہ",
+   "roman": "faṣl-ĕ istādah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A standing crop.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصلِ بہار",
+   "roman": "faṣl-ĕ bahār",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Spring season; spring-time.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصلِ تخم ریزی",
+   "roman": "faṣl-ĕ tukhm rezī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sowing season; seed-time.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصلِ خریف",
+   "roman": "faṣl-ĕ kharīf",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The autumnal harvest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصلِ ربیع",
+   "roman": "faṣl-ĕ rabī'",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The spring harvest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصل کاٹنا",
+   "roman": "faṣl kāṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cut a crop; to harvest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصلی",
+   "roman": "faṣlī",
+   "pron": "",
+   "pos": "adj. (A & P)",
+   "def": "Belonging to the harvest or season.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصلی بٹیرا",
+   "roman": "faṣlī baṭerā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A quail (which visits plains during the harvesting season); a time server; a selfish friend. adj. Selfish; time-serving.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصلی بخار",
+   "roman": "faṣlī bukhār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The fever caused by change of season; malaria.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصلی سال",
+   "roman": "faṣlī sāl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Revenue or harvest year.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصول",
+   "roman": "fuṣūl",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of فصل faṣl). Seasons; harvests; chapters.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصیح",
+   "roman": "faṣīḥ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Eloquent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فصیل",
+   "roman": "faṣīl",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A city-wall; a rampart; a wall of defence; breast-work; entrenchment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضا",
+   "roman": "faẓā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Openness and extensiveness of place; area; a plane; bloom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضائل",
+   "roman": "faẓā'il",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فضیلت faẓīlat); Virtues; merits; literary attainments; excellences; learning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضل",
+   "roman": "faẓl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Excellence; virtue; superiority; increase; excess; reward; grace; bounty; learning; wisdom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضل کرنا",
+   "roman": "faẓl karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To show mercy; to be bountiful; to be gracious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضلاء",
+   "roman": "fuẓalā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فاضل fāẓil) The learned; virtuous or good men.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضلہ",
+   "roman": "fuẓlah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Remainder; redundancy; leaving; refuse; offal; residue; excrement; filth; (plu. فضلات fuẓlāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضول",
+   "roman": "fuẓūl",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Needless; useless; redundant; extravagant; superfluous; exuberant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضول خرچ",
+   "roman": "fuẓūl kharch",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Extravagant; prodigal; profuse. n.m. An extravagant person; spendthrift.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضول خرچی",
+   "roman": "fuẓūl kharchī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Extravagance; prodigality; dissipation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضول گو",
+   "roman": "fuẓūl go",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A talkative person; one who talks much; an egotist; a prolix speaker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضہ",
+   "roman": "fiẓẓah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Silver.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضیتا",
+   "roman": "faẓītā",
+   "pron": "",
+   "pos": "",
+   "def": "See فضیحت faẓīḥat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضیحت",
+   "roman": "faẓīḥat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Disgrace; ignominy; infamy; shame; stain; quarrel; brawl; wrangle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضیحت کرنا",
+   "roman": "faẓīḥat karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To disgrace; to defame; to expose the faults or vices (of); to quarrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضیحت ہونا",
+   "roman": "faẓīḥat honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be disgraced; to be infamous; to be the town talk; to be in every body's mouth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضیحتی",
+   "roman": "faẓīḥatī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "disgraceful; infamous. n.f. Disgrace; ignominy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضیلت",
+   "roman": "faẓīlat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Excellence; perfection; virtue; knowledge; learning; preference; proficiency; superiority.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضیلت کی پگڑی",
+   "roman": "faẓīlat kī pagṛī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Robe of honour; a diploma.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فضیلت رکھنا",
+   "roman": "faẓīlat rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be preferable (to); to be superior (to); to excel; to surpass.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فطانت، فطانت",
+   "roman": "fiṭānat, faṭānat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Intelligence; wisdom; perception; shrewdness; skill.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فطر",
+   "roman": "fiṭr",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Breaking a fast.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فطرت",
+   "roman": "fiṭrat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Nature; creation; form; deceit; intrigue; mechanism; wisdom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فطرتی",
+   "roman": "fiṭratī",
+   "pron": "",
+   "pos": "adj. (A&P)",
+   "def": "Sagacious; wise; cunning; crafty; designing; natural.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فطرہ، فطرانہ",
+   "roman": "fiṭrah, fiṭrānah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Alms given on 'Id-ul-Fiṭr day.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فطیری",
+   "roman": "faṭīrī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unleavened dough. n.m. Unleavened bread.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعال",
+   "roman": "fa''āl",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "A great doer; dynamic; an attribute used for God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعل",
+   "roman": "fi'l",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Action; work; deed; operation; doing; feigning; pretence; pretext; carnal intercourse; adultery; an unnatural act; (Gram.) the verb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعل کرانا",
+   "roman": "fi'l karānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To submit to improper sexual intercourse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعل کرنا",
+   "roman": "fi'l karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have sexual intercourse with; to do; to perform; to pretend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعلِ لازم",
+   "roman": "fi'l-ĕ lāzim",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Intransitive verb; a neuter verb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعلِ متعدی",
+   "roman": "fi'l-ĕ muta'addī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Transitive verb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعلِ مجہول",
+   "roman": "fi'l-ĕ majhūl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A verb in the passive voice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعلِ معروف",
+   "roman": "fi'l-ĕ ma'rūf",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A verb in the active voice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعلِ ناقص",
+   "roman": "fi'l-ĕ nāqiṣ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A defective verb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعلاً",
+   "roman": "fi'lan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "In fact; practically; indeed; at present; for the time being.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعلاً و قولاً",
+   "roman": "fi'lan-ŏ qaulan",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In word and deed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فعلی",
+   "roman": "fi'lī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Practical; actual; present.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فغاں",
+   "roman": "fughāṅ",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Clamour; lamentation; complaint; cry of pain or distress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ففیرو ہونا",
+   "roman": "fafirrū honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To run away; to slink away; to disappear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فق",
+   "roman": "faqq",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Lost; gone; faded; dismayed; pale; palled; astonished.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فق پڑ جانا یا ہو جانا",
+   "roman": "faqq paṛ jānā yā ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To turn pale; to look blank.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقدان، فقدان",
+   "roman": "fuqdān, fiqdān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Loss; want; scarcity; scantiness; meagerness; shortage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقر",
+   "roman": "faqr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Poverty; the practice or vocation of a fakir or dervish; acceptance of life of poverty with resignation and content.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقر و فاقہ",
+   "roman": "faqr-ŏ fāqah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Poverty and hunger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقراء",
+   "roman": "fuqarā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فقیر faqīr) The poor; the destitute; religious mendicants; dervishes; beggars.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقرہ",
+   "roman": "fiqrah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sentence; part of a sentence; a phrase; a period; a line; a back-bone; vertebra; one of the segments composing the spinal column.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقرہ باز",
+   "roman": "fiqrah bāz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Eloquent; artful; glib-tongued.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقرہ بازی",
+   "roman": "fiqrah bāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Deception.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقط",
+   "roman": "faqaṭ",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Merely; simply; only; solely. n.m. End; finis.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقہ",
+   "roman": "fiqah, fiqh",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Knowledge; understanding the science of Muhammadan law; Islamic jurisprudence; knowledge of religion and law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقہاء",
+   "roman": "fuqahā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فقیہ faqīh). Theologians.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقید",
+   "roman": "faqīd",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Lost; absent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقید المثال",
+   "roman": "faqīd-ul-miṣāl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Incomparable; unique.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقیر",
+   "roman": "faqīr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A beggar; a mendicant; a dervish; one who leads a holy life. adj. Poor; indigent, penniless; needy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقیرانہ",
+   "roman": "faqīrānah",
+   "pron": "",
+   "pos": "adv. (A&P)",
+   "def": "Like a beggar; beggarly; in the manner of a fakir.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقیری",
+   "roman": "faqīrī",
+   "pron": "",
+   "pos": "n.f. (A&P)",
+   "def": "Poverty; beggary; life of a dervish; humility; indigence. adj. Pauper-like.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فقیہ",
+   "roman": "faqīh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "One well versed in religious laws; a theologian.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فک",
+   "roman": "fakk",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The lower and upper jaw; separating two things joined together.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فکِ اضافت",
+   "roman": "fakk-ĕ iẓāfat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Omission or dropping of vowel point; deliverance from slavery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فک الرہن",
+   "roman": "fakk-ur-rehn",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Redemption of a mortgage; liquidation of a debt for which property has been pledged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فکاہات",
+   "roman": "fukāhāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of فکاہہ). Wits and humours.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فکر",
+   "roman": "fikr",
+   "pron": "",
+   "pos": "n.m./f. (A)",
+   "def": "Opinion; notion; imagination; idea; care; concern; anxiety; counsel, advice; thought; reflection; consideration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فکر کرنا",
+   "roman": "fikr karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To consider; to reflect; to care; to ponder; to contrive; to plot against; to be anxious about; to be thoughtful about; to pine; to grieve for.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فکر مند",
+   "roman": "fikr mand",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Thoughtful; anxious; sad; sorrowful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فکر مندی",
+   "roman": "fikr mandī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Anxiety; thoughtfulness; sorrow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فکرِ معاش",
+   "roman": "fikr-ĕ ma'āsh",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "To be concerned for food or livelihood.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فگار",
+   "roman": "figār",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Wounded; sore; galled; afflicted; confused; distracted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلاح",
+   "roman": "falāḥ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Betterment; prosperity; happiness; profit; safety; refuge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلاح",
+   "roman": "fallāḥ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An agriculturist; a tiller of the soil.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلاخن",
+   "roman": "falākhun",
+   "pron": "",
+   "pos": "n.f./m. (P)",
+   "def": "A sling for throwing stones; a catapult.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلاسفہ",
+   "roman": "falāsifah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فلسفی falsafī) Philosophers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلاکت",
+   "roman": "falākat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Misfortune; disgrace; adversity; misery; being out of luck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلاکت زدہ",
+   "roman": "falākat zadah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unfortunate; unlucky; miserable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلالین",
+   "roman": "falālain",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "(corr. from English) Flannel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلاں",
+   "roman": "fulāṅ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Such a person or thing; so and so; a certain person or thing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلزات",
+   "roman": "filizzāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Mines; ores; metals.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلس",
+   "roman": "fals",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A pice; a copper coin; scales of a fish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلسفہ",
+   "roman": "falsafah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Philosophy; science.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلسفی",
+   "roman": "falsafī",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A philosopher.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلسفیانہ",
+   "roman": "fālsafiyānah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Philosophical.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلفل",
+   "roman": "filfil",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Pepper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلک",
+   "roman": "falak",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sky; heaven; firmament; fortune; fate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلک سیر",
+   "roman": "falak sair",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Hemp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلک الافلاک",
+   "roman": "falak-ul-aflāk",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The highest heaven; the empyrean.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلکی",
+   "roman": "falakī",
+   "pron": "",
+   "pos": "adj. (A&P)",
+   "def": "Celestial; heavenly; astronomical.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلیتہ",
+   "roman": "falītah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A wick; fuse; torch; a magic wick.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فلیتہ دینا",
+   "roman": "falītah denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To apply a match (to); to set light to.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فم",
+   "roman": "famm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Mouth; opening.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فن",
+   "roman": "fann",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Art; skill; craft; artifice; technique.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فن کار",
+   "roman": "fann kār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Artist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فنا",
+   "roman": "fanā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Mortality; perdition; death; destruction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فنا پذیر",
+   "roman": "fanā paẓīr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Perishable; transitory; frail.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فنا فی اللہ",
+   "roman": "fanā fillah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Lost in the contemplation of God; a Godly man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فنا کرنا",
+   "roman": "fanā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To annihilate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فنا ہو جانا",
+   "roman": "fanā ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To perish; to die; to expire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فنجان",
+   "roman": "finjān",
+   "pron": "",
+   "pos": "n.f. (A&P)",
+   "def": "A porcelain dish; a cup.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فندق، فندق",
+   "roman": "funduk, finduq",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A hazel nut; the filbert nut.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فنون",
+   "roman": "funūn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فن fann) Arts; ways; modes; tricks; wiles.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فنونِ لطیفہ",
+   "roman": "funūn-ĕ laṭīfah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Fine arts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فنی",
+   "roman": "fannī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Technical.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فواہش",
+   "roman": "fawāḥish",
+   "pron": "",
+   "pos": "n.m./f. (A)",
+   "def": "(plu. of فاحشہ faḥishah) Harlots; evil deeds; lewdness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فواد",
+   "roman": "fuwād",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The heart.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوارہ",
+   "roman": "fawwārah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A fountain; a jet; a drain; a spring.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فواکہ",
+   "roman": "fawākih",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فاکہہ fākihah) Fruits.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوائد",
+   "roman": "fawā'id",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فائدہ fā'idah) Profits; gains; benefits.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوت",
+   "roman": "faut",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Death; failure; omission.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوت ہونا",
+   "roman": "faut honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To die; to be lost; to be interred.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوتی",
+   "roman": "fautī",
+   "pron": "",
+   "pos": "adj. (A&P)",
+   "def": "Deceased; dead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوتی فراری",
+   "roman": "fautī farārī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Dead or absconded; killed and missing. n.m. A list of cultivators who have deserted their cultivations or home-steads.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوتی نامہ",
+   "roman": "fautī nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A list of persons killed; a certificate of death; an obituary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوج",
+   "roman": "fauj",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "An army; a host; a multitude; a crowd.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوجِ بحری",
+   "roman": "fauj-ĕ baḥrī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A fleet; navy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوج بھرتی کرنا",
+   "roman": "fauj bhartī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To enlist recruits; to recruit for the army.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوج دار",
+   "roman": "fauj dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Commandant of the military force in a district; an office of the police; a magistrate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوج داری",
+   "roman": "fauj dārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A criminal court; a criminal case.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوج کشی",
+   "roman": "fauj kashī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The collecting or mobilising of an army; levying of an army; inroad.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوج کشی کرنا",
+   "roman": "fauj kashī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To invade; to attack; to march an army against.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوجی",
+   "roman": "faujī",
+   "pron": "",
+   "pos": "adj. (A&P)",
+   "def": "Military.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فور",
+   "roman": "faur",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Haste; Celerity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فی الفور",
+   "roman": "fil faur",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Immediately; instantly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوراً",
+   "roman": "fauran",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "At once; forthwith; quickly; straight way; directly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوز",
+   "roman": "fauz",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Victory; advantage; gain; success; salvation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوطہ",
+   "roman": "foṭah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Purse; a bag; tax; revenue; testicles; the scrotum.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوطہ خانہ",
+   "roman": "foṭah khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A treasure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوطہ دار",
+   "roman": "foṭah dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Treasurer; cashier; banker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوطہ داری",
+   "roman": "foṭah dārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Office of revenue collector; bankership.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوق",
+   "roman": "fauq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "loftiness; summit; zenith; superiority; excellence; highest point; altitude. prep. Above.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوق العادت",
+   "roman": "fauq-ul-'ādat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Extraordinary; unusual.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوقانی",
+   "roman": "fauqānī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Superior; upper; (Gram.) a letter dotted above as (ت).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوقیت",
+   "roman": "fauqiyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Superiority; pre-eminence; preference; excellence; supremacy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوقیت چاہنا",
+   "roman": "fauqiyyat chāhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To strive for excellence or superiority; to be ambitious or emulous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فوقیت پانا",
+   "roman": "fauqiyyat pānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bear the palm.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فولاد",
+   "roman": "fa ulād or fulād",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Steel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فولادی",
+   "roman": "faulādī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Made of steel; a pike-stuff [؟].",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فہرست",
+   "roman": "fihrist",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "An inventory; list; index; table of contents; a catalogue; table.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فہرستِ مضامین",
+   "roman": "fihrist-ĕ maẓāmīn",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Table of contents.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فہم",
+   "roman": "fahm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Understanding; intellect; comprehension; perception.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فہمائش",
+   "roman": "fahmā'ish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Causing one to understand; warning; giving instructions or directions; an order; explanation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فہمائش کرنا",
+   "roman": "fahmā'ish karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To warn; to direct; to caution; to admonish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فہمیدہ",
+   "roman": "fahmīdah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Understood; intelligent; wise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فہوالمراد",
+   "roman": "fahowal-murād",
+   "pron": "",
+   "pos": "phra. (A)",
+   "def": "That is what I say; this is what I want.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فہیم",
+   "roman": "fahīm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Intelligent; learned; knowing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فی",
+   "roman": "fī",
+   "pron": "",
+   "pos": "prep. (A)",
+   "def": "In; into; among; of; to; with; for; by. n.f. (in Urdū) Defect; fault.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فی نکالنا",
+   "roman": "fī nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To find fault (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیاض",
+   "roman": "faiyyāẓ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Liberal; generous; beneficent; munificent; most bountiful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیاضی",
+   "roman": "faiyyāẓī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Generosity; benevolence; munificence; liberality.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیاضی کرنا",
+   "roman": "faiyyāẓī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be liberal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیتہ",
+   "roman": "fītah",
+   "pron": "",
+   "pos": "n.m. (Port.)",
+   "def": "Ribbon; tape.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیروز",
+   "roman": "fīroz",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Victorious; happy; fortunate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیروز بخت",
+   "roman": "fīroz bakht",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Victorious; having good fortune.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیروز مند",
+   "roman": "fīroz mand",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Victorious; prosperous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیروز مندی",
+   "roman": "fīroz mandī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Victory; prosperity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیروزہ",
+   "roman": "fīrozah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Turquoise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیروزی",
+   "roman": "fīrozī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Turquoise blue; victory; success; prosperity; fortune.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیصل",
+   "roman": "faiṣal",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Decided; settled. n.m. decision; division; separation; decree; determination.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیصل کرنا",
+   "roman": "faiṣal karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To decide; to adjust; to settle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیصل نامہ",
+   "roman": "faiṣal nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A decree; an award.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیصل ہونا",
+   "roman": "faiṣal honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be decided or settled; to be adjusted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیصلہ",
+   "roman": "faiṣlah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A decree; settlement; decision; adjustment; arbitration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیصلۂ عدالت",
+   "roman": "faiṣlah-ĕ 'adālat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Judicial decision; decree.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیصلہ کرنا",
+   "roman": "faiṣlah karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To decide; to settle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیض",
+   "roman": "faiz",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Liberality; grace; favour; bounty; abundance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیض پہنچانا",
+   "roman": "faiz puhnchānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To confer favours (on); to give alms.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیض رساں",
+   "roman": "faiz rasāṅ",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Bountiful; generous; beneficent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیضِ عام",
+   "roman": "faiz-ĕ 'ām",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Public good; general munificence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیض یاب",
+   "roman": "faiz yāb",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Benefitted; blessed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیضان",
+   "roman": "faizān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Beneficence; munificence; generosity; abundance; overflow; benefit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیل",
+   "roman": "fīl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An elephant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیل بان",
+   "roman": "fīl bān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An elephant driver.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیل خانہ",
+   "roman": "fīl khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Elephant house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیل مرغ",
+   "roman": "fīl murgh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Elephant bird; a turkey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیل پا، ذات الفیل",
+   "roman": "fīl pā, ẓātul fīl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A disease; elephantiasis.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیلسوف",
+   "roman": "failsūf",
+   "pron": "",
+   "pos": "n.m. (G)",
+   "def": "A philosopher; a cunning person; an impostor. adj. Intelligent; knowing; cunning; artful; crafty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیلسوفی",
+   "roman": "failsūfī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Cunningness; artfulness; Sophistry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "فیوض",
+   "roman": "fuyūẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of فیض faiz) Favours; bounties.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ق",
+   "roman": "qāf",
+   "pron": "",
+   "pos": "",
+   "def": "is the twenty-first letter of the Arabic, twenty-fourth of the Persian and twenty-seventh of the Urdū alphabet. In abjad it stands for 100.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاب",
+   "roman": "qāb",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A vessel; a case; a frame; a large dish used for serving rice or kneading dough; a large plate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاب",
+   "roman": "qāb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Space; interval; linear; measure; the distance between the middle and extremity of a bow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاب قوسین",
+   "roman": "qāb-a qausain",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The distance of two bows length; two cubits length.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابض",
+   "roman": "qābiz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Seizing; possessing; holding; grasping; astringent; constipating. n.m. A receiver; a possesser; occupier; holder.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابل",
+   "roman": "qābil",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Worthy; deserving; competent; qualified; able; capable; fit; skilful; clever; practicable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ ادا",
+   "roman": "qābil-ĕ adā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Payable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ اعتبار",
+   "roman": "qābil-ĕ i'tibār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Credible; believable; trustworthy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ اعتراض",
+   "roman": "qābil-ĕ i'tirāẓ",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Objectionable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ انتقال",
+   "roman": "qābil-ĕ intiqāl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Transferable; changeable; mutable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ انعام",
+   "roman": "qābil-ĕ in'ām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Deserving a prize.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ تعریف",
+   "roman": "qābil-ĕ ta'rīf",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Praiseworthy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ سزا",
+   "roman": "qābil-ĕ sazā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Culpable; punishable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ سماعت",
+   "roman": "qābil-ĕ samā'at",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Cognizable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ غور",
+   "roman": "qābil-ĕ ghaur",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Worthy of consideration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ معافی",
+   "roman": "qābil-ĕ mu'āfī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Pardonable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلِ مواخذہ",
+   "roman": "qābil-ĕ muākhaẓah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Capable of falling under judicial notice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلہ",
+   "roman": "qābilah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A mid-wife; bolt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابلیت",
+   "roman": "qābiliyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Capability; accomplishment; ability; fitness; skill; capacity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابو",
+   "roman": "qābū",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Power; command; authority; opportunity; possession; hold.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابو پانا",
+   "roman": "qābū pānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get advantage or power over; to get an opportunity; to get the upper hand; to get hold of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابو میں رکھنا",
+   "roman": "qābū meṅ rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To keep under control; to restrain.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابو میں کرنا",
+   "roman": "qābū meṅ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To subdue; to bring one under control.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابو میں لانا",
+   "roman": "qābū meṅ lānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get a hold on; to bring one under control.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قابوچی",
+   "roman": "qābūchī",
+   "pron": "",
+   "pos": "n.m. (T)",
+   "def": "A door-keeper; a good-for-nothing man; a selfish person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاتل",
+   "roman": "qātil",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A murderer; an assassin; homicide; killer. adj. Deadly; fatal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قادر",
+   "roman": "qādir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Potent; powerful; mighty; capable; skilful; competent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قادر انداز",
+   "roman": "qādir andāz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Sure shot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قادرِ مطلق",
+   "roman": "qādir-ĕ muṭlaq",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The omnipotent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قارورہ",
+   "roman": "qārūrah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A broad bottomed bottle for urine; a urinal for a physician in a flask.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قارورہ ملنا",
+   "roman": "qārūrah milnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be in harmony with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاری",
+   "roman": "qārī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A reader (especially of the Quran).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاز",
+   "roman": "qāz",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "A goose or duck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاسم",
+   "roman": "qāsim",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A distributor; one who allots.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاش",
+   "roman": "qāsh",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "The eyebrow; a slice; a piece; a steak.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاشیں کرنا",
+   "roman": "qāsheṅ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To slice; to cut in pieces; to cut into slices.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاصد",
+   "roman": "qāṣid",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A messenger; a courier; envoy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاصر",
+   "roman": "qāṣir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Unable; impotent; deficient; failing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاصر ہونا",
+   "roman": "qāṣir honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be deficient; to be unable (to perform).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاضی",
+   "roman": "qāẓī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A judge; magistrate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاضی الحاجات",
+   "roman": "qāẓī-ul-ḥājāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Supplier of all needs; God; money.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاضی القضات",
+   "roman": "qāẓī-ul-quẓẓāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A judge of judges; a chief judge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاطع",
+   "roman": "qāṭi'",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Cutting; rescinding; decisive; definite; conclusive; sharp; incontestible; peremptory; explicit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاعدہ",
+   "roman": "qā'idah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Basis; custom; rule; system; manners; habit; established order; uniformity; institution (Law); maxim; formula; foundation; the rules of grammar; the base of a triangle; a primer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاعدہ باندھنا",
+   "roman": "qā'idah bāndhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To establish a rule.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاف",
+   "roman": "qāf",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A fabulous mountain; the mount Caucasus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قافلہ",
+   "roman": "qāfilah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A caravan; a body of travellers or traders.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قافلہ سالار",
+   "roman": "qāfilah sālār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The leader of a caravan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قافیہ",
+   "roman": "qāfiyah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Rhyme; metre; the last word in a verse to which all the other distiches rhyme; cadence; (in poems which terminate in double rhyme the penult syllable is called قافیہ qāfiyah and the last one ردیف radīf).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قافیہ بندی",
+   "roman": "qāfiyah bandī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Rhyming.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قافیہ تنگ کرنا",
+   "roman": "qāfiyah tang karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To confuse; to perplex; to reduce one to great straits.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قافیہ تنگ ہونا",
+   "roman": "qāfiyah tang honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be in straitened circumstances; to be in difficulties; to be hard pressed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاقلہ، قاقلہ",
+   "roman": "qāqulah, qāqilah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Large-sized cardamoms.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قالب، قالب",
+   "roman": "qālib, qālab",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A mould; model; form; frame; bust; figure; lifeless form; the body; the centring; shoemaker's last.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قالب بدلنا",
+   "roman": "qālib badalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be transformed; to change one's body.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قالب خالی کرنا",
+   "roman": "qālib khālī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To die.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قالین",
+   "roman": "qālīn",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "A woollen carpet; tapestry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قامت",
+   "roman": "qāmat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Stature; height; a man's height shape; figure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاموس",
+   "roman": "qāmūs",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The ocean; dictionary; the name of an Arabic dictionary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانت",
+   "roman": "qānit",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Obedient to God; devout; silent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانع",
+   "roman": "qāne'",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Satisfied; contented.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانون",
+   "roman": "qānūn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Rule; regulation; law statute; institute; system; custom; state; ordinance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانون بنانا",
+   "roman": "qānūn banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To frame laws; to legislate; to make rules.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانونِ جنگی",
+   "roman": "qānūn-ĕ jangī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Martial law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانونچہ",
+   "roman": "qānūnchah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A book on medicine; a musical instrument.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانون چھانٹنا",
+   "roman": "qānūn chhāṅṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To discuss; to argue; to play the lawyer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانون دان",
+   "roman": "qānūn dān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A lawyer; a jurist; one versed in law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانون دانی",
+   "roman": "qānūn dānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Knowledge of law; legal acumen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانونِ دیوانی",
+   "roman": "qānūn-ĕ dīwānī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Civil law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانونِ فوجداری",
+   "roman": "qānūn-ĕ faujdārī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Criminal law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانون گو",
+   "roman": "qānūn go",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "One who superintends village accounts or پٹواری paṭwārīs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانونِ مال",
+   "roman": "qānūn-ĕ māl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A revenue law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانوناً",
+   "roman": "qānūnan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "By law; according to law; under the rules.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانونی",
+   "roman": "qānūnī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Legal; constitutional; legislative; having the sanction or authority of law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قانونیا",
+   "roman": "qānūniyā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A controversialist; a litigious person; one well versed in the law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاہر",
+   "roman": "qāhir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Victorious; subduing; triumphing; violent; forcible; conquering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قاہرہ",
+   "roman": "qāhirah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Cairo, capital of Egypt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائد",
+   "roman": "qā'id",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A leader; a general; a star in the tail of the Lesser Bear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائل",
+   "roman": "qā'il",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Confessing; agreeing; consenting; acknowledging; conceding a point; owning; subdued; confuted; convinced; confessor; speaker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائل کرنا، قائل معقول کرنا",
+   "roman": "qā'il karnā, qā'il ma'qūl karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To convince; to confute.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائل ہونا",
+   "roman": "qā'il honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be convinced; to yield; to acknowledge; to confess; to consent; to assent; to own; to acquiesce.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائم",
+   "roman": "qā'im",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Erect; right; standing; stagnant; firm; stationary; constant; durable; lasting; perpendicular; fixed; stable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائم انداز",
+   "roman": "qā'im andāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Sure shot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائم بالذات",
+   "roman": "qā'im bizzāt",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Constant by itself; an atom; molecule; essence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائم بالغیر",
+   "roman": "qā'im bil ghair",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Depending on others for its existence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائم رہنا",
+   "roman": "qā'im rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To stand firm; to stick; to keep one's footing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائم مزاج",
+   "roman": "qā'im mizāj",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Constant or settled temper; resolute; of settled mind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائم مقام",
+   "roman": "qā'im muqām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Officiating. n.m. Representative; successor; locum tenens; viceroy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائم مقام ہونا",
+   "roman": "qā'im muqām honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To officiate; to act for another; to represent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائم مقامی",
+   "roman": "qā'im muqāmī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Deputation; representation; vicegerency; assigneeship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائم ہونا",
+   "roman": "qā'im honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To arise; to take place; to be set up; to be firm (in).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائمہ",
+   "roman": "qā'emah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A right angle; a perpendicular.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قائمی",
+   "roman": "qā'emī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Firmness; durability.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبا",
+   "roman": "qabā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A long gown; a quilted garment; a tunic; a jacket.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قباحت",
+   "roman": "qabāḥat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Defect; imperfection; deformity; deficiency; baseness; perversion; abuse; harm detriment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبالہ",
+   "roman": "qabālah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A title deed; a bill of sale.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبالہ لکھوانا",
+   "roman": "qabālah likhwānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get a title deed written; to possess a property; to become owner of a property.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبالہ نویس",
+   "roman": "qabālah nawīs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A deed writer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبالۂ نیلام",
+   "roman": "qabālah-ĕ nīlām",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A certificate of auction sale.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبائل",
+   "roman": "qabā'il",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قبیلہ qabīlah) Tribes; clans; family; wife and children.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبح",
+   "roman": "qubḥ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Baseness; deformity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبر",
+   "roman": "qabr",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A grave; a tomb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبر میں پاؤں لٹکانا",
+   "roman": "qabr meṅ pāoṅ laṭkānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be one leg in the grave; to be on the verge of death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبر کن",
+   "roman": "qabr kan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A grave digger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبرستان",
+   "roman": "qabristān",
+   "pron": "",
+   "pos": "n.m. (A&P)",
+   "def": "A burial ground; a cemetery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبض",
+   "roman": "qabẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Contraction; astringency; seizure; confiscation; possession; capture; constipation; costiveness; a receipt; voucher.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبض الوصول",
+   "roman": "qabẓ-ul-wuṣūl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A receipt; an acknowledgement; an acquittance roll, a discharge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبض کرنا",
+   "roman": "qabẓ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To seize; to take possession of; to confiscate; to contract; to constipate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبضہ",
+   "roman": "qabẓah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Grip; clutch; grasp; power; possession; occupancy; holding; tenure; handle; hilt of a sword; a hinge; the upper arm.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبضۂ مخالفانہ",
+   "roman": "qabẓah-ĕ mukhālifānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Adverse possession.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبضیت",
+   "roman": "qabẓiyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Seizure; costiveness; astringency.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبل",
+   "roman": "qabl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Front; anterior part. adj. First; previous; preliminary; preparatory. adv. Before; beforehand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبل ازیں",
+   "roman": "qabl azīṅ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Before this; heretofore.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبلہ",
+   "roman": "qiblah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The holy Ka'bah in Mecca to which Muslims turn in prayer; an object of veneration and reverence; a form of address for a respectable person; anything opposite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبلۂ حاجات",
+   "roman": "qiblah-ĕ ḥājāt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "One who supplies another's needs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبلہ گاہ",
+   "roman": "qiblah gāh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A superior; father.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبلہ نما",
+   "roman": "qiblah numā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A mariner's compass.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبور",
+   "roman": "qubūr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of قبر qabr) Tombs; graves; holsters for pistols.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبول یا قبول",
+   "roman": "qabūl yā qubūl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Consent; favourable reception; approbation; assent; admission; acknowledgement; avowal; acceptance; concurrence; recognition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبول صورت",
+   "roman": "qabūl ṣūrat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Good looking; comely.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبولنا",
+   "roman": "qabūlnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To accept; to assent; to approve; to make a confession.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبولی",
+   "roman": "qabūlī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A kind of dish of boiled rice and pulse; a dish made of rice and gram or gram pulse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبولیت",
+   "roman": "qabūliyyat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Acceptance; assent; consent; approbation; a lease; a written agreement; the counterpart of lease.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبہ",
+   "roman": "qubbah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Dome; vault; cupola; an arch; an alcove.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبیح",
+   "roman": "qabīḥ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Base; vile; bad; shameful; deformed; ugly; detestable; disgraceful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبیل",
+   "roman": "qabīl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Race; tribe; family; progeny; category; kindred; species; class; kind; sort.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبیلہ",
+   "roman": "qabīlah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A family; a tribe; a clan; wife and children.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبیلہ پروری",
+   "roman": "qabīlah parwarī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Supporting a family; nepotism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قبیلہ داری",
+   "roman": "qabīlah dārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Taking of a wife; having a large family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتال",
+   "roman": "qitāl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Battle; fighting; slaughter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "قتالہ",
+   "roman": "qattālah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A great slayer; a killer; a very beautiful woman.",
    "ur": "",
    "ex": []
   }
