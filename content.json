@@ -1,5 +1,5 @@
 {
- "version": 272,
+ "version": 273,
  "sections": [
   {
    "id": "asbaq",
@@ -599335,6 +599335,1334 @@
    "pos": "adj & n.",
    "def": "Close of day",
    "ur": "زوال کے وقت کا - شام کا - شام - زوال کا وقت - آخر دن -",
+   "ex": []
+  },
+  {
+   "w": "Evenminded",
+   "pron": "ev-n-minded",
+   "pos": "adj.",
+   "def": "Just",
+   "ur": "عادل - انصاف پسند - منصف مزاج -",
+   "ex": []
+  },
+  {
+   "w": "Event",
+   "pron": "i-vent",
+   "pos": "n.",
+   "def": "Happening",
+   "ur": "حادثہ وقوع - واردات - واقعہ - اہم واقعہ - سر گزشت -",
+   "ex": []
+  },
+  {
+   "w": "Eventful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "واردات سے پر - اہم - پر از واقعات -",
+   "ex": []
+  },
+  {
+   "w": "Eventide",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شام کا وقت -",
+   "ex": []
+  },
+  {
+   "w": "Eventual",
+   "pron": "i-ven-tual",
+   "pos": "adj.",
+   "def": "Ultimately resulting",
+   "ur": "با نتیجہ - بالآخر واقع ہونے والا -",
+   "ex": []
+  },
+  {
+   "w": "Eventuality",
+   "pron": "i-ven-tu-ality",
+   "pos": "n.",
+   "def": "Possible event",
+   "ur": "کسی امر کے واقع ہونے کا امکان - امکان -",
+   "ex": []
+  },
+  {
+   "w": "Eventually",
+   "pron": "i-ven-tu-ali",
+   "pos": "adv.",
+   "def": "Possibly",
+   "ur": "ممکنہ طور پر - بالآخر - آخر کار - قطعاً -",
+   "ex": []
+  },
+  {
+   "w": "Eventuate",
+   "pron": "i-ven-tuat",
+   "pos": "v.i.",
+   "def": "Come to pass",
+   "ur": "بالآخر ہونا - ہونا - ظاہر ہونا - واقع ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Ever",
+   "pron": "ev-ər",
+   "pos": "adv.",
+   "def": "Always",
+   "ur": "کسی وقت بھی - ہر وقت - ہمیشہ - دائماً - لگاتار - برابر - متواتر -",
+   "ex": []
+  },
+  {
+   "w": "Ever since",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تب سے - جب سے -",
+   "ex": []
+  },
+  {
+   "w": "Ever more",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہمیشہ -",
+   "ex": []
+  },
+  {
+   "w": "Better than ever",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہمیشہ سے بہتر -",
+   "ex": []
+  },
+  {
+   "w": "Ever changing",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ڈھل مل یقین - ہمیشہ نیت بدلنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Every",
+   "pron": "ev-əri",
+   "pos": "adj.",
+   "def": "Each, all",
+   "ur": "ایک ایک - ہو بہو - کل - سب - ہر ایک -",
+   "ex": []
+  },
+  {
+   "w": "Everywhere",
+   "pron": "ev-əri-wer",
+   "pos": "adv.",
+   "def": "At every place",
+   "ur": "ہر کہیں - ہر مقام پر - ہر جگہ -",
+   "ex": []
+  },
+  {
+   "w": "Evict",
+   "pron": "e-vikt",
+   "pos": "v.t.",
+   "def": "Expel",
+   "ur": "قانونی حکم سے تخلیہ کرانا - نکال دینا - بے دخل کرنا - کشتکار یا کرایہ دار کو بے دخل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Eviction",
+   "pron": "e-vik-shən",
+   "pos": "n.",
+   "def": "",
+   "ur": "قانونی تخلیہ - عدالت کے حکم سے بے دخلی -",
+   "ex": []
+  },
+  {
+   "w": "Evidence",
+   "pron": "e-vi-dens",
+   "pos": "n. & v.t.",
+   "def": "Indication",
+   "ur": "گواہ - علامت - گواہی - شہادت - شاہد - شہادت دینا - تصدیق کرنا - ثبوت دینا -",
+   "ex": []
+  },
+  {
+   "w": "Presumptive evidence",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "قیاسی شہادت -",
+   "ex": []
+  },
+  {
+   "w": "King's evidence",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سرکاری گواہ - سرکاری شہادت -",
+   "ex": []
+  },
+  {
+   "w": "Evident",
+   "pron": "e-vi-dənt",
+   "pos": "adj.",
+   "def": "Obvious",
+   "ur": "صاف - ظاہر - آشکارا - عیاں -",
+   "ex": []
+  },
+  {
+   "w": "Evidently",
+   "pron": "e-vi-dənt-li",
+   "pos": "adv.",
+   "def": "Obviously",
+   "ur": "بلا شک - بے ظاہر - صریحاً - صاف - لاکلام - بے شک - بالتحقیق -",
+   "ex": []
+  },
+  {
+   "w": "Evil",
+   "pron": "ev(i)l",
+   "pos": "adj., n. & adv.",
+   "def": "Bad, harmful, harm",
+   "ur": "مضر - ناکارہ - برا - خراب - نقصان رساں - گناہ - برائی - معصیت - برائی کے ساتھ - بدی کے ساتھ - بری طرح - کمبختی سے -",
+   "ex": []
+  },
+  {
+   "w": "Evil-doer",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "گنہگار - بدکار -",
+   "ex": []
+  },
+  {
+   "w": "Evil eye",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نظر بد -",
+   "ex": []
+  },
+  {
+   "w": "Of evil repute",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بدنام -",
+   "ex": []
+  },
+  {
+   "w": "Speak evil of",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "برائی کے ساتھ یاد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Evil hour",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بری گھڑی -",
+   "ex": []
+  },
+  {
+   "w": "To cast an evil eye",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بری نگاہ سے دیکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Evince",
+   "pron": "i-vins",
+   "pos": "v.t.",
+   "def": "Show, indicate",
+   "ur": "اظہار کرنا - یقین دلانا - جتانا - ظاہر کرنا - ثابت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Eviscerate",
+   "pron": "i-vis-ər-āt",
+   "pos": "v.t.",
+   "def": "Disembowel",
+   "ur": "کسی شے کو خالی کرنا - آنتیں نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Evoke",
+   "pron": "i-vok",
+   "pos": "v.t.",
+   "def": "Call up, summon",
+   "ur": "روحوں کو بلانا - بلانا - پکارنا - پرانی باتوں کو یاد کرنا - جذبات تازہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Evolution",
+   "pron": "ev-ə-l(y)oo-shən",
+   "pos": "n.",
+   "def": "Appearance of events in due succession",
+   "ur": "واقعات کا یکے بعد دیگرے ظاہر ہونا - انکشاف - اظہار - الٹ پلٹ - ارتقا - فوج یا جنگی جہازوں کی باقاعدہ حرکت -",
+   "ex": []
+  },
+  {
+   "w": "Evolve",
+   "pron": "e-volv",
+   "pos": "v.t. & i.",
+   "def": "Unfold",
+   "ur": "واقعات یا نظریات کا استنباط - تہہ کھولنا - سلجھانا - ترتیب سے کھلنا - تدریقی طریقے سے نشو و نما ہونا - ایک کے بعد دوسرا واقعہ ظاہر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Ewe",
+   "pron": "ū",
+   "pos": "n.",
+   "def": "Sheep",
+   "ur": "بھیڑی - بھیڑ -",
+   "ex": []
+  },
+  {
+   "w": "Ewer",
+   "pron": "u-ər",
+   "pos": "n.",
+   "def": "Pitcher",
+   "ur": "پانی کا بلوریں قرابہ - لوٹا - صراحی -",
+   "ex": []
+  },
+  {
+   "w": "Ex",
+   "pron": "eks",
+   "pos": "prep.",
+   "def": "Out of",
+   "ur": "الگ - جدا - سابق - خارج -",
+   "ex": []
+  },
+  {
+   "w": "Exacerbate",
+   "pron": "egz-as-ər-bat",
+   "pos": "v.t.",
+   "def": "Aggravate",
+   "ur": "غصہ بھڑکانا - مشتعل کرنا - تیز کرنا - بڑھ جانا - تکلیف میں اضافہ کرنا - غصے وغیرہ کو تیز کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Exact",
+   "pron": "igz-akt",
+   "pos": "adj.",
+   "def": "Precise",
+   "ur": "ہر محل - ہر وقت - برابر - کھرا - سچا - ٹھیک - چوکس - چوکنا - ہوشیار - ٹھیک ٹھیک - درست - قطعی -",
+   "ex": []
+  },
+  {
+   "w": "Exactitude",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ٹھیک چیز - درستی - صحت -",
+   "ex": []
+  },
+  {
+   "w": "Exact",
+   "pron": "igz-akt",
+   "pos": "v.t.",
+   "def": "Demand, insist upon",
+   "ur": "طلب کرنا - مانگنا - تقاضا کرنا - جبراً وصول کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Exacting",
+   "pron": "igz-akt-ing",
+   "pos": "ad.",
+   "def": "Requiring urgently",
+   "ur": "سخت گیر - جبری - ضروری -",
+   "ex": []
+  },
+  {
+   "w": "Exaction",
+   "pron": "igz-ak-shən",
+   "pos": "n.",
+   "def": "Exacting of sum or thing",
+   "ur": "محصول - اخذ بالجبر - اخذ بیجا خراج - جبری وصول - معمول سے زائد وصولی یا مطالبہ -",
+   "ex": []
+  },
+  {
+   "w": "Exactly",
+   "pron": "igz-akt-li",
+   "pos": "adv.",
+   "def": "Quite so, just as you say",
+   "ur": "ٹھیک وقت پر - بعینہ - برابر - ہو بہو -",
+   "ex": []
+  },
+  {
+   "w": "Exactness",
+   "pron": "igz-akt-nəs",
+   "pos": "n.",
+   "def": "Accuracy",
+   "ur": "ترتیب - مطابقت - صحت - درستی -",
+   "ex": []
+  },
+  {
+   "w": "Exaggerate",
+   "pron": "igz-aj-ər-at",
+   "pos": "v.t.",
+   "def": "Magnify",
+   "ur": "بڑھا چڑھا کر بیان کرنا - حد سے زیادہ کہنا - مبالغہ کرنا - لمبی چوڑی ہانکنا - طول دینا -",
+   "ex": []
+  },
+  {
+   "w": "Exaggeration",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تعلی - غلو - مبالغہ -",
+   "ex": []
+  },
+  {
+   "w": "Exaggerative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بڑھی ہوئی - طولانی - مبالغہ آمیز -",
+   "ex": []
+  },
+  {
+   "w": "Exalt",
+   "pron": "igz-awlt",
+   "pos": "v.t",
+   "def": "Raise",
+   "ur": "ممتاز کرنا - سرفراز کرنا - بلند کرنا - اونچا کرنا - درجہ یا منصب بڑھانا - رنگ وغیرہ کو تیز کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Exalts to the skies",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تعریف کے پل باندھنا - آسمان پر چڑھانا -",
+   "ex": []
+  },
+  {
+   "w": "Exaltation",
+   "pron": "igz-awlta-shən",
+   "pos": "n.",
+   "def": "Elation",
+   "ur": "غایت انبساط - عروج - امتیاز - سر بلندی - سرفرازی -",
+   "ex": []
+  },
+  {
+   "w": "Examination",
+   "pron": "igz-am-in-ā-shən",
+   "pos": "n.",
+   "def": "Minute inspection",
+   "ur": "استفسار - دریافت - امتحان -",
+   "ex": []
+  },
+  {
+   "w": "Examine",
+   "pron": "igz-am-in",
+   "pos": "v.t. & i.",
+   "def": "Investigate",
+   "ur": "پڑتال کرنا - تجسس کرنا - تفتیش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Examinee",
+   "pron": "igz-am-in-ī",
+   "pos": "n.",
+   "def": "One who is examined",
+   "ur": "جس کا امتحان لیا جائے - امتحان دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Examiner",
+   "pron": "igz-am-inər",
+   "pos": "n.",
+   "def": "One who examines",
+   "ur": "امتحان لینے والا - ممتحن -",
+   "ex": []
+  },
+  {
+   "w": "Example",
+   "pron": "igz-am-pl",
+   "pos": "n. & v.t.",
+   "def": "Fact",
+   "ur": "وہ واقعہ جس سے توضیح ہوتی ہو - نمونہ - تمثیل - مثال - قابل تقلید نمونہ - پیش کرنا - مثال دینا -",
+   "ex": []
+  },
+  {
+   "w": "Exanimate",
+   "pron": "igz-ani-māt",
+   "pos": "adj.",
+   "def": "Dead",
+   "ur": "مردہ دل - بے ہمت - بے جان -",
+   "ex": []
+  },
+  {
+   "w": "Exasperate",
+   "pron": "igz-as-pər-āt",
+   "pos": "v.t.",
+   "def": "Irritate",
+   "ur": "برانگیختہ کرنا - غصہ دلانا - برہم کرنا - بھڑکانا - آگ بگولہ کرنا - مرض میں اضافہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Exasperation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "برہمی - غصہ - برانگیختگی - اشتعال -",
+   "ex": []
+  },
+  {
+   "w": "Excarnation",
+   "pron": "igz-kar-nā-shən",
+   "pos": "n.",
+   "def": "Removal of vessels from flesh",
+   "ur": "خون کی رگوں کو گوشت سے علیحدہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Excavate",
+   "pron": "eks-kə-vāt",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "کھود کر بنانا - کھود کر نکالنا - کھوکھلا کرنا - کھودنا -",
+   "ex": []
+  },
+  {
+   "w": "Excavation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گڑھا - غار - کھوکھلا پن - کھدائی -",
+   "ex": []
+  },
+  {
+   "w": "Excavator",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کھود کر برآمد کرنے والا - کھود کر نکالنے والا - کھودنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Exceed",
+   "pron": "ik-sēd",
+   "pos": "v.t. & i.",
+   "def": "Do more than is warranted",
+   "ur": "حد سے گزر جانا - تجاوز کرنا - حد سے آگے نکل جانا - مبالغہ کرنا - کھانے پینے میں بے اعتدالی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Exceeding-ly",
+   "pron": "ik-sēd-ing",
+   "pos": "adv.",
+   "def": "Being immoderate",
+   "ur": "بکثرت - بہت زیادہ - نہایت - بہتات - بے اندازہ - بے حد -",
+   "ex": []
+  },
+  {
+   "w": "Excel",
+   "pron": "ik-sel",
+   "pos": "v.t. & i.",
+   "def": "Surpass",
+   "ur": "فائق ہونا - بڑھ جانا - سبقت لے جانا - بازی لے جانا - شرف - فضیلت یا فوقیت رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Excellence",
+   "pron": "ek-səl-əns",
+   "pos": "n.",
+   "def": "Surpassing merit",
+   "ur": "بزرگی - فضیلت - سربلندی - بڑائی - شان - رتبہ - قدر - شرف - وجہ شرف - بنائے فضیلت -",
+   "ex": []
+  },
+  {
+   "w": "Excellency",
+   "pron": "ek-sə-lansi",
+   "pos": "n.",
+   "def": "Title",
+   "ur": "سرکار والا تبار - خداوند نعمت - حضور والا - جناب عالی - حضرت - مہاراج - سفیروں ، گورنروں کا خطاب -",
+   "ex": []
+  },
+  {
+   "w": "Excellent",
+   "pron": "ek-sə-lənt",
+   "pos": "adj.",
+   "def": "Very good",
+   "ur": "معقول - عمدہ - بہت خوب - بہت ہی اچھا -",
+   "ex": []
+  },
+  {
+   "w": "Excelsior",
+   "pron": "ek-səl-siy-ər",
+   "pos": "int. & n.",
+   "def": "Higher",
+   "ur": "اعلیٰ - ممتاز - شاخوں کی نرم گاڑیاں - اعلیٰ و ارفع -",
+   "ex": []
+  },
+  {
+   "w": "Except-ing",
+   "pron": "ik-sept",
+   "pos": "prep.",
+   "def": "Excluding",
+   "ur": "بہ استثنا - اس کو چھوڑ کر - سوا - بجز - ماسو ا الا - مگر یہ کہ -",
+   "ex": []
+  },
+  {
+   "w": "Exception",
+   "pron": "ik-sep-shən",
+   "pos": "n.",
+   "def": "Excepting this",
+   "ur": "اعتراض - عجب - گرفت - استثنا -",
+   "ex": []
+  },
+  {
+   "w": "Except",
+   "pron": "ik-sept",
+   "pos": "v.t. & i.",
+   "def": "Exclude",
+   "ur": "چھانٹ دینا - مستثنا کرنا - الگ یا علیحدہ کرنا - نکال دینا -",
+   "ex": []
+  },
+  {
+   "w": "Exception",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "اعتراض کے قابل - مستثنا کرنے کے لائق - قابل مستثنا -",
+   "ex": []
+  },
+  {
+   "w": "Exceptional",
+   "pron": "ik-sep-shən-al",
+   "pos": "adj.",
+   "def": "Unusual",
+   "ur": "استثنائی - غیر معمولی - خاص -",
+   "ex": []
+  },
+  {
+   "w": "Excerpt",
+   "pron": "ek-sər-pt",
+   "pos": "n.",
+   "def": "Extract",
+   "ur": "اقتباس - انتخاب - خلاصہ - کسی کتاب یا رسالے کا اقتباس شدہ مضمون -",
+   "ex": []
+  },
+  {
+   "w": "Excerpt",
+   "pron": "ek-sər-pt",
+   "pos": "v.t.",
+   "def": "Quote, extract",
+   "ur": "چھانٹنا - اقتباس کرنا - انتخاب کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Excess",
+   "pron": "ik-ses",
+   "pos": "n.",
+   "def": "Intemperance",
+   "ur": "بہتات - فراوانی - زیادتی - بہتات - کھانے پینے میں بے اعتدالی -",
+   "ex": []
+  },
+  {
+   "w": "Excessive",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بے شمار - بے حساب - بہت زیادہ - بے اندازہ -",
+   "ex": []
+  },
+  {
+   "w": "Excessively",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بے اعتدالی - بے انتہا - حد سے زیادہ - بکثرت -",
+   "ex": []
+  },
+  {
+   "w": "Exchange",
+   "pron": "iks-chānj",
+   "pos": "n.",
+   "def": "Act of exchanging",
+   "ur": "ہنڈی کا لین دین - سکّہ کا تبادلہ - ساہوکارا - ادلا بدلا - ساہو کارے کی عمارت -",
+   "ex": []
+  },
+  {
+   "w": "Exchange",
+   "pron": "iks-chānj",
+   "pos": "v.t. & i.",
+   "def": "Give and receive",
+   "ur": "تبادلہ کرنا - ادل بدل کرنا - ایک چیز کے بدلے دوسری چیز دینا یا لینا - ایک کا دوسرے سے تبادلہ کرنا یا کرانا - ایک سکّہ کو دوسرے سے بدلنا -",
+   "ex": []
+  },
+  {
+   "w": "Exchangeable",
+   "pron": "iks-chānj-əbl",
+   "pos": "adj.",
+   "def": "That may be exchanged",
+   "ur": "قابل تبادلہ -",
+   "ex": []
+  },
+  {
+   "w": "Exchequer",
+   "pron": "iks-chek-ər",
+   "pos": "n.",
+   "def": "Department incharge of revenue",
+   "ur": "انگلستان کا محکمہ مالیات - سرکاری لین دین کے اہتمام کا محکمہ - خزانہ عامرہ -",
+   "ex": []
+  },
+  {
+   "w": "Excise",
+   "pron": "ek-sīz",
+   "pos": "n. & v.t.",
+   "def": "Duty or tax levied",
+   "ur": "محصول - چنگی - محصول لینا - چنگی لینا -",
+   "ex": []
+  },
+  {
+   "w": "Exciseable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "محصولی اشیا - قابل محصول -",
+   "ex": []
+  },
+  {
+   "w": "Excise",
+   "pron": "ek-sīz",
+   "pos": "v.t.",
+   "def": "Cut out",
+   "ur": "چاک کرنا - کسی عضو یا کتاب کی عبارت کو کاٹ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Excision",
+   "pron": "ek-sizən",
+   "pos": "n.",
+   "def": "Cutting out",
+   "ur": "کام تمام کر دینا - کتربیونت - عمل جراحی - قطع برید -",
+   "ex": []
+  },
+  {
+   "w": "Excite",
+   "pron": "ik-sīt",
+   "pos": "v.t.",
+   "def": "Rouse up",
+   "ur": "برانگیختہ کرنا - بھڑکانا - اکسانا - چھیڑنا - اشتعال دینا - جوش دلانا - چالاکی پیدا کرنا - کسی مادے میں حرکت پیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Excitement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اشتعال - برانگیختگی - جوش - ہیجان -",
+   "ex": []
+  },
+  {
+   "w": "Exciting",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بھڑکانے والا - محرک - ہیجان پیدا کرنے والا - ابھارنے یا اکسانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Exclaim",
+   "pron": "iks-klām",
+   "pos": "v.i. & t.",
+   "def": "Cry out",
+   "ur": "غل مچانا - دہائی دینا - چلانا - چیخ اٹھنا - پکار اٹھنا -",
+   "ex": []
+  },
+  {
+   "w": "Exclamation",
+   "pron": "iks-klām-ashən",
+   "pos": "n.",
+   "def": "Word exclaimed",
+   "ur": "واویلا - غل - شور - فریاد - الفاظ جو بطور فجائیہ استعمال کیے جائیں -",
+   "ex": []
+  },
+  {
+   "w": "Exclude",
+   "pron": "eks-klood",
+   "pos": "v.t.",
+   "def": "Shut out",
+   "ur": "مستثنیٰ کرنا - باہر کر دینا - نکالنا - خارج کرنا - محروم کرنا - کسی شخص کو کسی مقام یا جماعت سے خارج کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Exclusion",
+   "pron": "eks-kloo-zhən",
+   "pos": "n.",
+   "def": "Prevention",
+   "ur": "محرومی - اخراج - ممانعت -",
+   "ex": []
+  },
+  {
+   "w": "Exclusive",
+   "pron": "eks-kloo-siv",
+   "pos": "adj.",
+   "def": "Shutting out",
+   "ur": "بلاشرکت غیرے - چھوڑ کر - نکال کر - صرف منتخب لوگوں سے ربط و ضبط کا خواہشمند - تجرد پسند - تنہائی پسند -",
+   "ex": []
+  },
+  {
+   "w": "Exclusiveness",
+   "pron": "eks-kloo-siv-nes",
+   "pos": "n.",
+   "def": "Aloofness",
+   "ur": "الگ تھلگ رہنے کی خواہش - خلوت پسندی - تجرد پسندی - تنہا رہنے کی خواہش -",
+   "ex": []
+  },
+  {
+   "w": "Excogitate",
+   "pron": "eks-ko-ji-tāt",
+   "pos": "v.t.",
+   "def": "Think out",
+   "ur": "غور کرنا - تدبیر سوچنا - ایجاد کرنا - غور کر کے نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Excogitation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تدبیر - ایجاد - تحقیق - دریافت - ادھیڑبن - غور و فکر -",
+   "ex": []
+  },
+  {
+   "w": "Excommunicate",
+   "pron": "eks-kəm-un-ikāt",
+   "pos": "v.t.",
+   "def": "Cut off",
+   "ur": "مذہبی تقاریب یا رسومات میں شریک ہونے سے محروم کرنا - ذات سے باہر کرنا - برادری سے نکال دینا - حقہ پانی بند کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Excommunicate",
+   "pron": "iks-kəm-un-ikāt",
+   "pos": "n. adj.",
+   "def": "",
+   "ur": "قوم ذات مذہب سے نکالا ہوا - برادری سے نکالا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Excommunication",
+   "pron": "iks-kəm-un-ika-shən",
+   "pos": "n.",
+   "def": "Cut off from participation of Church ceremonials",
+   "ur": "مسیحی دین کے حقوق سے اخراج - برادری یا ذات سے اخراج -",
+   "ex": []
+  },
+  {
+   "w": "Excoriate",
+   "pron": "eks-ko-ri-āt",
+   "pos": "v.t.",
+   "def": "Remove part of skin",
+   "ur": "جلد ادھیڑنا - کھال چھیلنا -",
+   "ex": []
+  },
+  {
+   "w": "Excoriation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کھال کھینچنا - کھال چھیلنا - پوست کنی -",
+   "ex": []
+  },
+  {
+   "w": "Excrement",
+   "pron": "eks-kri-mənt",
+   "pos": "n.",
+   "def": "Waste matter discharged from bowels",
+   "ur": "غلاظت - گوبر - فضلہ - براز - بدن کی غلاظت -",
+   "ex": []
+  },
+  {
+   "w": "Excrescence",
+   "pron": "eks-kri-sens",
+   "pos": "n.",
+   "def": "Abnormal outgrowth",
+   "ur": "بد گوشت - دبل - پھنسی پھوڑا - رسول -",
+   "ex": []
+  },
+  {
+   "w": "Excrescent",
+   "pron": "eks-kri-sent",
+   "pos": "adj.",
+   "def": "Growing abnormally",
+   "ur": "ناقص اضافہ - حشو - زائد -",
+   "ex": []
+  },
+  {
+   "w": "Excreta",
+   "pron": "eks-kreta",
+   "pos": "n. & pl.",
+   "def": "Wastes expelled from body",
+   "ur": "جسمانی غلاظتیں -",
+   "ex": []
+  },
+  {
+   "w": "Excrete",
+   "pron": "eks-kret",
+   "pos": "v.t.",
+   "def": "Expel waste matter",
+   "ur": "فضلات جسم کو خارج کرنا - غلاظت نکالنا - خارج کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Excretion",
+   "pron": "eks-kre-shən",
+   "pos": "n.",
+   "def": "Waste matter",
+   "ur": "بول و براز - فضلہ - گوبر -",
+   "ex": []
+  },
+  {
+   "w": "Excruciate",
+   "pron": "iks-kroo-shi-at",
+   "pos": "v.t.",
+   "def": "Torment acutely",
+   "ur": "دق کرنا - دکھ دینا - ستانا - ذہنی اذیت پہنچانا - شدید تکلیف پہنچانا -",
+   "ex": []
+  },
+  {
+   "w": "Exculpate",
+   "pron": "eks-kul-pat",
+   "pos": "v.t.",
+   "def": "Clear a person from charge",
+   "ur": "چھوڑ دینا - بے گناہ ٹھہرانا - بری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Excursion",
+   "pron": "eks-kur-shən",
+   "pos": "n.",
+   "def": "Pleasure trip",
+   "ur": "ہوا خوری - تفریح - سیر سپاٹا - یورش - حملہ - چڑھائی - دھاوا -",
+   "ex": []
+  },
+  {
+   "w": "Excursive",
+   "pron": "eks-kur-siv",
+   "pos": "adj.",
+   "def": "Rambling",
+   "ur": "غیر مستقل - تفریحی - بھٹکتا ہوا - مبہم جو - صاحب ہمت -",
+   "ex": []
+  },
+  {
+   "w": "Excursus",
+   "pron": "eks-kər-sus",
+   "pos": "n.",
+   "def": "Detailed discussion of special points in a book",
+   "ur": "مقدمہ - تبصرہ - تنقید - دیباچہ - خلاصہ - ضمیمہ - تتمہ -",
+   "ex": []
+  },
+  {
+   "w": "Excuse",
+   "pron": "eks-kuz",
+   "pos": "v.t.",
+   "def": "Attempt to lessen the blame",
+   "ur": "فرض سے سبکدوش کرنا - معاف کرنا - رہائی دینا - بری کرنا - چشم پوشی کرنا - اغماض کرنا - عذر گناہ کرنا - در گزر کرنا - معافی چاہنا -",
+   "ex": []
+  },
+  {
+   "w": "Excuse",
+   "pron": "eks-kuz",
+   "pos": "n.",
+   "def": "Apology, plea",
+   "ur": "بریت - معافی - رہائی - چھنکارا - عذر - معذرت - حیلہ - بہانا - وجہ معافی - باعث عذر -",
+   "ex": []
+  },
+  {
+   "w": "Excusable",
+   "pron": "eks-kuz-əbl",
+   "pos": "adj.",
+   "def": "Pardonable",
+   "ur": "لائق رعایت - در گزر کرنے کے قابل - قابل معافی -",
+   "ex": []
+  },
+  {
+   "w": "Exeat",
+   "pron": "eks-i-at",
+   "pos": "n.",
+   "def": "Permission for temporary absence",
+   "ur": "باہر جانے کی اجازت - مدرسے وغیرہ سے عارضی غیر حاضری کی اجازت - رخصت -",
+   "ex": []
+  },
+  {
+   "w": "Execrable",
+   "pron": "eks-i-krəbl",
+   "pos": "adj.",
+   "def": "Abominable",
+   "ur": "مردود - لعین - ملعون - مکروہ - قابل نفرت -",
+   "ex": []
+  },
+  {
+   "w": "Execrate",
+   "pron": "eks-ik-rat",
+   "pos": "v.t. & i.",
+   "def": "Utter curses",
+   "ur": "کوسنا - بد دعا کرنا - اظہار نفرت کرنا - لعنت بھیجنا -",
+   "ex": []
+  },
+  {
+   "w": "Execration",
+   "pron": "eks-ik-rə-shən",
+   "pos": "n.",
+   "def": "Expression of disgust",
+   "ur": "کراہت - بد دعا - مراپ - لعنت - نفرت -",
+   "ex": []
+  },
+  {
+   "w": "Execute",
+   "pron": "eks-i-kut",
+   "pos": "v.t.",
+   "def": "Carry into effect",
+   "ur": "تعمیل کرنا - ختم کرنا - تکمیل کرنا - تمام کرنا - قانونی سزا نافذ کرنا - عمل درآمد کرنا - سر لگا کر قانونی تکمیل کرنا - فرض منصبی ادا کرنا - پھانسی دینا - گردن مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Executed",
+   "pron": "eks-i-kutəd",
+   "pos": "adj.",
+   "def": "",
+   "ur": "سر انجام کیا ہوا - سولی دیا ہوا - مکمل کیا ہوا - پھانسی پایا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Execution",
+   "pron": "eks-i-ku-shən",
+   "pos": "n.",
+   "def": "Performance",
+   "ur": "تعمیل - کار روائی - بہا آوری - انصرام - پھانسی - عمل درآمد - نفاذ - گانے کا کمال - اسلحہ کی قوت ہلاکت - قرضہ ادا نہ کرنے کی وجہ سے قرق - ضبطی -",
+   "ex": []
+  },
+  {
+   "w": "Executioner",
+   "pron": "eks-i-ku-shənər",
+   "pos": "n.",
+   "def": "Hangman",
+   "ur": "گردن مارنے والا - جلاد - پھانسی دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Executive",
+   "pron": "eks-i-kut-iv",
+   "pos": "adj. & n.",
+   "def": "Pertaining to executing",
+   "ur": "وصی - عامل - تعمیل کنندہ - حکومت کا عہدہ انتظامی جو قوانین اور احکام کو نافذ کرتا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Executor",
+   "pron": "eks-i-ku-tər",
+   "pos": "n.",
+   "def": "One who performs",
+   "ur": "تعمیل کرنے والا - وصیت پر عمل کرنے والا - وصی - وہ شخص جس پر وصیت نامے کی تعمیل کا فرض عائد ہوتا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Exegesis",
+   "pron": "eks-i-je-sis",
+   "pos": "n.",
+   "def": "Exposition of scripture",
+   "ur": "تشریح - تاویل - شرح - تفسیر -",
+   "ex": []
+  },
+  {
+   "w": "Exegetical",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "شرح کا - شرح دار - تاویلی - تشریحی - تفسیری -",
+   "ex": []
+  },
+  {
+   "w": "Exemplar",
+   "pron": "egz-em-plər",
+   "pos": "n.",
+   "def": "Model",
+   "ur": "نقشہ - نظیر - مثل - نمونہ -",
+   "ex": []
+  },
+  {
+   "w": "Exemplary",
+   "pron": "egz-emp-ləri",
+   "pos": "adj.",
+   "def": "Typical",
+   "ur": "مثالی - سبق آموز - عبرت انگیز - تقلید کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Exemplary damages",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "(بہ غرض عبرت) سخت تاوان -",
+   "ex": []
+  },
+  {
+   "w": "Exemplify",
+   "pron": "egz-em-pli-fi",
+   "pos": "v.t.",
+   "def": "Be an example",
+   "ur": "کسی چیز کی مثال بننا - نمونہ بننا - نظیر دینا - نقل کرنا - نقل اتارنا - نقل مطابق اصل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Exemplification",
+   "pron": "egz-em-pli-fi-ke-shən",
+   "pos": "n.",
+   "def": "Illustration",
+   "ur": "نظیر - توضیح - تمثیل - نقل - مثال -",
+   "ex": []
+  },
+  {
+   "w": "Exempt",
+   "pron": "igz-e-mt",
+   "pos": "v.t.",
+   "def": "Free a person from",
+   "ur": "آزاد کرنا - مستثنیٰ کرنا - معاف کرنا - چھوڑ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Exempt",
+   "pron": "igz-e-mt",
+   "pos": "adj. & n.",
+   "def": "Being free from",
+   "ur": "بری - مستثنیٰ - محصول وغیرہ سے پاک - پرومین کارڈ کے چار آدمیوں میں سے ایک -",
+   "ex": []
+  },
+  {
+   "w": "Exemption",
+   "pron": "igz-emp-shən",
+   "pos": "n.",
+   "def": "Release",
+   "ur": "معافی - استثنا - آزادی - چھنکارا -",
+   "ex": []
+  },
+  {
+   "w": "Exequatur",
+   "pron": "eks-i-kwa-tər",
+   "pos": "n.",
+   "def": "Recognition of a consul by foreign government",
+   "ur": "کسی حکومت کا دوسرے ملک کے قونصل کو تسلیم کرنا - پوپ کے ساتھ پشپ کو دنیاوی اختیارات دینا - پوپ کے احکام کی اشاعت -",
+   "ex": []
+  },
+  {
+   "w": "Exequies",
+   "pron": "eksi-kwis",
+   "pos": "n. & pl.",
+   "def": "Funeral rites",
+   "ur": "رسومات تجہیز و تدفین -",
+   "ex": []
+  },
+  {
+   "w": "Exercise",
+   "pron": "eks-ər-siz",
+   "pos": "n.",
+   "def": "Practise, employment",
+   "ur": "کسی طاقت یا حق کا استعمال - عمل - تعمیل - فرائض کا عمل - کسرت - ورزش - پہلوانی - ریاضت - محنت - مشقت - قواعد - فوجی قواعد - اٹھک بیٹھک - حرکت - سبق - مشق - دعا - نماز -",
+   "ex": []
+  },
+  {
+   "w": "Exercise",
+   "pron": "eks-ər-siz",
+   "pos": "v.t. & i.",
+   "def": "Employ, train",
+   "ur": "نافذ کرنا - جاری کرنا - چلانا - مشق کرانا - قواعد سکھانا - کام دینا - کام لینا - تعلیم دینا - سدھانا یا کسرت کرنا - ورزش کرنا - پریشان کرنا یا ہونا - دق کرنا یا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Exert",
+   "pron": "igz-ərt",
+   "pos": "v.t.",
+   "def": "Bring to bear, exercise",
+   "ur": "کوشش کرنا - زور لگانا - جانفشانی کرنا - جد و جہد کرنا - محنت کرنا - اثر یا قوت سے کام لینا -",
+   "ex": []
+  },
+  {
+   "w": "Exertion",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مشقت - سعی - جد و جہد - تندہی - سرگرمی -",
+   "ex": []
+  },
+  {
+   "w": "Exfoliate",
+   "pron": "eks-fo-li-at",
+   "pos": "v.i.",
+   "def": "Come off in layers",
+   "ur": "کھال یا پوست کی تہہ اترنا - چھلکے اترنا - درختوں کی چھال اترنا - پرانی چھال کا گرنا -",
+   "ex": []
+  },
+  {
+   "w": "Exhale",
+   "pron": "eks-hal",
+   "pos": "v.t. & i.",
+   "def": "Give off, evaporate",
+   "ur": "اڑانا - نکالنا - بھاپ بنانا - سانس چھوڑنا - حیوانی رطوبتوں کا ناک یا منہ سے نکلنا - غصّے کا اظہار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Exhalable",
+   "pron": "eks-halə-bl",
+   "pos": "adj.",
+   "def": "Able to be given off",
+   "ur": "بھاپ بنانے کے لائق - نکالنے کے قابل - قابل تبخیر -",
+   "ex": []
+  },
+  {
+   "w": "Exhalation",
+   "pron": "eks-holə-shən",
+   "pos": "n.",
+   "def": "Breathing out",
+   "ur": "باہر کی سانس - اخراج - بخارات - تبخیر - غصّے کی جھنجھلاہٹ -",
+   "ex": []
+  },
+  {
+   "w": "Exhaust",
+   "pron": "egz-awst",
+   "pos": "v.t. & n.",
+   "def": "Expulsion, steam, give off steam",
+   "ur": "کھینچ لینا - خالی کر ڈالنا - صرف کرنا - کل خرچ کر ڈالنا - کمزور کر دینا - انجن کی بھاپ نکلنے کا راستہ - ظرف کو ہوا سے خالی کرنے کی ترکیب - ہوا کی رو پیدا کرنے کا آلہ - کلی اخراج -",
+   "ex": []
+  },
+  {
+   "w": "Exhaustion",
+   "pron": "egz-aws-shən",
+   "pos": "n.",
+   "def": "Total loss of strength, exhausting",
+   "ur": "خالی کرنا - کھینچ لینا - اخلا - صرف - تھکن - ضعف - سستی - کمزوری - ناتوانی -",
+   "ex": []
+  },
+  {
+   "w": "Exhaustive",
+   "pron": "egz-aws-tiv",
+   "pos": "adj.",
+   "def": "Comprehensive",
+   "ur": "تھکا دینے والا - تشریحی - تفصیلی - مسئلے کا کوئی پہلو نہ چھوڑنے والا - مکمل - تمام - ابھرا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Exhibit",
+   "pron": "igz-ib-it",
+   "pos": "n.",
+   "def": "Document or thing produced in a law suit",
+   "ur": "دستاویز - اشیائے ثبوت - سند - تحریری ثبوت - نمود - نمائش - اظہار -",
+   "ex": []
+  },
+  {
+   "w": "Exhibit",
+   "pron": "igz-ib-it",
+   "pos": "v.t.",
+   "def": "Display",
+   "ur": "آشکارا کرنا - پیش کرنا - ظاہر کرنا - دکھانا -",
+   "ex": []
+  },
+  {
+   "w": "Exhibition",
+   "pron": "igz-b-i-shən",
+   "pos": "n.",
+   "def": "Displaying",
+   "ur": "فنون لطیفہ کی نمائش - نمود - دکھاوا - نمائش - تعلیمی وظیفہ جو درسگاہ سے دیا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Exhibitioner",
+   "pron": "igz-ib-i-shən-ər",
+   "pos": "n.",
+   "def": "Scholarship holder",
+   "ur": "وظیفہ خوار طالب علم -",
+   "ex": []
+  },
+  {
+   "w": "Exhibitor",
+   "pron": "igz-ibi-tər",
+   "pos": "n.",
+   "def": "One who displays",
+   "ur": "نمائش میں اپنی چیزیں رکھنے والا یا دکھانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Exhilarate",
+   "pron": "igz-il-ə-rat",
+   "pos": "v.t.",
+   "def": "Enliven",
+   "ur": "شگفتہ کرنا - مسرور کرنا - خوش کرنا - شاد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Exhilaration",
+   "pron": "igz-ilə-ra-shən",
+   "pos": "n.",
+   "def": "Entertainment",
+   "ur": "سرور - شگفتگی - تفریح - فرحت - خوشی -",
+   "ex": []
+  },
+  {
+   "w": "Exhort",
+   "pron": "egz-ort",
+   "pos": "v.t.",
+   "def": "Admonish earnestly",
+   "ur": "نیکی کی ترغیب دینا - پوری توجہ سے سمجھانا - نصیحت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Exhortation",
+   "pron": "egz-orta-shən",
+   "pos": "n.",
+   "def": "Exhorting",
+   "ur": "نیکی کی ترغیب دینا - پند - وعظ - نصیحت -",
+   "ex": []
+  },
+  {
+   "w": "Exhortatory / Exhortative",
+   "pron": "egz-orta-təri / egz-orta-tiv",
+   "pos": "adj.",
+   "def": "Didactive",
+   "ur": "ناصحانہ - پند آمیز - نصیحت آمیز -",
+   "ex": []
+  },
+  {
+   "w": "Exhume",
+   "pron": "eks-hum",
+   "pos": "v.t.",
+   "def": "Dig out",
+   "ur": "قبر کھودنا - کھود کر نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Exhumation",
+   "pron": "eks-hu-ma-shən",
+   "pos": "n.",
+   "def": "Digging out",
+   "ur": "کھود کر نکالنا - قبر کھود کر مردے کو نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Exigence-cy",
+   "pron": "eks-i-jens",
+   "pos": "n.",
+   "def": "Urgent need",
+   "ur": "نازک وقت - شدید ضرورت - اہم ضرورت -",
+   "ex": []
+  },
+  {
+   "w": "Exigent",
+   "pron": "eks-i-jent",
+   "pos": "adj.",
+   "def": "Urgent",
+   "ur": "اشد - اہم - ضروری -",
+   "ex": []
+  },
+  {
+   "w": "Exiguous",
+   "pron": "eks-ig-u-əs",
+   "pos": "adj.",
+   "def": "Scanty, small",
+   "ur": "مختصر - خفیف - قلیل -",
    "ex": []
   }
  ],
