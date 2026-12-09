@@ -1,5 +1,5 @@
 {
- "version": 289,
+ "version": 290,
  "sections": [
   {
    "id": "asbaq",
@@ -609195,6 +609195,1350 @@
    "pos": "v.t. & i.",
    "def": "Invent, forge",
    "ur": "جوڑنا - گھڑنا - بنانا - ایجاد کرنا (جھوٹ - بہانا) بہانا کرنا - حیلہ کرنا - بننا - تصنع کرنا - الزام تراشنا -",
+   "ex": []
+  },
+  {
+   "w": "Feigned",
+   "pron": "fan-d",
+   "pos": "adj.",
+   "def": "Pretending",
+   "ur": "بہانا باز - مکار - جھوٹا - بنا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Feint",
+   "pron": "fant",
+   "pos": "n., adj. & adv.",
+   "def": "Sham attack",
+   "ur": "مدہم - دھندلا - جھوٹ موٹ کا - بناوٹی -",
+   "ex": []
+  },
+  {
+   "w": "Felicitate",
+   "pron": "fi-lis-i-tat",
+   "pos": "v.t.",
+   "def": "Make happy",
+   "ur": "نہال کرنا - مسرور کرنا - خوش کرنا - مبارکباد دینا - بدھائی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Felicitation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مبارکبادی - ابتساط - سرور - چین - خوشی -",
+   "ex": []
+  },
+  {
+   "w": "Felicitous",
+   "pron": "fi-les-i-tas",
+   "pos": "adj.",
+   "def": "Strikingly apt",
+   "ur": "شادمان - فرخندہ - پر سرور - خوش و خرم - شاد - با موقع - بر محل - پر لطف -",
+   "ex": []
+  },
+  {
+   "w": "Felicity",
+   "pron": "fe-lis-i-ti",
+   "pos": "n.",
+   "def": "Intense happiness",
+   "ur": "چین - سکھ - آرام - خوشی - سرور - مسرت - آسودگی - خوشحالی - اقبال مندی - خوش قسمتی - برجستگی - خوش بیانی -",
+   "ex": []
+  },
+  {
+   "w": "Feline",
+   "pron": "fe-lin",
+   "pos": "adj. & n.",
+   "def": "Of cats, cat like",
+   "ur": "گربہ صفت - بلی کا - بلی جیسا - گربہ خو - کینہ پرور - انتقام جو - بلی کی نسل کا جانور -",
+   "ex": []
+  },
+  {
+   "w": "Feline amenities",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عورتوں کی ظاہرہ محبت اور در پردہ عداوت - در پردہ کینہ - میٹھی چھری -",
+   "ex": []
+  },
+  {
+   "w": "Fell",
+   "pron": "fel",
+   "pos": "n.",
+   "def": "Animal's hide or skin",
+   "ur": "پوست - چمڑا - کھال - گھنے بال یا اون - انگلستان کے شمالی حصہ کی دلدل زمین -",
+   "ex": []
+  },
+  {
+   "w": "Fell",
+   "pron": "fel",
+   "pos": "adj. & v.t.",
+   "def": "Fierce, strike",
+   "ur": "سنگدل - ظالم - بے درد - بے رحم - قاتل - مار کر گرا دینا - کاٹ ڈالنا - مغزی لگانا - گوٹ لگانا - ترشنا -",
+   "ex": []
+  },
+  {
+   "w": "Felloe",
+   "pron": "fel-o",
+   "pos": "n.",
+   "def": "Outer circle of wheel",
+   "ur": "پہیے کا بالائی چکر - مینڈرا - پرتھی -",
+   "ex": []
+  },
+  {
+   "w": "Fellow",
+   "pron": "fel-o",
+   "pos": "n.",
+   "def": "Comrade",
+   "ur": "دوست - رفیق - جھولی - یار - ساجھی - ساتھی - برابر کا - مقابلہ کا - ہم سر - ہم رتبہ - ہم عصر - کالج کا وہ شخص جس کو کالج کی آمدنی کا کچھ حصہ ملتا ہو - یونیورسٹی یا کلیہ کا رفیق یا رکن - رفیق جامعہ - کسی علمی ادارہ کا رکن - آدمی - شخص - لڑکا -",
+   "ex": []
+  },
+  {
+   "w": "Fellowship",
+   "pron": "fel-o-ship",
+   "pos": "n.",
+   "def": "Companionship",
+   "ur": "شرکت - صحبت - موافقت - میل ملاپ - ساجھا - مشارکت - ہم جماعت - متحد جماعت - انجمن -",
+   "ex": []
+  },
+  {
+   "w": "Felo-de-se",
+   "pron": "fel-o-d-sa",
+   "pos": "n.",
+   "def": "Self-murder",
+   "ur": "خود کشی کرنے والا - خود کشی -",
+   "ex": []
+  },
+  {
+   "w": "Felon",
+   "pron": "fel-ən",
+   "pos": "adj. n.",
+   "def": "Cruel, wicked",
+   "ur": "گنہگار - ظالم - بے رحم - سفا باہی - مجرم - شریر - شہدا - بدمعاش - چھلوری - انکل بیڑا -",
+   "ex": []
+  },
+  {
+   "w": "Felonious",
+   "pron": "fel-ə-niy-əs",
+   "pos": "adj.",
+   "def": "Criminal",
+   "ur": "گنہ ور - خراب - برا - مجرم - فاسد - ناکارہ - مجرمانہ - سنگین جرم کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Feloniously",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بدمعاشی سے - مجرمانہ طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Felonry",
+   "pron": "fel-ən-ri",
+   "pos": "n.",
+   "def": "The class or body of felons",
+   "ur": "بدمعاشوں - مجرموں کی جماعت - گروہ -",
+   "ex": []
+  },
+  {
+   "w": "Felony",
+   "pron": "fel-əni",
+   "pos": "n.",
+   "def": "Crime",
+   "ur": "بدمعاشی - مجرمانہ فعل -",
+   "ex": []
+  },
+  {
+   "w": "Felt",
+   "pron": "felt",
+   "pos": "v.t. & n.",
+   "def": "Cloth made of pressed wool",
+   "ur": "نمدا بنانا - نمدا -",
+   "ex": []
+  },
+  {
+   "w": "Felucca",
+   "pron": "fe-luka",
+   "pos": "n.",
+   "def": "Small coasting vessel",
+   "ur": "فلک - بحر روم کے ساحل پر چلنے والی کشتی - چھوٹی کھلی ناؤ -",
+   "ex": []
+  },
+  {
+   "w": "Female",
+   "pron": "fe-mal",
+   "pos": "n. & adj.",
+   "def": "Child bearing sex",
+   "ur": "استری - زن - عورت - مادہ - لکائی - گھٹیا - کم درجے کا - نسوانی - زنانہ - عورت سا -",
+   "ex": []
+  },
+  {
+   "w": "Feme covert",
+   "pron": "fem-kuv-ərt",
+   "pos": "n.",
+   "def": "Married woman",
+   "ur": "خاوند والی عورت - شوہر والی - سہاگن -",
+   "ex": []
+  },
+  {
+   "w": "Feme sole",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بن بیاہی - بیوہ - کنواری - مطلقہ عورت -",
+   "ex": []
+  },
+  {
+   "w": "Feminine",
+   "pron": "fem-in-in",
+   "pos": "adj.",
+   "def": "Of female sex",
+   "ur": "صنف نازک کے متعلق - زنانی - نسوانی -",
+   "ex": []
+  },
+  {
+   "w": "Femininity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زنانہ پن - نسائیت - نسوانیت -",
+   "ex": []
+  },
+  {
+   "w": "Feminize",
+   "pron": "",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "نسوانی خواص اختیار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Femoral",
+   "pron": "fe-mo-rəl",
+   "pos": "adj.",
+   "def": "About thigh bone",
+   "ur": "ران کی ہڈی کے متعلق - ران کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Femur",
+   "pron": "fe-mur",
+   "pos": "n.",
+   "def": "Thigh bone",
+   "ur": "ران کی ہڈی -",
+   "ex": []
+  },
+  {
+   "w": "Fen",
+   "pron": "fen",
+   "pos": "n.",
+   "def": "Low marshy land",
+   "ur": "دھسن - دلدلی زمین - دلدل -",
+   "ex": []
+  },
+  {
+   "w": "Fence",
+   "pron": "fens",
+   "pos": "n.",
+   "def": "Railing",
+   "ur": "فصیل - تار کا احاطہ - روک - آڑ - ٹٹی - جنگلا - کھیل - تیغ بازی - مشین کا وہ پرزہ جو مشین کو صحیح حالت میں چلاتا ہے - مال مسروقہ کا خریدار - وہ مقام جہاں مال مسروقہ رکھا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Fence",
+   "pron": "fens",
+   "pos": "v.t. & i.",
+   "def": "Enclose",
+   "ur": "باڑ کرنا - بہانا - گھیر لینا - باڑہ لگانا - روکنا - احاطہ کرنا - نگهبانی کرنا - حفاظت کرنا - تیغ زنی کی مشق کرنا - چوری کا مال بیچنا - مال مسروقہ کی تجارت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Fencer",
+   "pron": "fens-ər",
+   "pos": "n.",
+   "def": "One who fences",
+   "ur": "تیغ زن - پٹے باز - تیٹی چلانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Fencing master",
+   "pron": "",
+   "pos": "",
+   "def": "One who fences",
+   "ur": "تیغ زن - پٹے باز - تیٹی چلانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Fencible",
+   "pron": "fens-ibl",
+   "pos": "n.",
+   "def": "Soldier for home service",
+   "ur": "وہ سپاہی جو صرف ملک میں رہ کر ملک کی حفاظت کرے -",
+   "ex": []
+  },
+  {
+   "w": "Fencing",
+   "pron": "fens-ing",
+   "pos": "n.",
+   "def": "Railing, fences",
+   "ur": "تیغ زنی - پٹہ بازی - بانہ بازی - احاطہ بندی -",
+   "ex": []
+  },
+  {
+   "w": "Fend",
+   "pron": "fend",
+   "pos": "v.t. & i.",
+   "def": "Ward off, keep away",
+   "ur": "روک لگانا - روکنا - باز رکھنا - بچانا - محفوظ رکھنا - مدافعت کرنا - اپنے لیے فراہم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Fender",
+   "pron": "fend-ər",
+   "pos": "n.",
+   "def": "Metal frame for fire",
+   "ur": "آلہ مدافعت - آتش دان کا جنگلہ - کوئی چیز جو روکنے کے لیے کام آئے -",
+   "ex": []
+  },
+  {
+   "w": "Fennel",
+   "pron": "fen-əl",
+   "pos": "n.",
+   "def": "Yellow-flowered herb used in sauces",
+   "ur": "سونف - سویا -",
+   "ex": []
+  },
+  {
+   "w": "Fenny",
+   "pron": "fen-i",
+   "pos": "adj.",
+   "def": "Marshy",
+   "ur": "دھنسنے والی - دلدلی -",
+   "ex": []
+  },
+  {
+   "w": "Fenugreek",
+   "pron": "fen-u-grek",
+   "pos": "",
+   "def": "Leguminous plant with seeds",
+   "ur": "میتھی -",
+   "ex": []
+  },
+  {
+   "w": "Feoff",
+   "pron": "fef",
+   "pos": "v.t.",
+   "def": "Give an estate in trust",
+   "ur": "متولی بنانا - قبضہ یا دخل دینا - جاگیر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Feoffee",
+   "pron": "fef-e",
+   "pos": "n.",
+   "def": "Trustee invested with an estate",
+   "ur": "متولی - جاگیر دار -",
+   "ex": []
+  },
+  {
+   "w": "Feoffer",
+   "pron": "fef-ər",
+   "pos": "n.",
+   "def": "One who makes feoffments to another",
+   "ur": "جاگیر منتقل کرنے والا - جائیداد دوسرے کے حوالے کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Feretory",
+   "pron": "fer-i-tər-i",
+   "pos": "n.",
+   "def": "Shrine for saints' relics",
+   "ur": "تابوت گاہ - آثار دان - گریجے کی وہ جگہ یا معجرہ جہاں اولیاء اللہ کے تبرکات رکھے ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Ferial",
+   "pron": "fe-ri-əl",
+   "pos": "adj.",
+   "def": "Of ordinary day",
+   "ur": "اس دن کا جو تقریب کے لیے نہ ہو - معمولی دن -",
+   "ex": []
+  },
+  {
+   "w": "Ferine",
+   "pron": "fe-rin",
+   "pos": "adj.",
+   "def": "About wild beasts",
+   "ur": "درندوں کا - وحشی - جنگلی -",
+   "ex": []
+  },
+  {
+   "w": "Ferment",
+   "pron": "fər-mənt",
+   "pos": "n.",
+   "def": "Agitation",
+   "ur": "جوش میں لانے والی چیز - خمیر - ہیجان - پرافروختگی - ابلہ - پھنگاسہ - فتنہ - جوش و خروش -",
+   "ex": []
+  },
+  {
+   "w": "Ferment",
+   "pron": "fər-mənt",
+   "pos": "v.t. & i.",
+   "def": "Excite, stir up",
+   "ur": "اٹھانا - جوش پیدا کرنا - خمیر اٹھانا - بھڑکانا - سیاسی ہیجان پیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Fermentation",
+   "pron": "fər-mənta-shən",
+   "pos": "n.",
+   "def": "Excitement",
+   "ur": "خمیر - ابال - جوش - ہیجان -",
+   "ex": []
+  },
+  {
+   "w": "Fern",
+   "pron": "fern",
+   "pos": "n.",
+   "def": "Large group of plants which have feathery fronds",
+   "ur": "ایک قسم کا پودا - فرن -",
+   "ex": []
+  },
+  {
+   "w": "Ferocious",
+   "pron": "fə-ro-shəs",
+   "pos": "adj.",
+   "def": "Fierce",
+   "ur": "درندہ خو - وحشی - ظالم - خونخوار -",
+   "ex": []
+  },
+  {
+   "w": "Ferocity",
+   "pron": "fə-ro-siti",
+   "pos": "n.",
+   "def": "Ferocious act",
+   "ur": "خونخواری - درندگی - وحشی پن - بے رحمی -",
+   "ex": []
+  },
+  {
+   "w": "Ferociousness",
+   "pron": "",
+   "pos": "",
+   "def": "Ferocious act",
+   "ur": "خونخواری - درندگی - وحشی پن - بے رحمی -",
+   "ex": []
+  },
+  {
+   "w": "Ferrous",
+   "pron": "fer-us",
+   "pos": "adj.",
+   "def": "Containing iron",
+   "ur": "آہنی - لوہے جیسا - لوہے کا -",
+   "ex": []
+  },
+  {
+   "w": "Ferret",
+   "pron": "fer-it",
+   "pos": "n.",
+   "def": "Half-tamed variety of pole-cat",
+   "ur": "بڑے نیولے کے قسم کا ایک جانور -",
+   "ex": []
+  },
+  {
+   "w": "Ferret",
+   "pron": "fer-it",
+   "pos": "v.i. & t.",
+   "def": "Hunt with ferrets",
+   "ur": "فیرٹ سے شکار کھیلنا - اس جانور کو چھوڑ کر خرگوشوں کو سوراخ سے نکالنا - کھوج لگانا - سراغ لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Ferriage",
+   "pron": "fer-i-əg",
+   "pos": "n.",
+   "def": "Charge for using ferry",
+   "ur": "کشتی میں سواریاں لے جانا - ناؤ کا کرایہ -",
+   "ex": []
+  },
+  {
+   "w": "Ferric",
+   "pron": "fer-ik",
+   "pos": "adj.",
+   "def": "Of iron",
+   "ur": "آہنی - لوہے کا -",
+   "ex": []
+  },
+  {
+   "w": "Ferriferous",
+   "pron": "feri-fe-rəs",
+   "pos": "adj.",
+   "def": "Iron-bearing",
+   "ur": "سنگتی لوہے کا - جس میں لوہا نکلے -",
+   "ex": []
+  },
+  {
+   "w": "Ferruginated",
+   "pron": "fə-roo-gi-na-təd",
+   "pos": "adj.",
+   "def": "Containing iron dust",
+   "ur": "لوہے کے ذرات کا - زنگ کے رنگ کا - سرخی مائل بھورا -",
+   "ex": []
+  },
+  {
+   "w": "Ferruginous",
+   "pron": "fə-roo-gi-nəs",
+   "pos": "",
+   "def": "Containing iron dust",
+   "ur": "لوہے کے ذرات کا - زنگ کے رنگ کا - سرخی مائل بھورا -",
+   "ex": []
+  },
+  {
+   "w": "Ferrule",
+   "pron": "fer-əl",
+   "pos": "n.",
+   "def": "Metal ring at the end of stick",
+   "ur": "چھلا - شام - لکڑی یا چھڑی کی شام -",
+   "ex": []
+  },
+  {
+   "w": "Ferry",
+   "pron": "fer-i",
+   "pos": "v.t., i. & n.",
+   "def": "Convey or pass in boat",
+   "ur": "ناؤ پر پار کرنا - ناؤ سے عبور کرنا - کشتی میں سوار ہو کر دریا پار کرنا - گھاٹ - کشتیوں کا اڈا - کشتی کا محصول وصول کرنے کا حق -",
+   "ex": []
+  },
+  {
+   "w": "Fertile",
+   "pron": "fər-til",
+   "pos": "adj.",
+   "def": "Bearing abundantly",
+   "ur": "اچھی فصل دینے والی - سرسبز - زرخیز -",
+   "ex": []
+  },
+  {
+   "w": "Fertility",
+   "pron": "fər-til-iti",
+   "pos": "n.",
+   "def": "Fruitfulness",
+   "ur": "زرخیزی - شادابی - بار آوری -",
+   "ex": []
+  },
+  {
+   "w": "Fertileness",
+   "pron": "fer-til-nes",
+   "pos": "",
+   "def": "Fruitfulness",
+   "ur": "زرخیزی - شادابی - بار آوری -",
+   "ex": []
+  },
+  {
+   "w": "Fertilize",
+   "pron": "fer-til-iz",
+   "pos": "v.t.",
+   "def": "Make productive",
+   "ur": "قابل کاشت کرنا - زرخیز بنانا - زمین کو قابل زراعت بنانا - بار آور بنانا - اچھی فصل دینے والی بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Fertilization",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "درخت پر زیرہ گل چھڑک کر زرخیز کرنا - زرخیز بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Fertilizer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زرخیز بنانے والی اشیاء - کیمیائی کھاد - کھاد -",
+   "ex": []
+  },
+  {
+   "w": "Ferula-le",
+   "pron": "fer(y)oo-la",
+   "pos": "n.",
+   "def": "Giant fennel",
+   "ur": "ہیون کو سزا دینے کی قسمی - بڑا سویا - سونف -",
+   "ex": []
+  },
+  {
+   "w": "Ferule",
+   "pron": "fer(y)oo-l",
+   "pos": "v.t.",
+   "def": "Punish boys",
+   "ur": "قسمی سے مارنا - سزا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Fervency",
+   "pron": "fər-vən-si",
+   "pos": "n.",
+   "def": "Heat, intensity",
+   "ur": "شوق - ولولہ - حرارت - جوش - سرگرمی -",
+   "ex": []
+  },
+  {
+   "w": "Fervent",
+   "pron": "fər-vənt",
+   "pos": "adj.",
+   "def": "Hot, glowing",
+   "ur": "دلسوز - آتشی - تیز - تند - گرم - سرگرم - پرجوش - پرشوق - ولولہ انگیز -",
+   "ex": []
+  },
+  {
+   "w": "Fervently",
+   "pron": "fər-vənt-li",
+   "pos": "adv.",
+   "def": "Ardently",
+   "ur": "دلسوزی سے - گرم جوشی سے - سرگرمی سے -",
+   "ex": []
+  },
+  {
+   "w": "Fervid",
+   "pron": "fər-vid",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دیکھو Fervent",
+   "ex": []
+  },
+  {
+   "w": "Fervour",
+   "pron": "fər-vər",
+   "pos": "n.",
+   "def": "Passion, vehemence",
+   "ur": "سوزش - گرمی - جلن - حرارت - سرگرمی - گرم جوشی - شوق - رغبت - تندہی -",
+   "ex": []
+  },
+  {
+   "w": "Fescennine",
+   "pron": "fes-ə-nin",
+   "pos": "n.",
+   "def": "Scurrilous lampoons",
+   "ur": "فقرے بازی - شادی بیاہ کی گالیاں - شہیان - طعنہ آمیز اشعار - ہجو - ہجویہ گیت یا نظم -",
+   "ex": []
+  },
+  {
+   "w": "Fescue",
+   "pron": "fes-cu",
+   "pos": "n.",
+   "def": "Teacher's pointer",
+   "ur": "لکڑی جس سے پڑھاتے وقت نقشہ یا تختہ سیاہ پر حرف یا کوئی اور چیز بتاتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Festal",
+   "pron": "fes-tl",
+   "pos": "adj.",
+   "def": "Of a feast",
+   "ur": "خوش خرمی کا - جشن کا - عید کا -",
+   "ex": []
+  },
+  {
+   "w": "Fester",
+   "pron": "fes-tər",
+   "pos": "v.i., t. & n.",
+   "def": "Cause suppuration",
+   "ur": "پھوڑے یا زخم کا پکنا - مواد پڑنا - گلنا - زخم بڑھنا - برا چاہنا - بد خواہی کرنا - جلنا - کڑھنا - سوزش - جلن -",
+   "ex": []
+  },
+  {
+   "w": "Festival",
+   "pron": "fes-tiv-əl",
+   "pos": "n.",
+   "def": "Of special importance",
+   "ur": "تقریب - تہوار - عید - میلہ - خوشی کی تقریب - گانے بجانے کی محفل - محفل رقص و سرود - رنگ رلیاں -",
+   "ex": []
+  },
+  {
+   "w": "Festive",
+   "pron": "fes-tiv",
+   "pos": "adj.",
+   "def": "Of a feast, joyous",
+   "ur": "خوش و خرم - ہشاش بشاش - باغ باغ - خوش طبع - زندہ دل - جشن کا - عید کا - تقریب کا -",
+   "ex": []
+  },
+  {
+   "w": "Festivity",
+   "pron": "fes-tiv-iti",
+   "pos": "n.",
+   "def": "Rejoicing",
+   "ur": "رنگ رلیاں - جشن - عیش و عشرت - چہل پہل - رونق - میلہ -",
+   "ex": []
+  },
+  {
+   "w": "Festoon",
+   "pron": "fes-toon",
+   "pos": "n.",
+   "def": "Chain of flowers or ribbons",
+   "ur": "سہرا - ہار - پھولوں کی مالا - ہار لٹکانا -",
+   "ex": []
+  },
+  {
+   "w": "Fetch",
+   "pron": "fech",
+   "pos": "v.t., i. & n.",
+   "def": "Go for, bring",
+   "ur": "حاصل کرنا - لے کر آنا - لے آنا - آنسو یا خون نکالنا - دام پانا - قیمت پانا - قیمت پر اٹھنا - راغب کرنا - تحسین حاصل کرنا - سانس لینا - سمی بلخ - داؤ پیچ - عیاری - چالاکی -",
+   "ex": []
+  },
+  {
+   "w": "Fetch",
+   "pron": "fech",
+   "pos": "n.",
+   "def": "One's double",
+   "ur": "ہمزاد -",
+   "ex": []
+  },
+  {
+   "w": "Fete",
+   "pron": "fet",
+   "pos": "n.",
+   "def": "Festival",
+   "ur": "ضیافت - تہوار - جلسہ - عید - خاطر مدارات - دعوت - کھانا پینا -",
+   "ex": []
+  },
+  {
+   "w": "Fetid",
+   "pron": "fe-tid",
+   "pos": "adj.",
+   "def": "Rotten",
+   "ur": "گندا - سڑا ہوا - بدبو دار - متعفن -",
+   "ex": []
+  },
+  {
+   "w": "Fetidness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سڑاند - بدبو - عفونت - گندگی -",
+   "ex": []
+  },
+  {
+   "w": "Fetish",
+   "pron": "fet-ish",
+   "pos": "n.",
+   "def": "Inanimate object",
+   "ur": "شجر - حجر - غیرذی روح - بے جان - اصول یا عقیدہ جس کو بے دلیل مانا جائے - جس چیز کا خطا ہو جائے - غیر معقول خیال -",
+   "ex": []
+  },
+  {
+   "w": "Fetlock",
+   "pron": "fet-lok",
+   "pos": "n.",
+   "def": "Part of horse's leg where tuft of hair grows",
+   "ur": "گھوڑے کا گٹھہ - گٹھا - شما -",
+   "ex": []
+  },
+  {
+   "w": "Fetter",
+   "pron": "fet-ər",
+   "pos": "n. & v.t.",
+   "def": "Shackle for the feet",
+   "ur": "بیکڑا - جولان - زنجیر - بیڑی - روک - اڑ - اکاڑ - بند - قید - مزاحم ہونا - قید کرنا - بیڑی ڈال دینا -",
+   "ex": []
+  },
+  {
+   "w": "Fettle",
+   "pron": "fet-l",
+   "pos": "v.t. & n.",
+   "def": "Condition",
+   "ur": "ٹیپ ٹاپ کرنا - درست کرنا - مرمت کرنا - حالت - چالاتی حالت -",
+   "ex": []
+  },
+  {
+   "w": "Feu",
+   "pron": "fu",
+   "pos": "n.",
+   "def": "Permanent lease",
+   "ur": "مقررہ لگن پر دوامی پٹہ - جمع بندگی -",
+   "ex": []
+  },
+  {
+   "w": "Feud",
+   "pron": "fud",
+   "pos": "n.",
+   "def": "Lasting hostility",
+   "ur": "عداوت - پتکدہ - لڑائی - خانہ جنگی - خاندانی جھگڑا - پرانی دشمنی - فریق - دھڑا - فوجی کام کے عوض جاگیر -",
+   "ex": []
+  },
+  {
+   "w": "Feudal",
+   "pron": "fud-əl",
+   "pos": "adj.",
+   "def": "Of a feud or fief",
+   "ur": "فوجی خدمت کے متعلق - فوجی جاگیر کا -",
+   "ex": []
+  },
+  {
+   "w": "Feudalism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فوجی خدمت کی جاگیرداری - جاگیر داری نظام -",
+   "ex": []
+  },
+  {
+   "w": "Feudatory",
+   "pron": "fud-ə-təri",
+   "pos": "adj. & n.",
+   "def": "Feudally subject to, feudal vassal",
+   "ur": "جاگیرداری بحیثیت جاگیر دار - متعلق - مملکت جاگیر دار - متعلق بہ جاگیر داری -",
+   "ex": []
+  },
+  {
+   "w": "Fever",
+   "pron": "fe-vər",
+   "pos": "n. & v.i.",
+   "def": "",
+   "ur": "ہیجان - ابال - جوش - جوڑی - لرزہ - بخار - تپ - اشتعال - بخار آنا - بخار کی سی حالت پیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Feverish",
+   "pron": "fe-və-rish",
+   "pos": "adj.",
+   "def": "Restless, excited",
+   "ur": "بے قرار - مضطرب - بخار کا سا - بے چین - بخار جیسی حالت والا - وہ جگہ جہاں بخار پھیلا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Feverishness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے کلی - بے قراری - اضطرابی یا اضطراری کیفیت - بخار کی حالت",
+   "ex": []
+  },
+  {
+   "w": "Few",
+   "pron": "fu",
+   "pos": "adj.",
+   "def": "Not many",
+   "ur": "معدودے چند - گنتی کے - ایک دو - تھوڑے سے -",
+   "ex": []
+  },
+  {
+   "w": "Fewness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تھوڑا - قلت - کمی -",
+   "ex": []
+  },
+  {
+   "w": "Fez",
+   "pron": "fez",
+   "pos": "n.",
+   "def": "Turkish cap",
+   "ur": "پھندنے دار ٹوپی - ترکی ٹوپی -",
+   "ex": []
+  },
+  {
+   "w": "Fiasco",
+   "pron": "fi-as-ko",
+   "pos": "n.",
+   "def": "Failure or breakdown",
+   "ur": "بھول چوک - خطا - غلطی - کسی مشین کی خرابی - کھوٹ - سخت ناکامی -",
+   "ex": []
+  },
+  {
+   "w": "Fiat",
+   "pron": "fi-at",
+   "pos": "n. & v.t.",
+   "def": "Decree, order",
+   "ur": "فرمان - حکم - حکم عدالت - اختیار دینا - مختار بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Fib",
+   "pron": "fib",
+   "pos": "n. & v.i.",
+   "def": "Trivial lie",
+   "ur": "جھوٹ بولنا - غپ شپ - غپ - جھوٹ - جھوٹ موٹ کہنا - مگا مارنا - کھونسہ مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Fibre",
+   "pron": "fi-bər",
+   "pos": "n.",
+   "def": "Thread-like tissues",
+   "ur": "نس - ریشہ - سوت - ریشہ دار چیز -",
+   "ex": []
+  },
+  {
+   "w": "Man of coarse fibre",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بے تمیز - گنوار -",
+   "ex": []
+  },
+  {
+   "w": "Fibrin",
+   "pron": "fi-bər-n",
+   "pos": "n.",
+   "def": "Coagulable lymph found in some animals",
+   "ur": "ریشے جیسی چیز جو بعض جانوروں کے خون اور نباتات میں پائی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Fibrous",
+   "pron": "fi-bə-rus",
+   "pos": "adj.",
+   "def": "Having fibres",
+   "ur": "ریشہ دار -",
+   "ex": []
+  },
+  {
+   "w": "Fickle",
+   "pron": "fik-l",
+   "pos": "adj.",
+   "def": "Changeable",
+   "ur": "ناپائیدار - بے چین - بے کل - اچھا - گھڑی میں کچھ گھڑی میں کچھ - متلون مزاج - بے وفا -",
+   "ex": []
+  },
+  {
+   "w": "Fickleness",
+   "pron": "fik-l-nes",
+   "pos": "n.",
+   "def": "Inconstancy",
+   "ur": "بے ثباتی - تلون مزاجی - بے اعتمادی - ناپائیداری -",
+   "ex": []
+  },
+  {
+   "w": "Fictile",
+   "pron": "fik-til",
+   "pos": "adj.",
+   "def": "Made of clay",
+   "ur": "کمہار کا - سانچے میں ڈھلا ہوا - مٹی کا بنا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Fiction",
+   "pron": "fik-shəs",
+   "pos": "n.",
+   "def": "Invented narrative",
+   "ur": "افسانہ - من گھڑت قصہ - کہانی - بے بنیاد بات - بناوٹی بات - گھڑا ہوا قصہ -",
+   "ex": []
+  },
+  {
+   "w": "Fictitious",
+   "pron": "fik-ti-shəs",
+   "pos": "adj.",
+   "def": "Imaginary",
+   "ur": "جھوٹا - خیالی - بناوٹی - بنایا ہوا - جعلی - فرضی - ناول یا افسانے کا -",
+   "ex": []
+  },
+  {
+   "w": "Fid",
+   "pron": "fid",
+   "pos": "n.",
+   "def": "Wooden or iron bar for supporting topmast",
+   "ur": "لکڑی یا لوہے کی بلی جو مستول میں لگائی جاتی ہے - لوہے یا لکڑی کی میخ - کھونٹا -",
+   "ex": []
+  },
+  {
+   "w": "Fiddle",
+   "pron": "fid-l",
+   "pos": "n. inter. & v.t. i.",
+   "def": "Violin",
+   "ur": "سارنگی - یکتارا - چوتارا - ناگ رنگ - بعض وقت فقیر کے طور پر violin کو Fiddle stick کہتے ہیں - خرافات - لغو - مہمل - فضول وقت ضائع کرنا - سارنگی بجانا - مہمل ہاتھی یا حرکتیں کرنا - کسی بات پر فجائیہ طور پر فڈل اسٹک کہنا -",
+   "ex": []
+  },
+  {
+   "w": "Face as long as a fiddle",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "رنجیدہ - اداس - غمگین -",
+   "ex": []
+  },
+  {
+   "w": "Play first fiddle",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کسی کے زیر دست نہ ہونا - پیش پیش رہنا -",
+   "ex": []
+  },
+  {
+   "w": "Fiddle-faddle",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "احمقانہ گفتگو - بکواس - گپ بازی -",
+   "ex": []
+  },
+  {
+   "w": "Fiddle-stick",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سارنگی کا گز -",
+   "ex": []
+  },
+  {
+   "w": "Fiddle-string",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سارنگی کا تار -",
+   "ex": []
+  },
+  {
+   "w": "Fiddler",
+   "pron": "fid-lər",
+   "pos": "n.",
+   "def": "One who plays on fiddle",
+   "ur": "سارنگی نواز - سارنگیا - سارنگی بجانے والا - ایک چھوٹا کیکڑا -",
+   "ex": []
+  },
+  {
+   "w": "Fidelity",
+   "pron": "fi-del-iti",
+   "pos": "n.",
+   "def": "Faithfulness",
+   "ur": "خیر خواہی - نمک حلالی - وفا داری - ایمانداری - دیانت داری - راستی - اصل کے مطابق ہونا - عفت - عصمت -",
+   "ex": []
+  },
+  {
+   "w": "Fidget",
+   "pron": "fij-it",
+   "pos": "n. v.i., & t.",
+   "def": "Restless mood",
+   "ur": "بے کلی - بے آرامی - بے چینی - اضطراری حرکت - کیڑوں کی سرسراہٹ - چلبلانا - مضطرب ہونا - بے کل ہونا - پریشان کر دینا - گھبرا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Fidgety",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پریشان - بے قرار - بے چین - گھبرایا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Fiducial",
+   "pron": "fi-du-sh(y)əl",
+   "pos": "adj.",
+   "def": "Trustworthy",
+   "ur": "متین - معتمد - راسخ - مستحکم - مضبوط - پکا -",
+   "ex": []
+  },
+  {
+   "w": "Fiducially",
+   "pron": "fi-du-sh(y)əli",
+   "pos": "adv.",
+   "def": "Confidently",
+   "ur": "معتمدانہ - بلاشک - بلاشبہ -",
+   "ex": []
+  },
+  {
+   "w": "Fiduciary",
+   "pron": "fi-du-sh(y)əri",
+   "pos": "n. & adj.",
+   "def": "Of trust",
+   "ur": "امین - امانتدار - قابل اعتماد - پکا - مضبوط - زر کاغذی جس کی قیمت اور چلن کا دارو مدار عوام کے اعتماد پر ہو -",
+   "ex": []
+  },
+  {
+   "w": "Fie",
+   "pron": "fi",
+   "pos": "interj.",
+   "def": "Shame",
+   "ur": "چھی چھی - تف - شرم -",
+   "ex": []
+  },
+  {
+   "w": "Fief",
+   "pron": "fef",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Feud",
+   "ex": []
+  },
+  {
+   "w": "Field",
+   "pron": "fild",
+   "pos": "n.",
+   "def": "Ground used for tillage",
+   "ur": "میدان - کھیت - مزرع - کاشت - قطعہ - چراگاہ - مرغزار - رزم گاہ - میدان جنگ - کھیلوں کا میدان - کرکٹ میں جو دوسروں کو بیلہ بازی کرا رہے ہوں - وہ علاقہ جہاں معدنی کانیں ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Fiend",
+   "pron": "find",
+   "pos": "n.",
+   "def": "The devil, demon",
+   "ur": "بھوت - دیو - بھوتا - شیطان - پہلے درجے کا بدمعاش - ظالم -",
+   "ex": []
+  },
+  {
+   "w": "Fiendish",
+   "pron": "find-ish",
+   "pos": "adj.",
+   "def": "Like a demon",
+   "ur": "شیطان سیرت - شیطانی - بھوت جیسا -",
+   "ex": []
+  },
+  {
+   "w": "Fiendishly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بد نفسی سے - شیطنت سے -",
+   "ex": []
+  },
+  {
+   "w": "Fierce",
+   "pron": "fers",
+   "pos": "adj.",
+   "def": "Violent in hostility",
+   "ur": "تند - تیز - آتش مزاج - خشم آلود - پرجوش - خونخوار - خونریز - درندہ صفت -",
+   "ex": []
+  },
+  {
+   "w": "Fierceness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خونخواری - تیزی - تندی -",
+   "ex": []
+  },
+  {
+   "w": "Fiery",
+   "pron": "fir-i",
+   "pos": "adj.",
+   "def": "Looking like fire",
+   "ur": "شعلہ سا - آتشی - آگ بگولا - گرم - تیز - پرشوق - سرگرم - جوشیلا - آتش مزاج - بھڑک اٹھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Fife",
+   "pron": "fif",
+   "pos": "n. v.i., & t.",
+   "def": "A small shrill flute",
+   "ur": "مرلی - شہنائی - بانسری - بانسری یا شہنائی بجانا -",
+   "ex": []
+  },
+  {
+   "w": "Fifer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بانسری یا شہنائی بجانے والا - نے نواز -",
+   "ex": []
+  },
+  {
+   "w": "Fifteen",
+   "pron": "fif-ten",
+   "pos": "adj. & n.",
+   "def": "One more than fourteen",
+   "ur": "پندرہ عدد - پندرہ -",
+   "ex": []
+  },
+  {
+   "w": "Fifteenth",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پندرھواں -",
+   "ex": []
+  },
+  {
+   "w": "Fifth",
+   "pron": "fifth",
+   "pos": "adj. & n.",
+   "def": "Next after fourth",
+   "ur": "پنجم - پانچواں تین سروں اور نیم سر کا درمیانی وقفہ -",
+   "ex": []
+  },
+  {
+   "w": "Fifth wheel of coach",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فضول - لاحاصل کام -",
+   "ex": []
+  },
+  {
+   "w": "Fifthly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "پانچویں جگہ پر - پانچویں نمبر پر - پانچواں -",
+   "ex": []
+  },
+  {
+   "w": "Fifty",
+   "pron": "fifti",
+   "pos": "adj. & n.",
+   "def": "Five times ten",
+   "ur": "بہت سے - پچاس -",
+   "ex": []
+  },
+  {
+   "w": "Fig",
+   "pron": "fig",
+   "pos": "n.",
+   "def": "Broad thick leaved tree; Full dress",
+   "ur": "گولر - انجیر - انجیر کا درخت - پورا ساز و سامان - پورا لباس -",
+   "ex": []
+  },
+  {
+   "w": "Under one's vine and fig tree",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اپنے گھر میں آرام سے -",
+   "ex": []
+  },
+  {
+   "w": "Fig",
+   "pron": "fig",
+   "pos": "v.t.",
+   "def": "Make lively",
+   "ur": "گھوڑے کو چابک و چونڈ کر دینا - (شخص) آراستہ کرنا - سجانا -",
+   "ex": []
+  },
+  {
+   "w": "Fight",
+   "pron": "fit",
+   "pos": "n.",
+   "def": "Combat",
+   "ur": "جنگ - جھڑپ - مارپیٹ - لڑائی - معرکہ - محاربہ - مبادلہ -",
+   "ex": []
+  },
+  {
+   "w": "Sham fight",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نقلی لڑائی (مشق کے لئے) - مصنوعی جنگ -",
+   "ex": []
+  },
+  {
+   "w": "Fight",
+   "pron": "fit",
+   "pos": "v.i. & t.",
+   "def": "Contend in battle",
+   "ur": "مار پیٹ - لڑائی کرنا - دست بست لڑنا - مقابلہ کرنا - محاربہ کرنا - مقدمہ لڑنا - مقدمہ کی پیروی کرنا - کتے یا مرغے لڑانا - جم کر نہ لڑنا - کترانا - پہلو تہی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Fight shy of",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جم کر نہ لڑنا - کترانا - پہلو تہی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Figment",
+   "pron": "fig-ment",
+   "pos": "n.",
+   "def": "Invented statement",
+   "ur": "بناوٹی من گھڑت بیان - خیالی - بے بنیاد اور وہمی باتیں -",
+   "ex": []
+  },
+  {
+   "w": "Figurante",
+   "pron": "fig-u-rant",
+   "pos": "n.",
+   "def": "Ballet dancer",
+   "ur": "ناچنے والی - رقاصہ -",
+   "ex": []
+  },
+  {
+   "w": "Figuration",
+   "pron": "fig-u-ra-shən",
+   "pos": "n.",
+   "def": "Determination to a certain form",
+   "ur": "ڈول یا صورت بنانا - تشکیل - خیال کے مطابق نقشہ یا شکل - چہرہ مہرہ - شکل - شبیہ - نقش نگر سے آرائش -",
+   "ex": []
+  },
+  {
+   "w": "Figurative",
+   "pron": "fig-u-ra-tiv",
+   "pos": "adj.",
+   "def": "Typical",
+   "ur": "تمثیلی - مرادی - اصطلاحی - مجازی - استعارہ کا - تشبیہی - رنگین - صانع بدائع سے معمور -",
+   "ex": []
+  },
+  {
+   "w": "Figuratively",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "استعارتاً - کنایتاً - تشبیہاً - مجازاً -",
+   "ex": []
+  },
+  {
+   "w": "Figurativeness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مجازیت - ترصیع - رنگینی -",
+   "ex": []
+  },
+  {
+   "w": "Figure",
+   "pron": "fig-ər",
+   "pos": "n.",
+   "def": "External form",
+   "ur": "حالت - صورت - شکل - وضع - ہیئت - جسم - ڈول - چشہ - شبیہ - تصویر - بت - مجسمہ - نقشہ - خاکہ - نقش و نگار - استعارہ - کنایہ - مجاز مرسل -",
+   "ex": []
+  },
+  {
+   "w": "Figure",
+   "pron": "fig-ər",
+   "pos": "v.t. & i.",
+   "def": "Represent in picture",
+   "ur": "تصویر کھینچنا - شکل بنانا - تصور کرنا - گلکاری کرنا - منقش کرنا - سوچنا - تصور کرنا - دکھائی دینا - نظر آنا - نمودار ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Filament",
+   "pron": "fil-ə-mənt",
+   "pos": "n.",
+   "def": "Slender thread-like body",
+   "ur": "سوت - ریشہ - بجلی کے قمقمے کے باریک تار - ہوا یا روشنی کی لہر - بجلی کا موصل (تار) -",
+   "ex": []
+  },
+  {
+   "w": "Filature",
+   "pron": "fil-ə-tyər",
+   "pos": "n.",
+   "def": "Machine for reeling silk from cocoons",
+   "ur": "ریشم کا انبرن - ریشم کے تار لیٹنے کی چرخی -",
+   "ex": []
+  },
+  {
+   "w": "Filch",
+   "pron": "fil-ch",
+   "pos": "v.t.",
+   "def": "Steal",
+   "ur": "چھوٹی چیز چرانا - چوری کرنا - چرانا - اڑا لینا -",
+   "ex": []
+  },
+  {
+   "w": "Filcher",
+   "pron": "fil-chər",
+   "pos": "n.",
+   "def": "Pilferer",
+   "ur": "پتہ چالاک - چونا - اٹھائی گیر - اچکا -",
+   "ex": []
+  },
+  {
+   "w": "File",
+   "pron": "fil",
+   "pos": "v. & n.t.",
+   "def": "Steel instrument of roughened surface",
+   "ur": "ریتی - سوان (بول چال) عیار - مکار - فطرق - ریتی سے صاف کرنا - رگڑ کر ہموار کر دینا - کاٹ چھانٹ کرنا - بنانا -",
    "ex": []
   }
  ],
