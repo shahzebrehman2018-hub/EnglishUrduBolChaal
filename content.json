@@ -1,5 +1,5 @@
 {
- "version": 305,
+ "version": 306,
  "sections": [
   {
    "id": "asbaq",
@@ -624019,6 +624019,1246 @@
    "pos": "n.",
    "def": "Bones enclosing the brain",
    "ur": "کھوپڑی - کاسہ سر - کھوپڑی -",
+   "ex": []
+  },
+  {
+   "w": "Dispart",
+   "pron": "dis-part",
+   "pos": "n.",
+   "def": "Front sight of gun",
+   "ur": "توپ کا دھلوان قطر - بندوق کی مکھی -",
+   "ex": []
+  },
+  {
+   "w": "Dispart",
+   "pron": "dis-part",
+   "pos": "v.t. & i.",
+   "def": "Go in different directions",
+   "ur": "مختلف سمتوں میں جانا - علیحدہ ہونا - جدا کرنا - تقسیم ہونا یا کرنا - دو ٹوک جواب دینا -",
+   "ex": []
+  },
+  {
+   "w": "Dispassionate",
+   "pron": "dis-pash-ənat",
+   "pos": "adj.",
+   "def": "Free from emotion",
+   "ur": "ٹھنڈے دل سے - پر سکون - جذبات سے عاری - بے لاگ - منصفانہ - سلیم الطبع - بے تعصب -",
+   "ex": []
+  },
+  {
+   "w": "Dispatch-Des",
+   "pron": "dis-pach",
+   "pos": "v.t. & i.",
+   "def": "Send off",
+   "ur": "عجلت سے کرنا - جلد کرنا - کام تمام کرنا - بھیجنا - روانہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dispatch - Des",
+   "pron": "dis-pach",
+   "pos": "n.",
+   "def": "Prompt settlement",
+   "ur": "ترسیل روانگی - فوری تصفیہ - پھرتی - تیزی - مراسلہ - سرکاری روبکار - مال بھیجنے کی ایجنسی -",
+   "ex": []
+  },
+  {
+   "w": "Despatch rider",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فوجی مراسلے پہنچانے والا سوار -",
+   "ex": []
+  },
+  {
+   "w": "Happy despatch",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جاپانیوں کا طریقہ، خود کشی - ہار آکاری -",
+   "ex": []
+  },
+  {
+   "w": "Dispel",
+   "pron": "dis-pel",
+   "pos": "v.t.",
+   "def": "Disperse",
+   "ur": "دل سے برے اندیشوں کو نکالنا - رفع کرنا - خطرات کو دور کرنا - زائل کرنا - دور کرنا - بھگانا -",
+   "ex": []
+  },
+  {
+   "w": "Dispensible",
+   "pron": "dis-pens-ibl",
+   "pos": "adj.",
+   "def": "Not necessary",
+   "ur": "نا قابل اعتنا - غیر ضروری - چھوڑنے کے لائق -",
+   "ex": []
+  },
+  {
+   "w": "Dispensary",
+   "pron": "dis-pens-ər-i",
+   "pos": "n.",
+   "def": "Place where medicines are dispensed",
+   "ur": "دواخانہ - خیراتی دواخانہ - شفاخانہ - دواؤں کی دکان - دوا فروش کی دکان -",
+   "ex": []
+  },
+  {
+   "w": "Dispensation",
+   "pron": "dis-pənsa-shən",
+   "pos": "n.",
+   "def": "Management",
+   "ur": "قسمت - تقدیر ازل - انتظام - تقسیم - نصیب - بخت - نظام فطرت - مقدار - تقدیر الہی - استثنا - کسی چیز کے بغیر کام چلا لینا -",
+   "ex": []
+  },
+  {
+   "w": "Dispense",
+   "pron": "dis-pens",
+   "pos": "v.t. & i.",
+   "def": "Distribute, deal out",
+   "ur": "دے دینا - بانٹنا - تقسیم کرنا - نسخہ کے مطابق دوا تیار کرنا - معافی نامہ تیار کرنا - کلیسائی قانون سے آزاد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dispenser",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انصاف کرنے والا - تقسیم کرنے والا - عطار - دوا فروش - دوا ساز -",
+   "ex": []
+  },
+  {
+   "w": "Disperse",
+   "pron": "dis-pərs",
+   "pos": "v.t. & i.",
+   "def": "Scatter in different directions",
+   "ur": "منتشر کرنا یا ہونا - پھیلانا - بکھیرنا - پراگندہ کرنا - مختلف سمتوں میں جانا - تعینات کرنا - شکست دینا - بھگا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Dispersal",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ہزیمت - شکست - پراگندگی - انتشار -",
+   "ex": []
+  },
+  {
+   "w": "Dispersion",
+   "pron": "dis-pər-shən",
+   "pos": "n.",
+   "def": "Dispersing",
+   "ur": "پریشانی - پراگندگی - انتشار -",
+   "ex": []
+  },
+  {
+   "w": "Dispirit",
+   "pron": "dis-per-it",
+   "pos": "v.t.",
+   "def": "Depress",
+   "ur": "پست ہمت کرنا - دل توڑنا - مایوس کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Displace",
+   "pron": "dis-plās",
+   "pos": "v.t.",
+   "def": "Shift from its place",
+   "ur": "عہدے سے ہٹانا - کسی چیز کو جگہ سے ہٹانا - موقوف کرنا - نکال باہر کرنا - کسی کو ہٹا کر اس کی جگہ لینا - قائم مقام بننا -",
+   "ex": []
+  },
+  {
+   "w": "Displacement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "قائم مقامی - برطرفی - معزولی - بے دخلی -",
+   "ex": []
+  },
+  {
+   "w": "Display",
+   "pron": "dis-plā",
+   "pos": "v.t.",
+   "def": "Exhibit",
+   "ur": "شان و شوکت سے چلنا - ظاہر کرنا - دکھانا - تماشہ کرنا - نمود کرنا - آن بان دکھانا - تزک و احتشام سے چلنا -",
+   "ex": []
+  },
+  {
+   "w": "Display",
+   "pron": "dis-plā",
+   "pos": "n.",
+   "def": "Show",
+   "ur": "دھوم دھام - نمود - اظہار - تماشہ - دکھاوا - دھوم دھڑکا - ٹھاٹھ کی دیدہ زیب ترتیب -",
+   "ex": []
+  },
+  {
+   "w": "Displease",
+   "pron": "dis-plēz",
+   "pos": "v.t.",
+   "def": "Offend",
+   "ur": "بیزار کرنا - آزردہ کرنا - خفا کرنا - رنجیدہ کرنا - ناراض کرنا - اداس کرنا - نا پسند کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Displeasing",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "گھناؤنا - رنجیدہ - ناخوشگوار -",
+   "ex": []
+  },
+  {
+   "w": "Displeasure",
+   "pron": "dis-ple-zhər",
+   "pos": "n. & v.t.",
+   "def": "Dissatisfaction",
+   "ur": "خفگی - نا رضامندی - نا خوشی - غصہ - آزردگی - نا خوش کرنا - ناراض کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Displume",
+   "pron": "dis-plōōm",
+   "pos": "v.t.",
+   "def": "Strip feathers",
+   "ur": "بے رونق کر دینا - لٹھورا کر دینا - پر نوچنا -",
+   "ex": []
+  },
+  {
+   "w": "Disport",
+   "pron": "dis-pōrt",
+   "pos": "v., ref., i. & n.",
+   "def": "Display oneself enjoy oneself",
+   "ur": "دل بہلانا - کھیلنا - اٹھکیلیاں کرنا - تفریح - خود کی نمائش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Disposable",
+   "pron": "dis-pōz-əbl",
+   "pos": "adj.",
+   "def": "That can be disposed of",
+   "ur": "قابل فروخت - قابل ترک - قابل تصفیہ - اختیاری - کام کا - استعمال کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Disposal",
+   "pron": "dis-pōz-əl",
+   "pos": "n.",
+   "def": "Getting rid of",
+   "ur": "فیصلہ - تصفیہ - ترک - بندوبست - انتظام - نظم و نسق - عطا - بخشش - سپردگی - تفویض - بیع -",
+   "ex": []
+  },
+  {
+   "w": "At one's disposal",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دینے کا اختیار ہونا - کسی کے اختیار میں ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Dispose",
+   "pron": "dis-pōz",
+   "pos": "v.t. & i.",
+   "def": "Place in order",
+   "ur": "آراستہ کرنا - مرتب کرنا - ترتیب سے رکھنا - سنوارنا - سجانا - مائل کرنا - رجوع کرانا - ترغیب دینا (کاروبار) بنانا - بگاڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Disposition",
+   "pron": "dis-pōz-e-shən",
+   "pos": "n.",
+   "def": "Arrangement, control",
+   "ur": "انتقال جائیداد - بہ دستاویز یا وصیت سے - برتاؤ - افتاد مزاج - رجحان - قابو - اختیار - لڑائی کا نقشہ - فوج کی ترتیب -",
+   "ex": []
+  },
+  {
+   "w": "Dispossess",
+   "pron": "dis-pə-zes",
+   "pos": "v.t.",
+   "def": "Dislodge",
+   "ur": "کسی کو نکال کر اس کی جگہ لینا - محروم کرنا - خارج کرنا - بے دخل کرنا - آسیب سے نجات دینا - جن یا بھوت اتارنا -",
+   "ex": []
+  },
+  {
+   "w": "Dispossession",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جن یا بھوت سے نجات - محرومی - اخراج - بے دخلی -",
+   "ex": []
+  },
+  {
+   "w": "Dispraise",
+   "pron": "dis-prez",
+   "pos": "v.t. & n.",
+   "def": "Censure",
+   "ur": "مذمت کرنا - بدنام کرنا - بد گوئی کرنا - قدر گھٹانا - بدنامی - ملامت - مذمت -",
+   "ex": []
+  },
+  {
+   "w": "Disproof",
+   "pron": "dis-prōōf",
+   "pos": "n.",
+   "def": "Refutation",
+   "ur": "تردیدی ثبوت - رد کرنے والی دلیل - بطلان - تردید -",
+   "ex": []
+  },
+  {
+   "w": "Disproportion",
+   "pron": "dis-prə-por-shən",
+   "pos": "n.",
+   "def": "Want of proportion",
+   "ur": "بے تکا پن - کمی بیشی - بے اندازہ - بے ہنگم - ٹا ہزوب -",
+   "ex": []
+  },
+  {
+   "w": "Disproportionate",
+   "pron": "dis-prə-por-shən-ət",
+   "pos": "adj.",
+   "def": "Relatively too large or small",
+   "ur": "غیر متناسب - نا موزوں - نا موافق - بے تکا - کمی - کم یا بیش -",
+   "ex": []
+  },
+  {
+   "w": "Disprove",
+   "pron": "dis-prōōv",
+   "pos": "v.t.",
+   "def": "Prove false",
+   "ur": "غلط ثابت کرنا - باطل کرنا - جھوٹا کرنا - جھٹلانا -",
+   "ex": []
+  },
+  {
+   "w": "Disputable",
+   "pron": "dis-pūt-əbl",
+   "pos": "adj.",
+   "def": "Open to question",
+   "ur": "مشتبه - غیر مسلمہ - بحث طلب -",
+   "ex": []
+  },
+  {
+   "w": "Disputation",
+   "pron": "dis-pūt-a-shən",
+   "pos": "n.",
+   "def": "Argument",
+   "ur": "مناظرہ - جھگڑا - تکرار - بحث - مباحثہ -",
+   "ex": []
+  },
+  {
+   "w": "Disputatious",
+   "pron": "dis-pūta-shəs",
+   "pos": "adj.",
+   "def": "Disputing",
+   "ur": "حجتی - بحث کرنے والا - جھگڑالو - مناظرہ پسند -",
+   "ex": []
+  },
+  {
+   "w": "Dispute",
+   "pron": "dis-pūt",
+   "pos": "v.i. & t.",
+   "def": "Argue",
+   "ur": "معترض ہونا - مناظرہ کرنا - تکرار کرنا - بحث کرنا - شک و شبہ ظاہر کرنا - سد راہ ہونا - جد و جہد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Disputant",
+   "pron": "",
+   "pos": "n. & adj.",
+   "def": "",
+   "ur": "تکرار کرنے والا - بحث کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Dispute",
+   "pron": "dis-pūt",
+   "pos": "n.",
+   "def": "Debate",
+   "ur": "نزاع - اختلاف رائے - مباحثہ - بحث - مناظرہ -",
+   "ex": []
+  },
+  {
+   "w": "Disqualification",
+   "pron": "dis-kwali-fi-keshən",
+   "pos": "n.",
+   "def": "Disableness",
+   "ur": "بے مقدوری - نالائقی - نا قابلیت - بے اختیاری - خامی - نقص - بیماری - عارضہ - روک -",
+   "ex": []
+  },
+  {
+   "w": "Disqualify",
+   "pron": "dis-kwali-fi",
+   "pos": "v.t.",
+   "def": "Declare unfit",
+   "ur": "ناموزوں ٹھہرانا - نا قابل ٹھہرانا - نالائق قرار دینا - کسی حق سے محروم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Disquiet",
+   "pron": "dis-kwi-et",
+   "pos": "v.t., adj. & n.",
+   "def": "Worry, uneasy",
+   "ur": "پریشان کرنا - بے چین کرنا - بے آرام کرنا - فکر مند - بے چین - بے چینی - پریشانی -",
+   "ex": []
+  },
+  {
+   "w": "Disquisition",
+   "pron": "dis-kwi-zi-shən",
+   "pos": "n.",
+   "def": "Inquiry",
+   "ur": "تفتیش - تجسس - پوری پوری تحقیقات - کسی موضوع پر مدلل تقریر یا مکالمہ -",
+   "ex": []
+  },
+  {
+   "w": "Disregard",
+   "pron": "dis-re-gard",
+   "pos": "v.t. & n.",
+   "def": "Ignore, indifference",
+   "ur": "لحاظ نہ کرنا - بے التفاتی کرنا - نظر انداز کرنا - اہمیت نہ دینا - بے توجہی کرنا - بے اعتنائی - بے توجہی - بے التفاتی -",
+   "ex": []
+  },
+  {
+   "w": "Disrelish",
+   "pron": "dis-rel-ish",
+   "pos": "n. & v.t.",
+   "def": "Dislike",
+   "ur": "ناپسند کرنا - ناپسندیدگی - کراہت - نفرت - کراہت کرنا - نا پسند کرنا - نفرت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Disrepair",
+   "pron": "dis-ri-pər",
+   "pos": "n.",
+   "def": "Bad condition for want of repairs",
+   "ur": "بوسیدگی - شکست و ریخت - ٹوٹا پھوٹا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Disreputable",
+   "pron": "dis-ri-pūt-əbl",
+   "pos": "adj.",
+   "def": "Discreditable",
+   "ur": "بے آبرو - نازیبا - نا معقول - ناشائستہ - بدنام - مشتبہ چال چلن کا -",
+   "ex": []
+  },
+  {
+   "w": "Disrepute",
+   "pron": "dis-ri-pūt",
+   "pos": "n.",
+   "def": "Discredit",
+   "ur": "ذلت - توہین - بے قدری - رسوائی - بدنامی -",
+   "ex": []
+  },
+  {
+   "w": "Disrespect",
+   "pron": "dis-ri-spekt",
+   "pos": "n.",
+   "def": "Rudeness",
+   "ur": "شوخ چشمی - بے قدری - بے ادبی - بد تمیزی - گستاخی -",
+   "ex": []
+  },
+  {
+   "w": "Disrespectful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "شوخ چشم - بے ادب - گستاخ -",
+   "ex": []
+  },
+  {
+   "w": "Disrobe",
+   "pron": "dis-rob",
+   "pos": "v.t. & i.",
+   "def": "Undress",
+   "ur": "عریاں کرنا - بے لباس کرنا - برہنہ کرنا - لباس اتار لینا -",
+   "ex": []
+  },
+  {
+   "w": "Disrupt",
+   "pron": "dis-rupt",
+   "pos": "v.t.",
+   "def": "Separate forcibly",
+   "ur": "تفرقہ ڈالنا - منتشر کرنا - شق کرنا - ٹکڑے ٹکڑے کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Disruption",
+   "pron": "dis-rup-shən",
+   "pos": "n.",
+   "def": "Violent dissolution",
+   "ur": "شکستگی - تفرقہ - انتشار -",
+   "ex": []
+  },
+  {
+   "w": "Disruptive",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "انتشار پیدا کرنے والا - تفرقہ ڈالنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Dissatisfy",
+   "pron": "dis-satis-fī",
+   "pos": "v.t.",
+   "def": "Fail to satisfy",
+   "ur": "غیر مطمئن کرنا - بیزار کرنا - ناراض کرنا - نا خوش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dissatisfaction",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بے اطمینانی - ناراضی - نا رضامندی -",
+   "ex": []
+  },
+  {
+   "w": "Dissect",
+   "pron": "di-sekt",
+   "pos": "v.t.",
+   "def": "Cut in pieces, anatomize",
+   "ur": "چیرنا پھاڑنا - چاک کرنا - تشریح کے لیے چیرنا - تجزیہ کرنا - ایک ایک جز کی جامع پڑتال کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dissection",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تشریح کے لیے چیر پھاڑ - چیر پھاڑ -",
+   "ex": []
+  },
+  {
+   "w": "Dissemble",
+   "pron": "di-sem-bl",
+   "pos": "v.t. & i.",
+   "def": "Disguise, conceal",
+   "ur": "بھیس بدلنا - ایک بات کو دوسری کے پردے میں چھپانا - پوشیدہ کرنا - دھوکا دینا - مکر کرنا - فریب دینا -",
+   "ex": []
+  },
+  {
+   "w": "Dissembler",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زمانہ ساز - منافق - ریا کار -",
+   "ex": []
+  },
+  {
+   "w": "Disseminate",
+   "pron": "di-sem-i-nāt",
+   "pos": "v.t.",
+   "def": "Scatter abroad",
+   "ur": "پھیلانا - بکھیرنا - بیج بونا - تخم ریزی کرنا - شہرت دینا - اشاعت کرنا - مشہور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dissemination",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تخم ریزی - پرچار - نشر و اشاعت - انتشار -",
+   "ex": []
+  },
+  {
+   "w": "Dissention",
+   "pron": "di-sen-shən",
+   "pos": "n.",
+   "def": "Discord arising from difference of opinion",
+   "ur": "اختلاف رائے کی بنا پر تکرار یا جھگڑا ہونا - ان بن - نا اتفاق - نزاع -",
+   "ex": []
+  },
+  {
+   "w": "Dissent",
+   "pron": "di-sent",
+   "pos": "v.t.",
+   "def": "Refuse to assent",
+   "ur": "ایک رائے نہ ہونا - اختلاف کرنا - اعتراض کرنا - مخالفت کرنا - اختلاف رائے کا اظہار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dissent",
+   "pron": "di-sent",
+   "pos": "n.",
+   "def": "Difference of opinion",
+   "ur": "اختلاف رائے - اختلاف - نا موافقت - عیسائیت کے مسلمہ عقیدے سے اختلاف -",
+   "ex": []
+  },
+  {
+   "w": "Dissenter",
+   "pron": "di-sentər",
+   "pos": "n.",
+   "def": "One who dissents specially from national church",
+   "ur": "اختلاف رائے کرنے والا - غیر مقلد عیسائی -",
+   "ex": []
+  },
+  {
+   "w": "Dissentient",
+   "pron": "di-sen-shi-ənt",
+   "pos": "adj. & n.",
+   "def": "Disagreeing with the official view",
+   "ur": "غیر متفق - سرکاری رائے کا مخالف -",
+   "ex": []
+  },
+  {
+   "w": "Dissert-dissertate",
+   "pron": "dis-ərt",
+   "pos": "v.i.",
+   "def": "Give an exposition",
+   "ur": "مقالہ لکھنا - مضمون لکھنا - تقریر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dissertation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بیان - تقریر - تصریح - مقالہ - مضمون -",
+   "ex": []
+  },
+  {
+   "w": "Disserve",
+   "pron": "dis-sərv",
+   "pos": "v.t.",
+   "def": "Do an ill turn to",
+   "ur": "بد سلوکی کرنا - نقصان پہنچانا - ضرر پہنچانا -",
+   "ex": []
+  },
+  {
+   "w": "Disservice",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بد سلوکی - ضرر رسانی -",
+   "ex": []
+  },
+  {
+   "w": "Dissidence",
+   "pron": "dis-i-dəns",
+   "pos": "n.",
+   "def": "Dissent",
+   "ur": "مخالفت - ناموافقت - اختلاف -",
+   "ex": []
+  },
+  {
+   "w": "Dissident",
+   "pron": "dis-i-dənt",
+   "pos": "adj. & n.",
+   "def": "At variance",
+   "ur": "قومی کلیسا کا مخالف - مخالف رائے رکھنے والا - اکثریت کی رائے کا مخالف - غیر مقلد -",
+   "ex": []
+  },
+  {
+   "w": "Dissimilar",
+   "pron": "di-sim-i-lər",
+   "pos": "adj.",
+   "def": "Unlike",
+   "ur": "غیر مشابہ - غیر مطابق - جدا - مختلف -",
+   "ex": []
+  },
+  {
+   "w": "Dissimilarity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نا مطابقت - فرق - اختلاف -",
+   "ex": []
+  },
+  {
+   "w": "Dissimilitude",
+   "pron": "di-sim-i-lə-tud",
+   "pos": "n.",
+   "def": "Unlikeness",
+   "ur": "اختلاف - فرق - تفاوت - غیر مشابہت -",
+   "ex": []
+  },
+  {
+   "w": "Dissimulate",
+   "pron": "di-sim-ū-lāt",
+   "pos": "v.t. & i.",
+   "def": "Pretend not to have or feel",
+   "ur": "کسی خیال یا جذبے کو چھپانا - ریا کاری کرنا - منافقت کرنا - فریب کاری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dissimulation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زمانہ سازی - مکاری - ریا کاری -",
+   "ex": []
+  },
+  {
+   "w": "Dissipate",
+   "pron": "dis-i-pāt",
+   "pos": "v.t. & i.",
+   "def": "Engage in frivolous pleasures",
+   "ur": "برباد کرنا - منتشر کرنا - غائب ہونا یا کرنا - دولت اڑانا - روپیہ ضائع کرنا - قوت برباد کرنا - لہو لعب میں مشغول رہنا -",
+   "ex": []
+  },
+  {
+   "w": "Dissipative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "اڑانے والا - بہکنے والا - ضائع کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Dissipated",
+   "pron": "dis-i-pāt-ed",
+   "pos": "adj.",
+   "def": "Dissolute",
+   "ur": "پراکندہ - منتشر - برباد شدہ - بدکار - عیاش -",
+   "ex": []
+  },
+  {
+   "w": "Dissipation",
+   "pron": "dis-i-pā-shən",
+   "pos": "n.",
+   "def": "Wasteful expenditure",
+   "ur": "عیاشی - فضول خرچی - اسراف - اوباشی - بد چلنی - پھیلاؤ - پراگندگی - انتشار -",
+   "ex": []
+  },
+  {
+   "w": "Dissociate",
+   "pron": "dis-so-shi-āt",
+   "pos": "v.t.",
+   "def": "Disconnect, separate",
+   "ur": "میل جول نہ رکھنا - جدا کرنا - علیحدہ کرنا - اتفاق نہ کرنا - قطع تعلق کرنا - تجزیہ کرنا - تحلیل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dissociation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے تعلقی - جدائی - علیحدگی -",
+   "ex": []
+  },
+  {
+   "w": "Dissoluble",
+   "pron": "dis-ol(y)oobl",
+   "pos": "adj.",
+   "def": "That can be disintegrated",
+   "ur": "تحلیل پذیر - حل ہونے کے قابل - انتشار پذیر -",
+   "ex": []
+  },
+  {
+   "w": "Dissolute",
+   "pron": "dis-ə-lōōt",
+   "pos": "adj.",
+   "def": "Licentious",
+   "ur": "بد معاش - آوارہ - بد چلن - بدکار -",
+   "ex": []
+  },
+  {
+   "w": "Dissoluteness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بد معاشی - آوارگی - بد چلنی -",
+   "ex": []
+  },
+  {
+   "w": "Dissolution",
+   "pron": "dis-ə-loo-shən",
+   "pos": "n.",
+   "def": "Decomposition",
+   "ur": "شکست معاہدہ - تجزیہ - تفریق - تحلیل - نکاح کا فسخ ہو جانا - مجلس قانون کے اجلاس کا اختتام - موت - ہلاکت - خاتمہ - زوال -",
+   "ex": []
+  },
+  {
+   "w": "Dissolve",
+   "pron": "dis-ə-lv",
+   "pos": "v.t. & i.",
+   "def": "Decompose",
+   "ur": "گلانا - پگھلانا - تحلیل کرنا یا ہونا - کمزور کرنا - منتشر کرنا - منسوخ کرنا - معاہدہ یا شرکت ختم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Dissolvent",
+   "pron": "dis-ə-lvent",
+   "pos": "adj. & n.",
+   "def": "That which melts",
+   "ur": "گداز کرنے والی - وہ چیز جو کسی دوسری چیز کو پگھلا دے -",
+   "ex": []
+  },
+  {
+   "w": "Dissonant",
+   "pron": "dis-o-nant",
+   "pos": "adj.",
+   "def": "Discordant",
+   "ur": "ان مل - بے سرا - بے جوڑ - کرخت -",
+   "ex": []
+  },
+  {
+   "w": "Dissuade",
+   "pron": "di-swād",
+   "pos": "v.t.",
+   "def": "Advise against",
+   "ur": "کسی کام سے باز رکھنا - کسی کام کو منع کرنا - سمجھانا بجھانا -",
+   "ex": []
+  },
+  {
+   "w": "Dissuasion",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ممانعت کرنا - باز رکھنا - روکنا -",
+   "ex": []
+  },
+  {
+   "w": "Dissuasive",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "باز رکھنے والا - روکنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Distaff",
+   "pron": "dis-tāf",
+   "pos": "n.",
+   "def": "Stick on which wool or flax is wound",
+   "ur": "تکلا - لکڑی جس پر کاتنے کے لیے اون یا سن لپیٹا جائے - چرخہ کا ایک حصہ -",
+   "ex": []
+  },
+  {
+   "w": "Distance",
+   "pron": "dis-tens",
+   "pos": "v.t. & n.",
+   "def": "Remoteness",
+   "ur": "دور مقام - مسافت - بعد - فاصلہ - دوری - عرصہ - مدت - دور رکھنا - دوڑ میں بہت آگے نکل جانا -",
+   "ex": []
+  },
+  {
+   "w": "Distant",
+   "pron": "dis-tent",
+   "pos": "adj.",
+   "def": "Far, away",
+   "ur": "سرد مہر - دیر آشنا - فاصلہ پر - دور - بعید -",
+   "ex": []
+  },
+  {
+   "w": "Distaste",
+   "pron": "dis-tast",
+   "pos": "n.",
+   "def": "Repugnance",
+   "ur": "نا پسندیدگی - نفرت - کراہت - بد مزگی -",
+   "ex": []
+  },
+  {
+   "w": "Distasteful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ناپسند - نا گوار - بد ذائقہ - بدمزہ -",
+   "ex": []
+  },
+  {
+   "w": "Distemper",
+   "pron": "dis-temp-ər",
+   "pos": "v.t.",
+   "def": "Upset, derange",
+   "ur": "بیو کونا - جسمانی یا دماغی صحت میں خلل ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Distemper",
+   "pron": "dis-temp-ər",
+   "pos": "n.",
+   "def": "Ailment of body or mind",
+   "ur": "خلل دماغ - مرض ، بیماری - کتوں کی ایک بیماری جس میں بخار - نزلہ اور کھانسی ہو جاتی ہے - سیاسی بے چینی - بد نظمی -",
+   "ex": []
+  },
+  {
+   "w": "Distemper",
+   "pron": "dis-temp-ər",
+   "pos": "n. & v.t.",
+   "def": "Method of painting on plaster with colours",
+   "ur": "پلاسٹر پر رنگ کرنے کا مسالہ یا طریقہ - دیواروں کو اس طرح رنگنا - دیواروں پر رنگ سے تصویریں بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Distend",
+   "pron": "dis-tend",
+   "pos": "v.t. & i.",
+   "def": "Swell out by pressure within",
+   "ur": "پھولانا - پھول جانا - اندر سے پھیلانا - ہوا بھر کر پھیلانا -",
+   "ex": []
+  },
+  {
+   "w": "Distil",
+   "pron": "dis-til",
+   "pos": "v.t. & i.",
+   "def": "Turn to vapour by heat",
+   "ur": "عرق کھینچنا - مقطر کرنا - ست یا جوہر نکالنا - کشید کرنا - مقطر ہونا - جوہر نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Distillation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شراب کی کشید - عرق کشی -",
+   "ex": []
+  },
+  {
+   "w": "Distiller",
+   "pron": "dis-til-ər",
+   "pos": "n.",
+   "def": "One who distils alcoholic spirit",
+   "ur": "شراب کشید کرنے والا - عرق تیار کرنے والا - مے ساز - سمندر کے پانی کو نمک سے صاف کرنے کی مشین -",
+   "ex": []
+  },
+  {
+   "w": "Distillery",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شراب کشید کرنے کا کارخانہ - شراب کی بھٹی -",
+   "ex": []
+  },
+  {
+   "w": "Distinct",
+   "pron": "dis-tin-gkt",
+   "pos": "adj.",
+   "def": "Different in quality",
+   "ur": "ظاہر - واضح - صاف - علیحدہ - نمایاں - صریح - بین - یقینی - حتمی -",
+   "ex": []
+  },
+  {
+   "w": "Distinction",
+   "pron": "dis-tingk-shən",
+   "pos": "n.",
+   "def": "Being different",
+   "ur": "امتیاز - اختلاف - تمیز - فرق - نام - خطاب - اعزاز - درجہ - مرتبہ - فضیلت - بزرگی - خصوصیت - ندرت -",
+   "ex": []
+  },
+  {
+   "w": "Distinction without a difference",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "غیر حقیقی امتیاز - بے معنی تفریق -",
+   "ex": []
+  },
+  {
+   "w": "Distinctive",
+   "pron": "dis-tingk-tiv",
+   "pos": "adj.",
+   "def": "Characteristic",
+   "ur": "امتیازی - مختص - ممیز -",
+   "ex": []
+  },
+  {
+   "w": "Distinguish",
+   "pron": "dis-ting-gwish",
+   "pos": "v.t. & i.",
+   "def": "Point the difference of",
+   "ur": "تقسیم کرنا - تمیز کرنا - امتیاز قائم کرنا - خصوصی صفت کا ہونا - مخصوص کرنا - شناخت کرنا - پہچاننا -",
+   "ex": []
+  },
+  {
+   "w": "Distinguishable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قابل امتیاز - قابل شناخت -",
+   "ex": []
+  },
+  {
+   "w": "Distinguished",
+   "pron": "dis-ting-guish-d",
+   "pos": "adj.",
+   "def": "Remarkable",
+   "ur": "نمایاں - ممتاز - مشہور -",
+   "ex": []
+  },
+  {
+   "w": "Distort",
+   "pron": "dis-tort",
+   "pos": "v.t.",
+   "def": "Put out of shape",
+   "ur": "حلیہ بگاڑنا - بگاڑنا - مسخ کرنا - بات کو توڑ مروڑ کر بیان کرنا - غلط ظاہر کرنا - غلط بیان کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Distortion",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تشبیح - غلط بیان - توڑ مروڑ -",
+   "ex": []
+  },
+  {
+   "w": "Distortionist",
+   "pron": "dis-tor-shən-ist",
+   "pos": "n.",
+   "def": "",
+   "ur": "نٹ بازی کرنے والا - اپنے اعضا کو توڑ مروڑ کر دکھانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Distract",
+   "pron": "dis-trakt",
+   "pos": "v.t.",
+   "def": "Divert",
+   "ur": "کسی کا خیال بانٹنا - توجہ ہٹانا - توجہ پھیرنا - الجھن میں ڈالنا - حیرت میں ڈالنا - دیوانہ کرنا - آپے سے باہر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Distraction",
+   "pron": "dis-trak-shən",
+   "pos": "n.",
+   "def": "Diversion",
+   "ur": "گھبراہٹ - اضطراب - پراگندہ خیالی - پریشانی - کشمکش - نزاع - بھونک - خبط - وہ چیز جس سے خیال بٹ جائے -",
+   "ex": []
+  },
+  {
+   "w": "Distrain",
+   "pron": "dis-trān",
+   "pos": "v.i.",
+   "def": "Levy a distress",
+   "ur": "قرق لانا - جائداد ضبط کرانا - قرق کرانا -",
+   "ex": []
+  },
+  {
+   "w": "Distraint",
+   "pron": "dis-trānt",
+   "pos": "n.",
+   "def": "Seizure of chattels",
+   "ur": "گھر کے سامان کی ضبطی - قرق -",
+   "ex": []
+  },
+  {
+   "w": "Distrait",
+   "pron": "dis-trat-trāt",
+   "pos": "adj.",
+   "def": "Lost in thought",
+   "ur": "سنکی - بے خیالی کے عالم میں - خیال میں گم -",
+   "ex": []
+  },
+  {
+   "w": "Distress",
+   "pron": "dis-tres",
+   "pos": "v.i.",
+   "def": "Subject to severe strain",
+   "ur": "پریشانی میں مبتلا کرنا - تشویش میں ڈالنا - عاجز کر دینا - مغموم کرنا - تکلیف دینا - دباؤ ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Distress",
+   "pron": "dis-tres",
+   "pos": "n.",
+   "def": "Severe pressure of pain",
+   "ur": "مصیبت - تکلیف - اذیت - دکھ - درد - تنگ دستی - احتیاج - دشواری - بد بختی - قرق - ضبطی کا حکم -",
+   "ex": []
+  },
+  {
+   "w": "Distressful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "رنج افزا - پر درد - تکلیف دہ - الم انگیز -",
+   "ex": []
+  },
+  {
+   "w": "Distribute",
+   "pron": "dis-trib-ūt",
+   "pos": "v.t.",
+   "def": "Deal out",
+   "ur": "بانٹنا - تقسیم کرنا - حصہ رسدی دینا - پھیلانا - بکھیرنا - الگ الگ قسموں میں بانٹنا - کھانا تقسیم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Distributable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بانٹنے کے لائق - قابل ترتیب - قابل تقسیم -",
+   "ex": []
+  },
+  {
+   "w": "Distribution",
+   "pron": "dis-tribū-shən",
+   "pos": "n.",
+   "def": "Classification, division into parts",
+   "ur": "درجہ بندی - تقسیم - حصوں میں ترتیب - پھیلاؤ - انتشار -",
+   "ex": []
+  },
+  {
+   "w": "Distributive",
+   "pron": "dis-trib-ūtiv",
+   "pos": "adj.",
+   "def": "Concerned with distribution",
+   "ur": "متقسم - تقسیم کے متعلق - جزئیاً استعمال ہونے والا - حرف تقسیم -",
+   "ex": []
+  },
+  {
+   "w": "District",
+   "pron": "dis-trikt",
+   "pos": "v.t. & n.",
+   "def": "Division of territory",
+   "ur": "انتظامی وحدت - حلقہ - ضلع - خطہ - ضلعوں میں منقسم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Distrust",
+   "pron": "dis-trust",
+   "pos": "v.t.",
+   "def": "Have no confidence in",
+   "ur": "بھروسہ نہ کرنا - اعتبار نہ کرنا - شک و شبہ کرنا - بد گمانی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Distrust",
+   "pron": "dis-trust",
+   "pos": "n.",
+   "def": "Suspicion",
+   "ur": "بے اعتباری - بد ظنی - بے اعتمادی - شبہ - شک -",
+   "ex": []
+  },
+  {
+   "w": "Disturb",
+   "pron": "dis-turb",
+   "pos": "v.t.",
+   "def": "Unsettle",
+   "ur": "پریشان کرنا - خلل ڈالنا - درہم برہم کرنا - گھبرا دینا - تشویش یا الجھن میں ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Disturbance",
+   "pron": "dis-turb-ans",
+   "pos": "n.",
+   "def": "Agitation",
+   "ur": "روک - ہرج - خلل - ہنگامہ - شورش - فساد - بلوہ - مزاحمت - خلل اندازی -",
+   "ex": []
+  },
+  {
+   "w": "Disunion",
+   "pron": "dis-uny-ən",
+   "pos": "n.",
+   "def": "Dissention",
+   "ur": "نزاع - پھوٹ - علیحدگی - جدائی - ناچاقی - نا اتفاق -",
+   "ex": []
+  },
+  {
+   "w": "Disunite",
+   "pron": "",
+   "pos": "v.t. & i.",
+   "def": "",
+   "ur": "الگ کرنا یا ہونا - پھوٹ ڈالنا - نفاق ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Disuse",
+   "pron": "dis-us",
+   "pos": "n.",
+   "def": "Want of practice",
+   "ur": "بے استعمال - ترک استعمال -",
+   "ex": []
+  },
+  {
+   "w": "Disuse",
+   "pron": "dis-ūs",
+   "pos": "v.t.",
+   "def": "Cease to use",
+   "ur": "چھوڑ دینا - ترک کرنا - استعمال نہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Ditch",
+   "pron": "di-ch",
+   "pos": "n., v.t. & i.",
+   "def": "Long narrow excavation",
+   "ur": "کھائی - خندق - گڑھا - نالہ - خندق کھودنا - بد رو بنانا - گڑھے یا خندق میں پھنس جانا -",
+   "ex": []
+  },
+  {
+   "w": "Ditcher",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خندق کھودنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Ditheism",
+   "pron": "dī-the-izm",
+   "pos": "n.",
+   "def": "Religious dualism",
+   "ur": "خیر و شر کو دو مستقل قوتیں ماننا - یزداں و اہر من - خدا کو قادر مطلق نہ ماننا - خیر و شر کی کشمکش -",
+   "ex": []
+  },
+  {
+   "w": "Ditto",
+   "pron": "dit-o",
+   "pos": "adj. & n.",
+   "def": "The same",
+   "ur": "علی ہذاالقیاس - ایسا ہی - ایضاً - بہ شرح بالا - وہ ہی -",
+   "ex": []
+  },
+  {
+   "w": "Dittography",
+   "pron": "di-tog-rəfi",
+   "pos": "n.",
+   "def": "Copyist's mistaken repetition of letters",
+   "ur": "کاتب یا نقل نویس کا کسی لفظ یا جملے کا دوبارہ لکھ جانا -",
+   "ex": []
+  },
+  {
+   "w": "Ditty",
+   "pron": "dit-i",
+   "pos": "n.",
+   "def": "Short simple song",
+   "ur": "گیت - راگی - ٹھمری - مختصر اور سادہ گیت -",
+   "ex": []
+  },
+  {
+   "w": "Diurnal",
+   "pron": "di-ur-nəl",
+   "pos": "adj.",
+   "def": "Daily, one day's",
+   "ur": "روز کا - روزانہ - یومیہ -",
+   "ex": []
+  },
+  {
+   "w": "Divaricate",
+   "pron": "dī-var-i-kāt",
+   "pos": "v.i.",
+   "def": "Diverge, branch",
+   "ur": "سڑک یا شاخ کا دو لخت ہونا - پھٹنا - شق ہونا - دو حصے ہونا - الگ ہونا - جدا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Divarication",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انشقاق - دو لخت ہو جانا - دو حصے ہو جانا - جدائی - علیحدگی -",
+   "ex": []
+  },
+  {
+   "w": "Dive",
+   "pron": "div",
+   "pos": "v.t. & n.",
+   "def": "Plunge head foremost into water",
+   "ur": "غوطہ لگانا - ڈبکی مارنا - اچانک پانی میں جانا - مستغرق ہو جانا - کسی خیال میں ڈوب جانا - غوطہ - ڈبکی - استغراق -",
+   "ex": []
+  },
+  {
+   "w": "Diver",
+   "pron": "div-ər",
+   "pos": "n.",
+   "def": "Person who dives for search",
+   "ur": "غوطہ زن - ڈبکی لگانے والا - غوطہ خور پرند -",
+   "ex": []
+  },
+  {
+   "w": "Diverge",
+   "pron": "dī-və-rj",
+   "pos": "v.t. & i.",
+   "def": "Proceed in different directions",
+   "ur": "ایک مقام سے مختلف سمتوں میں جانا - شاہ راہ سے ہٹ جانا - منتشر ہونا - پھوٹنا -",
    "ex": []
   }
  ],
