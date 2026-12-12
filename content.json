@@ -1,5 +1,5 @@
 {
- "version": 304,
+ "version": 305,
  "sections": [
   {
    "id": "asbaq",
@@ -622619,6 +622619,1406 @@
    "pos": "n.",
    "def": "",
    "ur": "بخارات یا دھوئیں سے ہوا صاف کرنے کا عمل -",
+   "ex": []
+  },
+  {
+   "w": "Cosmically",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "قانون قدرت کے رو سے - کائناتی حیثیت سے -",
+   "ex": []
+  },
+  {
+   "w": "Cosmism",
+   "pron": "koz-mizm",
+   "pos": "n.",
+   "def": "Conception of cosmos as a self acting whole",
+   "ur": "یہ نظریہ کہ کائنات میں خود کارانہ قدرت ہے - مظاہر ہوتی -",
+   "ex": []
+  },
+  {
+   "w": "Cosmist",
+   "pron": "koz-mist",
+   "pos": "n.",
+   "def": "Believer in cosmic power",
+   "ur": "کائنات پرست -",
+   "ex": []
+  },
+  {
+   "w": "Cosmo",
+   "pron": "koz-mo",
+   "pos": "Abb.",
+   "def": "of cosmos",
+   "ur": "کاسموس کا مخفف -",
+   "ex": []
+  },
+  {
+   "w": "Cosmogeny",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تجلی ظہور - کائنات کی تخلیق - آفرینش -",
+   "ex": []
+  },
+  {
+   "w": "Cosmologist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "علم کائنات کا عالم -",
+   "ex": []
+  },
+  {
+   "w": "Cosmology",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "علم کائنات -",
+   "ex": []
+  },
+  {
+   "w": "Cosmogony",
+   "pron": "koz-mogo-ni",
+   "pos": "n.",
+   "def": "Theory of creation",
+   "ur": "نظریہ خلق - مسئلہ آفرینش -",
+   "ex": []
+  },
+  {
+   "w": "Cosmogonist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مسئلہ آفرینش کا مفکر - مسئلہ خلق کا عالم -",
+   "ex": []
+  },
+  {
+   "w": "Cosmography",
+   "pron": "koz-mo-gra-fi",
+   "pos": "n.",
+   "def": "Description and mapping of earth",
+   "ur": "کائنات کی سر نوشت - زمین کی ترکیب اور اس کے طبعی حالات - علم ترکیب کائنات -",
+   "ex": []
+  },
+  {
+   "w": "Cosmopolitan",
+   "pron": "koz-mo-poli-tən",
+   "pos": "adj. & n.",
+   "def": "Belonging to all parts of the world",
+   "ur": "آفاقی - ساری دنیا کا - محب عالم - وسیع المشرب - صلح کل - جو مذہب و ملت سے آزاد ہو اور دنیا کو اپنا وطن سمجھے -",
+   "ex": []
+  },
+  {
+   "w": "Cosmopolitanize",
+   "pron": "",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "جگت باسی بنانا - وسیع المشرب بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Cosmopolite",
+   "pron": "koz-mo-po-līt",
+   "pos": "n. & adj.",
+   "def": "Citizen of the world",
+   "ur": "ساری دنیا کا شہری - محب عالم - ہر دیسی - جگت باسی -",
+   "ex": []
+  },
+  {
+   "w": "Cosmopolitical",
+   "pron": "koz-mo-poli-ti-kəl",
+   "pos": "adj.",
+   "def": "Belonging to universal polity",
+   "ur": "عالمی حکومت کا حامی - بین الممالک - عالمی آئین کے متعلق - جگت راج -",
+   "ex": []
+  },
+  {
+   "w": "Cosmos",
+   "pron": "koz-mos",
+   "pos": "n.",
+   "def": "The universe",
+   "ur": "نظام کائنات - نظام عالم - عالم موجودات - کائنات -",
+   "ex": []
+  },
+  {
+   "w": "Cossack",
+   "pron": "kos-ək",
+   "pos": "n.",
+   "def": "Native of South-East Russia",
+   "ur": "کاسک قزاق - بحیرہ اسود کے شمالی میں بسنے والا - تاتاری قبیلہ - سرحدی فوجی دستہ - رسالہ (جمع) پانچادہ -",
+   "ex": []
+  },
+  {
+   "w": "Cosset",
+   "pron": "kos-it",
+   "pos": "n. & v.t.",
+   "def": "Pet lamb",
+   "ur": "بھیڑ کا بچہ - گھر میں پلا ہوا پوتھلہ - چاہنا - لاڈ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Cost",
+   "pron": "kost",
+   "pos": "n.",
+   "def": "Price",
+   "ur": "خرچہ مقدمہ - صرفہ - خرچ - قیمت - مول - دام - لاگت -",
+   "ex": []
+  },
+  {
+   "w": "To a person's cost",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تکلیف اٹھا کر - مصیبت جھیل کر - نقصان اٹھا کر -",
+   "ex": []
+  },
+  {
+   "w": "Cost",
+   "pron": "kost",
+   "pos": "v.t. & i.",
+   "def": "Fix price of, pay",
+   "ur": "خرچ ہونا - قیمت ادا کرنا - دام لگانا - قیمت مقرر کرنا - دام متعین کرنا - مول کرانا -",
+   "ex": []
+  },
+  {
+   "w": "Costal",
+   "pron": "kos-təl",
+   "pos": "adj.",
+   "def": "Of the ribs",
+   "ur": "جینی - پسلی کا - پہلو کا -",
+   "ex": []
+  },
+  {
+   "w": "Costive",
+   "pron": "kos-tiv",
+   "pos": "adj.",
+   "def": "Constipated",
+   "ur": "کنجوس - قبض کا مریض - قابض -",
+   "ex": []
+  },
+  {
+   "w": "Costiveness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اُبھار - قبض کی حالت - قبض -",
+   "ex": []
+  },
+  {
+   "w": "Costly",
+   "pron": "kost-li",
+   "pos": "adj.",
+   "def": "Of high price",
+   "ur": "گراں قیمت - بیش قیمت - قیمتی -",
+   "ex": []
+  },
+  {
+   "w": "Costliness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گراں قیمت ہونا - بھاری قیمت -",
+   "ex": []
+  },
+  {
+   "w": "Costume",
+   "pron": "kos-tūm",
+   "pos": "n. & v.t.",
+   "def": "Style, fashion of dress",
+   "ur": "پوشاک - پہناوا - لباس - لباس کی تراش قطع - جوڑا - جوڑا دینا - لباس بنوانا - لباس پہنانا -",
+   "ex": []
+  },
+  {
+   "w": "Costumier",
+   "pron": "kos-tūm-ier",
+   "pos": "n.",
+   "def": "Maker of costumes",
+   "ur": "پوشاک بیچنے والا - پوشاک بنانے والا درزی -",
+   "ex": []
+  },
+  {
+   "w": "Cosy",
+   "pron": "kozi",
+   "pos": "adj. & n.",
+   "def": "Comfortable",
+   "ur": "سکھ کی جگہ - فرحت بخش - آرام دہ - آرام سے بیٹھا ہوا یا لیٹا ہوا شخص - ایک قسم کی نشین جو کمرے کے کونے میں بنا دیتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Cosily",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "مزے سے - آرام سے -",
+   "ex": []
+  },
+  {
+   "w": "Cosiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اطمینان - آسائش - لطف و آرام -",
+   "ex": []
+  },
+  {
+   "w": "Cot",
+   "pron": "kot",
+   "pos": "n.",
+   "def": "Light bedstead",
+   "ur": "کھٹیا - جھونپڑی - چھوٹی چارپائی - چھوٹا پلنگ - کھاٹ - بیمار سپاہیوں کا جھولا - بچوں کا پالنا - گہوارہ -",
+   "ex": []
+  },
+  {
+   "w": "Cote",
+   "pron": "kot",
+   "pos": "n.",
+   "def": "Shed, stall",
+   "ur": "چھپر - سانباں - اصطبل - ڈیرا",
+   "ex": []
+  },
+  {
+   "w": "Coterie",
+   "pron": "ko-tə-ri",
+   "pos": "n.",
+   "def": "Select circle in society",
+   "ur": "حلقہ - جتھا - بے غرض انسانوں کی جماعت -",
+   "ex": []
+  },
+  {
+   "w": "Cottage",
+   "pron": "kot-ij",
+   "pos": "n.",
+   "def": "Small country residence",
+   "ur": "جھونپڑا - غریب کا گھر - دیہاتی مکان -",
+   "ex": []
+  },
+  {
+   "w": "Cottager",
+   "pron": "ko-tij-er",
+   "pos": "n.",
+   "def": "Inhabitant of a cottage",
+   "ur": "کٹیا کا رہنے والا - ساکن دار -",
+   "ex": []
+  },
+  {
+   "w": "Cottar-er",
+   "pron": "kot-ər",
+   "pos": "n.",
+   "def": "Scots peasant occupying cottage on farm",
+   "ur": "اسکاٹلینڈ کا کسان جو اجرت لے کر کھیتی کا کام کرتا اور کھیت کی جھونپڑی میں رہتا ہے - چرواہا - کھیت کا مزدور -",
+   "ex": []
+  },
+  {
+   "w": "Cotton",
+   "pron": "kot-n",
+   "pos": "n.",
+   "def": "White downy seeds of cotton plant",
+   "ur": "روئی - پنبہ - کپاس - سوت - تاکا - سوتی کپڑا -",
+   "ex": []
+  },
+  {
+   "w": "Cotton",
+   "pron": "kot-n",
+   "pos": "v.i.",
+   "def": "Agree",
+   "ur": "ہم رائے ہونا - شیر و شکر ہونا - ایکا کرنا - مل جانا - اتفاق کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Cottonocracy",
+   "pron": "kot-no-krə-si",
+   "pos": "n.",
+   "def": "Magnates of cotton trade",
+   "ur": "روئی کے بڑے بڑے بیوپاری -",
+   "ex": []
+  },
+  {
+   "w": "Couch",
+   "pron": "kowch",
+   "pos": "n., v.t. & i.",
+   "def": "Lay one-self down, express thoughts",
+   "ur": "آرام دہ پلنگ - کھاٹ - سونہ - لیٹنا - غلہ پھیلانا - تولنا - آنکھوں کا جالا دور کرنا - خیالات پیش کرنا - سمجھانا - چھپانا - کھاٹ لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Couchant",
+   "pron": "kowch-ənt",
+   "pos": "adj.",
+   "def": "Lying with body resting on legs",
+   "ur": "اکڑوں (بیٹھنا) جانوروں کی طرح - آلتی پالتی - سگ نشست -",
+   "ex": []
+  },
+  {
+   "w": "Cougar",
+   "pron": "koo-gar",
+   "pos": "n.",
+   "def": "Large American quadruped, Puma",
+   "ur": "امریکہ کا بلی کی نوع کا جانور - امریکی تیندوا - پوما -",
+   "ex": []
+  },
+  {
+   "w": "Cough",
+   "pron": "kof",
+   "pos": "n.",
+   "def": "Act of coughing",
+   "ur": "کھانکار - کھانسی -",
+   "ex": []
+  },
+  {
+   "w": "Cough",
+   "pron": "kof",
+   "pos": "v.t. & i.",
+   "def": "Expel air from lungs violently",
+   "ur": "کھانسنا - کھونک کھونک کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Cough down",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مقرر کو کھانس کھانس کے خاموش کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Cough out",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بے دلی سے روپیہ دینا - بلغم تھوکنا -",
+   "ex": []
+  },
+  {
+   "w": "Couloir",
+   "pron": "kool-war",
+   "pos": "n.",
+   "def": "Steep gully on mountain side",
+   "ur": "پہاڑوں میں پانی کے بہاؤ کا رستہ - پہاڑ میں بہنے پانی کا بنایا ہوا رستہ -",
+   "ex": []
+  },
+  {
+   "w": "Council",
+   "pron": "kown-sil",
+   "pos": "n.",
+   "def": "Advisory assembly",
+   "ur": "اراکین مجلس - ایوان - مجلس شوریٰ - انتظامیہ جماعت - پنچائت - جماعت -",
+   "ex": []
+  },
+  {
+   "w": "Councillor",
+   "pron": "kown-si-lər",
+   "pos": "n.",
+   "def": "Member of a council",
+   "ur": "مجلس کا رکن - مجلس شوریٰ کا رکن -",
+   "ex": []
+  },
+  {
+   "w": "Councillorship",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مجلس شوریٰ کی رکنیت -",
+   "ex": []
+  },
+  {
+   "w": "Counsel",
+   "pron": "kown-sl",
+   "pos": "n.",
+   "def": "Consultation",
+   "ur": "مشورہ - صلاح - تجویز - قانونی مشیر - وکیل -",
+   "ex": []
+  },
+  {
+   "w": "Counsel",
+   "pron": "kown-sl",
+   "pos": "v.t.",
+   "def": "Advise",
+   "ur": "مشورہ دینا - صلاح دینا - تجویز بتانا - ترغیب دینا -",
+   "ex": []
+  },
+  {
+   "w": "Counsellor",
+   "pron": "kown-s-lər",
+   "pos": "n.",
+   "def": "Adviser",
+   "ur": "ناصح - مشیر - صلاح کار -",
+   "ex": []
+  },
+  {
+   "w": "Count",
+   "pron": "kownt",
+   "pos": "n.",
+   "def": "Counting; Noble, Earl",
+   "ur": "(مکہ بازی) دس تک شمار کا وقت - حساب - شمار - یورپ کے ممالک کا نواب یا راجہ -",
+   "ex": []
+  },
+  {
+   "w": "Count",
+   "pron": "kownt",
+   "pos": "v.t. & i.",
+   "def": "Enumerate",
+   "ur": "گنتی کرنا - حساب کرنا - گننا - شمار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Countenance",
+   "pron": "kown-tə-nəns",
+   "pos": "n.",
+   "def": "Expression of face",
+   "ur": "روپ - صورت - چہرہ - خد و خال - حلیہ - چہرہ مہرہ - حمایت -",
+   "ex": []
+  },
+  {
+   "w": "Keep one's countenance",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہنسی وغیرہ ضبط کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Put out of countenance",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پریشان کر دینا - حواس باختہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Keep person in countenance",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دلجمعی کرنا - مطمئن کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Counter",
+   "pron": "kown-tər",
+   "pos": "n.",
+   "def": "Small piece of metal or ivory; Part of horse's breast between shoulders; Circular parry in fencing; Back part of shoe",
+   "ur": "گنتی کرنے والا - ٹوکن - کھوٹا سکہ - روپیہ گننے کا تختہ یا میز - گنا - گھوڑے کے کندھوں اور گردن کا درمیانی حصہ - جہاز کا گردنا جو پانی سے اوپر ابھرا رہتا ہے - تلوار کا گھماؤ - جوتے کی ایڑی -",
+   "ex": []
+  },
+  {
+   "w": "Counter",
+   "pron": "kown-tər",
+   "pos": "adj.",
+   "def": "Opposite",
+   "ur": "مقابل - حریف - برعکس - الٹا - خلاف -",
+   "ex": []
+  },
+  {
+   "w": "Counter",
+   "pron": "kown-tər",
+   "pos": "v.t. & i.",
+   "def": "Oppose, contradict",
+   "ur": "توڑ کرنا - روکنا - مزاحم ہونا - کاٹنا - توڑنا - اثر کم کرنا - نرما دینا -",
+   "ex": []
+  },
+  {
+   "w": "Counter",
+   "pron": "kown-tər",
+   "pos": "adv.",
+   "def": "In the opposite direction",
+   "ur": "برعکس - مقابل - مخالف سمت میں -",
+   "ex": []
+  },
+  {
+   "w": "Counteract",
+   "pron": "",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "اثر کم کرنا - سد باب کرنا - روکنا - مزاحم ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Counter action",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "توڑ - روک - مزاحمت -",
+   "ex": []
+  },
+  {
+   "w": "Counter-agent or force",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مزاحم شخص یا شے - دافع عمل یا قوت -",
+   "ex": []
+  },
+  {
+   "w": "Counter-approach",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "محاصرین کو روکنے کی روک - ہنگامی قلعہ بندی -",
+   "ex": []
+  },
+  {
+   "w": "Counter-attraction",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ایسی چیز جو توجہ کو بدل دے - جوابی کشش -",
+   "ex": []
+  },
+  {
+   "w": "Counter balance",
+   "pron": "",
+   "pos": "v.t., i. & n.",
+   "def": "",
+   "ur": "پاسنگ یا دھڑا رکھنا - ہم وزن کرنا - مساوی کرنا - برابر کرنا - وزن مقابل - دھڑا - پاسنگ -",
+   "ex": []
+  },
+  {
+   "w": "Counter blast",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ہنگامہ - سخت مخالفت - دندان شکن جواب - ترکی بہ ترکی جواب -",
+   "ex": []
+  },
+  {
+   "w": "Counter charge",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "الزامی نالش - تہمت لگانے والے پر الزام لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Counter check",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "توڑ - ممانعت - روک ٹوک -",
+   "ex": []
+  },
+  {
+   "w": "Counter-claim",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جوابی دعویٰ -",
+   "ex": []
+  },
+  {
+   "w": "Counterfeit",
+   "pron": "",
+   "pos": "adj., n. & v.t.",
+   "def": "",
+   "ur": "بناوٹ کرنا - جعلی سکہ بنانا - جعلی - نقلی - مصنوعی - حیلہ کرنا - فریب دینا - بھیس بدلنا - بناوٹی جذبہ کا اظہار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Counter foil",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کسی رسید کا نصف ثانی - مثنیٰ -",
+   "ex": []
+  },
+  {
+   "w": "Counter mand",
+   "pron": "",
+   "pos": "v.t. & n.",
+   "def": "",
+   "ur": "مخالف حکم - استر داد - حکم منسوخ کرنا - حکم الٹ پلٹ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Counter part",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جواب - جوڑ - رسید کا نصف ثانی - مثنیٰ -",
+   "ex": []
+  },
+  {
+   "w": "Counter poise",
+   "pron": "",
+   "pos": "n. & v.t.",
+   "def": "",
+   "ur": "دھڑا برابر کرنا - ہم وزن کرنا - برابر کا وزن - دھڑا باندھنا - دھڑا -",
+   "ex": []
+  },
+  {
+   "w": "Counter sign",
+   "pron": "",
+   "pos": "n. & v.t.",
+   "def": "",
+   "ur": "نشان جس کے ذریعے پہریدار فوج میں داخل ہونے دیتا ہے - تصدیقی دستخط کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Countess",
+   "pron": "kown-tes",
+   "pos": "n.",
+   "def": "Wife, widow of a count",
+   "ur": "نواب کی بیوی - بیگم -",
+   "ex": []
+  },
+  {
+   "w": "Country",
+   "pron": "kun-tri",
+   "pos": "n.",
+   "def": "Territory of a nation",
+   "ur": "وطن - ملک - ولایت - دیس - علاقہ -",
+   "ex": []
+  },
+  {
+   "w": "Country cousin",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دیہات کے عزیز و اقربا - دیہاتی بھائی -",
+   "ex": []
+  },
+  {
+   "w": "Country-side",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دیہاتی علاقہ - مفصلات -",
+   "ex": []
+  },
+  {
+   "w": "Country-dance",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دیہاتی ناچ جس میں مرد عورت کے جوڑے دو قطاروں میں ناچتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "County",
+   "pron": "kown-ti",
+   "pos": "n.",
+   "def": "Territorial division in Great Britain",
+   "ur": "ضلع - علاقہ - باشند گان ضلع - اہل ضلع -",
+   "ex": []
+  },
+  {
+   "w": "Coup",
+   "pron": "kōō",
+   "pos": "n.",
+   "def": "Successful stroke",
+   "ur": "اختتامی ضرب - پوری چوٹ - ایک مار میں انٹھے کو میز کے تھیلے میں پہنچانا -",
+   "ex": []
+  },
+  {
+   "w": "Coup d'etat",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ناگہانی تغیر - فوری تبدیلی - حکومت کا فوری انقلاب -",
+   "ex": []
+  },
+  {
+   "w": "Coupe",
+   "pron": "koo-pā",
+   "pos": "n.",
+   "def": "Four wheeled closed carriage for two",
+   "ur": "دو آدمیوں کے بیٹھنے کی بند گاڑی - ٹن - ریل کا چھوٹا ڈبہ -",
+   "ex": []
+  },
+  {
+   "w": "Couple",
+   "pron": "kup-l",
+   "pos": "n.",
+   "def": "Wedded or engaged pair",
+   "ur": "دولہا دولہن - میاں بیوی - عاشق معشوق - کتوں کی زنجیر جس میں دو کتے بندھے رہتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Couple",
+   "pron": "kup-l",
+   "pos": "v.t. & i.",
+   "def": "Link",
+   "ur": "وابستہ کرنا - گانٹھنا - ملانا - جوڑنا - ریل کے ڈبوں کو کنڈے سے ملانا - مواصلت کرنا - ہم بستر ہونا - ساتھ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Couplet",
+   "pron": "kup-let",
+   "pos": "n.",
+   "def": "Lines of verse",
+   "ur": "بیت - دوہا - فرد - شعر -",
+   "ex": []
+  },
+  {
+   "w": "Coupling",
+   "pron": "kup-ling",
+   "pos": "n.",
+   "def": "Link connecting railway carriages",
+   "ur": "ریل کے ڈبے جوڑنے کا کنڈا - حلقہ - دو پرزوں کے ملانے کا کانٹا -",
+   "ex": []
+  },
+  {
+   "w": "Coupon",
+   "pron": "koo-pon",
+   "pos": "n.",
+   "def": "Ration card, detachable ticket",
+   "ur": "کوپن - ٹکٹ کا مثنیٰ -",
+   "ex": []
+  },
+  {
+   "w": "Courage",
+   "pron": "kur-ij",
+   "pos": "n.",
+   "def": "Bravery",
+   "ur": "شجاعت - دلیری - مردانگی - بہادری - جرات - ہمت -",
+   "ex": []
+  },
+  {
+   "w": "Courage of ones convictions",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عقیدے کے مطابق عمل کرنے کی طاقت -",
+   "ex": []
+  },
+  {
+   "w": "Dutch courage",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نشے کی جرات - نشے کی مردانگی -",
+   "ex": []
+  },
+  {
+   "w": "Take ones courage in both hands",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پوری قوت کے ساتھ کسی کام کے لیے تیار ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Courageous",
+   "pron": "kur-ij-əs",
+   "pos": "adj.",
+   "def": "Fearless, brave",
+   "ur": "حوصلے والا - ہمت والا - دلیر - نڈر - دلاور - دل گردے والا -",
+   "ex": []
+  },
+  {
+   "w": "Courier",
+   "pron": "kōōri-ər",
+   "pos": "n.",
+   "def": "Running messenger",
+   "ur": "نامہ بر - پیغام بر - قاصد - ہرکارہ -",
+   "ex": []
+  },
+  {
+   "w": "Course",
+   "pron": "kōrs",
+   "pos": "n.",
+   "def": "Direction, ground",
+   "ur": "روش - رستہ - چال - رفتار - تعاقب - پیچھا - چال چلن - رویہ - گھڑ دوڑ کا میدان - گذر گاہ آب - دریا کا بہاؤ - کھانے کے دور - ریت - رسم - حیض - ماہواری -",
+   "ex": []
+  },
+  {
+   "w": "Matter of course",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حسب معمول - معمولی بات -",
+   "ex": []
+  },
+  {
+   "w": "Of course",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "قدرتی طور پر - بے شک -",
+   "ex": []
+  },
+  {
+   "w": "Course",
+   "pron": "kōrs",
+   "pos": "v.t. & i.",
+   "def": "Pursue",
+   "ur": "رگیدنا - شکار کرنا - شکار کا پیچھا کرنا - دوڑانا - ہنکانا - گھوڑا پھرنا - نکلنا - تیز بہنا -",
+   "ex": []
+  },
+  {
+   "w": "Court",
+   "pron": "kōrt",
+   "pos": "n.",
+   "def": "Space enclosed by walls",
+   "ur": "انگنائی - آنگن - اقامت خانہ کا صحن - ٹینس کھیلنے کا میدان - قصر شاہی - راج بھون - شاہی دربار - درباری لوگ - حکام عدالت - آستاں بوسی - آداب - تسلیم -",
+   "ex": []
+  },
+  {
+   "w": "Courteous",
+   "pron": "kur-te-əs",
+   "pos": "adj.",
+   "def": "Polite",
+   "ur": "متواضع - باادب - مہذب - خوش خلق - خلیق -",
+   "ex": []
+  },
+  {
+   "w": "Courtesy",
+   "pron": "kōr-te-sI",
+   "pos": "n.",
+   "def": "Courteous behaviour",
+   "ur": "تواضع - خوش خلقی - التفات - ملنساری - خوش مزاجی - کرم - مہربانی - جھک کر سلام کرنا -",
+   "ex": []
+  },
+  {
+   "w": "By courtesy",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مہربانی سے - از راہ کرم -",
+   "ex": []
+  },
+  {
+   "w": "Courtier",
+   "pron": "kōr-tiər",
+   "pos": "n.",
+   "def": "Attendant at sovereign's court",
+   "ur": "درباری - مصاحب - خوشامدی - دنیا ساز -",
+   "ex": []
+  },
+  {
+   "w": "Courtly",
+   "pron": "kōrt-li",
+   "pos": "adj.",
+   "def": "Polished, refined",
+   "ur": "مہذب - شائستہ -",
+   "ex": []
+  },
+  {
+   "w": "Courtship",
+   "pron": "kōrt-ship",
+   "pos": "n.",
+   "def": "Wooing",
+   "ur": "شادی سے پہلے لڑکی اور لڑکے میں راز و نیاز کی باتیں -",
+   "ex": []
+  },
+  {
+   "w": "Cousin",
+   "pron": "kuz-n",
+   "pos": "n.",
+   "def": "Child of one's uncle or aunt",
+   "ur": "چچا زاد - ماموں زاد - پھوپھی زاد - یا خالہ زاد بھائی -",
+   "ex": []
+  },
+  {
+   "w": "Call cousins",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "رشتہ نکالنا - قرابت کا دعویٰ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Cove",
+   "pron": "kov",
+   "pos": "n.",
+   "def": "Small bay or creek",
+   "ur": "کھاڑی - خلیج - بول چال (رنگیلا - مسخرا - عجیب آدمی) -",
+   "ex": []
+  },
+  {
+   "w": "Covenant",
+   "pron": "kuvə-nənt",
+   "pos": "n., v.t. & i.",
+   "def": "Compact between God and (man) Israelites",
+   "ur": "معاہدہ - عہد و پیمان - قول و قرار - اقرار نامہ - میثاق بنی اسرائیل جو اللہ تعالیٰ نے ان سے لیا تھا - معاہدہ کرنا - رضامند ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Covenanted",
+   "pron": "kuvə-nən-td",
+   "pos": "adj.",
+   "def": "Bound by covenant",
+   "ur": "پابند عہد - پابند اقرار -",
+   "ex": []
+  },
+  {
+   "w": "Cover",
+   "pron": "kuv-ər",
+   "pos": "v.t.",
+   "def": "Extend over, overspread",
+   "ur": "ڈھانپنا - ڈھانکنا - چھپا دینا - انڈے سینا - بچے یا جھول نکلنا - حفاظت کرنا - نگہبان ہونا - کرکٹ میں پوائنٹ کے پیچھے کھڑا ہونا - شامل - مشتمل - کافی ہونا - پورا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Cover",
+   "pron": "kuv-ər",
+   "pos": "n.",
+   "def": "Thing that covers",
+   "ur": "غلاف - سرپوش - ڈھکنا - لفافہ - پوشش - میز پوش - خواں پوش - آڑ - اوٹ - دوک - پردہ - پناہ - حمایت - حفاظت - بہانہ - بناوٹ - مکر - حیلہ - کھانے کی میز پر پلیٹ یا چمچے وغیرہ -",
+   "ex": []
+  },
+  {
+   "w": "Covert",
+   "pron": "kuv-ert",
+   "pos": "adj.",
+   "def": "Covered, secret",
+   "ur": "پنہاں - پوشیدہ - مخفی - ڈھکا ہوا - سہاگن - منکوحہ -",
+   "ex": []
+  },
+  {
+   "w": "Covert",
+   "pron": "ku-vert",
+   "pos": "n.",
+   "def": "Shelter",
+   "ur": "آڑ - پناہ - بن (شکار کے چھپنے کی جگہ) - جھاڑی جنگل -",
+   "ex": []
+  },
+  {
+   "w": "Coverture",
+   "pron": "kuv-er-tur",
+   "pos": "n.",
+   "def": "Cover",
+   "ur": "آڑ - پناہ - رکھوالی - حفاظت - سہاگ - زوجیت -",
+   "ex": []
+  },
+  {
+   "w": "Covet",
+   "pron": "kuv-it",
+   "pos": "v.t.",
+   "def": "Desire eagerly",
+   "ur": "للچانا - حرص کرنا - تمنا کرنا - خواہش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Covetable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دلپسند - مرغوب - تمنا کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Covetous",
+   "pron": "kuve-shəs",
+   "pos": "adj.",
+   "def": "Eagerly desirous",
+   "ur": "طامع - لالچی - لالچی - حریص - بندہ ہوس - بے تاب -",
+   "ex": []
+  },
+  {
+   "w": "Covetousness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "طمع - لالچ - ہوسناکی -",
+   "ex": []
+  },
+  {
+   "w": "Covey",
+   "pron": "kuv-i",
+   "pos": "n.",
+   "def": "Brood of partridges",
+   "ur": "جھول - مرغ یا تیتر کے بچے -",
+   "ex": []
+  },
+  {
+   "w": "Covin",
+   "pron": "ko-vin",
+   "pos": "n.",
+   "def": "Conspiracy",
+   "ur": "کسی کو ضرر پہنچانے کے لیے دو یا زیادہ - سازش - آدمیوں میں عہد -",
+   "ex": []
+  },
+  {
+   "w": "Cow",
+   "pron": "kow",
+   "pos": "n.",
+   "def": "Female of domestic species",
+   "ur": "مادہ گاؤ - گائے - ہر قسم کے جانوروں کی مادہ - چنانچہ ہتھنی - گیندے اور وہیل کے لیے بھی -",
+   "ex": []
+  },
+  {
+   "w": "Cow",
+   "pron": "kow",
+   "pos": "v.t.",
+   "def": "Intimidate",
+   "ur": "مرعوب کرنا - خوف دلانا - ڈرانا -",
+   "ex": []
+  },
+  {
+   "w": "Coward",
+   "pron": "kow-ərd",
+   "pos": "adj. & n.",
+   "def": "Faint hearted",
+   "ur": "بھگوڑا - بزدل - نامرد - ڈرپوک - بزدل -",
+   "ex": []
+  },
+  {
+   "w": "Cowardliness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کم ہمتی - نامردی - بزدلی -",
+   "ex": []
+  },
+  {
+   "w": "Cowardly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "کم ہمتی سے - بزدلی سے -",
+   "ex": []
+  },
+  {
+   "w": "Cowardice",
+   "pron": "kow-ər-dis",
+   "pos": "n.",
+   "def": "Faint heartedness",
+   "ur": "کم ہمتی - نامردی - بزدلی - پیٹھا پن -",
+   "ex": []
+  },
+  {
+   "w": "Moral cowardice",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اخلاقی بزدلی - لعن طعن کا خوف - نامردی -",
+   "ex": []
+  },
+  {
+   "w": "Cower",
+   "pron": "kew-ər",
+   "pos": "v.t.",
+   "def": "Crouch",
+   "ur": "دبنا - جھکنا دبکنا - خوف سے جھک جانا -",
+   "ex": []
+  },
+  {
+   "w": "Cowl",
+   "pron": "kow-l",
+   "pos": "n.",
+   "def": "Monkshood",
+   "ur": "بیراگی ٹوپی یا لباس -",
+   "ex": []
+  },
+  {
+   "w": "Cox-comb",
+   "pron": "koks-kom",
+   "pos": "n.",
+   "def": "Conceited showy person",
+   "ur": "شیخی خور - اکڑ باز خاں - بانکا - چھیلا - نمود کا شوقین -",
+   "ex": []
+  },
+  {
+   "w": "Cox-swain",
+   "pron": "kok-swan",
+   "pos": "n.",
+   "def": "Helms man of boat",
+   "ur": "صدر ملاح جو کسی بڑے افسر کی غیر موجودگی میں جہاز کا ناخدا ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Coy",
+   "pron": "koi",
+   "pos": "adj.",
+   "def": "Modest",
+   "ur": "شرمگین - حیا دار - لاجونتی - شرمیلی - علیحدہ - تنہا -",
+   "ex": []
+  },
+  {
+   "w": "Coyly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "شرمیلے پن سے -",
+   "ex": []
+  },
+  {
+   "w": "Coyness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "حیا - لاج - شرمیلا پن -",
+   "ex": []
+  },
+  {
+   "w": "Cozen",
+   "pron": "kuz-n",
+   "pos": "v.t. & i.",
+   "def": "Cheat, defraud",
+   "ur": "ٹھگنا - چھلنا - دھوکا دینا - دغا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Crab",
+   "pron": "krab",
+   "pos": "n.",
+   "def": "Kinds of ten footed crustacean",
+   "ur": "کیکڑا - سرطان - برج سرطان - جنگلی سیب - ترش مزاج آدمی - وزن اٹھانے کی کل - کانٹا -",
+   "ex": []
+  },
+  {
+   "w": "Crab",
+   "pron": "krab",
+   "pos": "v.t. & i.",
+   "def": "Scratch",
+   "ur": "ذلیل کرنا - دھجیاں اڑانا - پنجے مارنا - نوچنا -",
+   "ex": []
+  },
+  {
+   "w": "Crabbed",
+   "pron": "krab-id",
+   "pos": "adj.",
+   "def": "Irritable",
+   "ur": "بد اخلاق - آوارہ - کمینہ - چڑچڑا -",
+   "ex": []
+  },
+  {
+   "w": "Crack",
+   "pron": "krak",
+   "pos": "n. & adj.",
+   "def": "Sharp noise, sudden blow",
+   "ur": "شگاف - کڑک - درز - بال - گرج - دھاکا - نئی خبر تازہ اخبار - کھلاڑی - ماہر - نقیب زن - زور کا - اعلیٰ - عمدہ -",
+   "ex": []
+  },
+  {
+   "w": "Crack brained",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پگلا - من چلا - مخبوط الحواس -",
+   "ex": []
+  },
+  {
+   "w": "In a crack",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فوراً - چشم زدن میں - آناً فاناً -",
+   "ex": []
+  },
+  {
+   "w": "Crack",
+   "pron": "krak",
+   "pos": "v.t. & i.",
+   "def": "Make sharp noise",
+   "ur": "چٹکانا - کڑکانا - کڑکنا - توڑنا پھوڑنا - شگاف ڈالنا - سن بلوغ میں آواز کا بھاری پڑ جانا - عزت کو نقصان پہنچنا -",
+   "ex": []
+  },
+  {
+   "w": "Crack a bottle",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پوری بوتل چڑھا جانا -",
+   "ex": []
+  },
+  {
+   "w": "Crack a joke",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مذاق کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Cracked",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سنکی - پگلا - مخبوط الحواس -",
+   "ex": []
+  },
+  {
+   "w": "Crack up",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تعریفیں کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Cracker",
+   "pron": "krak-er",
+   "pos": "n.",
+   "def": "Fire work",
+   "ur": "گپ - جھوٹ - خستہ سخت بسکٹ - گولا - پٹاخا - توڑنے والا - کڑکانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Crackle",
+   "pron": "krak-l",
+   "pos": "v.i. & n.",
+   "def": "Emit slight cracking sound",
+   "ur": "کڑکڑانا - چٹخنا - چٹخانا - چڑچڑانا - چڑچڑاہٹ -",
+   "ex": []
+  },
+  {
+   "w": "Crackling",
+   "pron": "krak-ling",
+   "pos": "n.",
+   "def": "Cracking sound",
+   "ur": "چڑچڑاہٹ - کیرارا پن - خستہ پن - چٹخ -",
+   "ex": []
+  },
+  {
+   "w": "Cracky",
+   "pron": "kra-ki",
+   "pos": "n.",
+   "def": "Full of cracks",
+   "ur": "باتونی - خبطی - پگلا - دڑاڑیں پڑا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Cradle",
+   "pron": "kra-dl",
+   "pos": "n. & v.t.",
+   "def": "Infants bed on rockers",
+   "ur": "جھولنا - جھولا - پالنا - گہوارہ - مہد - وہ مقام جہاں کسی چیز کی ابتدا ہوئی ہو - درانتی کی مونٹھ یا پھل - سنگ تراش کی چھینی - بچپن - پال پن - طفلی - گہوارے میں ڈالنا - جھولا ہلانا -",
+   "ex": []
+  },
+  {
+   "w": "Cradling",
+   "pron": "krad-ling",
+   "pos": "n.",
+   "def": "",
+   "ur": "چوکھٹا - لکڑی یا لوہے کی جال - پرورش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Craft",
+   "pron": "kraft",
+   "pos": "n.",
+   "def": "Skill, cunning",
+   "ur": "مکاری - استادی - ہوشیاری - کاریگری - ہنر مندی -",
+   "ex": []
+  },
+  {
+   "w": "Craftsmanship",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "استادی - کاریگری - دست کاری -",
+   "ex": []
+  },
+  {
+   "w": "Crafty",
+   "pron": "kraf-ti",
+   "pos": "adj.",
+   "def": "Wily",
+   "ur": "فریبی - مکار - دغا باز - عیار - چالاک -",
+   "ex": []
+  },
+  {
+   "w": "Craftiness",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فریب دہی - ہنر مندی - دغا بازی - عیاری - چالاکی - حرفت -",
+   "ex": []
+  },
+  {
+   "w": "Crag",
+   "pron": "krag",
+   "pos": "n.",
+   "def": "Steep rugged rock; Deposit of shell sand",
+   "ur": "ناہموار ٹیلا - کڑاڑے دار چٹان - آدمی کی گردن - کلا - بھیڑ کی گردن - زمین کے نیچے گھونگھوں کی مٹی کی تہہ -",
+   "ex": []
+  },
+  {
+   "w": "Cragged craggy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ناہموار گھاٹی -",
+   "ex": []
+  },
+  {
+   "w": "Cram",
+   "pron": "kram",
+   "pos": "v.t., i. & n.",
+   "def": "Force things down one's throat, fill overfull",
+   "ur": "بھرنا - لبا لب بھرنا - حرص سے کھانا - رٹنا - طوطے کی طرح رٹنا - بھیڑ - جھوٹ -",
+   "ex": []
+  },
+  {
+   "w": "Crambo",
+   "pron": "kram-bo",
+   "pos": "n.",
+   "def": "Game of rhyme",
+   "ur": "بیت بازی کا کھیل - قافیہ پیمائی - تک بندی -",
+   "ex": []
+  },
+  {
+   "w": "Crammer",
+   "pron": "kra-mer",
+   "pos": "n.",
+   "def": "One who crams",
+   "ur": "رٹو - رٹنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Cramming",
+   "pron": "kram-ing",
+   "pos": "n.",
+   "def": "Repeating verbally",
+   "ur": "ازبر یاد کرنا - رٹائی -",
+   "ex": []
+  },
+  {
+   "w": "Cramp",
+   "pron": "kramp",
+   "pos": "n.",
+   "def": "Strain of muscles; Metal bar with bent ends",
+   "ur": "عضلات کی اینٹھن - رگ چڑھنا - اکڑاؤ - اوڑا - روک - قید - اڑوار - آڑ - مڑی ہوئی سلاخیں - تختوں کو ملانے اور دبانے کا اوزار -",
+   "ex": []
+  },
+  {
+   "w": "Cramp",
+   "pron": "kramp",
+   "pos": "adj.",
+   "def": "Hard to make out",
+   "ur": "ایسا خط جو پڑھا نہ جائے - بد خط - پیچیدہ - مشکل سے سمجھ میں آنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Cramp",
+   "pron": "kramp",
+   "pos": "v.t.",
+   "def": "Confine narrowly",
+   "ur": "اینٹھنا - اڑانا - باز رکھنا - روکنا -",
+   "ex": []
+  },
+  {
+   "w": "Crane",
+   "pron": "krān",
+   "pos": "n.",
+   "def": "Large wading bird",
+   "ur": "کرکول - کنگ - سارس - لق لق - وزن اٹھانے کا آلہ - جرثقیل -",
+   "ex": []
+  },
+  {
+   "w": "Crane",
+   "pron": "krān",
+   "pos": "v.t. & i.",
+   "def": "Move with crane",
+   "ur": "دمکھ سے کام لینا - جرثقیل سے وزن اٹھانا - سارس کی طرح گردن آگے کو کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Craniology",
+   "pron": "krāni-ələ-ji",
+   "pos": "n.",
+   "def": "Science of brain and skull",
+   "ur": "سر یا دماغ کی ساخت کا علم -",
+   "ex": []
+  },
+  {
+   "w": "Cranium",
+   "pron": "krā-ni-əm",
+   "pos": "n.",
+   "def": "Bones enclosing the brain",
+   "ur": "کھوپڑی - کاسہ سر - کھوپڑی -",
    "ex": []
   }
  ],
