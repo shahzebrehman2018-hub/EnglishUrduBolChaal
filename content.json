@@ -1,5 +1,5 @@
 {
- "version": 324,
+ "version": 325,
  "sections": [
   {
    "id": "asbaq",
@@ -839159,6 +839159,6432 @@
    "pron": "",
    "pos": "n.f. (H)",
    "def": "A lane; an alley.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گلی کوچہ",
+   "roman": "galī kūchah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A narrow lane; lanes and alleys.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گلی گلی",
+   "roman": "galī galī",
+   "pron": "",
+   "pos": "adv.",
+   "def": "From street to street; from lane to lane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گلیاں چھاننا",
+   "roman": "galyān chhānnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To wander about from lane to lane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گلی",
+   "roman": "gullī, gillī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A span; a cob of Indian corn; a wooden plaything, played with a stick.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گلی ڈنڈا",
+   "roman": "gullī ḍaṅḍā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Kit-cat; the game of tip-cat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گلی ڈنڈا کھیلنا",
+   "roman": "gullī ḍaṅḍā khelnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To play at tip-cat; to idle away one's time.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گلیم",
+   "roman": "gilīm",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A blanket; a woollen cloth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم",
+   "roman": "gum",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Lost; missing; wanting; distracted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم راہ",
+   "roman": "gum rāh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Astray; lost; abandoned; erring; wandering; wicked; depraved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم راہ کرنا",
+   "roman": "gum rāh karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lead astray; to ruin; to mislead; to seduce; to bewilder; to lose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم راہ ہونا",
+   "roman": "gum rāh honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose one's way; to go astray; to apostatise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم راہی",
+   "roman": "gum rāhī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Erring; deviation; seduction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم سم",
+   "roman": "gum sum",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Still; silent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم شدہ",
+   "roman": "gum shudah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Lost; missing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم کرنا",
+   "roman": "gum karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose; to hide.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم کردہ راہ",
+   "roman": "gum kardah rāh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One who has lost his way; one who is led astray.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم گشتہ",
+   "roman": "gum gashtah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Lost; wandering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم نام",
+   "roman": "gum nām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Obscure; anonymous; nameless; wanting name; unknown; ignoble; inglorious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گم ہونا",
+   "roman": "gum honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get lost.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گماشتہ",
+   "roman": "gumāshtah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "An agent, a factor; a manager; a representative.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گمان",
+   "roman": "gumān",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Doubt; supposition; conjecture; pride; opinion; fancy; notion; imagination; suspicion; distrust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گمان کرنا",
+   "roman": "gumān karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To suppose; to doubt; to suspect; to imagine; to fancy; to show pride; to be conceited.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گمبھیر",
+   "roman": "gambhīr",
+   "pron": "",
+   "pos": "adj. (S)",
+   "def": "Deep; unfathomed; prudent; thoughtful; serious; sedate; grave. n.m. A kind of ulcer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گملا",
+   "roman": "gamlā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A flower pot; a sort of a large deep pan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گن",
+   "roman": "gun",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Quality; attribute; merit; skill; understanding; virtue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گن گانا",
+   "roman": "gun gānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To praise; to applaud; to sing the virtues or excellent qualities (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گن ماننا",
+   "roman": "gun mānnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be grateful (for); to acknowledge a favour or benefit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گن وان",
+   "roman": "gun wān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Skilful; accomplished.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنا",
+   "roman": "gunā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Times; fold (used in comps. as, سو گنا sau gunā, a hundred fold).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنا",
+   "roman": "gannā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Sugar-cane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنے کی پھاندی",
+   "roman": "ganne kī phāndī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A bundle of sugar-cane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنانا",
+   "roman": "ginānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "See گنوانا ginwānā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گناہ",
+   "roman": "gunāh",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A fault; crime; sin; guilt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گناہ بخشنا",
+   "roman": "gunāh bakhshnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To forgive sins; to pardon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گناہ بے لذت",
+   "roman": "gunāh-ĕ be lazzat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A sin from which no pleasure is drawn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گناہ صغیرہ",
+   "roman": "gunāh-ĕ saghīrah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A small sin; a pardonable sin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گناہ کبیرہ",
+   "roman": "gunāh-ĕ kabīrah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A grievous sin or offence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گناہ کرنا",
+   "roman": "gunāh karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To commit a sin; to sin; to offend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گناہ گار",
+   "roman": "gunāh gār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A sinner; a criminal; a culprit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گناہ گار ٹھہرانا",
+   "roman": "gunāh gār ṭhahrānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To condemn; to hold guilty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گناہ گاری",
+   "roman": "gunāh gārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sinfulness; guiltiness; loss; mulct; fine; penalty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنبد",
+   "roman": "gumbad",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A dome; an arch; a vault; a cupola; a tower.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنبد دار",
+   "roman": "gumbad dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Domed; vaulted; arched.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنبد کی آواز",
+   "roman": "gumbad kī āwāz",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Echo of a dome; requittal; redounding of one's evil deeds on himself.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنت",
+   "roman": "gint",
+   "pron": "",
+   "pos": "n.f. (S)",
+   "def": "The science of arithmetic; counting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنتی",
+   "roman": "gintī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Numbering; reckoning; counting; computing; muster; muster-roll; the first or the last day of a month.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنتی کے",
+   "roman": "gintī ke",
+   "pron": "",
+   "pos": "adj.",
+   "def": "That can be counted; few.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنتی گنوانا",
+   "roman": "gintī ginwānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a false return.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنتی میں لانا",
+   "roman": "gintī meṅ lānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To count; to reckon; to take into account; to care for.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنٹھیا، گٹھیا",
+   "roman": "gaṅṭhiyā, gaṭhiyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Rheumatism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنج",
+   "roman": "gaṅj",
+   "pron": "",
+   "pos": "n.m. (P & H)",
+   "def": "A granary; heap; mart; market; treasure; treasury. Baldness; bald-headedness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنج بخش",
+   "roman": "gaṅj bakhsh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Wealth-bestowing; very generous; liberal; profuse; extravagant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنج شائگان",
+   "roman": "gaṅj-ĕ shā'igān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A big treasury; a thing worthy of presentation to kings.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنج شہیداں",
+   "roman": "gaṅj-ĕ shahīdān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The burial place of martyrs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنج قارون",
+   "roman": "gaṅj-ĕ qārūn",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The wealth of Croesus; countless riches.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنجا",
+   "roman": "gaṅjā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A bald man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنجان",
+   "roman": "guṅjan",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Thick; compact; dense.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنجانی",
+   "roman": "guṅjānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Thickness; denseness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنجائش",
+   "roman": "guṅjā'ish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Capacity; room; gain; profit; revenue capacity of a village.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنجفہ",
+   "roman": "gaṅjifah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A pack of cards; a game of cards.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنجفہ باز",
+   "roman": "gaṅjifah bāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A card player; a trickster; a cheat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنجلک",
+   "roman": "guṅjulak",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A crease; a knot; complication.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنجور، گنج ور",
+   "roman": "ganjūr, ganj-war",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Treasurer; the owner of a treasure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنجی",
+   "roman": "gaṅjī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A bald woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنجینہ",
+   "roman": "gaṅjīnah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A treasure; a magazine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گند",
+   "roman": "gaṅd",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Stink; filth; odour; smell.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گند اچھالنا",
+   "roman": "gaṅd uchhālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To abuse; to use bad language.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گند کٹنا",
+   "roman": "gaṅd kaṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get rid of trouble; to get relief.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندک، گندھک",
+   "roman": "gaṅdak, gandhak",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Sulphur; brimstone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندک کا تیل",
+   "roman": "gandak kā tel",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Sulphuric acid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندگی",
+   "roman": "gaṅdagī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Stink; odour; rottenness; putrifaction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندگی پھیلانا",
+   "roman": "gaṅdagī phailānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To scatter filth; to use bad language; to make a place dirty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندم",
+   "roman": "gaṅdum",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Wheat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندم از گندم بروید جو ز جو",
+   "roman": "gaṅdum az gaṅdum baroyad, jau zi jau",
+   "pron": "",
+   "pos": "prov.",
+   "def": "As you sow so shall you reap; the son takes after the father.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندم گوں",
+   "roman": "gaṅdum gūṅ",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Wheat coloured; brown; dark brown; tanny.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندم نما جو فروش",
+   "roman": "gaṅdum numā jau farosh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A cheat; a hypocrite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندمی",
+   "roman": "gaṅdumī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Brownish; of wheat colour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندنا",
+   "roman": "gaṅdnā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A leek; allium porrum; a shrub of wild growth resembling garlic.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندہ",
+   "roman": "gaṅdah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Fetid; stinking; rotting; putrid; filthy; dirty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندہ بروزہ",
+   "roman": "gaṅdah birozah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A gum obtained from the pine tree; rosin or resin; a kind of ointment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندہ دہن",
+   "roman": "gandah dahan",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Having a stinking breath.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندھار",
+   "roman": "gaṅdhār",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "The name of a musical mode.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندھرب",
+   "roman": "gaṅdharb",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "A celestial musician; a singer; a kind of bird; a beautiful lady; a sweet melody.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندھرب بیاہ",
+   "roman": "gaṅdharb biyāh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A marriage performed without the usual ceremonies.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندھنا",
+   "roman": "guṅdhnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be kneaded; to be plaited.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندھوانا",
+   "roman": "guṅdhwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to knead; to cause to plait; to cause to bread.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندھی",
+   "roman": "gaṅdhī",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A perfumer; a green bug.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گندی",
+   "roman": "gaṅdī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Dirty (woman), stinking; filthy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنڈا",
+   "roman": "guṅḍā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A rogue; a rascal; a scoundrel; a black-guard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنڈا",
+   "roman": "gaṇḍā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Knotted string tied round the neck as a charm; a ring; a circle; a kind of horse-collar; the number four; four کوڑی kauṛī; four pices.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنڈاسا",
+   "roman": "gaṇḍāsā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A sort of an axe; a pole axe; a chopper; a battle-axe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنڈی",
+   "roman": "gaṇḍī",
+   "pron": "",
+   "pos": "",
+   "def": "See گانڈو gāṅḍū.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنڈیری",
+   "roman": "gaṇḍerī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Sugar-cane cut into small pieces; cut sugar-cane or its knots.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگ",
+   "roman": "gung",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Dumb; mute; silent. n.f. Muteness; dumbness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگ، گنگا",
+   "roman": "gaṅg, gaṅgā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A river; a stream; name of a river in India; the Ganges.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگا اشنان",
+   "roman": "gaṅgā ashnān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Bathing in the Ganges.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگا جل",
+   "roman": "gaṅgā jal",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Water of the Ganges; holy water.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگا جلی",
+   "roman": "gaṅgā jalī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A vessel in which the Ganges water is kept.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگا جلی اٹھانا",
+   "roman": "gaṅgā jalī uṭhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To swear by the holy water of the Ganges.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگا جمنی",
+   "roman": "gaṅgā jamnī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Mixed; made of gold and silver; made of brass and copper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگا جمنی دال",
+   "roman": "gaṅgā jamnī dāl",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A dish of two pulses mixed together.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگا ماتا",
+   "roman": "gaṅgā mātā",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Holy mother Ganges.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگا نہانا",
+   "roman": "gaṅgā nahānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be freed from sin or liability.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگا شلغم",
+   "roman": "gaṅgā shalgham",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Large turnips grown on the Ganges.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگنا",
+   "roman": "guṅgunā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Milk warm; tepid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگنانا",
+   "roman": "guṅgunānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To hum; to sing softly; to mumble; to murmur; to snuffle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنگناہٹ",
+   "roman": "guṅgunāhaṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A nasal sound; a hum.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گن گن کر",
+   "roman": "gin gin kar",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Counting one by one; with difficulty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گن گن کر دن کاٹنا",
+   "roman": "gin gin kar din kāṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pass one's days with great difficulty; to live a hard life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گن گن کر قدم رکھنا",
+   "roman": "gin gin kar qadam rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To move very cautiously and slowly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گننا",
+   "roman": "ginnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To count; to calculate; to reckon; to compute; to multiply.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گننا",
+   "roman": "gunna",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To put in practice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنوار",
+   "roman": "gaṅwār",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A countryman; a villager; boor; clown; churl; rustic; peasant; low-bred; ignorant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنوار پن",
+   "roman": "gaṅwār pan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Rudeness; rusticity; stupidity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنوار کا لٹھ",
+   "roman": "gaṅwār kā lath",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A fool; an arrant fool.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنوارو",
+   "roman": "ganwārū",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Rude; rustic.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنواری",
+   "roman": "gaṅwārī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A country woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنوانا",
+   "roman": "gaṅwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To lose; to throw away; to get rid of; to discharge; to spend in vain; to waste; to squander; to trifle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنوانا",
+   "roman": "ginwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to count; to cause to reckon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنہ",
+   "roman": "gunah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "(contraction of گناہ gunāh) sin; crime; guilt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنی",
+   "roman": "gunī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Virtuous; meritorious; accomplished; skilful; talented.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گنیا",
+   "roman": "gunya",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A mason's or carpenter's square; a tri-square; the multiplicand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گو",
+   "roman": "gū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Excrement; filth; ordure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گو اچھالنا",
+   "roman": "gū uchhālna",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bring disgrace upon oneself.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گو کرنا",
+   "roman": "gū karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To dirty; to spoil.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گو کھانا",
+   "roman": "gū khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To eat filth; to do a bad or shameful act; to tell a lie; to be addicted to bribery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گو موت کرنا",
+   "roman": "gū mūt karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To nurse a child.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گو",
+   "roman": "go",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Saying; telling; relating; (used in comps. as قصہ گو qiṣṣah go, a tale-teller). conj. In spite of; notwithstanding that.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گو کہ",
+   "roman": "go keh",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Although; as if; however.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گو مگو",
+   "roman": "go mago",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Hesitation; reluctance; unwillingness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوار",
+   "roman": "gawar",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Pleasing; agreeable, (in comps. as خوشگوار khūshgawar, agreeable; نا گوار nā gawar, disagreeable; unpleasant).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوار",
+   "roman": "gawār",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of Indian corn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوارا",
+   "roman": "gawara",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Palatable; digestible; agreeable; pleasant; acceptable; tasty; nice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوارا کرنا",
+   "roman": "gāwara karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bear; to tolerate; to endure; to digest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوالا",
+   "roman": "gwāla",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A cowherd; a milkman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوالن",
+   "roman": "gwlān",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A female cowherd; a milkmaid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوانا",
+   "roman": "gawana",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to sing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہ",
+   "roman": "gawah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A witness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہ بنانا",
+   "roman": "gawāh banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To name a person as a witness; to forge evidence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہ تعلیمی",
+   "roman": "gawāh-ĕ ta'līmī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A tutored witness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہ چشم دید",
+   "roman": "gawah-ĕ chashm dīd",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An eye-witness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہ حاشیہ",
+   "roman": "gawāh-ĕ ḥāshiyah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An attesting witness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہ سماعی",
+   "roman": "gawāh-ĕ samā'ī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A hearsay witness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہ کرنا",
+   "roman": "gawāh karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make one a witness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہ مدعی",
+   "roman": "gawāh-ĕ mudda'ī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Witness for the prosecution.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہ مدعی علیہ",
+   "roman": "gawāh-ĕ mudd'ā-'alaih",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Witness for the defence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہی",
+   "roman": "gawāhī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Evidence; testimony.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گواہی دینا",
+   "roman": "gawāhī denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bear testimony; to give evidence; to depose; to witness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوبر",
+   "roman": "gobar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Cow-dung.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوبری",
+   "roman": "gobrī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Plaster made with cow-dung.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوبری کرنا",
+   "roman": "gobrī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To plaster a wall or floor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوبھی",
+   "roman": "gobhī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A cauliflower; a cabbage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوپال",
+   "roman": "gopāl",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A cowherd; a dairyman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوپیا، گوپھن",
+   "roman": "gopiyā, gophan",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A sling used for throwing stones to drive away the birds; a catapult.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوپی",
+   "roman": "gopī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A milkmaid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوت، گوتر",
+   "roman": "got, gotar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Parentage; lineage; race; pedigree; stock of a family; subdivision of a tribe or caste; tribe; population.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوتھنا",
+   "roman": "gūthnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To plait; to thread; to string; to stitch; to spit or put on a spit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوتی",
+   "roman": "gotī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "One of the same stock or family; a relative.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گٹ",
+   "roman": "guṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The hem of a garment; a counter; piece or man at chess, etc.; feast; entertainment; a company; a village.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوٹا",
+   "roman": "goṭā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Gold or silver lace; a narrow fillet or brocade.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوجر",
+   "roman": "gūjar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A cowherd; a dairyman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوجرا",
+   "roman": "gojrā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A mixture of wheat and barley.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوجری، گجری",
+   "roman": "gujrī, gūjrī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The wife of a گوجر gūjar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوچنی",
+   "roman": "gochnī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A field of wheat and gram sown together; a mixture of wheat and gram.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گود",
+   "roman": "god",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The lap; embrace; adoption; a present made to the bride at different ceremonies.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گود بھری",
+   "roman": "god bharī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Blessed with a child in arms.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گود بھرنا",
+   "roman": "god bharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give presents to a bride.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گود دینا",
+   "roman": "god denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give one's child to another to adopt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گود کھلانا",
+   "roman": "god khilānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To carry in one's arms a child; to be the mother of a child; to nurse or bring up a child.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گود لینا",
+   "roman": "god lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To adopt (a child).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گود میں بیٹھنا",
+   "roman": "god meṅ baiṭhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To leap into one's arms.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گودا",
+   "roman": "gūdā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Brain; kernel; marrow; pith; crumb (of a loaf); gist; substance; pop; pulp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گودے کی ہڈی",
+   "roman": "gūde kī haḍḍī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Marrow bone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گودام",
+   "roman": "gudām",
+   "pron": "",
+   "pos": "n.m. (corr. from the English)",
+   "def": "Godown; storehouse; warehouse; a heap.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گودڑ",
+   "roman": "gūdaṛ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Old tattered clothes; rags; rubbish; old cotton; a kind of patched covering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گودڑی",
+   "roman": "godaṛī",
+   "pron": "",
+   "pos": "",
+   "def": "See گدڑی gudṛī.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گودی",
+   "roman": "godī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Lap; bosom; embrace; pier; wharf.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گور",
+   "roman": "gŏr",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A tomb; grave.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گور غریباں",
+   "roman": "gor-ĕ gharībān",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Burial ground for strangers and the poor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گور کا منہ جھانک کر آنا",
+   "roman": "gor kā muṅh jhāṅk kar ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To recover from a very serious illness; to escape from the jaws of death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گور کن",
+   "roman": "gor kan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A grave digger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گور و کفن",
+   "roman": "gor-ŏ kafan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Funeral ceremonies; obsequies.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بے گور",
+   "roman": "be gor",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unintered; unburied; graveless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "در گور کرنا",
+   "roman": "dar gor karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To inter one; to entomb; to bury a person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گور خر",
+   "roman": "gor khar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A wild ass; a zebra.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گورستان",
+   "roman": "gorristān",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Graveyard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گورا",
+   "roman": "gorā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Fair; white complexioned; beautiful. n.m. A European soldier; a European.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گورا چٹا",
+   "roman": "gorā chittā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Handsome; beautiful; red and white.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گورادہ",
+   "roman": "gorādih",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Land surrounding a village.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گورکھ دھندہ",
+   "roman": "gorakhdhandā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A puzzle-lock; distraction; alarm; disquietude.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گورو",
+   "roman": "gorū",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "See گرو gurū.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوری",
+   "roman": "gaurī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A musical mode.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوری",
+   "roman": "gorī",
+   "pron": "",
+   "pos": "adj. & n.f. (H)",
+   "def": "White; a beautiful woman; a beauty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوریا",
+   "roman": "goryā, gorayyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A kind of bird.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوڑنا",
+   "roman": "goṛnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To dig; to scrape; to excavate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوز",
+   "roman": "goz",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A fart; flatus; breaking of wind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوزِ شتر سمجھنا",
+   "roman": "goz-ĕ shutr samajhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To disregard; to treat lightly; to set at naught.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوز مارنا",
+   "roman": "goz mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fart; to break wind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوسالا",
+   "roman": "gausālā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A cowshed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوسالہ",
+   "roman": "gosālah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A calf.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوسائیں",
+   "roman": "gosā'īṅ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A holy person; a devotee; a cowherd.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوسفند، گوسپند",
+   "roman": "gosfand, gospand",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A sheep; a goat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوش",
+   "roman": "gosh",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "The ear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوش بر آواز ہونا",
+   "roman": "gosh bar āwāz honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be in a state of expectancy; to be expecting some news.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوش گزار کرنا",
+   "roman": "gosh guzar karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To inform; to report; to bring to notice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوش گزار ہونا",
+   "roman": "gosh guzār honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be informed, to be heard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوش مالی",
+   "roman": "gosh mālī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Pulling or twisting the ears; chastisement; rebuke.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشت",
+   "roman": "gosht",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Meat; flesh.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشت خور",
+   "roman": "gosht khor",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Carnivorous; flesh-eating.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشت سے ناخن جدا ہونا",
+   "roman": "gosht se nākhūn judā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give up near relatives; to disown relatives.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشت کا لوتھڑا",
+   "roman": "gosht kā lothṛā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A lump of flesh; a fat man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشت ناخن ہونا",
+   "roman": "gosht nākhun honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be intimate friends; to be on very good terms.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوش وارہ",
+   "roman": "gosh wārah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "An earring; an embroidered cloth worn in the turban; an abstract of an account; heading of a register or table.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشہ",
+   "roman": "goshah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A corner; an angle; a closet; cell; retirement; privacy; side; the end; horn (of a bow).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشہ دار",
+   "roman": "goshah dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Angular; having corners.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشۂ چشم",
+   "roman": "goshah-ĕ chashm",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The corner of the eye.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشۂ عافیت",
+   "roman": "goshah-ĕ 'āfiyyat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A secluded corner, a corner of comfort; a refuge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشۂ کمان",
+   "roman": "goshah-ĕ kamān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The horn of the bow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشہ گزین",
+   "roman": "goshah guzīn",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fond of retirement; seclusion minded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشہ گیر",
+   "roman": "goshah gīr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Retired; secluded; a hermit; recluse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشہ گیری",
+   "roman": "goshah gīrī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Retirement; life of a hermit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشہ نشین",
+   "roman": "goshah nashīn",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Retired; solitary; recluse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوشہ نشینی",
+   "roman": "goshah nashīnī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A life of seclusion and retirement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوکھرو",
+   "roman": "gokhrū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A prickly shrub; a thorn; corn; narrow twisted silver or gold lace; fretted lace; a pendant; an earring; bells tied round the ankle; an ornament for the wrist; a joint; an iron crow's feet thrown on the ground to check advance of cavalry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوگرد",
+   "roman": "gūgird",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Sulphur; brimstone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوگردِ احمر",
+   "roman": "gūgird-ĕ aḥmar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Red sulphur, philosopher's stone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوگل",
+   "roman": "gūgal",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Name of a gum; a fragrant gum-resin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گول",
+   "roman": "gol",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Round; circular; ring-shaped; globular; vague; indefinite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گول بات",
+   "roman": "gol bāt",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A vague or ambiguous expression; an entangled or doubtful matter; a vague speech.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گول سا",
+   "roman": "gol sā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Roundish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گول گول، گول مول",
+   "roman": "gol gol, gol mol",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Dubious; vague; round; roundish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گول مول کہنا",
+   "roman": "gol mol kahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be vague in speech; double-meaning talk.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گول مال",
+   "roman": "gol māl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Embezzlement; confusion; mess.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گول مال کرنا",
+   "roman": "gol māl karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To mince matters; to make a mess (of); to embezzle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولا",
+   "roman": "golā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A large ball; a cannon ball; a bomb; a cocoanut; the curb of a well; a round beam; colic; a swelling; a large jar of earth for grain; a pier.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولا انداز",
+   "roman": "golā andāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A bombardier; a cannonader; a gunner.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولا چلانا",
+   "roman": "golā chalānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cannonade; to bombard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولا مارنا",
+   "roman": "golā mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cannonade.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولائی",
+   "roman": "golā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Roundness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولر",
+   "roman": "gūlar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A wild fig; a pad (of cotton).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولک",
+   "roman": "golak",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "See گلک gullak.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولی",
+   "roman": "golī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A bullet; a ball; a marble; a pill; a globule; a gun shot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولی چلانا",
+   "roman": "golī chalānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To charge a gun; to fire a gun.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولی لگنا",
+   "roman": "golī lagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be shot; to be struck by a bullet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولی مارنا",
+   "roman": "golī mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To shoot one down.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گولیاں کھیلنا",
+   "roman": "goliyāṅ khelnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To play marble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گومڑا",
+   "roman": "gomṛā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A boil; a swelling; a hump.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گومڑا پڑنا",
+   "roman": "gomṛā paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have a swelling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گون",
+   "roman": "gūṅ",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Colour; tint; kind; species; mode (used in comps. as in دگر گون digar gūṅ, of another colour; or گلگوں gulgūṅ, rose-colour).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گون",
+   "roman": "gaun",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Want; need; advantage; occasion; opportunity; benefit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گون کا یار",
+   "roman": "gaun kā yār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A self-interested or selfish person; a time-server.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گون نکالنا",
+   "roman": "gaun nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To attain one's end; to serve one's purpose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گونا",
+   "roman": "gaunā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Bringing home a bride; consummation of the marriage; happiness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گونا گون",
+   "roman": "gūnā gūṅ",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Of various colours; varied.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گونٹھنا",
+   "roman": "gūṅthnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "See گوتھنا gūthnā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گونج",
+   "roman": "gūṅj",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Echo; resounding; hollow sound; roar; clasp; buzzing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گونجنا",
+   "roman": "gūṅjnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To echo; to roar; to resound; to clasp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوند",
+   "roman": "goṅd",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Gum; gum arabic; a kind of sweetmeat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوند دانی",
+   "roman": "goṅd dānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Gum pot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوندھنا",
+   "roman": "gūṅdhnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To knead; to braid; to weave; to plait.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوندی، گوندنی",
+   "roman": "goṅdī, goṅdnī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The name of a tree and of its fruit resembling small gummy berry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گونگا، گونگی",
+   "roman": "gūṅgā, gūṅgī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Dumb; mute.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گونہ",
+   "roman": "gūnah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Colour; species; form; kind; sort.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوہ",
+   "roman": "goh",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A lizard; an iguana; the Gangetic alligator.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوہر",
+   "roman": "gauhar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A pearl; a gem; a jewel; lustre of a gem or sword; essence; hidden virtue; nature; substance; descent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوہر افشاں",
+   "roman": "gauhar afshāṅ",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Scattering pearls; eloquent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوہر بار",
+   "roman": "gauhar bār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Raining pearls or gems.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوہر سنج، شناس",
+   "roman": "gauhar saṅj, shanās",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Weighing or examining pearls.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوئندہ",
+   "roman": "go'indah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A speaker; an informer; a spy; an approver.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوئی",
+   "roman": "go'ī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Speaking; telling; (in comp. as عیب گوئی 'aib go'ī, fault-finding).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوئے",
+   "roman": "goe",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A ball.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوئے چوگان",
+   "roman": "goe chaugān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A game of polo; the ball and the stick.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوئے سبقت لے جانا",
+   "roman": "goe sabqat le jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To excel; to surpass.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گوئیاں",
+   "roman": "gūiyāṅ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A partner at a game; a woman's female friend; a playmate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گویا",
+   "roman": "goyā",
+   "pron": "",
+   "pos": "adv.",
+   "def": "As if; through; as it were.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گویا",
+   "roman": "goyā",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Speaking; eloquent; conversible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گویا",
+   "roman": "gawayyā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A singer; a minstrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گویائی",
+   "roman": "goyā'ī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Eloquence; power of speech; command of a language.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہ",
+   "roman": "gah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "(Contraction of گاہ gāh). Time; one time; place.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھات",
+   "roman": "ghāt",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Aim; design; snare; ambuscade; ambush; opportune moment; opportunity; enmity; treachery; slaughter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھات تاکنا",
+   "roman": "ghāt tāknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To watch an opportunity (for); to look for an opportune moment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھات چلانا",
+   "roman": "ghāt chalānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To play a trick; to attack; to take unawares.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھات میں بیٹھنا",
+   "roman": "ghāt meṅ baiṭhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To waylay; to lurk; to lie in ambush.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاتک",
+   "roman": "ghatak",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Murderous; cruel; evil; mischievous; injurious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاتی، گھاتیا",
+   "roman": "ghātī, ghātiyā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Intent on taking one's life; deceitful; treacherous; larking.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاٹ",
+   "roman": "ghāṭ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A landing place; a quay; wharf; ferry; ford; bathing place on a river side; a place for washing clothes on the bank of a river; the curve in the blade of a sword; a bride's skirt; loss; want.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاٹ گھاٹ کا پانی پینا",
+   "roman": "ghāṭ ghāṭ kā pānī pīnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To see the world; to acquire wide experience; to be very much experienced.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاٹ مارنا",
+   "roman": "ghāṭ mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To smuggle dutiable goods.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاٹ مانجھی",
+   "roman": "ghāṭ māṅjhī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A ferry man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاٹا",
+   "roman": "ghāṭā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Loss; deficiency; scarcity; reduction; damages; abatement; acclivity; ascent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاٹا اٹھانا، پڑنا",
+   "roman": "ghāṭā uṭhānā, paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To suffer a loss; to fall in a venture.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاٹی",
+   "roman": "ghāṭī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A mountain pass; a valley; a strait; a ravine; a custom-house holding vocal cords.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاس",
+   "roman": "ghās",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Grass; straw; fodder; hay.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاس پات",
+   "roman": "ghās pāt",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Greens; sweepings.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاس پھوس",
+   "roman": "ghās phūs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Straw; weeds.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاس کاٹنا",
+   "roman": "ghās kāṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cut grass; to do a thing haphazardly or hurriedly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاس کھانا",
+   "roman": "ghās khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To graze; to eat hemp; to become mad; to lose one's wits or senses.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاس کھودنا",
+   "roman": "ghās khodnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cut grass.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاگ",
+   "roman": "ghāg",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Old; aged; experienced; sly; wily; shrewd; knowing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاگھرا",
+   "roman": "ghāghrā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A petticoat; a gown; a pigeon; the name of a river.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاگھرا پلٹن",
+   "roman": "ghāghrā palṭan",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Kilted soldiers; Highland regiment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاگھس",
+   "roman": "ghāghas",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of large fowl.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھامڑ",
+   "roman": "ghāmaṛ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Simple; foolish; dull; artless; blockhead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھان",
+   "roman": "ghān",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A batch; as much as is thrown at one time into a mill or frying pan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھان اتارنا",
+   "roman": "ghān utārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take out of a frying pan; to make ready.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھان ڈالنا",
+   "roman": "ghān ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To throw into a frying pan; to begin to fry or grind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھانی",
+   "roman": "ghānī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "An oil press, a sugar mill, a sugarcane press; quantity to be ground or pressed at one time.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاؤ",
+   "roman": "ghā'o",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Wound; sore; cut.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاؤ بھرنا",
+   "roman": "ghā'o bharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To heal (a sore or a wound).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاؤ کرنا",
+   "roman": "ghā'o karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To inflict a wound; to wound one's feelings; to give a cut.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاؤ کھانا",
+   "roman": "ghā'o khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be wounded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھاؤ گھپ",
+   "roman": "ghāo ghap",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Addicted to swallowing; living from hand to mouth; a spendthrift.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھائی",
+   "roman": "gha'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Cudgelling; stratagem; fraud; a show fight with a sword; the angle between the branch and trunk of a tree; space of the root of the branch; the space at the angle or enclosed space at the junction of two fingers or toes; a hole of an oven; a blow with a cudgel; a set of five.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھایل",
+   "roman": "ghā'yal",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Wounded; hurt; smitten with love.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھایل کرنا",
+   "roman": "ghā'yal karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To inflict a wound; to smite with love.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھبرانا",
+   "roman": "ghabrānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be confounded; to be confused; to agitate; to be embarrassed; to perplex; to confound.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھبراہٹ",
+   "roman": "ghabrāhaṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Perplexity; agitation; consternation; bewilderment; confusion; alarm; perturbation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھپ",
+   "roman": "ghup",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Dark; hidden.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھپ اندھیرا",
+   "roman": "ghup andherā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Pitch dark.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھپلا",
+   "roman": "ghaplā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Confusion; mess; disorder; jumble; error; complication; entanglement; duplicity; discrepancy (in accounts); unlawful attachment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھپلا پڑنا",
+   "roman": "ghaplā paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be thrown into confusion or disorder; occurrence of a mistake in accounts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھپلا ڈالنا",
+   "roman": "ghaplā ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a mess of; to confuse matters.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھپنا",
+   "roman": "ghupnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be pierced.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹا",
+   "roman": "ghaṭā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Cloudiness; gathering of clouds; dense black clouds; crowds; multitude; troops.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹا آنا، اٹھنا، امنڈنا، ہونا",
+   "roman": "ghaṭā ānā, uṭhnā, umaṅḍnā, honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Gathering of black clouds in the horizon; to be overcast with black clouds; to be cloudy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹا چھانا",
+   "roman": "ghaṭā chhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Lowering of clouds; over-spreading of the black clouds.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹا ٹوپ",
+   "roman": "ghaṭā ṭop",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Covering of a پالکی pālki or carriage. adj. Pitch dark.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹانا",
+   "roman": "ghaṭānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To decrease; to subtract; to lessen; to diminish; to reduce; to alloy; to lower; to degrade; to abate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹاؤ",
+   "roman": "ghaṭā'o",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Deficiency; reduction; depreciation; falling; lowering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹاؤ بڑھاؤ",
+   "roman": "ghaṭā'o baṛhā'o",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Decrease and increase; rise and fall; excess and deficiency; fluctuation; involution and evolution (in mlg.).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹنا",
+   "roman": "ghuṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be powdered; to be well-rubbed; to be polished; to be suffocated; to be engaged in talking; to be close friends; to be clean shaved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹنا",
+   "roman": "ghuṭna",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The knee.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹنوں میں سر دے لینا",
+   "roman": "ghuṭnoṅ meṅ sir de lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To hang down one's head with shame or grief.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹنوں چلنا",
+   "roman": "ghuṭnoṅ chalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To crawl on one's knees.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹنے سے لگے بیٹھے رہنا",
+   "roman": "ghuṭne se lage baiṭhe rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be tied to another's apronstrings.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹنا",
+   "roman": "ghaṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To abate; to decrease; to lessen; to dwindle; to subside; to become depressed; to be compressed; to decline.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹوانا",
+   "roman": "ghuṭwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To shave clean; to cause to polish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹی",
+   "roman": "ghuṭṭī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A kind of medicine given to the newly-born infants just after their birth to clear the maconium.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹی میں پڑنا",
+   "roman": "ghuṭṭī meṅ paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be a thing to which one is used from infancy; to become one's second nature.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھٹیا، گھٹیل",
+   "roman": "ghaṭyā, ghaṭyāl",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Inferior; cheap; low priced.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھچ پچ",
+   "roman": "ghich pich",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Thick; confused; crowdy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر",
+   "roman": "ghar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "House; dwelling; home; apartment; drawer; compartment; groove; habitation; a den; family; spring; height; abode; cave; source; origin; socket; place of production; mansion; native place or land.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر آباد کرنا",
+   "roman": "ghar ābād karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a house; to marry; to take a wife; to beget children.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر اجڑنا، برباد ہونا، ویران ہونا",
+   "roman": "ghar ujaṛnā, barbād honā, wīrān honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have a house broken; to be ruined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر بار",
+   "roman": "ghar bār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Family; household goods; household premises.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر بسنا",
+   "roman": "ghar basnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have a wife; to be married.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر بگاڑنا",
+   "roman": "ghar bigāṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bring ruin to a house; to put a family in difficulties.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر بگڑنا",
+   "roman": "ghar bigaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose a husband or wife (by death or through other causes).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر بنانا",
+   "roman": "ghar banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To build a house; to make oneself comfortable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر بھائیں بھائیں کرنا",
+   "roman": "ghar bhā'eṅ bha'eṅ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "The house looking desolate and deserted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر بھر",
+   "roman": "ghar bhar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The whole family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر بیٹھنا",
+   "roman": "ghar baiṭhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Collapsing of a house, to be ruined; to become the wife or mistress of some man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر بیٹھے",
+   "roman": "ghar baiṭhe",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Seated at home; without moving or exertion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر پڑنا",
+   "roman": "ghar paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To marry someone; to become the wife of someone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر پھونک تماشا دیکھنا",
+   "roman": "ghar phūṅk tamāshā dekhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To waste one's substance in idle pleasure; to burn one's house merely for fun.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر تک پہنچانا",
+   "roman": "ghar tak pahuṅchānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To reach one's home; to accompany one to his house; to convince one thoroughly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر تک پہنچنا",
+   "roman": "ghar tak pahuṅchnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pursue one to the end; to abuse the members of one's family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر جنوائی",
+   "roman": "ghar jaṅwā'ī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A son-in-law who lives in his father-in-law's house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر چڑھ کر لڑنے آنا",
+   "roman": "ghar chaṛ kar larne ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To go to another's house in order to pick up a quarrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر چلانا",
+   "roman": "ghar chalānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To run a house; to provide the expenses for one's household.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر دار",
+   "roman": "ghar dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Householder; housekeeper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر داری",
+   "roman": "ghar dārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Housekeeping; householding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر دیکھ لینا",
+   "roman": "ghar dekh lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To visit a house frequently; to begin paying; frequent visits to a house; to spot a house for visitation (by evil spirit).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر ڈبونا",
+   "roman": "ghar ḍobonā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To ruin one's family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر سر پر اٹھانا",
+   "roman": "ghar sir par uṭhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a great hue and cry; to manage the affairs of a family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر سے",
+   "roman": "ghar se",
+   "pron": "",
+   "pos": "adv.",
+   "def": "From one's own pocket.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر سے دینا",
+   "roman": "ghar se denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pay out of one's pocket.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کا، گھر کی",
+   "roman": "ghār kā, ghar ki",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of the house; belonging to the house; own.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کا آدمی",
+   "roman": "ghar kā ādami",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A member of one's family; a confidential friend; a familiar person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کا اجالا، گھر کا چراغ",
+   "roman": "ghar kā ujālā, ghar kā charāgh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The light of the house; a son; a successor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کا بوجھ اٹھانا",
+   "roman": "ghar kā bojh uṭhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bear the burden of one's family; to be responsible for the upkeep of the house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کا بھیدی",
+   "roman": "ghar kā bhedī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "One who knows the secrets of a house; a confident.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کا راستہ لینا",
+   "roman": "ghar kā rāstah lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be off.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کا گھر",
+   "roman": "ghar kā ghar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The whole family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کا مال",
+   "roman": "ghar kā māl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "One's own property.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کا نام ڈبونا",
+   "roman": "ghar kā nām ḍabonā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bring disgrace on one's family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کرنا",
+   "roman": "ghar karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To build a house; to make a house; to win a place for oneself; to find favour with; to marry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کی طرح رہنا",
+   "roman": "ghar ki ṭarah rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To live as a member of a family; to be at ease in a house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کی کھیتی",
+   "roman": "ghar ki khetī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Home-produce; one's own cultivation or property; obtainable without spending anything.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کی لونڈی",
+   "roman": "ghar ki launḍi",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A faithful and loyal maid-servant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کی مرغی دال برابر",
+   "roman": "ghar ki murghi dal barābar",
+   "pron": "",
+   "pos": "prov.",
+   "def": "No one is hero to his own valet; a prophet is not valued in his own country.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر کے لوگ",
+   "roman": "ghar ke log",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The family people.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر گھر مانگتے پھرنا",
+   "roman": "ghar ghar māṅgte phirnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To beg from door to door.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر گھسنا",
+   "roman": "ghar ghusnā",
+   "pron": "",
+   "pos": "n.m. adj.",
+   "def": "One who always keeps at home.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر لٹانا",
+   "roman": "ghar luṭānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To squander one's wealth; to ruin one's family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر لینا",
+   "roman": "ghar lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To buy a house; to take a house on rent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر موسنا",
+   "roman": "ghar mūsnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To break into a house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر میں پڑنا",
+   "roman": "ghar meṅ paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be lodged in a man's house; to become his wife or mistress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر میں چوہے دوڑنا یا گھر میں خاک اڑنا",
+   "roman": "ghar meṅ chuhe doṛnā yā ghar meṅ khāk uṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have nothing in the house to eat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر میں ڈالنا",
+   "roman": "ghar meṅ ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To keep a woman as a mistress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر والا",
+   "roman": "ghar wālā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Husband; master of the house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر والی",
+   "roman": "ghar wāli",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Housewife; lady of the house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہر",
+   "roman": "guhar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "See گوہر gauhar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھرا",
+   "roman": "gharrā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A rattling noise in the throat; death-rattle; agony; pang.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہرا، گہری",
+   "roman": "gahrā, gahrī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Profound; deep; weighty; grave; difficult; sound (sleep); close; intimate (friend); strong (liquor).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہرا خیال",
+   "roman": "gahrā khayāl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A weighty remark; a deep thought.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہرا رنگ",
+   "roman": "gahrā raṅg",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Deep colour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہری چھاننا",
+   "roman": "gahrī chhānnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be intoxicated with بھنگ bhaṅg.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہری چھننا",
+   "roman": "gahrī chhannā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be close friends; to have a great fight.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہری نیند",
+   "roman": "gahrī nīnd",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sound sleep.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھر آنا",
+   "roman": "ghir ānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To hover (as clouds); to gather together.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھرانا",
+   "roman": "gharānā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Family; house; dynasty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہراؤ، گہرائی",
+   "roman": "gahrāo, gahrā'ī",
+   "pron": "",
+   "pos": "n.m.f. (H)",
+   "def": "Depth; deepness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑکنا",
+   "roman": "ghuraknā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To browbeat; to frown at; to chide; threaten; to scowl.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑکی",
+   "roman": "ghurkī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Rebuke; frown; browbeating; threat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھرنا",
+   "roman": "ghirnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To gather (as clouds); to be besieged; to be surrounded; to be enclosed; to be occupied or filled; to be collected around.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھرنی",
+   "roman": "ghirnī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A pulley; a wheel for twisting ropes; vertigo.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھرنی کھانا",
+   "roman": "ghirnī khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To go round; to have a swimming in the head; to roll.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھروندا",
+   "roman": "gharaundā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A baby-house; a toy-house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھریلو",
+   "roman": "gharelū",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Tame; domestic; homely.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھریلو زندگی",
+   "roman": "gharelū zindagi",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Private life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑ",
+   "roman": "ghuṛ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "(Contraction of گھوڑا ghoṛā). A horse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑ سوار، گھڑ چڑھا",
+   "roman": "ghuṛ sawār, ghuṛ chaṛhā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A horseman; a cavalryman; a bodyguard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑ دوڑ",
+   "roman": "ghuṛ dauṛ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A horse-race.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑ سال",
+   "roman": "ghuṛ sāl",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A stable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑ منہا",
+   "roman": "ghuṛ muṅhā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Horse-faced.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑا",
+   "roman": "ghaṛā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A water-pot; an earthen water-pot; a pitcher; a jar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑوں پانی پڑ جانا",
+   "roman": "ghaṛoṅ pānī paṛ jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be thoroughly ashamed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑانا، گھڑوانا",
+   "roman": "ghaṛanā, ghaṛwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to make (ornaments); to cause to forge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑائی",
+   "roman": "ghaṛā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Workmanship; the price paid for making a thing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑت، گھڑنت",
+   "roman": "ghaṛat, ghaṛant",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Workmanship; make; invention; make-believe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑنا",
+   "roman": "ghaṛnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To make; to form; to forge; to fabricate; to coin; to figure; to beat; to invent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑونچی",
+   "roman": "ghaṛoṅchī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A stand for water pots.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑی",
+   "roman": "ghaṛī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The space of 24 minutes; an instrument for measuring time; a clock; a watch; a chronometer; time; hour; moment; a sub-division of a village.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑی بنانا",
+   "roman": "ghaṛī banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To mend a watch; to repair a watch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑی بھاری ہونا",
+   "roman": "ghaṛī bhārī honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To hang heavy (time).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑی بھر میں",
+   "roman": "ghaṛī bhar meṅ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In a moment; in a trice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑی ساز",
+   "roman": "ghaṛī sāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A watch maker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑی کوکنا (میں کوک دینا)",
+   "roman": "ghaṛī kuknā, meṅ kūk denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To wind a watch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑی گھڑی",
+   "roman": "ghaṛī ghaṛī",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Many times; again and again; repeatedly; often.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑی میں تولا گھڑی میں ماشہ",
+   "roman": "ghaṛī meṅ tola ghaṛī meṅ māshah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of a changeable or a fickle disposition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑیا",
+   "roman": "ghaṛyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A crucible; earthen melting-pot; a honey-comb; a small water-pot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑیا",
+   "roman": "ghuṛyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A small pony; a small sized horse for children to ride on.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑیال",
+   "roman": "ghaṛyāl",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A crocodile; a bell; a gong.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھڑیالی",
+   "roman": "ghaṛyāli",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "One who strikes the hours at a gong; time-keeper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھس آنا",
+   "roman": "ghus ānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To rush in; to enter by force.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسانا",
+   "roman": "ghusānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To thrust in; to stuff in; to cram; to penetrate; to force in.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھساوٹ",
+   "roman": "ghisāwaṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Friction; wear; abrasion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھس پڑنا، گھس جانا",
+   "roman": "ghus paṛnā, ghus jānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To rush in headlong or rashly; to enter by force.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسٹنا",
+   "roman": "ghisaṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be dragged; to trail.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھس جانا",
+   "roman": "ghis jānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be rubbed; to wear out.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسڑ پھسڑ",
+   "roman": "ghusaṛ phusaṛ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Whispering; stuffing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسنا",
+   "roman": "ghisnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To rub; to whet; to be rubbed; to wear out; to be worn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسنا",
+   "roman": "ghusnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To rush in; to penetrate; to interfere; to meddle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسن پٹی",
+   "roman": "ghissan piṭṭi",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Fight; wrangling; quarrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسوانا",
+   "roman": "ghiswānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to rub; to cause to be worn out.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسوانا",
+   "roman": "ghuswānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to penetrate; to cause to thrust (into).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسیارا",
+   "roman": "ghasyārah",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Grass-cutter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسیٹنا",
+   "roman": "ghasīṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To drag along; to pull; to trail; to scribble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسیڑنا",
+   "roman": "ghuseṛnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To thrust (into); to cram; to penetrate; to stuff; to foist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھسیلا",
+   "roman": "ghasilā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Grassy; yielding grass; abounding in grass.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھغرا",
+   "roman": "ghagrā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "See گھاگرا ghāgrā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھگری",
+   "roman": "ghagrī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A small petticoat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھگھی",
+   "roman": "ghiggi",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Hiccup; inability of speech from fear or emotion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھگھی بندھ جانا",
+   "roman": "ghiggi bandh jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose power of speech; to be dumbfounded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھگھیانا",
+   "roman": "ghigyānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To falter in speaking; to be unable to speak (from fear); to beseech; to coax; to fawn; to implore.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھل جانا، گھلنا",
+   "roman": "ghul jānā, ghulnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To melt; to dissolve; to be dissolved; to be mixed with; to be mellowed; to rot (as fruit); to become lean; to waste away.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھلانا",
+   "roman": "ghulānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To melt; to dissolve; to soften; to allure; to entice; to deceive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھلاوٹ",
+   "roman": "ghulāwaṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Softness; plumpness; dissolvedness; ripeness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہما گہمی",
+   "roman": "gahmā gahmi",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Hustle and bustle; mirth; cheer; jollity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھمانا",
+   "roman": "ghumānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To turn round; to brandish; to roll; to circulate; to beguile; to whirl round; to wheel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھمری، گھمیر، گھمیری",
+   "roman": "ghumri, ghumer, ghumerī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Vertigo; giddiness; swimming in the head.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھمسان",
+   "roman": "ghamsān",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A tumultuous crowd; a heavy engagement; fight; battle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھمسان کا رن",
+   "roman": "ghamsān kā ran",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A heavy fight; a furious fight.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھمنڈ",
+   "roman": "ghamanḍ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Pride; haughtiness; conceit; arrogance; boast.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھمنڈ کرنا",
+   "roman": "ghamanḍ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be proud (of); to show one's assumed greatness; to be puffed up.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھمنڈی",
+   "roman": "ghamanḍi",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Proud; arrogant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھمنی",
+   "roman": "ghumni",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "See گھمری ghumri.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہن",
+   "roman": "gahan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "See گرہن grahan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھن",
+   "roman": "ghan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Gathering of the clouds; clouds; sky; anvil; sledge-hammer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھن کی چوٹ",
+   "roman": "ghan ki choṭ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A heavy blow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھن چکر",
+   "roman": "ghan chakkar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A top; a catherine-wheel; a revolving body; a fool.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھن گھور گھٹا",
+   "roman": "ghan ghor ghaṭā",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Heavy cloud; thundering clouds.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھن",
+   "roman": "ghin",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Disgust; nausea; hatred; abhorrence; shame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھن آنا",
+   "roman": "ghin ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To feel nausea; to be disgusted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھن کھانا",
+   "roman": "ghin khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To abhor; to have an aversion to; to be disgusted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھن",
+   "roman": "ghun",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A weevil; a wood-louse; rancour; grief.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھن لگنا",
+   "roman": "ghun lagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be eaten by weevil; to be destroyed; to be the victim of a wasting disease.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہنا",
+   "roman": "gahnā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Jewels; ornaments; pledge; pawn; mortgage; a kind of harrow without teeth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہنے رکھنا",
+   "roman": "gahne rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pawn; to pledge; to mortgage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنا، گھنی",
+   "roman": "ghanā, ghani",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Thick; close; confused; numerous; much; many.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنا، گھنی",
+   "roman": "ghunnā, ghunni",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Designedly silent; cunning; malicious; spiteful; revengeful; bearing malice; rancorous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہنانا",
+   "roman": "gahnānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be eclipsed (the sun or the moon); to be deformed (as a result of the eclipse).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھناؤنا",
+   "roman": "ghināonā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Disgusting; causing aversion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنٹا",
+   "roman": "ghanṭā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A bell; clock; hour; period.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنٹا گھر",
+   "roman": "ghanṭā ghar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A clock-tower.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنٹی",
+   "roman": "ghanṭī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A small metal bell; a gong.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنڈی",
+   "roman": "ghunḍi",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A cloth button; a tag; a knot; a kind of herb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنڈی لگانا",
+   "roman": "ghunḍi lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To button; to insert a cloth button.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنڈی کھولنا",
+   "roman": "ghunḍi kholnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To unbutton; to solve a riddle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنگچی",
+   "roman": "ghuṅgchī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A small red and black seed, used as the primary unit of (Indian) weights (رتی ratti).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنگر",
+   "roman": "ghuṅgar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Curls.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنگر والے، گھنگریالے",
+   "roman": "ghuṅgar wāle, ghuṅgriyāle",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Curly (hair).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنگرو",
+   "roman": "ghuṅgrū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Small bells; the death rattle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنگرو باندھنا",
+   "roman": "ghuṅgrū bāndhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To prepare for dancing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنگرو بولنا",
+   "roman": "ghuṅgrū bolnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Rattling of the throat at the time of death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنگنی",
+   "roman": "ghuṅgnī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Boiled corn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھنگولنا",
+   "roman": "ghaṅgolnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To make (the water) muddy; to shake; to rinse; to stir up; to make turbid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھننا",
+   "roman": "ghunnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be eaten by weevils.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہوارہ",
+   "roman": "gahwārah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A cradle; a swing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوٹا",
+   "roman": "ghoṭā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A wooden pestle for pulverizing (of medicines etc.); a bruiser; a polishing stone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوٹنا",
+   "roman": "ghoṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To rub; to pound; to grind; to pulverize; to shave; to polish; to glaze; to read over and over again; to commit to memory.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھور",
+   "roman": "ghor",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Awful; horrible; deep (colour).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھورا",
+   "roman": "ghūrā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Sweepings; rubbish; manure; a dust heap; a dung-hill.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھورا گھاری",
+   "roman": "ghūrā ghārī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Amorous glances.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھورنا",
+   "roman": "ghūrnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To stare at; to ogle; to look at angrily; to gaze intently on; to look about; to fix the eyes on.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوڑا",
+   "roman": "ghoṛā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A horse; the knight in chess; the cock (of a gun).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوڑا پلاننا",
+   "roman": "ghoṛā palānnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To saddle a horse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوڑا چڑھانا",
+   "roman": "ghoṛā chaṛhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cock a gun.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوڑا دبانا",
+   "roman": "ghoṛā dabānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pull the trigger of a gun.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوڑا دوڑانا",
+   "roman": "ghoṛā dauṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To gallop a horse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوڑا ڈالنا، پھینکنا",
+   "roman": "ghoṛā ḍālnā, pheṅknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To race a horse at full speed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوڑی",
+   "roman": "ghoṛī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A mare; a machine for making macaroni; the bridge of the nose; wooden pincers used in circumcision; a marriage song; a weavers' stand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوڑی ٹپا",
+   "roman": "ghoṛī ṭappā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A boy's game like 'leap frog'.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوڑی چڑھانا",
+   "roman": "ghoṛī chaṛhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To mount a boy on horseback; to form a marriage or circumcision procession.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوسن",
+   "roman": "ghosan",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A milkmaid; the wife of a milkman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوسی",
+   "roman": "ghosī",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A milkman; a cowherd.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھولنا",
+   "roman": "gholnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To dissolve; to melt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھوم",
+   "roman": "ghūm",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Rotation; turning round; girth; circumference.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھومنا",
+   "roman": "ghūmnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To rotate; to revolve; to whirl; to stroll; to turn round; to swim (as the head); to become giddy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونٹ",
+   "roman": "ghūṅṭ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A draught; a gulp; a pull at a pipe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونٹ پینا، لینا",
+   "roman": "ghūṅṭ pīnā, lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take a draught; to swallow; to have a pull at a pipe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونٹنا",
+   "roman": "ghoṅṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To press; to squeeze; to throttle; to choke.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونسا",
+   "roman": "ghūṅsā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A blow with the fist; a shock.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونسا جڑنا، رسید کرنا، سہی کرنا، لگانا، مارنا",
+   "roman": "ghūṅsā jaṛnā, rasīd karnā, sahī karnā, lagānā, mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give a blow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونسلہ",
+   "roman": "ghoṅslā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A bird's nest; a small cosy house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونسلہ بنانا",
+   "roman": "ghoṅslā banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a nest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونسم گھونسا",
+   "roman": "ghūṅsam ghūṅsā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Boxing; fisticuffs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونگھٹ",
+   "roman": "ghūṅghaṭ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A veil; a covering over the face.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونگھٹ کرنا",
+   "roman": "ghūṅghaṭ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To veil; to draw a mantle over the face.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونگھٹ والی",
+   "roman": "ghūṅghaṭ wāli",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A veiled woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھونگر",
+   "roman": "ghūṅgar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "See گھنگر ghuṅgar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھی",
+   "roman": "ghī",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Butter; butter-oil; clarified butter; ghee.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھی چپڑنا",
+   "roman": "ghī chupaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To rub with butter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھی کھچڑی",
+   "roman": "ghī khichṛī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Close friendship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھی کے کپے سے جا لگنا",
+   "roman": "ghī ke kuppe se jā lagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To find a hidden treasure; to come in the way of fortune.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھیا",
+   "roman": "ghiyā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Pumpkin; gourd.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھیپنا",
+   "roman": "ghepnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To mingle; to mix; to stir and make into a paste.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھیر",
+   "roman": "gher",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Circuit; surrounding; enclosing area; boundary; circle; compound; width; fulness (of a robe); skirt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھیردار",
+   "roman": "gher dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Ample; loose; extensive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھیر گھار کے لانا",
+   "roman": "gher ghār ke lānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To surround; to bring with great difficulty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھیرا",
+   "roman": "gherā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Circumference; circle; fence; siege; maze; blockade.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھیرا ڈالنا",
+   "roman": "gherā ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lay a siege; to encompass; to blockade.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھیرنا",
+   "roman": "ghernā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To surround; to encompass; to hem in; to hedge; to encircle; to enclose; to blockade; to occupy; to include.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گھیکوار، گھیگوار",
+   "roman": "ghīkawār, ghigwār",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A medicinal plant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیا گزرا",
+   "roman": "gayā guzrā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Worthless; useless; dead and gone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیارہ",
+   "roman": "giyārah",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Eleven.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیارھواں",
+   "roman": "giyārhawāṅ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Eleventh.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیان",
+   "roman": "giyān",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Knowledge; understanding; intelligence; intellect; knowing; wisdom; religious knowledge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیان گدڑی",
+   "roman": "giyān gudṛī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Ragged covering of wisdom; friar's rags.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیان ہونا",
+   "roman": "giyān honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To acquire spiritual knowledge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیانی",
+   "roman": "giyānī",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A sage; philosopher; a wiseman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیاہ",
+   "roman": "giyāh",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Grass; straw.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیپا",
+   "roman": "gīpā",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A kind of پلاؤ pulāo.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیت",
+   "roman": "gīt",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A song; a hymn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیتا",
+   "roman": "gītā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A mode of music; psalm; a religious book of the Hindus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیتی",
+   "roman": "getī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "The world; universe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیدڑ",
+   "roman": "gīdaṛ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A jackal; a coward.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیدڑ بھبکی",
+   "roman": "gīdaṛ bhabkī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Bravado; bullying; blustering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیدی",
+   "roman": "gīdī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Timid; cowardly; stupid; dolt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیدی خر",
+   "roman": "gīdī khar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An arrant fool.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیر",
+   "roman": "gīr",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Taking; holding; conquering; covering (used in comps. as in عالم گیر 'ālam gīr, conqueror of the world; universal; global).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیرو",
+   "roman": "gerū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Red earth; red chalk; brick dust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیروا",
+   "roman": "gerūā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Reddish; like red ochre.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیسو",
+   "roman": "gesū",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Side-lock; long hair on both sides of the head.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیسو بریدہ",
+   "roman": "gesū burīdah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A shameless woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیگلا",
+   "roman": "geglā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Simple; silly; soft.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیل",
+   "roman": "gail",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A road; path; lane; a street; a bunch (of bananas). adv. With.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیل جانا",
+   "roman": "gail jānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To accompany (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیل لگے پھرنا",
+   "roman": "gail lage phirnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To follow one about; to be a hanger on.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیلا، گیلی",
+   "roman": "gilā, gīlī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Wet; moist; damp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیلا پن",
+   "roman": "gilā pan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Moisture; dampness; wetness; humidity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیلڑ",
+   "roman": "gailaṛ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A child by a former husband.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیں",
+   "roman": "gīṅ",
+   "pron": "",
+   "pos": "(P)",
+   "def": "An affix to nouns signifying affected with or full of as اندوہ گیں andoh gīṅ, full of grief; sorrowful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گینتی",
+   "roman": "geiṅtī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A pickaxe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیند",
+   "roman": "geiṅd",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A ball; a woman's breasts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیند بلا",
+   "roman": "geiṅd ballā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ball and bat; cricket.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیند دینا",
+   "roman": "geiṅd denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bowl.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیندا",
+   "roman": "geiṅdā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A marigold.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گینڈا",
+   "roman": "geiṅḍā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A rhinoceros.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گہاں",
+   "roman": "gaihāṅ",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "The world; the universe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیہواں",
+   "roman": "gehwāṅ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Wheaten.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "گیہوں",
+   "roman": "gehūṅ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Wheat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ل",
+   "roman": "lām",
+   "pron": "",
+   "pos": "",
+   "def": "is the twenty-third letter of the Arabic, the twenty-seventh of the Persian and the thirtieth of the Urdu alphabet. In reckoning by abjad it stands for 30.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا",
+   "roman": "lā",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "No; not; by no means; without; there is not; has the meaning of the English prefixes un, in, ir, im.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا ابالی",
+   "roman": "lā ubālī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "(Lit. I care not) careless; insolent; reckless; licentious; petulant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا ابالی پن",
+   "roman": "lā ubālī pan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Carelessness; recklessness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا بد",
+   "roman": "lā budd",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Necessarily; infallibly. adj. Unavoidable; involuntary; positive; inevitable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا بدی",
+   "roman": "lā budī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Inevitable; necessary; essential.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا تعداد",
+   "roman": "lā ta'dād",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Numberless; countless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا ثانی",
+   "roman": "lā ṣānī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Incomparable; unmatched; unequalled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا جرم",
+   "roman": "lā jaram",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Necessarily; undoubtedly; indispensably; essentially.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا جواب",
+   "roman": "lā jawāb",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Silenced; rendered speechless; disconcerted; confuted; having no reply to give.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا جواب کر دینا",
+   "roman": "lā jawāb kar denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To silence; to render speechless; to cause to have no answer to give.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا چار",
+   "roman": "lā chār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "(A defective compound, should be نا چار nā chār); Having no remedy; helpless; destitute; forlorn; poor; compelled; disabled; pressed; disarmed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا چار کرنا",
+   "roman": "lā chār karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To render helpless; to compel; to press; to disarm.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا چار ہونا",
+   "roman": "lā chār honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To become helpless; to be incurable; to be disabled; to be compelled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا چارگی، لا چاری",
+   "roman": "lā chāragī, lā chārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Helplessness; poverty; inability; destitution; want of means.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا حاصل",
+   "roman": "lā ḥāṣil",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unprofitable; unavailing; unproductive; abortive; barren; useless; fruitless; not carried forward (Arith.).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا حل",
+   "roman": "lā ḥall",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Insoluble; difficult; abstruse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا حول بھیجنا",
+   "roman": "lā ḥaul bhejnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To say لا حول ولا قوة الا باللہ (lā haula wa lā quwwatā illā billah) which means there is no power to hold a man from sinning nor any to make him do good deeds except the Grace of Allah; to say \"God forbid\"; to shun; to imprecate; to drive away evil spirits.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا خراج",
+   "roman": "lā kharāj",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Rent free (land).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا دعویٰ",
+   "roman": "lā da'wā",
+   "pron": "",
+   "pos": "adj. & n.m.",
+   "def": "Without claim or demand; a deed or act of relinquishment; a withdrawal of a claim.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا دوا",
+   "roman": "lā dawā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Incurable; irremediable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا ریب",
+   "roman": "lā raib",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Without doubt; undoubtedly; unquestionably.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا زوال",
+   "roman": "lā zawāl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Imperishable; everlasting; eternal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا طائل",
+   "roman": "lā ṭā'il",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Useless; vain; absurd; unprofitable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا علم",
+   "roman": "lā 'ilm",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Ignorant; unknowing; unaware.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا کلام",
+   "roman": "lā kalām",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Undoubtedly; unquestionably; assuredly; positively. adj. Taciturn; speechless; indisputable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا محالہ",
+   "roman": "lā muḥālah",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Assuredly; positively; surely.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا مذہب",
+   "roman": "lā mazhab",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Irreligious; having no religion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا مکان",
+   "roman": "lā makān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Homeless; having no dwelling place; omnipresent; God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا وارث",
+   "roman": "lā wāriṣ",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Leaving no heir; heirless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا ولد",
+   "roman": "lā walad",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Without children; childless; without an offspring.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا ہوت",
+   "roman": "lā hūt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Divine presence; divine being.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا یزال",
+   "roman": "lā yazāl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Eternal; ceaseless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا یعنی",
+   "roman": "lā ya'nī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Absurd; insignificant; obscene; meaningless; abusive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا یموت",
+   "roman": "lā yamūt",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Undying; deathless; immortal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا ینحل",
+   "roman": "lā yanhal",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Insoluble; difficult; abstruse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لا ینفک",
+   "roman": "lā yanfak",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Inseparable; indivisible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لابھ",
+   "roman": "lābh",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "Profit; gain; requisition; picking; interest; produce; advantage; welfare.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لابھ اٹھانا، کرنا",
+   "roman": "lābh uṭhānā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To gain; to make a profit; to win; to acquire; to turn a penny; to earn; to attain.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لات",
+   "roman": "lāt",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A leg; a kick.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لات مارنا",
+   "roman": "lāt mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To kick; to spurn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاٹ",
+   "roman": "lāṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A pillar; minaret; steeple; worn-out clothes; shabby garments; a lord; a governor; a commander-in-chief; master; a flame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاٹھ",
+   "roman": "lāṭh",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A staff; a minaret; a pillar, trestle; the vertical column of an oil mill.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاٹھی",
+   "roman": "lāṭhī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A stick; a club; a crutch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاٹھی ٹیک کے چلنا",
+   "roman": "lāṭhī ṭek ke chalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To walk with the aid of a stick.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاٹھی چلانا",
+   "roman": "lāṭhī chalānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cudgel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاج",
+   "roman": "lāj",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Bashfulness; modesty; sense of decency; reputation; honour; good name.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاج آنا، لگنا",
+   "roman": "lāj ānā, lagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To feel ashamed; to be abashed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاج رکھنا",
+   "roman": "lāj rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To protect the honour of; to have a sense of shame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاج سے مرنا، لاجوں مرنا",
+   "roman": "lāj se marnā, lājoṅ marnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To feel extremely ashamed; to die of shame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاج کرنا",
+   "roman": "lāj karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be ashamed; to be bashful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاج کھونا، گنوانا",
+   "roman": "lāj khonā, ganwānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose sense of shame; to be shameless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاجورد",
+   "roman": "lājward",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Azure; lapis-lazuli; Armenian stone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاجوردی",
+   "roman": "lājwardī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Azure; sky-blue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاجونتی",
+   "roman": "lājwantī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A sensitive plant; mimosa pudica.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاحق",
+   "roman": "lāḥiq",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Adjoining; contiguous; touching; reaching; overtaking; adhering. n.m. An appendage; supplement; connection; a dependent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاحقہ",
+   "roman": "lāḥiqah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(Gram.) An affix; a suffix.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاد",
+   "roman": "lād",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Load; burden; freight.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاد چلنا",
+   "roman": "lād chalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pack up; to die.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لادنا",
+   "roman": "lādnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To load; to burden with; to heap upon; to freight.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لادی",
+   "roman": "lādī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A small load; washerman's load of clothes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لادیا",
+   "roman": "lādiyā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "One who loads; a loader.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاڈ",
+   "roman": "lāḍ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Affection; tenderness; caressing; fondling; endearment; coaxing; love; sport.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاڈ کرنا",
+   "roman": "lāḍ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fondle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاڈلا، لاڈلی",
+   "roman": "lāḍlā, lāḍlī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Darling; dear; spoilt child; a darling; a pet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاڈو",
+   "roman": "lāḍo",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Darling; favourite (bride or daughter).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لازم",
+   "roman": "lāzim",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Necessary; indispensable; bound; important; constant; urgent; compulsory; needed; required.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لازم آنا",
+   "roman": "lāzim ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To become necessary; to follow out of necessity; to be incumbent on; to become a duty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لازم جاننا",
+   "roman": "lāzim jānnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To consider right or essential; to regard as indispensable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لازم کرنا",
+   "roman": "lāzim karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make obligatory; to render incumbent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لازم ملزوم",
+   "roman": "lāzim malzūm",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Reciprocal; concerning one another; connected with one another; correlative; inseparable; obligatory.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لازمہ",
+   "roman": "lāzimah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A necessary corollary; exigency; necessity; an obligation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لازمی",
+   "roman": "lāzimī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Necessary; what must be; inevitable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاسا",
+   "roman": "lāsā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Anything clammy or glutinous; gum; bird-lime; a bait; glue; the viscous milk of plants.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاسا لگانا",
+   "roman": "lāsā lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To catch with bird-lime; to sow dissension; to foment a quarrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاسا ہونا",
+   "roman": "lāsā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be clammy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاش، لاشہ",
+   "roman": "lāsh, lāshah",
+   "pron": "",
+   "pos": "n.f./m. (T)",
+   "def": "A dead body; a carcass; corpse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاش پڑنا",
+   "roman": "lāsh paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fall down dead; to be killed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاش ڈالنا",
+   "roman": "lāsh ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To kill a person; to beat severely.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاغر",
+   "roman": "lāghar",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Lean; meagre; thin; slender.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاغری",
+   "roman": "lāgharī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Leanness; thinness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاف",
+   "roman": "lāf",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Boasting; bragging; vanity; self-praise; conceitedness; falsehood.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاف زن",
+   "roman": "lāf zan",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A boaster; a blusterer; a bragger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاف زنی",
+   "roman": "lāf zanī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Bragging; boasting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاف زنی کرنا، لاف مارنا",
+   "roman": "lāf zanī karnā, lāf mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To boast; to brag; to bluster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاف و گزاف",
+   "roman": "lāf-ō gazāf",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Boasting; blustering; bragging.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاکھ",
+   "roman": "lākh",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "A hundred thousand; heaps; a great many. n.f. Lac; sealing-wax.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاکھ پر بھاری",
+   "roman": "lākh par bhārī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Very brave; unequalled; matchless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاکھ جی سے",
+   "roman": "lākh jī se",
+   "pron": "",
+   "pos": "adv.",
+   "def": "With all one's heart.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاکھ کا گھر خاک کر دینا",
+   "roman": "lākh kā ghar khāk kar denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To ruin one's name and family; to be reduced to abject poverty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاکھ کی بتی",
+   "roman": "lākh kī battī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A stick of sealing-wax.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاکھ لگانا",
+   "roman": "lākh lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To shut up; to conceal; to seal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاکھ میں، لاکھوں میں",
+   "roman": "lākh meṅ, lākhoṅ meṅ",
+   "pron": "",
+   "pos": "adv. & adj.",
+   "def": "Publicly; openly; one in a lakh.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاکھا",
+   "roman": "lākhā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A red dye; lac.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاکھی",
+   "roman": "lākhī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A red colour procured from lac.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاگ",
+   "roman": "lāg",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Enmity; rancour; spite; grudge; ill-feeling; cost; expenditure; a secret; spell; ratio; approach; competition; attention; affection; love; attachment; affinity; connection; relevancy; correlation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاگ ڈانٹ",
+   "roman": "lāg ḍānṭ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Enmity; ill-feeling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاگ رکھنا",
+   "roman": "lāg rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To harbour ill-will; to have a grudge against; to be bent on harming.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاگ لپٹ",
+   "roman": "lāg lapaṭ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Treachery; prejudice; partiality; one sidedness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاگ لگنا",
+   "roman": "lāg lagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fall in love; to take a fancy to; to be enamoured of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاگت",
+   "roman": "lāgat",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Cost; outlay; expenditure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاگت آنا",
+   "roman": "lāgat ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cost.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاگت لگانا",
+   "roman": "lāgat lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To spend money on.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاگو",
+   "roman": "lāgū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Adherent; friend; a supporter; a protector. adj. Attached; desirous; adhering to; applicable to.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاگو ہونا",
+   "roman": "lāgū honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pursue a person; to follow persistently; to persecute; to adhere; to be attached; to be intent on; to cling to.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال",
+   "roman": "lāl",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Darling; dear; an infant boy; a son; a ruby; name of a very small bird; red colour. adj. Red; inflamed; florid; red hot; enraged; angry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال انگارہ",
+   "roman": "lāl angārah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Red hot; fiery; flushed with rage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال بجھکڑ",
+   "roman": "lāl bujhakkaṛ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A wiseacre; a fool.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال بیگ",
+   "roman": "lāl beg",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A priest of a class of sweepers; a kind of worm.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال بیگی، بیگیا",
+   "roman": "lāl begī, begiyā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A sweeper; follower of lāl beg.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال پری",
+   "roman": "lāl parī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Wine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال پلکا",
+   "roman": "lāl palkā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A kind of pigeon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال پیلی آنکھیں نکالنا",
+   "roman": "lāl pīlī āṅkheṅ nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fly into a passion; to be enraged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال چندن",
+   "roman": "lāl chandan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Red cedar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال ڈورا",
+   "roman": "lāl ḍorā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Red-tape; red streak in the eye.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال سوداگر",
+   "roman": "lāl saudāgar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A middleman; a petty merchant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال کتاب",
+   "roman": "lāl kitāb",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Land settlement book.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال کرتی",
+   "roman": "lāl kurtī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Red-shirts; a British Infantry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال مرچ",
+   "roman": "lāl mirch",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Chilly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لال ہونا",
+   "roman": "lāl honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To become red; to be very angry; to fly into a passion; to be ripe (fruit).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالا",
+   "roman": "lālā",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Resplendent; brilliant. n.m. A slave; a servant; a herb brought about from Mecca, the smell of which keeps off piles.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالا",
+   "roman": "lālā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Master; grandee; Sir; Mr.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالٹین",
+   "roman": "lālṭain",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "(corr. from English) Lantern.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالچ",
+   "roman": "lālach",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Greed; ambition; covetousness; avarice; selfishness; longing; temptation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالچ دینا",
+   "roman": "lālach denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To tempt; to allure; to entice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالچ کرنا",
+   "roman": "lālach karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To desire; to covet; to long for.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالچ میں آنا",
+   "roman": "lālach meṅ ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be moved by covetousness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالچی",
+   "roman": "lālchī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Greedy; avaricious; covetous; desirous; interested; selfish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالہ",
+   "roman": "lālah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A tulip; poppy flower.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالہ رخ",
+   "roman": "lālah rukh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Rosy-cheeked.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالہ زار",
+   "roman": "lālah zār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A bed or garden of roses.",
    "ur": "",
    "ex": []
   }
