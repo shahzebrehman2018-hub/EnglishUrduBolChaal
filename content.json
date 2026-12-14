@@ -1,5 +1,5 @@
 {
- "version": 320,
+ "version": 321,
  "sections": [
   {
    "id": "asbaq",
@@ -634435,6 +634435,1310 @@
    "pos": "n.",
    "def": "Third letter of Greek alphabet",
    "ur": "یونانی حروف تہجی کا تیسرا حرف - ایک قسم کی تیتری -",
+   "ex": []
+  },
+  {
+   "w": "Gammon",
+   "pron": "gam-ən",
+   "pos": "n. & v.t.",
+   "def": "Cured ham; Scoring two games at back-gammon",
+   "ur": "سور کی نمک لگی ہوئی خشک ران - گوشت میں نمک لگانا - چوسر میں دو بازیوں کی جیت - حریف کو ہرانا - شکست دینا -",
+   "ex": []
+  },
+  {
+   "w": "Gammon",
+   "pron": "gam-ən",
+   "pos": "n., interj., v.i. & t.",
+   "def": "Deception",
+   "ur": "دغا کرنا - دھوکا دینا - چھل فریب - بیوقوف بنانا - دھوکا - مکر - فریب - لاحول ولا قوۃ -",
+   "ex": []
+  },
+  {
+   "w": "Gamut",
+   "pron": "gam-ət",
+   "pos": "n.",
+   "def": "Lowest note in medieval scale",
+   "ur": "سرگم - لکھے ہوئے راگ کے سروں کا مجموعہ - آواز یا ساز کا محیط یا گھیر - کسی شے کا احاطہ یا حلقہ اثر -",
+   "ex": []
+  },
+  {
+   "w": "Gamy",
+   "pron": "gam-i",
+   "pos": "adj.",
+   "def": "Abounding in game",
+   "ur": "شکار سے بھرا ہوا - جری - باہمت - شکار کی بو رکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Gander",
+   "pron": "gan-dər",
+   "pos": "n.",
+   "def": "Male goose",
+   "ur": "بے وقوف - سادہ لوح - بڑی بط - ہنس - قاز -",
+   "ex": []
+  },
+  {
+   "w": "Sauce for the goose is sauce for the gander",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جو چیز ایک کے لیے ہے وہی دوسرے کے لیے - جو بات ایک پر صادق آئے وہی دوسرے پر صادق آئے گی -",
+   "ex": []
+  },
+  {
+   "w": "Gang",
+   "pron": "gang",
+   "pos": "n., & v.t.",
+   "def": "Band of persons",
+   "ur": "جتھا - ٹولی - طائفہ - گروہ - منڈلی - مجرموں کا گروہ - وہ آلات جو ملے ہوئے ہوں - ٹولی بنانا - گروہ منظم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gang",
+   "pron": "gang",
+   "pos": "v.t.",
+   "def": "Protect",
+   "ur": "مچھلی پکڑنے کے کانٹے کو ریشمی ڈوری یا تار سے باندھنا - محفوظ کرنا - مضبوط کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Ganger",
+   "pron": "gang-ər",
+   "pos": "n.",
+   "def": "Foreman of gang",
+   "ur": "قلیوں کا جمع دار - مزدوروں کا چوہدری -",
+   "ex": []
+  },
+  {
+   "w": "Gangetic",
+   "pron": "gan-ji-tik",
+   "pos": "adj.",
+   "def": "Of the river Ganges",
+   "ur": "دریائے گنگا کا -",
+   "ex": []
+  },
+  {
+   "w": "Ganglion",
+   "pron": "gang-gli-ən",
+   "pos": "n.",
+   "def": "Enlargement of nerve",
+   "ur": "نس کا ورم - مرکزی نظام عصبی کا بھورے رنگ کا مادہ - محور -",
+   "ex": []
+  },
+  {
+   "w": "Gangrene",
+   "pron": "gang-gren",
+   "pos": "n., v.i. & t.",
+   "def": "Necrosis with decomposition",
+   "ur": "جسم کے کسی حصہ کے گوشت کی سڑن - فساد - نسیج -",
+   "ex": []
+  },
+  {
+   "w": "Gangrenous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ناسور دار - گلا ہوا - سڑا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Gangway",
+   "pron": "gang-wa",
+   "pos": "n.",
+   "def": "Passage, ship's bridge",
+   "ur": "راہ - راستہ - گزرگاہ - تنگ راستہ - جہاز کا پل جو زمین سے جہاز کو ملاتا ہے - نشستوں کی قطاروں کے درمیان کا راستہ - جہاز کے اندر کا چبوترہ -",
+   "ex": []
+  },
+  {
+   "w": "Gaol",
+   "pron": "jal",
+   "pos": "n. & v.t.",
+   "def": "Public prison",
+   "ur": "قید خانہ - جیل خانہ - قید - حبس - جیل میں ڈالنا - قید کرنا - عدالت کے حکم سے زندان میں قید کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gaoler",
+   "pron": "jal-ər",
+   "pos": "n.",
+   "def": "Jailer",
+   "ur": "مہتمم جیل - داروغہ محبس -",
+   "ex": []
+  },
+  {
+   "w": "Gap",
+   "pron": "gāp",
+   "pos": "n.",
+   "def": "Breach",
+   "ur": "خندق - کھائی - درز - شگاف - چاک - پہاڑ کے درمیان تنگ راستہ -",
+   "ex": []
+  },
+  {
+   "w": "Gapped, gappy",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "شق - شگاف دار -",
+   "ex": []
+  },
+  {
+   "w": "Gape",
+   "pron": "gāp",
+   "pos": "v.i. & n.",
+   "def": "Open mouth wide",
+   "ur": "جمائی لینا - منہ کھولنا - منہ پھاڑ کر دیکھنا - ہکا بکا رہ جانا - حیرت سے دیکھنا - حیرانی - استعجاب -",
+   "ex": []
+  },
+  {
+   "w": "Gaper",
+   "pron": "gāp-ər",
+   "pos": "n.",
+   "def": "One who opens his mouth for yawning",
+   "ur": "جمائی لینے والا - منہ کھول کر رہ جانے والا - حیرت زدہ -",
+   "ex": []
+  },
+  {
+   "w": "Garage",
+   "pron": "gar-ij",
+   "pos": "n.",
+   "def": "Shed for keeping vehicles",
+   "ur": "گاڑیاں کھڑی کرنے کی عمارت - وہ مقام جہاں گاڑیوں کی مرمت ہوتی ہے - موٹر خانہ -",
+   "ex": []
+  },
+  {
+   "w": "Garb",
+   "pron": "gärb",
+   "pos": "n. & v.t.",
+   "def": "Dress, costume",
+   "ur": "لباس - پوشاک - بھیس - پہناوا - لباس پہننا - کپڑے پہنانا - بھیس بدلوانا -",
+   "ex": []
+  },
+  {
+   "w": "Garbage",
+   "pron": "gär-bij",
+   "pos": "n.",
+   "def": "Offal, refuse",
+   "ur": "اوجھڑی - آلائش - ملگوبہ - فضلہ - گلی سڑی چیزیں - کوڑا کرکٹ - فحش کتابیں -",
+   "ex": []
+  },
+  {
+   "w": "Garble",
+   "pron": "gär-bl",
+   "pos": "v.i.",
+   "def": "Select best in",
+   "ur": "تحریف کرنا - بگاڑنا - چن لینا - کام کی چیزیں نکال لینا - بد نیتی سے اقتباس کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Garden",
+   "pron": "gär-dn",
+   "pos": "v.i. & n.",
+   "def": "Piece of ground for growing fruits and flowers",
+   "ur": "پھلواڑی - باغ - بغیچہ - ملا - گلزار - گلشن - شاداب خطہ - عدن - جنت - باغ لگانا - گلزار بنانا - زرخیز کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gardened",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "باغ بنایا ہوا - چمن والا - پھلواڑی والا -",
+   "ex": []
+  },
+  {
+   "w": "Gardening",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "باغبانی - باغ لگانا - مالی کا کام -",
+   "ex": []
+  },
+  {
+   "w": "Gardener",
+   "pron": "gär-dnər",
+   "pos": "n.",
+   "def": "Person who gardens",
+   "ur": "مالی - باغبان - باغ میں کام کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Gardenia",
+   "pron": "gär-di-ni-ä",
+   "pos": "n.",
+   "def": "Shrub or tree with large white flowers",
+   "ur": "گل چاندنی - موگرا -",
+   "ex": []
+  },
+  {
+   "w": "Gargantuan",
+   "pron": "gär-gan-tūən",
+   "pos": "adj.",
+   "def": "Gigantic",
+   "ur": "دیو قامت - بہت بڑا - جسیم -",
+   "ex": []
+  },
+  {
+   "w": "Gargle",
+   "pron": "gär-gl",
+   "pos": "v.t., i. & n.",
+   "def": "Wash throat",
+   "ur": "غرغرہ کرنا - غرغرے کا پانی یا دوا -",
+   "ex": []
+  },
+  {
+   "w": "Gargoyle",
+   "pron": "gar-goil",
+   "pos": "n.",
+   "def": "Grotesque spout",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "Garibaldi",
+   "pron": "gar-i-bawl-di",
+   "pos": "n.",
+   "def": "A kind of woman's or child's blouse",
+   "ur": "ایک اطالوی وطن پرست اور رہنما - عورتوں یا بچوں کی صدری جو عموماً سرخ ہوتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Garish",
+   "pron": "gar-ish",
+   "pos": "adj.",
+   "def": "Obtrusively bright",
+   "ur": "بھڑکیلا - چمکدار - نمائشی - شوخ رنگ کا -",
+   "ex": []
+  },
+  {
+   "w": "Garishness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بھڑک - چمک - دکھاوا -",
+   "ex": []
+  },
+  {
+   "w": "Garland",
+   "pron": "gär-lənd",
+   "pos": "n.",
+   "def": "Wreath of flowers",
+   "ur": "ہار - پھول مالا - زری کا ہار - گجرا - پھولوں کا تاج - گلدستہ - بیاض - طرہ امتیاز - ہار پہنانا - گجروں سے سجانا -",
+   "ex": []
+  },
+  {
+   "w": "Garlic",
+   "pron": "gär-lik",
+   "pos": "n.",
+   "def": "Plant with bulbous pungent-tasting root",
+   "ur": "لہسن -",
+   "ex": []
+  },
+  {
+   "w": "Garlicky",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "لہسنی - لہسن پڑا ہوا - لہسن کی بو والا -",
+   "ex": []
+  },
+  {
+   "w": "Garment",
+   "pron": "gär-mənt",
+   "pos": "n. & v.t.",
+   "def": "Article of dress",
+   "ur": "کپڑے - لباس - پوشاک - جوڑا - کسی شے کا زمین سے اوپر کا ظاہری پردہ - کپڑے پہنانا -",
+   "ex": []
+  },
+  {
+   "w": "Garner",
+   "pron": "gär-nər",
+   "pos": "n. & v.t.",
+   "def": "Granary",
+   "ur": "غلے کا گودام - اناج کی کوٹھی - کھتہ - پیو - غلہ کا ذخیرہ کرنا - غلہ جمع کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Garnet",
+   "pron": "gär-nət",
+   "pos": "n.",
+   "def": "Red precious stone",
+   "ur": "یاقوت - تامڑا - لعل -",
+   "ex": []
+  },
+  {
+   "w": "Garnish",
+   "pron": "gär-nish",
+   "pos": "v.t. & n.",
+   "def": "Decorate",
+   "ur": "سنوارنا - آراستہ کرنا - سنگارنا - زیب و زینت دینا - رقم کی قرق کا نوٹس دینا - پلیٹوں میں کھانا سجانا - پلیٹوں پر نقش و نگار کرنا - کھانے کی پلیٹیں سجانا -",
+   "ex": []
+  },
+  {
+   "w": "Garnisher",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کھانے کی پلیٹیں سجانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Garnishment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کھانے کی رکابیوں کی سجاوٹ -",
+   "ex": []
+  },
+  {
+   "w": "Garniture",
+   "pron": "gär-ni-tur",
+   "pos": "n.",
+   "def": "Trimming",
+   "ur": "حاشیہ آرائی - زیبائش - دستر خوان پر رکابیاں سجانا - لباس - پوشاک - میز پوش - ملبوسات -",
+   "ex": []
+  },
+  {
+   "w": "Garret",
+   "pron": "gar-it",
+   "pos": "n.",
+   "def": "Room on top floor",
+   "ur": "اوپر کی منزل کا کمرہ (بول چال) سر - دماغ -",
+   "ex": []
+  },
+  {
+   "w": "Garrete",
+   "pron": "gar-it",
+   "pos": "v.t.",
+   "def": "Insert small stones in walls",
+   "ur": "دیوار بناتے وقت چھوٹے چھوٹے پتھر دیوار میں لگانا یا بھرنا -",
+   "ex": []
+  },
+  {
+   "w": "Garrison",
+   "pron": "gar-i-sn",
+   "pos": "n. & v.t.",
+   "def": "Troops stationed in fortress, town",
+   "ur": "قلعہ کی فوج - قلعہ یا شہر کی حفاظتی فوج - محافظ فوج رکھنا - فوج کو حفاظت پر مامور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gar(r)otte",
+   "pron": "gar-ət",
+   "pos": "n. & v.t.",
+   "def": "Apparatus for strangulation",
+   "ur": "گلا گھونٹنے کا آلہ - اسپین کی سزائے موت جس میں مجرم کا گلا گھونٹ کر مار ڈالتے ہیں - گلا گھونٹ کر مار ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Garrulous",
+   "pron": "gar(y)oo-ləs",
+   "pos": "adj.",
+   "def": "Chattering",
+   "ur": "بکواسی - بک بک کرنے والا - گپی - باتونی - پر شور ندی - چوں چوں کرنے والی (چڑیاں) -",
+   "ex": []
+  },
+  {
+   "w": "Garter",
+   "pron": "gär-tər",
+   "pos": "v.t. & n.",
+   "def": "Band for stocking",
+   "ur": "گیش - موزہ کا بند یا فیتہ - لچکدار پٹی - اعلیٰ درجہ کا انگریزی اعزاز - گیش لگانا - موزہ پر پٹی لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Gas",
+   "pron": "gas",
+   "pos": "n., v.t. & i.",
+   "def": "Any aeriform",
+   "ur": "ہوائے بسیط - گیس - روشنی کی گیس - دھماکے کی گیس - بیہوش کرنے والی گیس - زہریلی گیس پھینکنا - گیس سے متاثر ہونا - خالی باتیں بنانا - شیخی بگھارنا -",
+   "ex": []
+  },
+  {
+   "w": "Gas-bag",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "شیخی باز -",
+   "ex": []
+  },
+  {
+   "w": "He lies like a gas-meter",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وہ جھوٹا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gaseous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "گیس والا - گیس کی طرح - گیس کا -",
+   "ex": []
+  },
+  {
+   "w": "Gasification",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گیس کی شکل دینا - گیس بننا یا بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Gasser",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ہوائی باتیں کرنے والا - غبارہ - ہوائی جہاز کا گیس دان -",
+   "ex": []
+  },
+  {
+   "w": "Gasconade",
+   "pron": "gas-kən-ed",
+   "pos": "n. & v.t.",
+   "def": "Boasting",
+   "ur": "شیخی - لاف گذاف - شیخی بگھارنا - ڈینک مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Gash",
+   "pron": "gash",
+   "pos": "n. & v.t.",
+   "def": "Deep wound",
+   "ur": "گہرا زخم - کاری زخم - گہری ضرب لگانا - زخمی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gasket",
+   "pron": "gas-kit",
+   "pos": "n.",
+   "def": "Small cord for securing sail to yard",
+   "ur": "چھوٹی رسی - بادبان کو لپیٹ کر مستول سے باندھنے کی رسی -",
+   "ex": []
+  },
+  {
+   "w": "Gasoline",
+   "pron": "gas-o-lin",
+   "pos": "n.",
+   "def": "Inflammable liquid",
+   "ur": "اڑ جانے والا سیال - گیسولین - صاف کیا ہوا پٹرول جو آتش گیر ہوتا ہے - جس سے روشنی پیدا کی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gasometer",
+   "pron": "gas-o-meter",
+   "pos": "n.",
+   "def": "Vessel for holding gas",
+   "ur": "گیس رکھنے کے لیے - گیس کا خزانہ جہاں سے نلکیوں کے ذریعے گیس تقسیم کی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gasp",
+   "pron": "gas-p",
+   "pos": "v.i., t. & n.",
+   "def": "Catch breath",
+   "ur": "ہانپنا - سانس کھینچنا - سانس پھول جانا - منہ کھلا رہ جانا - حیرت اور اچھنبے کی حالت -",
+   "ex": []
+  },
+  {
+   "w": "Gasper",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سستا سگریٹ -",
+   "ex": []
+  },
+  {
+   "w": "Gassy",
+   "pron": "gas-i",
+   "pos": "adj.",
+   "def": "Of, full of, like, gas",
+   "ur": "گیس کا - گیس سے بھرا ہوا - محض لفاظی -",
+   "ex": []
+  },
+  {
+   "w": "Gassiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زبانی جمع خرچ -",
+   "ex": []
+  },
+  {
+   "w": "Gastric",
+   "pron": "gas-trik",
+   "pos": "adj.",
+   "def": "Of the stomach",
+   "ur": "شکمی - پیٹ کا - ریاحی -",
+   "ex": []
+  },
+  {
+   "w": "Gastro",
+   "pron": "gâs-tər-o",
+   "pos": "prefix",
+   "def": "",
+   "ur": "مرکب الفاظ کا سابقہ - پیٹ - شکم - ریاح -",
+   "ex": []
+  },
+  {
+   "w": "Gastrology",
+   "pron": "gâs-tər-o-loji",
+   "pos": "n.",
+   "def": "Science of cookery, diseases of stomach",
+   "ur": "فن طباخی - پیٹ کے امراض کا علم -",
+   "ex": []
+  },
+  {
+   "w": "Gastronome",
+   "pron": "gas-trə-nom",
+   "pos": "n.",
+   "def": "Judge of cookery",
+   "ur": "کھانے کا مبصر - فن طباخی کا ماہر - خوش خوراک -",
+   "ex": []
+  },
+  {
+   "w": "Gastronomy",
+   "pron": "gas-trə-no-mi",
+   "pos": "n.",
+   "def": "Art of good eating",
+   "ur": "فن غذائیات - خوش خوراکی - فن طباخی کی بصیرت - پخت وپز کا فن -",
+   "ex": []
+  },
+  {
+   "w": "Gastronomer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کھانے کے ذائقہ کا مبصر - خوش خوراک -",
+   "ex": []
+  },
+  {
+   "w": "Gastronomic(al)",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "فن طباخی سے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Gate",
+   "pron": "gāt",
+   "pos": "n. & v.t.",
+   "def": "Opening in wall or enclosure",
+   "ur": "در - دروازہ - پھاٹک - راستہ - راہ - دو پہاڑوں کے درمیان کا تنگ راستہ - درہ - کھائی - ان لوگوں کی مجموعی تعداد جو ٹکٹ لے کر کھیلوں کے مقابلے دیکھتے ہیں - داخلہ ٹکٹ کی مجموعی رقم -",
+   "ex": []
+  },
+  {
+   "w": "Gate-crasher",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ناخواندہ مہمان - وہ شخص جو کسی جلسہ وغیرہ میں بن بلائے آئے -",
+   "ex": []
+  },
+  {
+   "w": "Gateway",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دروازہ - گزرگاہ - پھاٹک -",
+   "ex": []
+  },
+  {
+   "w": "Gate",
+   "pron": "gat",
+   "pos": "suffix",
+   "def": "",
+   "ur": "ناموں کے ساتھ بالعموم سڑک کے لیے آتا ہے - لاحقہ -",
+   "ex": []
+  },
+  {
+   "w": "Gather",
+   "pron": "gadh-ər",
+   "pos": "v.t. & i.",
+   "def": "Bring together",
+   "ur": "اکٹھا کرنا - جوڑنا - سمیٹنا - جمع کرنا - فراہم کرنا - یکجا کرنا - دولت جمع کرنا - انتخاب کرنا - پھول چننا - حواس بجا کرنا - نتیجہ نکالنا - استنباط کرنا - کپڑے میں چنٹ یا پلیٹیں ڈالنا - ایک سلسلہ میں لانا - زخم کا پکنا یا منہ کرنا - حاشیہ چڑھنا -",
+   "ex": []
+  },
+  {
+   "w": "Gathering",
+   "pron": "ga-dhər-ing",
+   "pos": "n.",
+   "def": "Assembly",
+   "ur": "جماعت - مجلس - مجمع - اجتماع - ورم - سوجن - آبھار - مواد -",
+   "ex": []
+  },
+  {
+   "w": "Gauche",
+   "pron": "gosh",
+   "pos": "adj.",
+   "def": "Tactless",
+   "ur": "بیہودہ - ناواقف - اناڑی -",
+   "ex": []
+  },
+  {
+   "w": "Gaucherie",
+   "pron": "gosh-ə-re",
+   "pos": "n.",
+   "def": "Tactlessness",
+   "ur": "بیہودگی - ناتجربہ کاری - اناڑی پن -",
+   "ex": []
+  },
+  {
+   "w": "Gaud",
+   "pron": "gawd",
+   "pos": "n.",
+   "def": "Something showy",
+   "ur": "نمائشی لباس - ٹیپ ٹاپ - بھڑکیلی چیز -",
+   "ex": []
+  },
+  {
+   "w": "Gaudy",
+   "pron": "gawd-i",
+   "pos": "adj. & n.",
+   "def": "Tastelessly showy",
+   "ur": "پرتکلف - رنگیلا - بھڑکیلا - دھوم دھام کا جلسہ - کالج کے طلبا کی سالانہ دعوت -",
+   "ex": []
+  },
+  {
+   "w": "Gaudy day",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دعوت کا دن - جشن کا دن -",
+   "ex": []
+  },
+  {
+   "w": "Gaudily",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "نمائشی انداز سے - بھڑکیلے پن کے ساتھ - ٹیپ ٹاپ سے -",
+   "ex": []
+  },
+  {
+   "w": "Gaudiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ٹیپ ٹاپ - نمائشی انداز -",
+   "ex": []
+  },
+  {
+   "w": "Gauffer",
+   "pron": "gaw-fer",
+   "pos": "v.t.",
+   "def": "Make wavy",
+   "ur": "چنٹ ڈالنا - تہہ کرنا - موڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Gauge",
+   "pron": "gaj",
+   "pos": "n.",
+   "def": "Standard measure",
+   "ur": "ناپنے کا آلہ - معیاری آلہ - باراں پیما - ہوا پیما - پیمانہ - ناپ - ناپنے کا گز - بندوق کی گولی کا قطر - ریل کی پٹری کی چوڑائی - مقدار - وسعت - گنجائش - محک - کسوٹی - معیار - مقیاس -",
+   "ex": []
+  },
+  {
+   "w": "Have the weather gauge of",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بہتر حالت میں - فائدے میں ہونا - ہوا کے رخ میں ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Take the gauge of",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اندازہ لگاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Gauge",
+   "pron": "gāj",
+   "pos": "v.t.",
+   "def": "Measure exactly",
+   "ur": "ناپنا - پیمائش کرنا - پانی کی گہرائی معلوم کرنا - اندازہ کرنا - جان لینا -",
+   "ex": []
+  },
+  {
+   "w": "Gaugeable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پیمائش پذیر -",
+   "ex": []
+  },
+  {
+   "w": "Gaul",
+   "pron": "Gawl",
+   "pos": "n.",
+   "def": "Inhabitant of ancient Gaul",
+   "ur": "قدیم گال کا باشندہ - فرانسیسی -",
+   "ex": []
+  },
+  {
+   "w": "Gaulish",
+   "pron": "gawl-ish",
+   "pos": "adj. & n.",
+   "def": "Of ancient Gauls",
+   "ur": "قدیم گال قوم کی زبان - فرانسیسی - گال کا -",
+   "ex": []
+  },
+  {
+   "w": "Gaunt",
+   "pron": "gaw-nt",
+   "pos": "adj.",
+   "def": "Lean, haggard",
+   "ur": "دبلا پتلا - لاغر - سوکھا - ہیبت ناک -",
+   "ex": []
+  },
+  {
+   "w": "Gauntlet",
+   "pron": "gawnt-lit",
+   "pos": "n.",
+   "def": "Armoured glove",
+   "ur": "پنجہ - دستانہ - آہنی دستانہ - فوجی سزا - قطاروں کے درمیان سے کوڑے کھاتے ہوئے گزرنا - لعن طعن سہنا -",
+   "ex": []
+  },
+  {
+   "w": "Gauze",
+   "pron": "gawz",
+   "pos": "n.",
+   "def": "Thin transparent fabric of silk",
+   "ur": "کاچ - باریک ریشمی کپڑا - تار کی بہت باریک جالی -",
+   "ex": []
+  },
+  {
+   "w": "Gauzy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "کاچ کا سا - باریک ریشمی کپڑے کا -",
+   "ex": []
+  },
+  {
+   "w": "Gawk",
+   "pron": "gawk",
+   "pos": "n.",
+   "def": "Awkward bashful person",
+   "ur": "ہولا - خبطی - بے تکا آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Gawky",
+   "pron": "gawki",
+   "pos": "adj.",
+   "def": "Awkward",
+   "ur": "بھونق - ہولا - بے تکا - بے ڈھنگا - وحشت مآب - جھینپو -",
+   "ex": []
+  },
+  {
+   "w": "Gawkiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے ڈھنگا پن - بے تکا پن -",
+   "ex": []
+  },
+  {
+   "w": "Gay",
+   "pron": "gā",
+   "pos": "adj.",
+   "def": "Light-hearted",
+   "ur": "مسرور - خوش - شاداں - مگن - خوش مزاج - ہنس مکھ - بے فکر - لاابالی - چنچل - زرق برق - بد چلن - عیاش -",
+   "ex": []
+  },
+  {
+   "w": "Gaze",
+   "pron": "gāz",
+   "pos": "v.i. & n.",
+   "def": "Look fixedly",
+   "ur": "ٹکٹکی باندھ کر دیکھنا - شوق سے دیکھنا - گھور کر دیکھنا - نظر جمانا - ٹکٹکی - دید کی صورت -",
+   "ex": []
+  },
+  {
+   "w": "Gazelle",
+   "pron": "gə-zel",
+   "pos": "n.",
+   "def": "Small graceful antelope",
+   "ur": "ہرن - آہو - غزال -",
+   "ex": []
+  },
+  {
+   "w": "Gazette",
+   "pron": "gə-zet",
+   "pos": "n. & v.t.",
+   "def": "Official news-sheet",
+   "ur": "وہ اخبار جس میں سرکاری خبریں اور احکام درج ہوں - اخبار - گزٹ - جریدہ اعلامیہ - اخبار شائع کرنا - گزٹ کرنا یا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Gazetteer",
+   "pron": "gaz-e-tyer",
+   "pos": "n.",
+   "def": "Geographical dictionary",
+   "ur": "کتاب جس میں شہروں کا تذکرہ حرف وار درج ہو - فرہنگ جغرافیہ -",
+   "ex": []
+  },
+  {
+   "w": "Gazogene",
+   "pron": "gaz-e-gen",
+   "pos": "n.",
+   "def": "Apparatus for making aerated waters",
+   "ur": "سوڈا واٹر بنانے کی مشین -",
+   "ex": []
+  },
+  {
+   "w": "Gear",
+   "pron": "gēr",
+   "pos": "n., v.t., & i.",
+   "def": "Combination of wheels and levers",
+   "ur": "گاڑی کے پرزے مال اسباب - ساز و سامان - کپڑے - لباس - پوشاک - کل پرزے - دندانے دار چکر - وہ پرزے جو پہیوں کو انجن سے ملاتے ہیں - جہاز کی رسیاں - مشین کو چالو حالت میں لانا - پرزوں کا ٹھیک بیٹھنا - دندانے دار پہیے کا ٹھیک بیٹھنا -",
+   "ex": []
+  },
+  {
+   "w": "Gee-gee-gee",
+   "pron": "ji-ji-ji",
+   "pos": "n.",
+   "def": "Child's words for horse",
+   "ur": "گھوڑا -",
+   "ex": []
+  },
+  {
+   "w": "Geese",
+   "pron": "gēez",
+   "pos": "n.",
+   "def": "Plural of goose",
+   "ur": "قاز کی جمع - قازیں - بڑی بطخیں -",
+   "ex": []
+  },
+  {
+   "w": "Gehenna",
+   "pron": "gn-hen-a",
+   "pos": "n.",
+   "def": "Hell",
+   "ur": "نرک - جہنم - دوزخ -",
+   "ex": []
+  },
+  {
+   "w": "Geisha",
+   "pron": "gā-shä",
+   "pos": "n.",
+   "def": "Japanese dancing girl",
+   "ur": "جاپانی رقاصہ -",
+   "ex": []
+  },
+  {
+   "w": "Gelatin(e)",
+   "pron": "jel-a-tin",
+   "pos": "n.",
+   "def": "A substance got from tendons, ligaments and bones of animals",
+   "ur": "ایک چپ دار مادہ جو جانوروں کی ہڈی، نسوں سے نکلتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gelatinous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "چپ چپا - چپ دار - لیس دار -",
+   "ex": []
+  },
+  {
+   "w": "Geld",
+   "pron": "geld",
+   "pos": "v.t.",
+   "def": "Deprive a male of generative power",
+   "ur": "خصی کرنا - آختہ کرنا - بدھیا کرنا - خصیے نکال ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Gelder",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آختہ کرنے والا - خصی کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Gelding",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آختہ کیا ہوا گھوڑا - خصی گھوڑا -",
+   "ex": []
+  },
+  {
+   "w": "Gelid",
+   "pron": "jel-id",
+   "pos": "adj.",
+   "def": "Icy cold",
+   "ur": "نہایت سرد - برف - بے انتہا ٹھنڈی (جگہ) -",
+   "ex": []
+  },
+  {
+   "w": "Gem",
+   "pron": "jem",
+   "pos": "n.",
+   "def": "Cut and polished precious stone",
+   "ur": "گوہر - جواہر - نگینے - قیمتی پتھر - بہت قیمتی چیز - کوئی بہترین شے - جواہرات کے نگینے جڑنا - ہیرے جڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Gemmy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جواہر جیسا - جواہرات سے جگمگاتا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Geminate",
+   "pron": "jem-in-āt",
+   "pos": "adj.",
+   "def": "Combined in pairs",
+   "ur": "جوڑا جوڑا - توام - جڑواں -",
+   "ex": []
+  },
+  {
+   "w": "Geminate",
+   "pron": "jem-in-āt",
+   "pos": "v.t.",
+   "def": "Arrange in pairs",
+   "ur": "جوڑوں میں ترتیب دینا - جوڑے بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Gemination",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ازدواج - جوڑے جوڑے -",
+   "ex": []
+  },
+  {
+   "w": "Gemini",
+   "pron": "jem-i-ni",
+   "pos": "n. interj.",
+   "def": "Third sign of zodiac",
+   "ur": "جوزا - متھن - نجائیہ - ارے - جیمینی -",
+   "ex": []
+  },
+  {
+   "w": "Gemmate",
+   "pron": "jem-āt",
+   "pos": "adj. & v.i.",
+   "def": "Having buds",
+   "ur": "کلیوں دار - غنچہ دار - تناسلی - کلیاں آنا - غنچے نکلنا -",
+   "ex": []
+  },
+  {
+   "w": "Gemmation",
+   "pron": "jem-a-shən",
+   "pos": "n.",
+   "def": "Manner of budding",
+   "ur": "کلیاں آنا - شگوفے پھوٹنا - شگوفوں کی ترتیب -",
+   "ex": []
+  },
+  {
+   "w": "Gemmiferous",
+   "pron": "jem-e-fe-rəs",
+   "pos": "adj.",
+   "def": "Producing precious stones",
+   "ur": "جواہر خیز - پرشگوفہ - شگوفوں والی -",
+   "ex": []
+  },
+  {
+   "w": "Gendarme",
+   "pron": "zhən-derm",
+   "pos": "n.",
+   "def": "Soldier, mounted or on foot",
+   "ur": "سوار یا پیادہ سپاہی - پیادہ یا سوار جو فرانس میں پولیس کے فرائض انجام دیتا تھا -",
+   "ex": []
+  },
+  {
+   "w": "Gendarmerie",
+   "pron": "zhən-derm-əre",
+   "pos": "n.",
+   "def": "Force of gendarmes",
+   "ur": "فرانس کی فوجی پولیس کا دستہ -",
+   "ex": []
+  },
+  {
+   "w": "Gender",
+   "pron": "jen-dər",
+   "pos": "n.",
+   "def": "Classification of sexes",
+   "ur": "مذکر - مونث - تذکیر و تانیث -",
+   "ex": []
+  },
+  {
+   "w": "Genealogical",
+   "pron": "je-ni-alə-ji-kl",
+   "pos": "adj.",
+   "def": "Tracing family descent",
+   "ur": "نسلی - نسبی -",
+   "ex": []
+  },
+  {
+   "w": "Genealogize",
+   "pron": "je-ni-alə-jīz",
+   "pos": "v.t. & i.",
+   "def": "Trace family descent",
+   "ur": "سلسلہ نسب کا پتہ چلانا - شجرہ بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Genealogist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نسب دان کا عالم - نسب دان - ماہر الانساب -",
+   "ex": []
+  },
+  {
+   "w": "Genealogy",
+   "pron": "je-nia-ləji",
+   "pos": "n.",
+   "def": "Investigation of pedigrees",
+   "ur": "سلسلہ خاندان - سلسلہ نسب - شجرہ - علم الانساب -",
+   "ex": []
+  },
+  {
+   "w": "Genera",
+   "pron": "jen-ə-rä",
+   "pos": "n. & p.",
+   "def": "",
+   "ur": "دیکھو Genus",
+   "ex": []
+  },
+  {
+   "w": "General",
+   "pron": "jen-ə-rəl",
+   "pos": "adj. & n.",
+   "def": "Approximately universal",
+   "ur": "عام مروجہ - عامہ - کل - معمولی - مجموعی - غیر معین - مجمل - فوج کا افسر اعلیٰ - سپہ سالار - ماہر فن جنگ -",
+   "ex": []
+  },
+  {
+   "w": "General practitioner",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عام ڈاکٹر جو ہر بیماری کا علاج کرتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "General reader",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہر طرح کی کتابیں پڑھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "In a general way",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عام طور پر - عموماً -",
+   "ex": []
+  },
+  {
+   "w": "Lover general",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہر ایک سے عشق جتانے والا - دل پھینک -",
+   "ex": []
+  },
+  {
+   "w": "Generalissimo",
+   "pron": "jen-ər-əli-simo",
+   "pos": "n.",
+   "def": "Commander of all combined forces",
+   "ur": "بحری - بری اور ہوائی ہر قسم کی فوج کا سپہ سالار - متحدہ لشکروں کا سالار -",
+   "ex": []
+  },
+  {
+   "w": "Generality",
+   "pron": "jen-ər-əl-iti",
+   "pos": "n.",
+   "def": "General principle or statement",
+   "ur": "کلیت - عمومیت - عام بات - مطلق - عام اصول یا قاعدہ - عوام - جمہور -",
+   "ex": []
+  },
+  {
+   "w": "Generalization",
+   "pron": "jen-ər-əlīzə-shən",
+   "pos": "n.",
+   "def": "General notion obtained by induction",
+   "ur": "تجنیس - تعمیم - (برے معنوں میں) وہ کلیہ جو کم مثالوں پر قائم کیا گیا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Generalize",
+   "pron": "jen-ər-əlīz",
+   "pos": "v.t. & i.",
+   "def": "Reduce to general laws",
+   "ur": "عام قواعد کا استنباط کرنا - جنس وار کرنا - خاص مثالوں کو عام کرنا - کلیہ کی صورت میں لانا - مبہم گفتگو کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Generally",
+   "pron": "jen-ə-rəli",
+   "pos": "adv.",
+   "def": "In a general way",
+   "ur": "علی العموم - اکثر اوقات - عام طور پر - سرسری طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Generalship",
+   "pron": "jen-ə-rəl-ship",
+   "pos": "n.",
+   "def": "Office of a general",
+   "ur": "جرنیلی - جرنیل کا عہدہ - سپہ سالاری - فن جنگ کی مہارت - تدبیر - حکمت عملی -",
+   "ex": []
+  },
+  {
+   "w": "Generate",
+   "pron": "jen-ər-āt",
+   "pos": "v.t.",
+   "def": "Produce",
+   "ur": "جننا - پیدا کرنا - عالم وجود میں لانا - خلق کرنا - بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Generation",
+   "pron": "jen-ər-ə-shən",
+   "pos": "n.",
+   "def": "Procreation",
+   "ur": "تولید - تناسل - تخلیق - نشو و نما - اولاد - نسل - پشت - پیڑھی - زمانہ - دور - ایک قرن کے لوگ - پود -",
+   "ex": []
+  },
+  {
+   "w": "Generative",
+   "pron": "jen-ə-rə-tiv",
+   "pos": "adj.",
+   "def": "Productive",
+   "ur": "پیدائش کی صلاحیت رکھنے والا - پیدا کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Generator",
+   "pron": "jen-ə-rə-tər",
+   "pos": "n.",
+   "def": "Begetter, apparatus for producing electricity",
+   "ur": "پیدا کرنے والا - گیس یا بجلی پیدا کرنے کی مشین -",
+   "ex": []
+  },
+  {
+   "w": "Generic",
+   "pron": "jen-ə-rik",
+   "pos": "adj.",
+   "def": "Of a genus or class",
+   "ur": "جنس کا - جنسی - کسی جنس سے مخصوص -",
+   "ex": []
+  },
+  {
+   "w": "Generous",
+   "pron": "jen-ə-rəs",
+   "pos": "adj.",
+   "def": "Magnanimous",
+   "ur": "عالی ہمت - دریا دل - سخی - فیاض - بلند حوصلہ - کریم - فیض بخش - بہت زیادہ - کثیر - معقول -",
+   "ex": []
+  },
+  {
+   "w": "Generosity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عالی ہمتی - بے تعصبی - فراخدلی - فیاضی -",
+   "ex": []
+  },
+  {
+   "w": "Generously",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "عالی ہمتی سے - کشادہ دلی سے - فیاضی سے -",
+   "ex": []
+  },
+  {
+   "w": "Genesis",
+   "pron": "jen-i-sis",
+   "pos": "n.",
+   "def": "Origin",
+   "ur": "ابتدا - آغاز - پیدائش - اصل - توریت کا پہلا باب - کتاب پیدائش -",
+   "ex": []
+  },
+  {
+   "w": "Genet",
+   "pron": "ji-net",
+   "pos": "n.",
+   "def": "Kind of civet-cat",
+   "ur": "مشک بلاؤ کا سمور - ایک قسم کا مشک بلاؤ - اسپین کا چھوٹا ٹٹو -",
+   "ex": []
+  },
+  {
+   "w": "Genetic",
+   "pron": "ji-ne-tik",
+   "pos": "adj.",
+   "def": "Concerning origin",
+   "ur": "پیدائش عالم کے متعلق - اصل - ابتدا کے بابت -",
+   "ex": []
+  },
+  {
+   "w": "Genetics",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "علم خلق - تخلیقیات -",
+   "ex": []
+  },
+  {
+   "w": "Genetically",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "علم الخلق کے رو سے -",
+   "ex": []
+  },
+  {
+   "w": "Genial",
+   "pron": "je-ni-əl",
+   "pos": "adj.",
+   "def": "Nuptial; Of the chin",
+   "ur": "مفید - خوشگوار - صحت بخش - نشو و نما کا - تولیدی - خالق - ٹھوڑی کے بابت - ذقن کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Geniality",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زندہ دلی - خوش مزاجی -",
+   "ex": []
+  },
+  {
+   "w": "Genially",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "زندہ دلی سے - خوش مزاجی سے -",
+   "ex": []
+  },
+  {
+   "w": "Genie",
+   "pron": "je-ni",
+   "pos": "n.",
+   "def": "Jin or goblin",
+   "ur": "ناری مخلوق - آتشی مخلوق - جن -",
    "ex": []
   }
  ],
