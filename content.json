@@ -1,5 +1,5 @@
 {
- "version": 323,
+ "version": 324,
  "sections": [
   {
    "id": "asbaq",
@@ -635739,6 +635739,1438 @@
    "pos": "n.",
    "def": "Jin or goblin",
    "ur": "ناری مخلوق - آتشی مخلوق - جن -",
+   "ex": []
+  },
+  {
+   "w": "Genital",
+   "pron": "jen-i-tal",
+   "pos": "adj. & n.",
+   "def": "Of animal generation",
+   "ur": "توالد و تناسل کے متعلق - نسل کے متعلق - (جمع) اعضائے تناسل - رحم گہ -",
+   "ex": []
+  },
+  {
+   "w": "Genitive",
+   "pron": "jen-i-tiv",
+   "pos": "n.",
+   "def": "Grammatical form of nouns, pronouns, etc.",
+   "ur": "اضافی - مضاف الیہ -",
+   "ex": []
+  },
+  {
+   "w": "Genius",
+   "pron": "je-ne-əs",
+   "pos": "n.",
+   "def": "Tutelary spirit of persons and institutions",
+   "ur": "محافظ روح - جن - ہمزاد - خصلت - مزاج - طبیعت - قوم یا زمانے کے مروجہ خیالات - آرا - فہم - ادراک - ذکا - فطری قابلیت - غیر معمولی ذہانت - عالی دماغ شخص - غیر معمولی ذہین انسان - تخلیقی قابلیت رکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Good, evil genius",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جو شخص کسی پر حاوی ہو اور اچھا یا برا کام کرائے -",
+   "ex": []
+  },
+  {
+   "w": "Gent",
+   "pron": "jent",
+   "pos": "n.",
+   "def": "Gentleman",
+   "ur": "خوش رویہ انسان - شریف آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Genteel",
+   "pron": "jen-tīl",
+   "pos": "adj.",
+   "def": "Belonging to upper class",
+   "ur": "مہذب - خلیق - شائستہ - تربیت یافتہ - خوش وضع - امیرانہ - اعلیٰ طبقے کا -",
+   "ex": []
+  },
+  {
+   "w": "Gentile",
+   "pron": "jən-tīl",
+   "pos": "adj. & n.",
+   "def": "Not of Jewish race",
+   "ur": "بت پرست - مشرک - کافر - غیر یہودی - غیر قوم کا - صابی -",
+   "ex": []
+  },
+  {
+   "w": "Gentility",
+   "pron": "jən-til-iti",
+   "pos": "n.",
+   "def": "Gentle birth",
+   "ur": "شرافت - مروت - انسانیت - نجابت - اصالت - حلم - شان - امارت - آن بان -",
+   "ex": []
+  },
+  {
+   "w": "Shabby gentility",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "امیرانہ ٹھاٹھ بنائے رکھنے کی کوشش -",
+   "ex": []
+  },
+  {
+   "w": "Gentle",
+   "pron": "jen-tl",
+   "pos": "adj.",
+   "def": "Well-born",
+   "ur": "شریف - نجیب - عالی خاندان - سلیم الطبع - مسکین - بھلا مانس - آہستہ آہستہ اثر کرنے والی (دوا) -",
+   "ex": []
+  },
+  {
+   "w": "Gentlefolks",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چھوٹی مکھی جو مچھلی کے چارے کا کام دیتی ہے - شریف لوگ -",
+   "ex": []
+  },
+  {
+   "w": "The gentle sex",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عورت ذات - جنس لطیف -",
+   "ex": []
+  },
+  {
+   "w": "Gentleman",
+   "pron": "jen-tl-mən",
+   "pos": "n.",
+   "def": "Man of gentle birth",
+   "ur": "شریف - بزرگ - بھلا مانس - ذی مرتبہ - خوش خلق - خوش رویہ - وہ شخص جو خطاب یافتہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Gentleman farmer",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "زمیندار جو اپنی سیری زمین پر کاشت کرتا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Old gentleman",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ابلیس - شیطان -",
+   "ex": []
+  },
+  {
+   "w": "Gentlemanlike",
+   "pron": "jen-tl-mən-lik",
+   "pos": "adj.",
+   "def": "Resembling a gentleman",
+   "ur": "شریفانہ - شریفوں کی طرح -",
+   "ex": []
+  },
+  {
+   "w": "Gentlemanly",
+   "pron": "jen-tl-mən-li",
+   "pos": "adj.",
+   "def": "Behaving like a gentleman",
+   "ur": "شریفانہ - شریفوں کے لائق -",
+   "ex": []
+  },
+  {
+   "w": "Gentlemanliness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شرافت - خوش رویگی -",
+   "ex": []
+  },
+  {
+   "w": "Gentleness",
+   "pron": "jen-tl-nes",
+   "pos": "n.",
+   "def": "Mildness",
+   "ur": "نرمی - شائستگی - شرافت - حلم - بردباری -",
+   "ex": []
+  },
+  {
+   "w": "Gentlewoman",
+   "pron": "jen-tl-woom-ən",
+   "pos": "n.",
+   "def": "Woman of good breeding",
+   "ur": "شریف زادی - نیک بخت - امیر زادیوں کی مصاحب -",
+   "ex": []
+  },
+  {
+   "w": "Gently",
+   "pron": "jen-tl-i",
+   "pos": "adv.",
+   "def": "Softly",
+   "ur": "دھیمے سے - آہستگی سے - نرمی سے -",
+   "ex": []
+  },
+  {
+   "w": "Gentry",
+   "pron": "jen-tri",
+   "pos": "n.",
+   "def": "People next below the noblemen",
+   "ur": "شرفا - خواص - شریف خاندان کے لوگ -",
+   "ex": []
+  },
+  {
+   "w": "Genuflect",
+   "pron": "jen-u-flekt",
+   "pos": "v.i.",
+   "def": "Bend the knee",
+   "ur": "عبادت کے وقت جھکنا - رکوع کرنا - گھٹنوں کو جھکانا -",
+   "ex": []
+  },
+  {
+   "w": "Genuflection",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عبادت میں زانو جھکانا - رکوع -",
+   "ex": []
+  },
+  {
+   "w": "Genuine",
+   "pron": "jen-u-in",
+   "pos": "adj.",
+   "def": "Of the original stock",
+   "ur": "اصلی - خالص - کھرا - بے میل -",
+   "ex": []
+  },
+  {
+   "w": "Genuinely",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "حقیقی طور پر - سچ مچ - بلا تصنع -",
+   "ex": []
+  },
+  {
+   "w": "Genuineness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اصلیت - کھرا پن -",
+   "ex": []
+  },
+  {
+   "w": "Genus",
+   "pron": "je-nəs",
+   "pos": "n.",
+   "def": "Kind including subordinate kinds",
+   "ur": "جنس - قسم - قبیلہ (مختلف نوعوں کا) -",
+   "ex": []
+  },
+  {
+   "w": "Geo",
+   "pron": "jyō",
+   "pos": "prefix",
+   "def": "Of earth",
+   "ur": "سابقہ - (ارض - زمین) - زمین کا -",
+   "ex": []
+  },
+  {
+   "w": "Geodesy",
+   "pron": "je-ō-di-si",
+   "pos": "n.",
+   "def": "Branch of mathematics dealing with area of earth",
+   "ur": "زمین کی پیمائش کا علم -",
+   "ex": []
+  },
+  {
+   "w": "Geodesist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "پیمائش ارض کا ماہر -",
+   "ex": []
+  },
+  {
+   "w": "Geodetically",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "پیمائش زمین کے رو سے -",
+   "ex": []
+  },
+  {
+   "w": "Geognosy",
+   "pron": "je-og-nə-si",
+   "pos": "n.",
+   "def": "Knowledge of distribution of rocks",
+   "ur": "کسی خاص علاقے کی زمین کی ساخت - طبقات الارض کا علم - پتھروں کی ترتیب و تقسیم کا علم -",
+   "ex": []
+  },
+  {
+   "w": "Geographic",
+   "pron": "je-og-rə-fik",
+   "pos": "adj.",
+   "def": "Of geography",
+   "ur": "علم جغرافیہ کے متعلق - جغرافیائی -",
+   "ex": []
+  },
+  {
+   "w": "Geographically",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "طبیعی حالات کے لحاظ سے - جغرافیہ کی رو سے -",
+   "ex": []
+  },
+  {
+   "w": "Geography",
+   "pron": "je-og-rə-fi",
+   "pos": "n.",
+   "def": "Science of the earth's surface",
+   "ur": "جغرافیہ - علم جغرافیہ - کسی ملک کے طبیعی حالات اور خصوصیات - جغرافیہ کی کتاب -",
+   "ex": []
+  },
+  {
+   "w": "Geographer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "علم جغرافیہ کا ماہر - جغرافیہ دان -",
+   "ex": []
+  },
+  {
+   "w": "Geologize",
+   "pron": "je-ol-ə-gīz",
+   "pos": "v.i. & t.",
+   "def": "Devote time to examining places geologically",
+   "ur": "طبقات الارض کی تحقیقات کرنا - ارضیاتی نقطۂ نظر سے زمین کا مشاہدہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Geology",
+   "pron": "je-ol-ə-ji",
+   "pos": "n.",
+   "def": "Science of the earth's crust",
+   "ur": "علم طبقات الارض - ارضیات -",
+   "ex": []
+  },
+  {
+   "w": "Geologist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "علم طبقات الارض کا ماہر - ماہر ارضیات -",
+   "ex": []
+  },
+  {
+   "w": "Geomancy",
+   "pron": "je-o-man-si",
+   "pos": "n.",
+   "def": "Divination from figures",
+   "ur": "علم الاعداد - جفر - علم رمل - رمل -",
+   "ex": []
+  },
+  {
+   "w": "Geomancer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زانچہ دان - رمل کا جاننے والا - علم جفر کا ماہر - رمال -",
+   "ex": []
+  },
+  {
+   "w": "Geomantic",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "رمل کے بارے میں - علم الاعداد کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Geometer",
+   "pron": "ji-om-ə-tər",
+   "pos": "n.",
+   "def": "Person skilled in geometry",
+   "ur": "مہندس - اقلیدس دان - ایک کیڑا جو بعد میں تیتری بن جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Geometric",
+   "pron": "ji-om-ət-rik",
+   "pos": "adj.",
+   "def": "According to geometry",
+   "ur": "ہندسے کے متعلق - اقلیدسی -",
+   "ex": []
+  },
+  {
+   "w": "Geometrically",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "اقلیدسی طریقے سے - از روئے علم ہندسہ -",
+   "ex": []
+  },
+  {
+   "w": "Geometry",
+   "pron": "ji-om-i-tri",
+   "pos": "n.",
+   "def": "Science of relations of magnitudes",
+   "ur": "اقلیدس - ہندسہ - سطحی شکلوں اور متعلقات کا علم -",
+   "ex": []
+  },
+  {
+   "w": "Geometrician",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اقلیدس جاننے والا -",
+   "ex": []
+  },
+  {
+   "w": "Geophagy",
+   "pron": "je-of-ə-ji",
+   "pos": "n.",
+   "def": "Dust eating",
+   "ur": "مٹی کھانے کی بیماری یا عادت -",
+   "ex": []
+  },
+  {
+   "w": "Geophagist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "وہ شخص جسے مٹی کھانے کی بیماری ہو -",
+   "ex": []
+  },
+  {
+   "w": "George",
+   "pron": "jorj",
+   "pos": "n.",
+   "def": "St. George",
+   "ur": "ولی جارج - انگلستان کا روحانی محافظ - آرڈر آف گارٹر کے اعزاز کا نشان -",
+   "ex": []
+  },
+  {
+   "w": "Georgette",
+   "pron": "jor-jet",
+   "pos": "n.",
+   "def": "A thin silk dress-material",
+   "ur": "باریک ریشمی کپڑا - جارجیٹ -",
+   "ex": []
+  },
+  {
+   "w": "Georgic",
+   "pron": "jor-jik",
+   "pos": "n.",
+   "def": "Poem on husbandry",
+   "ur": "دہقانی نظم - اشعار جن میں زراعت اور دیہات کا ذکر ہو - ورجل کی نظم کا وہ باب جو کاشتکاری کے متعلق ہے -",
+   "ex": []
+  },
+  {
+   "w": "Geranium",
+   "pron": "je-ran-yem",
+   "pos": "n.",
+   "def": "Wild herbs bearing fruits like crane's bill",
+   "ur": "ایک جنگلی درخت جس میں سارس کی چونچ سا پھل آتا ہے - ایک پھول کا پودا -",
+   "ex": []
+  },
+  {
+   "w": "Germ",
+   "pron": "jerm",
+   "pos": "v.t. & n.",
+   "def": "Portion of organism capable of developing into a new one",
+   "ur": "وہ کلا جو پہلی بار بیج سے نکلتا ہے - جاندار شے کی ابتدائی صورت - جنین - بیضہ - جرثومہ - وہ شے جس سے کسی کا آغاز ہو - ابتدا - اصل - تخم - پھوٹنا - نکلنا -",
+   "ex": []
+  },
+  {
+   "w": "German",
+   "pron": "jər-mən",
+   "pos": "adj.",
+   "def": "Of the same parents",
+   "ur": "نسلی عزیز - سگا رشتہ دار - سگا - حقیقی -",
+   "ex": []
+  },
+  {
+   "w": "German",
+   "pron": "jər-mən",
+   "pos": "adj. & n.",
+   "def": "Of Germany",
+   "ur": "ملک جرمنی کا - ملک جرمنی کا باشندہ - اس کی زبان -",
+   "ex": []
+  },
+  {
+   "w": "High German",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جنوبی جرمنی کی زبان جو اب سارے ملک کی زبان ہے -",
+   "ex": []
+  },
+  {
+   "w": "Low German",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مغربی جرمنی کی زبان - زبان جو ٹکسالی نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Germanism",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "المانویت - جرمن زبان کا محاورہ -",
+   "ex": []
+  },
+  {
+   "w": "Germanomania",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جرمن بننے کا خبط - جرمن پرستی -",
+   "ex": []
+  },
+  {
+   "w": "Germanophobia",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جرمن کی ہر چیز کو برا سمجھنا - جرمن ترسی -",
+   "ex": []
+  },
+  {
+   "w": "Germane",
+   "pron": "jər-mən",
+   "pos": "adj.",
+   "def": "Relevant",
+   "ur": "کسی موضوع یا بحث سے تعلق رکھنے والا - متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Germicide",
+   "pron": "jerm-i-sīd",
+   "pos": "n. & adj.",
+   "def": "Having power to destroy germs",
+   "ur": "وہ دوا جس میں جراثیم کو مارنے کی قوت ہو - مارنے والی - ہلاک کرنے والی -",
+   "ex": []
+  },
+  {
+   "w": "Germicidal",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جراثیم کش -",
+   "ex": []
+  },
+  {
+   "w": "Germinate",
+   "pron": "jerm-i-nāt",
+   "pos": "v.i. & t.",
+   "def": "Sprout",
+   "ur": "اگنا - پھوٹنا - نکلنا - اگانا - پیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Germination",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اگنا - باڑھ - نمو -",
+   "ex": []
+  },
+  {
+   "w": "Gerontocracy",
+   "pron": "jer-on-tok-re-si",
+   "pos": "n.",
+   "def": "Government of old men",
+   "ur": "ضعیفوں - بوڑھوں کی حکومت -",
+   "ex": []
+  },
+  {
+   "w": "Gerrymander",
+   "pron": "jer-i-man-dər",
+   "pos": "v.t. & n.",
+   "def": "Manipulate",
+   "ur": "ناجائز اثر ڈال کر کسی سیاسی جماعت کو انتخاب میں کامیاب کرانا -",
+   "ex": []
+  },
+  {
+   "w": "Gerund",
+   "pron": "jer-ənd",
+   "pos": "n.",
+   "def": "Verbal noun",
+   "ur": "اسم فعلی -",
+   "ex": []
+  },
+  {
+   "w": "Gestation",
+   "pron": "jest-a-shən",
+   "pos": "n.",
+   "def": "Carrying on in the womb between conception and birth",
+   "ur": "حمل - زمانۂ حمل -",
+   "ex": []
+  },
+  {
+   "w": "Gestic",
+   "pron": "jes-tik",
+   "pos": "adj.",
+   "def": "Of using motion of limbs instead of speech",
+   "ur": "اشاروں کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Gesticulate",
+   "pron": "jes-tik-u-lāt",
+   "pos": "v.i. & t.",
+   "def": "Use expressive motion of limbs",
+   "ur": "اعضا کی حرکت اور اشاروں سے کسی مفہوم کو ظاہر کرنا - اشاروں سے بات کرنا - نقل کرنا - بھاؤ بتانا - بھاؤ بنا کر جذباتی مفہوم ظاہر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gesticulation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اشاروں سے مفہوم ظاہر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gesticulatory",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "اشارتی - اشاروں والی -",
+   "ex": []
+  },
+  {
+   "w": "Gesture",
+   "pron": "jes-tyer",
+   "pos": "n., v.i., & t.",
+   "def": "Significant movement of limb or body",
+   "ur": "اعضا کی حرکت - جسم کا انداز - اشارہ - اشارے سے مطلب ظاہر کرنا - احساس کا، جذبہ کا اظہار کرنا - کسی کی دلجوئی کے لیے معنی خیز اشارہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Get",
+   "pron": "get",
+   "pos": "v.t. & i.",
+   "def": "Obtain",
+   "ur": "پیدا کرنا - کمانا - حاصل کرنا - فراہم کرنا - ہاتھ آنا - پانا - وصول کرنا - پاس رکھنا - دماغ میں سما جانا - بیماری لگ جانا - بھگتنا - برداشت کرنا - پکڑنا - پھانسنا - زچ کرنا - عاجز کرنا - جننا - بچہ دینا - آمادہ کرنا - تیار کرنا - ہو جانا - ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Get by heart",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "زبانی یاد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Get on one's nerves",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جھنجھلانا - غصہ آنا -",
+   "ex": []
+  },
+  {
+   "w": "Get wind",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پھیل جانا - مشہور ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Get",
+   "pron": "get",
+   "pos": "n.",
+   "def": "Offspring",
+   "ur": "جھول - جانوروں کا بچہ -",
+   "ex": []
+  },
+  {
+   "w": "Get-up",
+   "pron": "get-up",
+   "pos": "n.",
+   "def": "Style of production of book",
+   "ur": "لباس - انداز - وضع - طرز - کتاب کی طباعت - کتابت - جلد بندی وغیرہ -",
+   "ex": []
+  },
+  {
+   "w": "Gewgaw",
+   "pron": "gū-gaw",
+   "pos": "n.",
+   "def": "Gaudy plaything",
+   "ur": "کٹھ پتلی - کھلونا - محض دکھاوے کی چیز -",
+   "ex": []
+  },
+  {
+   "w": "Geyser",
+   "pron": "gi-zər",
+   "pos": "n.",
+   "def": "Intermittent hot spring",
+   "ur": "گرم پانی کا چشمہ جس سے رہ رہ کر پانی ابلتا ہے - ایک چولہا جس پر پانی گرم کیا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Ghastly",
+   "pron": "gast-li",
+   "pos": "adj. & adv.",
+   "def": "Horrible",
+   "ur": "بھیانک - وحشت ناک - مردہ سا - ڈراؤنا - برا - خراب -",
+   "ex": []
+  },
+  {
+   "w": "Ghastliness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بھیانک شکل و صورت -",
+   "ex": []
+  },
+  {
+   "w": "Ghetto",
+   "pron": "get-ō",
+   "pos": "n.",
+   "def": "Jews quarter in city",
+   "ur": "شہر میں یہودیوں کے رہنے کا مقام - یہودی باڑہ -",
+   "ex": []
+  },
+  {
+   "w": "Ghost",
+   "pron": "gost",
+   "pos": "n.",
+   "def": "Spirit",
+   "ur": "روح - ہمزاد - دم - جان - روح القدس - بھوت - دبلا پتلا آدمی - شائبہ - وہم و گمان - وہ مصنف جو معاوضہ لے کر دوسروں کے نام سے کام کرے -",
+   "ex": []
+  },
+  {
+   "w": "Not the ghost of a chance",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کامیابی کی امید نہیں - کوئی امید نہیں -",
+   "ex": []
+  },
+  {
+   "w": "Ghostlike",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بھوت کی طرح - سایہ کی طرح -",
+   "ex": []
+  },
+  {
+   "w": "Ghostly",
+   "pron": "gost-li",
+   "pos": "adj.",
+   "def": "Spiritual",
+   "ur": "روحانی - پاک - دینی - مذہبی - روحی -",
+   "ex": []
+  },
+  {
+   "w": "Ghoul",
+   "pron": "gōol",
+   "pos": "n.",
+   "def": "Spirit preying on corpses",
+   "ur": "غول بیابانی - غول -",
+   "ex": []
+  },
+  {
+   "w": "Ghoulish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "غول بیابانی جیسا - غول جیسا -",
+   "ex": []
+  },
+  {
+   "w": "Giant",
+   "pron": "gi-ənt",
+   "pos": "n. & adj.",
+   "def": "Human form with superhuman nature",
+   "ur": "جن - عفریت - دیو - دیو پیکل - غیر معمولی قد و قامت کا انسان - غیر معمولی قابلیت یا جرأت کا آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Giantess",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "غیر معمولی قد و قامت کی عورت - بھتنی - دیونی -",
+   "ex": []
+  },
+  {
+   "w": "Giaour",
+   "pron": "jowr",
+   "pos": "n.",
+   "def": "Turkish name for infidel",
+   "ur": "کافر - بے دین - مشرک - ترکی میں عیسائیوں وغیرہ کو اس نام سے یاد کرتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Gibber",
+   "pron": "jib-ər",
+   "pos": "v.i. & n.",
+   "def": "Talk fast",
+   "ur": "تیزی سے بولنا - اتنا تیز بولنا کہ سمجھ میں نہ آ سکے -",
+   "ex": []
+  },
+  {
+   "w": "Gibberish",
+   "pron": "jeb-ər-ish",
+   "pos": "n.",
+   "def": "Meaningless sounds",
+   "ur": "لایعنی گفتگو - غوغا - بے معنی شور -",
+   "ex": []
+  },
+  {
+   "w": "Gibbet",
+   "pron": "jib-it",
+   "pos": "n.",
+   "def": "Gallows",
+   "ur": "پھانسی کا تختہ - سولی - پھانسی -",
+   "ex": []
+  },
+  {
+   "w": "Gibbon",
+   "pron": "gib-ən",
+   "pos": "n.",
+   "def": "Kinds of long-armed apes",
+   "ur": "لمبے ہاتھ پیر کا بندر -",
+   "ex": []
+  },
+  {
+   "w": "Gibbous-box",
+   "pron": "gib-əs",
+   "pos": "adj.",
+   "def": "Hunchbacked",
+   "ur": "کوزہ پشت - خمیدہ - کبڑا -",
+   "ex": []
+  },
+  {
+   "w": "Gibbosity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کمر کی خمیدگی - کبڑا پن -",
+   "ex": []
+  },
+  {
+   "w": "Gibe",
+   "pron": "jīb",
+   "pos": "v.i., t. & n.",
+   "def": "Flout, mock",
+   "ur": "لعنت ملامت کرنا - طعنے دینا - چڑانا - آوازے کسنا - مذاق اڑانا - طعنہ - پھبتی -",
+   "ex": []
+  },
+  {
+   "w": "Gibingly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "لعنت ملامت سے - طعنہ زنی سے -",
+   "ex": []
+  },
+  {
+   "w": "Giblets",
+   "pron": "jib-lits",
+   "pos": "n.",
+   "def": "Parts of goose cut off before cooking",
+   "ur": "قاز کے وہ اعضا جو پکانے سے پہلے کاٹ کر الگ کر دیے جاتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Giddy",
+   "pron": "gid-i",
+   "pos": "adj., v.t. & i.",
+   "def": "Disposed to fall",
+   "ur": "سر چکراتا ہوا - دوران سر کے ساتھ - دوران سر پیدا کرنے والا - چکراتا ہوا - گھومتا ہوا - پھرتا ہوا - متزلزل - بے قرار - بے خود ہونا - بے پروا ہونا - دوران سر میں مبتلا ہونا - غافل ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Play the giddy goat",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بیوقوفی کی حرکتیں کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Giddily",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بے فکری سے - چکر سے - بے خودی سے -",
+   "ex": []
+  },
+  {
+   "w": "Giddiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کم ظرفی - تلون - بے خودی - دوران سر -",
+   "ex": []
+  },
+  {
+   "w": "Gift",
+   "pron": "gift",
+   "pos": "n. & v.t.",
+   "def": "Thing given, present, donation",
+   "ur": "عطا - بخشش - عطیہ - ہدیہ - نذرانہ - تحفہ - سوغات - خدا داد قابلیت - استعداد - جوہر - عطا کرنا - تحفہ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Gifted",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مالک - ہوشیار - قابل - خدا داد قابلیت رکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Gig",
+   "pron": "gig",
+   "pos": "n.",
+   "def": "Light one-horse carriage",
+   "ur": "ہلکی گاڑی - ٹم ٹم - چھوٹی کشتی جو جہاز پر رہتی ہے - ہلکی کشتی جو دوڑوں کے مقابلے میں استعمال کی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gigantic",
+   "pron": "jī-gan-tik",
+   "pos": "adj.",
+   "def": "Large, huge",
+   "ur": "عفریت صورت - قوی ہیکل - عظیم الجثہ - دیو کا دیو - مہیب - بہت بڑا -",
+   "ex": []
+  },
+  {
+   "w": "Giggle",
+   "pron": "gig-l",
+   "pos": "v.i.",
+   "def": "Laugh like an ill-bred girl",
+   "ur": "پھوہڑ پن کا ہنسنا - رہ رہ کر ہنسنا - دانت نکالنا - کھلکھلانا - قہقہے مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Gild",
+   "pron": "gild",
+   "pos": "v.t.",
+   "def": "Cover with a thin layer of gold",
+   "ur": "سونے کا پانی پھیرنا - سونا چڑھانا - ملمع کرنا - دولت سے عیب پوشی کرنا - سنہرا رنگنا - سنہری روشنائی سے لکھنا - خالی خولی شاندار الفاظ استعمال کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gilded youth",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فیشن ایبل نوجوان -",
+   "ex": []
+  },
+  {
+   "w": "Gilder",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گلٹ کرنے والا - ملمع چڑھانے والا - ملمع کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Gilding",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سونے کا جھول یا پانی - گلٹ کا کام - ملمع سازی -",
+   "ex": []
+  },
+  {
+   "w": "Gill",
+   "pron": "jil",
+   "pos": "n. & v.t.",
+   "def": "Wattles of fowls",
+   "ur": "گلپھڑا - گوشت جو مرغوں وغیرہ کے گلے سے نکلتا ہے - جیڑے پر کا گوشت - مچھلی کے پیٹ سے آلائش صاف کرنا - مچھلی کا شکار کرنا - جال سے پکڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Gill",
+   "pron": "jil",
+   "pos": "n.",
+   "def": "Deep wooded ravine",
+   "ur": "گہرا پہاڑی چشمہ - تنگ وادی یا درہ - درختوں سے ڈھکا ہوا چشمہ - رقیق چیزوں کے ناپنے کا پیمانہ جو آدھ پاؤ کے قریب ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gillie",
+   "pron": "jil-i",
+   "pos": "n.",
+   "def": "Man or boy attendant",
+   "ur": "خدمت گار - خادم - غلام - لونڈا - چھوکرا - اسکاٹ لینڈ کے سردار کا خادم -",
+   "ex": []
+  },
+  {
+   "w": "Gilly-flower",
+   "pron": "jil-i-flowr",
+   "pos": "n.",
+   "def": "Clove scented flowers",
+   "ur": "ایک قسم کا پھول جس سے لونگ کی خوشبو آتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gilt",
+   "pron": "gilt",
+   "pos": "n.",
+   "def": "Gilding",
+   "ur": "ملمع - جھول - ملمع کا پتر - ظاہری خوبصورتی -",
+   "ex": []
+  },
+  {
+   "w": "Take the gilt off the gingerbread",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ظاہری چمک دمک پر نظر نہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gimcrack",
+   "pron": "jim-krak",
+   "pos": "n.",
+   "def": "Useless ornaments",
+   "ur": "جھوٹی چیز - نمائشی شے - کھلونا - نکمی آرائشی چیز -",
+   "ex": []
+  },
+  {
+   "w": "Gimcrackery",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نمائشی سامان - کھلونے -",
+   "ex": []
+  },
+  {
+   "w": "Gimcracky",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بیکار - ملمع کی ہوئی - نکمی - نمائشی -",
+   "ex": []
+  },
+  {
+   "w": "Gimlet",
+   "pron": "gim-lit",
+   "pos": "n.",
+   "def": "Kind of boring tool",
+   "ur": "سوراخ کرنے کا اوزار - برما -",
+   "ex": []
+  },
+  {
+   "w": "Gimmal",
+   "pron": "jim-l",
+   "pos": "n.",
+   "def": "Chain",
+   "ur": "زنجیر - سانکل -",
+   "ex": []
+  },
+  {
+   "w": "Gimp",
+   "pron": "gimp",
+   "pos": "n.",
+   "def": "Silk or cotton twist with a wire running through it",
+   "ur": "ایک قسم کی ریشمی ڈور - لیس کا موٹا حاشیہ - پھول کے شکار کی ڈور - ایسی ڈوری جس میں تار بھی لپٹا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Gin",
+   "pron": "jin",
+   "pos": "n. & v.t.",
+   "def": "Snare, net",
+   "ur": "پھندا - دام - جال - مشین - روئی اوٹنے کی مشین - پھندے میں پھانسنا - جال میں پکڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Gin",
+   "pron": "jin",
+   "pos": "n.",
+   "def": "Spirit distilled from grain or malt",
+   "ur": "ایک قسم کی شراب جو غلے سے کشید کی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gingal",
+   "pron": "jin-gəl",
+   "pos": "n.",
+   "def": "Musket fired from a rest",
+   "ur": "بندوق جو گھوڑی پر رکھ کر چلائی جائے - نال توپ -",
+   "ex": []
+  },
+  {
+   "w": "Ginger",
+   "pron": "jin-jər",
+   "pos": "n. & v.t.",
+   "def": "Hot spicy root of a plant",
+   "ur": "ادرک - سونٹھ - جوش و خروش - تیزی - طراری - ہلکا سرخی مائل زرد رنگ - ادرک ملانا - کسی شخص کو اشتعال دلانا -",
+   "ex": []
+  },
+  {
+   "w": "Gingery",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ادرک دار - جوشیلا - تیز - طرار -",
+   "ex": []
+  },
+  {
+   "w": "Gingerade",
+   "pron": "jin-jər-ād",
+   "pos": "n.",
+   "def": "Ginger beer",
+   "ur": "ادرک کی شراب -",
+   "ex": []
+  },
+  {
+   "w": "Gingerly",
+   "pron": "jin-jər-li",
+   "pos": "adv. & adj.",
+   "def": "With extreme caution",
+   "ur": "ڈرتے ڈرتے - نہایت احتیاط سے -",
+   "ex": []
+  },
+  {
+   "w": "Gingham",
+   "pron": "ging-əm",
+   "pos": "n.",
+   "def": "Cloth of dyed cotton yarn",
+   "ur": "سوت کا رنگین کپڑا - دھاری دار کپڑا -",
+   "ex": []
+  },
+  {
+   "w": "Gippy",
+   "pron": "jip-i",
+   "pos": "n.",
+   "def": "Egyptian soldier",
+   "ur": "مصری سپاہی -",
+   "ex": []
+  },
+  {
+   "w": "Gipsy-gy",
+   "pron": "jip-si",
+   "pos": "n.",
+   "def": "Member of a wandering race",
+   "ur": "ایک خانہ بدوش قوم کا فرد - (مذاقاً) شریر یا سانولی عورت -",
+   "ex": []
+  },
+  {
+   "w": "Giraffe",
+   "pron": "ji-raf",
+   "pos": "n.",
+   "def": "African long-necked quadruped",
+   "ur": "افریقہ کا ایک جانور جس کی اگلی ٹانگیں لمبی ہوتی ہیں اور گردن لمبی - زرافہ -",
+   "ex": []
+  },
+  {
+   "w": "Girandole",
+   "pron": "jir-ən-dol",
+   "pos": "n.",
+   "def": "Revolving firework",
+   "ur": "آتش بازی کی چرخی - روشنی کا جھاڑ - چکراتا ہوا فوارہ - جڑاؤ آویزہ -",
+   "ex": []
+  },
+  {
+   "w": "Gird",
+   "pron": "gərd",
+   "pos": "v.t.",
+   "def": "Encircle",
+   "ur": "کسنا - جکڑنا - پیٹی یا پٹکا باندھنا - لپیٹنا - گھیرنا - پیٹی میں تلوار باندھنا -",
+   "ex": []
+  },
+  {
+   "w": "Gird oneself or one's loins",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پوری طرح تیار ہونا - کمر بستہ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Gird",
+   "pron": "gərd",
+   "pos": "v.i. & n.",
+   "def": "Jeer",
+   "ur": "درد - مڑوڑ - مذاق کرنا - طنز کرنا - آوازے کسنا - مذاق - طعنہ -",
+   "ex": []
+  },
+  {
+   "w": "Girder",
+   "pron": "gər-dər",
+   "pos": "n.",
+   "def": "Beam",
+   "ur": "کڑی - شہتیر - دھنی - چھت یا پل کی ڈاٹ -",
+   "ex": []
+  },
+  {
+   "w": "Girdle",
+   "pron": "gə-rd-l",
+   "pos": "n. & v.t.",
+   "def": "Belt or cord",
+   "ur": "پیٹی - پٹکا - کمربند - کمر پیٹی - حلقہ کنڈلی - کمر باندھنا - گھیرنا - حلقے میں لینا -",
+   "ex": []
+  },
+  {
+   "w": "Girdle",
+   "pron": "gə-rd-l",
+   "pos": "n.",
+   "def": "Circular iron plate for toasting cakes",
+   "ur": "توا - پرات - کیک سینکنے کے لیے -",
+   "ex": []
+  },
+  {
+   "w": "Girl",
+   "pron": "gə-rl",
+   "pos": "n.",
+   "def": "Female child",
+   "ur": "لڑکی - بچی - چھوکری - دوشیزہ - کنواری - ناکتخدا - محبوبہ - معشوقہ -",
+   "ex": []
+  },
+  {
+   "w": "Girlhood",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دوشیزگی - بچپن - لڑکپن -",
+   "ex": []
+  },
+  {
+   "w": "Girlish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "شرمیلی - بھولی - معصوم - لڑکی سی -",
+   "ex": []
+  },
+  {
+   "w": "Girlishness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نسائیت - بھولا پن - شرمیلا پن -",
+   "ex": []
+  },
+  {
+   "w": "Girth",
+   "pron": "gər-th",
+   "pos": "n. & v.t.",
+   "def": "Leather or cloth band to secure saddle",
+   "ur": "گھوڑے کی زین کا تنگ - زیر بند - پیٹی - تنگ کسنا - باندھنا - گھیرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gist",
+   "pron": "jist",
+   "pos": "n.",
+   "def": "Real ground or point",
+   "ur": "خلاصہ - اصل مطلب - نچوڑ - لب لباب - مسئلے کی جان - سوال کا اصل منشا -",
+   "ex": []
+  },
+  {
+   "w": "Give",
+   "pron": "giv",
+   "pos": "v.t. & i.",
+   "def": "Hand over, bestow",
+   "ur": "دینا - عنایت کرنا - بخشنا - عطا کرنا - مرحمت کرنا - دان کرنا - دے دینا - سپرد کرنا - حوالہ کرنا - ترکہ میں دینا - نکاح میں دینا - ادا کرنا - فروخت کرنا - اجازت دینا - رخصت دینا - روا رکھنا - ظاہر کرنا - لگانا - کھپانا - فرض کرنا - تسلیم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Give a piece of one's mind",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پر زور طور پر اختلاف کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Give child something to cry for",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جو بچہ خواہ مخواہ روتا ہو اسے چڑا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Give him his due",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اچھی باتوں کو ماننا چاہیے -",
+   "ex": []
+  },
+  {
+   "w": "Give as good as one gets",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ترکی بہ ترکی جواب دینا -",
+   "ex": []
+  },
+  {
+   "w": "Give",
+   "pron": "giv",
+   "pos": "n.",
+   "def": "Elasticity",
+   "ur": "لچک - رعایت - دباؤ -",
+   "ex": []
+  },
+  {
+   "w": "Give and take",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مصالحت - لین دین - دونوں طرف سے رعایت -",
+   "ex": []
+  },
+  {
+   "w": "Gizzard",
+   "pron": "giz-ərd",
+   "pos": "n.",
+   "def": "Bird's second stomach",
+   "ur": "پوٹا - سنگدانہ - حوصلہ -",
+   "ex": []
+  },
+  {
+   "w": "Stick in one's gizzard",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ناگوار ہونا - حلق سے نہ اترنا -",
+   "ex": []
+  },
+  {
+   "w": "Glabrous",
+   "pron": "gla-brəs",
+   "pos": "adj.",
+   "def": "Smooth-skinned",
+   "ur": "چکنی کھال کا - بغیر بالوں اور روئیں کے -",
+   "ex": []
+  },
+  {
+   "w": "Glacial",
+   "pron": "gla-shi-əl",
+   "pos": "adj.",
+   "def": "Icy",
+   "ur": "برف کا - برفانی - یخ بستہ - برف جیسا -",
+   "ex": []
+  },
+  {
+   "w": "Glaciated",
+   "pron": "gla-shi-ət-ed",
+   "pos": "adj.",
+   "def": "Polished by ice-action",
+   "ur": "برف سے چکنا کیا ہوا - یخ بستہ -",
+   "ex": []
+  },
+  {
+   "w": "Glacier",
+   "pron": "glas-i-ər",
+   "pos": "n.",
+   "def": "Slowly moving mass of ice",
+   "ur": "برف کا تودہ جو آہستہ آہستہ نیچے ڈھلکے - برف کا چشمہ -",
+   "ex": []
+  },
+  {
+   "w": "Glaciered",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "برف کے تودوں سے ڈھکا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Glad",
+   "pron": "glad",
+   "pos": "adj. & v.t.",
+   "def": "Pleased",
+   "ur": "خوش و خرم - مسرور - باغ باغ - شادمان - خوشی میں اضافہ کرنے والا - مسرت بخش - دلپذیر - شگفتہ - پاکیزہ مزاج -",
+   "ex": []
+  },
+  {
+   "w": "The glad eye",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "متبسم نگاہ - سرور آگیں نگاہیں -",
+   "ex": []
+  },
+  {
+   "w": "Gladden",
+   "pron": "",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "مسرور کرنا - خوش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gladly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "شاداں و فرحاں - خوش خوش - خوشی سے -",
+   "ex": []
+  },
+  {
+   "w": "Gladness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شادمانی - مسرت - انبساط -",
+   "ex": []
+  },
+  {
+   "w": "Gladsome",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "خوش و خرم - محظوظ - مسرور -",
+   "ex": []
+  },
+  {
+   "w": "Gladsomeness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مسرت - سرور - انبساط -",
+   "ex": []
+  },
+  {
+   "w": "Glade",
+   "pron": "glād",
+   "pos": "n.",
+   "def": "Clear open passage",
+   "ur": "جنگل کے اندر کھلا ہوا میدان یا راستہ - درختوں کے درمیان راستہ -",
+   "ex": []
+  },
+  {
+   "w": "Gladiator",
+   "pron": "glad-i-ā-tər",
+   "pos": "n.",
+   "def": "Man trained to fight with sword or other weapons",
+   "ur": "پیشہ ور جنگجو - شمشیر زن - مناظرے کرنے والا شخص -",
+   "ex": []
+  },
+  {
+   "w": "Gladstone",
+   "pron": "glad-stən",
+   "pos": "n. & adj.",
+   "def": "Kind of light bag",
+   "ur": "ایک قسم کا ہلکا سفری ہینڈ بیگ -",
+   "ex": []
+  },
+  {
+   "w": "Glair",
+   "pron": "glār",
+   "pos": "n. & v.t.",
+   "def": "White of egg",
+   "ur": "انڈے کی سفیدی - شے - چپکنے والا مسالہ جو انڈے کی سفیدی سے بنایا جاتا ہے - لیسدار مادے سے چپکانا -",
    "ex": []
   }
  ],
