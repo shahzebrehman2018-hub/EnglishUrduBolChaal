@@ -1,5 +1,5 @@
 {
- "version": 329,
+ "version": 330,
  "sections": [
   {
    "id": "asbaq",
@@ -639523,6 +639523,1294 @@
    "pos": "n. & v.t.",
    "def": "White of egg",
    "ur": "انڈے کی سفیدی - شے - چپکنے والا مسالہ جو انڈے کی سفیدی سے بنایا جاتا ہے - لیسدار مادے سے چپکانا -",
+   "ex": []
+  },
+  {
+   "w": "Gong",
+   "pron": "gong",
+   "pos": "n.",
+   "def": "Saucer-shaped bell",
+   "ur": "گھنٹہ - گھڑیال - پیالے کی شکل کی گھنٹی -",
+   "ex": []
+  },
+  {
+   "w": "Gonorrhoea",
+   "pron": "gon-ō-rē-ə",
+   "pos": "n.",
+   "def": "Inflammatory discharge of mucus from urethra or vagina",
+   "ur": "سوزاک - جریان - پرما -",
+   "ex": []
+  },
+  {
+   "w": "Gonorrhoeal",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جریانی - سوزاکی -",
+   "ex": []
+  },
+  {
+   "w": "Good",
+   "pron": "good",
+   "pos": "adj. & n.",
+   "def": "Having the right qualities",
+   "ur": "اچھا - بھلا - خوب - عمدہ - نفیس - معقول - مناسب - موزوں - پاکیزہ - خالص - پارسا - نیک - خدا ترس - شفیق - رحیم - کریم - تمیز دار - با ادب - خوش خصال - ہوشیار - نیک لوگ - اخیار - ابرار - نیکی - بھلائی - بہبودی - خیر - خیر مطلق -",
+   "ex": []
+  },
+  {
+   "w": "Have a good mind to",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بہت جی چاہتا ہے کہ -",
+   "ex": []
+  },
+  {
+   "w": "In good spirits",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خوش خوش - شگفتہ خاطر -",
+   "ex": []
+  },
+  {
+   "w": "Say a good word for",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کسی کے لیے کلمہ خیر کہنا -",
+   "ex": []
+  },
+  {
+   "w": "Take in good part",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "برا نہ ماننا -",
+   "ex": []
+  },
+  {
+   "w": "That is a good one",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بھی خوب کہی -",
+   "ex": []
+  },
+  {
+   "w": "Goodish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "کسی قدر اچھا -",
+   "ex": []
+  },
+  {
+   "w": "Goodbye",
+   "pron": "good-bi",
+   "pos": "inter. & n.",
+   "def": "Farewell",
+   "ur": "فی امان اللہ - خدا حافظ -",
+   "ex": []
+  },
+  {
+   "w": "Goodly",
+   "pron": "good-li",
+   "pos": "adj.",
+   "def": "Handsome",
+   "ur": "اچھا - خوش - سہاونا - خوبصورت - حسین و جمیل - خوش اندام - بڑا عمدہ - شاندار -",
+   "ex": []
+  },
+  {
+   "w": "Goodness",
+   "pron": "good-nes",
+   "pos": "n.",
+   "def": "Kindness",
+   "ur": "نیکی - نکوئی - خوبی - لطف - مہربانی - جو دوستی - خدا - کسی چیز کا جوہر -",
+   "ex": []
+  },
+  {
+   "w": "Goodwill",
+   "pron": "good-wil",
+   "pos": "n.",
+   "def": "Favour",
+   "ur": "گرم جوشی - خیر خواہی - نیک نیتی - عنایت - نوازش - کسی کارخانے کا نام اختیار کرنے اور اس سے فائدہ اٹھانے کا حق -",
+   "ex": []
+  },
+  {
+   "w": "Goody",
+   "pron": "good-i",
+   "pos": "n.",
+   "def": "Elderly woman of lower class",
+   "ur": "بڑی بی - نیک بخت عورت - بڑھیا - میٹھی روٹی - مٹھائی - میٹھی گولیاں -",
+   "ex": []
+  },
+  {
+   "w": "Goody-goody",
+   "pron": "goodi-goodi",
+   "pos": "adj.",
+   "def": "Sentimentally virtuous",
+   "ur": "اپنے آپ کو پارسا ظاہر کرنے والا - نیکی کا دم بھرنے والا - بات بات میں مذہب کا حوالہ دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Googly",
+   "pron": "goōg-li",
+   "pos": "n.",
+   "def": "(Cricket) off-break ball bowled with leg-break action",
+   "ur": "(کرکٹ) وہ گیند جو بظاہر پیروں کی طرف سے مڑنے والی ہو مگر ٹانگوں کی طرف مڑے -",
+   "ex": []
+  },
+  {
+   "w": "Goose",
+   "pron": "goōs",
+   "pos": "n.",
+   "def": "Web-footed bird between duck and swan",
+   "ur": "ہنس - راج ہنس - قاز - بڑی بط - قاز کا گوشت - سادہ لوح - احمق - لوما - استری - درزی کی استری -",
+   "ex": []
+  },
+  {
+   "w": "All his geese are swans",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وہ چیزوں کا اندازہ اصلیت سے بڑھ کر کرتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Goosy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بے وقوف - سادہ لوح -",
+   "ex": []
+  },
+  {
+   "w": "Goose-berry",
+   "pron": "goōs-be-ri",
+   "pos": "n.",
+   "def": "Edible berry of any thorny species of Ribes",
+   "ur": "ایک قسم کا انگور کی شکل کا پھل - کروندا - کروندے کا درخت - بیلی -",
+   "ex": []
+  },
+  {
+   "w": "Play goose-berry",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عاشق و معشوق کے لیے ناصح مشفق بننا -",
+   "ex": []
+  },
+  {
+   "w": "Gordian",
+   "pron": "gard-yen",
+   "pos": "adj.",
+   "def": "Intricate, difficult",
+   "ur": "گارڈیس سے منسوب ہے جس نے گرہ باندھی تھی جس کو سکندر نے تلوار سے کاٹ ڈالا تھا - مشکل - دشوار - پیچدار -",
+   "ex": []
+  },
+  {
+   "w": "Cut the Gordian knot",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کسی کام کو جبر و تشدد سے حل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gordian knot",
+   "pron": "gard-yen-not",
+   "pos": "n.",
+   "def": "Difficult problem",
+   "ur": "مشکل کام - پیچیدہ مسئلہ - عقدہ لاینحل -",
+   "ex": []
+  },
+  {
+   "w": "Gore",
+   "pron": "gōr",
+   "pos": "v.t.",
+   "def": "Pierce with the horn",
+   "ur": "سینگ سے زخمی کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Gore",
+   "pron": "gōr",
+   "pos": "n.",
+   "def": "Clotted blood",
+   "ur": "خون جو بہہ کر جم گیا ہو - خون - جما ہوا لہو - تکونی زمین - چھتری کا کلی دار کپڑا - غبارہ کی تکونی کلی -",
+   "ex": []
+  },
+  {
+   "w": "Gory",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "خون آلود -",
+   "ex": []
+  },
+  {
+   "w": "Gorge",
+   "pron": "gorj",
+   "pos": "n.",
+   "def": "Internal throat",
+   "ur": "گلا - حلق - جو چیز نگلی گئی ہو - قلعہ کے برج کا راستہ - تنگ راستہ - گلی - گھاٹی - فصیل کا پھیلا دروازہ -",
+   "ex": []
+  },
+  {
+   "w": "One's gorge rises at",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اس سے گھن آتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gorge",
+   "pron": "gorj",
+   "pos": "v.t., i. & n.",
+   "def": "Feed greedily",
+   "ur": "نگلنا - کھانا ٹھونسنا - حلق تک بھرنا - ندیدوں کی طرح کھانا - اتنا کھانا کہ دم گھٹنے لگے - کسی چیز کو اوپر تک بھر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Gorgeous",
+   "pron": "gorj-əs",
+   "pos": "adj.",
+   "def": "Richly coloured",
+   "ur": "بھڑکیلا - چمکیلا - زرق برق - شاندار - عمدہ - فاخرہ - پرتکلف - مرصع اور رنگین عبارت -",
+   "ex": []
+  },
+  {
+   "w": "Gorgeously",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "رنگین بیانی سے - شان و شوکت سے - چمک دمک سے -",
+   "ex": []
+  },
+  {
+   "w": "Gorgeousness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بھڑکیلا پن - شان و شوکت - چمک دمک -",
+   "ex": []
+  },
+  {
+   "w": "Gorget",
+   "pron": "gor-jt",
+   "pos": "n.",
+   "def": "Piece of armour for throat",
+   "ur": "گلّے کے بچاؤ کا فولادی خول - گلا پوش - نقاب جو راہبہ چہرہ پر ڈالتی ہے - گلوبند - کنٹھا - مالا - ٹھسی - بعض پرندوں کے گلے کا رنگین حلقہ - ایک جراحی آلہ جو پتھری نکالنے میں استعمال ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gorgon",
+   "pron": "gor-gən",
+   "pos": "n.",
+   "def": "One of three snake-haired women whose looks turned any beholder to stone",
+   "ur": "ایسی عورت جس کی نظر سے دیکھنے والا پتھر ہو جاتا تھا - ان عورتوں کے بالوں کی جگہ سانپ تھے - بد شکل - خوفناک کریہہ المنظر انسان - بد صورت عورت - پیچھا -",
+   "ex": []
+  },
+  {
+   "w": "Gorilla",
+   "pron": "gor-i-la",
+   "pos": "n.",
+   "def": "Large powerful ferocious ape",
+   "ur": "بن مانس - گوریلا بندر -",
+   "ex": []
+  },
+  {
+   "w": "Gormandize",
+   "pron": "gor-mən-diz",
+   "pos": "n., v.t. & i.",
+   "def": "Habit of gourmand",
+   "ur": "بسیار خوری - بہت زیادہ کھانا - ٹھونسنا - جانوروں کی طرح کھانا -",
+   "ex": []
+  },
+  {
+   "w": "Gormandizer",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پیٹو - بسیار خور -",
+   "ex": []
+  },
+  {
+   "w": "Gorse",
+   "pron": "gōrs",
+   "pos": "n.",
+   "def": "Prickly yellow-flowered shrub",
+   "ur": "ایک خار دار جھاڑی جس کے پھول زرد ہوتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Gosh by gosh",
+   "pron": "gosh-bī-gosh",
+   "pos": "interj.",
+   "def": "By God",
+   "ur": "خدا کی قسم - واللہ - بخدا -",
+   "ex": []
+  },
+  {
+   "w": "Goshawk",
+   "pron": "gos-hawk",
+   "pos": "n.",
+   "def": "Large short-winged hawk",
+   "ur": "ایک قسم کا چھوٹے پروں والا بڑا باز -",
+   "ex": []
+  },
+  {
+   "w": "Gosling",
+   "pron": "goz-ling",
+   "pos": "n.",
+   "def": "Young goose",
+   "ur": "قاز کا بچہ -",
+   "ex": []
+  },
+  {
+   "w": "Gospel",
+   "pron": "gos-pəl",
+   "pos": "n.",
+   "def": "Glad tidings preached by Christ",
+   "ur": "خوش خبری - انجیل مقدس - دین عیسوی - عیسائیوں کے عقائد - حضرت عیسیٰ علیہ السلام کے حالات جو حواریوں نے لکھے - ایسی بات جس میں شبہ کی گنجائش نہ ہو - مسلک - مذہب - عقیدہ - ایمان - شریعت عیسیٰ علیہ السلام -",
+   "ex": []
+  },
+  {
+   "w": "Gospeller",
+   "pron": "gos-pəl-ər",
+   "pos": "n.",
+   "def": "Reader of Gospel",
+   "ur": "گرجا کا انجیل خوان -",
+   "ex": []
+  },
+  {
+   "w": "Gossamer",
+   "pron": "gos-ə-mər",
+   "pos": "n. & adj.",
+   "def": "Webs of small spiders",
+   "ur": "چھوٹی مکڑی کا باریک جالا - مکڑی کا وہ تار جو وہ آنے جانے کے لیے لٹکاتی ہے - شیطان کی ڈور - کمزور ناپائدار شے - باریک جالی - کریپ -",
+   "ex": []
+  },
+  {
+   "w": "Gossip",
+   "pron": "gos-ip",
+   "pos": "n. & v.i.",
+   "def": "Idle talker",
+   "ur": "گپی - یا وہ گو - باتونی - فضول گو - ادھر ادھر کی باتیں کرنا - لوگوں کے خانگی حالات کا ذکر - رٹل بانکنا - واہیات باتیں کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gossiper",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بکواسی - گپی - رٹلیا -",
+   "ex": []
+  },
+  {
+   "w": "Gossipry",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بکواس - فضول گوئی -",
+   "ex": []
+  },
+  {
+   "w": "Gossipy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بکواس کرنے والا - گپ باز - گپی -",
+   "ex": []
+  },
+  {
+   "w": "Goth",
+   "pron": "goth",
+   "pos": "n.",
+   "def": "One of a German tribes who invaded Eastern and Western empires",
+   "ur": "گوتھ قوم یا اس کا فرد - وحشی - غیر مہذب - جاہل - جنگلی آدمی - فنون لطیفہ کا دشمن -",
+   "ex": []
+  },
+  {
+   "w": "Gothish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جاہل - اکھڑ - غیر مہذب - وحشی -",
+   "ex": []
+  },
+  {
+   "w": "Gotham",
+   "pron": "got-əm",
+   "pos": "n.",
+   "def": "Typical foolish town",
+   "ur": "شہر جو بیوقوفی کے لیے مشہور ہے -",
+   "ex": []
+  },
+  {
+   "w": "Wise man of Gotham",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "احمق - بیوقوف آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Gothamite",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بیوقوف - احمق - جاہل - اکھڑ -",
+   "ex": []
+  },
+  {
+   "w": "Gothic",
+   "pron": "goth-ik",
+   "pos": "adj.",
+   "def": "Of the Goths",
+   "ur": "گوتھ قوم یا اس کی زبان کے متعلق - گوتھی طرز تعمیر اور نکلی محرابوں کی بابت - قدیم انگریزی تعمیر کا - بے علم - جاہل - وحشی - جنگلی -",
+   "ex": []
+  },
+  {
+   "w": "Gouge",
+   "pron": "gowj",
+   "pos": "v.t. & n.",
+   "def": "Concave-bladed chisel",
+   "ur": "چھینی کی قسم کا ایک آلہ - چھینی یا رکھانی سے چھیلنا - دبا کر نکالنا - دبا کر آنکھ نکال دینا -",
+   "ex": []
+  },
+  {
+   "w": "Gourd",
+   "pron": "gōrd",
+   "pos": "n.",
+   "def": "Large fleshy fruit of a creeper",
+   "ur": "لوکی - گھیا - کدو - خشک کھوکھلا کدو - تونبا جو بوتل کا کام دے -",
+   "ex": []
+  },
+  {
+   "w": "Gourmand",
+   "pron": "goōr-mənd",
+   "pos": "adj. & n.",
+   "def": "Fond of eating",
+   "ur": "پیٹو - کھاؤ - بسیار خور - خوش خوراک -",
+   "ex": []
+  },
+  {
+   "w": "Gourmet",
+   "pron": "goor-mā",
+   "pos": "n.",
+   "def": "Connoisseur of table delicacies esp wine",
+   "ur": "کھانوں اور شرابوں کا مبصر -",
+   "ex": []
+  },
+  {
+   "w": "Gout",
+   "pron": "gowt",
+   "pos": "n.",
+   "def": "Disease with inflammation of joints",
+   "ur": "گٹھیا - نقرس - گیہوں کے پودے کی ایک بیماری - قطرہ - چھینٹا - دھبا -",
+   "ex": []
+  },
+  {
+   "w": "Goutily",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "گٹھیا کے مریض کی طرح -",
+   "ex": []
+  },
+  {
+   "w": "Goutiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گٹھیا کا اثر -",
+   "ex": []
+  },
+  {
+   "w": "Gouty",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "نقرسی - گٹھیا کا -",
+   "ex": []
+  },
+  {
+   "w": "Govern",
+   "pron": "guv-ərn",
+   "pos": "v.t. & i.",
+   "def": "Rule with authority",
+   "ur": "حکومت کرنا - فرمانروائی کرنا - عملداری کرنا - راج کرنا - انتظام کرنا - نگرانی کرنا - تابع رکھنا - مطیع رکھنا - غالب ہونا - حاوی ہونا - نظم و ضبط قائم رکھنا - قابو میں رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Governance",
+   "pron": "guv-ər-nəns",
+   "pos": "n.",
+   "def": "Act of governing",
+   "ur": "انتظام - بندوبست - حکومت - حکمرانی - دباؤ - اثر - نظم و ضبط -",
+   "ex": []
+  },
+  {
+   "w": "Governess",
+   "pron": "guv-ər-nəs",
+   "pos": "n.",
+   "def": "Female teacher",
+   "ur": "حاکمہ - استانی - معلمہ - ہلکی دو پہیوں کی گاڑی -",
+   "ex": []
+  },
+  {
+   "w": "Government",
+   "pron": "guv-ern-ment",
+   "pos": "n.",
+   "def": "Body governing a state",
+   "ur": "حکمرانی - حکمران جماعت - گورنر - صوبہ دار - انتظام مملکت - سرکار -",
+   "ex": []
+  },
+  {
+   "w": "Governmental",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "حاکمانہ - حکومتی - سرکاری -",
+   "ex": []
+  },
+  {
+   "w": "Governor",
+   "pron": "guv-ər-nər",
+   "pos": "n.",
+   "def": "One who governs",
+   "ur": "حاکم صوبہ - ناظم - اعلیٰ افسر صوبہ - کالج یا اسکول کا افسر اعلیٰ - (بول چال) جناب - سرکار - حضور والا - مشین کا وہ آلہ جس سے مشین میں گیس وغیرہ پہنچتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Governor-general",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "صوبہ دار اعلیٰ - کسی ملک کا سب سے بڑا عہدہ دار - صوبہ داروں کا افسر اعلیٰ -",
+   "ex": []
+  },
+  {
+   "w": "Gowk",
+   "pron": "gowk",
+   "pos": "n.",
+   "def": "Cuckoo",
+   "ur": "بے وقوف - گھامڑ - بے تکا آدمی - کوئل -",
+   "ex": []
+  },
+  {
+   "w": "Gown",
+   "pron": "gown",
+   "pos": "n. & v.t.",
+   "def": "Loose flowing upper garment",
+   "ur": "عورتوں کا جامہ - پشواز - سایہ - جبہ - چغہ جو وکیل اور پروفیسر پہنتے ہیں - گون پہنانا -",
+   "ex": []
+  },
+  {
+   "w": "Gownsman",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وکیل - پادری - رکن جامعہ - دینداری یا قانون کا پیشہ کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Grab",
+   "pron": "grab",
+   "pos": "v.t., i. & n.",
+   "def": "Seize suddenly",
+   "ur": "لپک کر لینا - اچک لینا - جھپٹ لینا - چھین لینا - گرفتار کرنا - پکڑ لینا - جھپٹنا - لوٹ مار - دست درازی - بچوں کا تاش کا ایک کھیل -",
+   "ex": []
+  },
+  {
+   "w": "Grace",
+   "pron": "grās",
+   "pos": "n. & v.t.",
+   "def": "Charm, favour of God",
+   "ur": "فضل رب - رحمت - کرم - فیض - لطف - عنایت - رعایت - انعام - عطیہ - احسان - نوازش - طعام سے پہلے اور بعد کی دعا - زیب دینا - سنوارنا - عزت بخشنا - سرفراز کرنا - چار چاند لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Be in one's good graces",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "منظور نظر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Have the grace to",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ذرا شرافت دکھاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Graceful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دلکش - دلربا - خوبصورت - حسین -",
+   "ex": []
+  },
+  {
+   "w": "Gracefully",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "خوش اسلوبی سے - خوبصورتی سے - دلربائی کے ساتھ -",
+   "ex": []
+  },
+  {
+   "w": "Gracefulness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دلکشی - خوش اسلوبی -",
+   "ex": []
+  },
+  {
+   "w": "Graceless",
+   "pron": "grās-les",
+   "pos": "adj.",
+   "def": "Depraved",
+   "ur": "کم بخت - بد نصیب - مردود - بے شرم - بے حیا - بد ذوق -",
+   "ex": []
+  },
+  {
+   "w": "Gracelessly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بے شرمی سے - بد تمیزی سے - بھونڈے پن سے -",
+   "ex": []
+  },
+  {
+   "w": "Gracelessness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بد نصیبی - بد بختی - بے شرمی - بے حیائی -",
+   "ex": []
+  },
+  {
+   "w": "Gracious",
+   "pron": "grā-shəs",
+   "pos": "adj. & n.",
+   "def": "Benevolent",
+   "ur": "کریم - رحیم - مہربان - نیک خو - کامل - ذات کامل -",
+   "ex": []
+  },
+  {
+   "w": "Graciously",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "مہربانی سے - رحمت سے - کریمی سے -",
+   "ex": []
+  },
+  {
+   "w": "Graciousness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ربوبیت - رحیمی - کریمی -",
+   "ex": []
+  },
+  {
+   "w": "Gradate",
+   "pron": "grə-dāt",
+   "pos": "v.i. & t.",
+   "def": "Arrange in grades and shades",
+   "ur": "درجوں یا مراتب کے لحاظ سے ترتیب دینا - مختلف رنگوں کو ملانا - درجہ بندی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gradation",
+   "pron": "grə-dā-shən",
+   "pos": "n.",
+   "def": "Arrangement in degrees",
+   "ur": "تدریج - ترتیب - تدریجی مدارج - ارتقا - مراتب - رنگ یا سر کا غیر معمولی اتار چڑھاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Grade",
+   "pron": "grād",
+   "pos": "n. & v.t.",
+   "def": "Degree in rank",
+   "ur": "پایہ - رتبہ - مرتبہ - درجہ - مخلوط نسل - متوسط نسل - ڈھال - اتار چڑھاؤ کی شرح - قسم وار ترتیب دینا - ڈھلان کم کرنا - اچھی نسل لینا - اعلیٰ نسل کے ساتھ ملا کر نسل بہتر بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Gradient",
+   "pron": "grād-iənt",
+   "pos": "n.",
+   "def": "Degree of slope",
+   "ur": "اتار چڑھاؤ کا تناسب - اتار چڑھاؤ کا پیمانہ - نشیب کی مقدار - سڑک کا کوئی حصہ جو سطح میں ناہموار ہو -",
+   "ex": []
+  },
+  {
+   "w": "Gradual",
+   "pron": "grād-ū-əl",
+   "pos": "adj.",
+   "def": "Taking place by degrees",
+   "ur": "بہ تدریج - درجہ بدرجہ -",
+   "ex": []
+  },
+  {
+   "w": "Gradual",
+   "pron": "grad-ū-əl",
+   "pos": "n.",
+   "def": "Respond sung in the service of the mass",
+   "ur": "وہ بول جو گرجا میں تلاوت انجیل کے وقت گائے جاتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Gradually",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "رفتہ رفتہ - درجہ بدرجہ - آہستہ آہستہ -",
+   "ex": []
+  },
+  {
+   "w": "Graduate",
+   "pron": "grad-ū-āt",
+   "pos": "v.i. & t.",
+   "def": "Take academic degree",
+   "ur": "درجے مقرر کرنا - درجوں پر تقسیم کرنا - حصوں میں تقسیم کرنا - مدارج کے لحاظ سے ترتیب دینا - کسی جامعہ سے سند لینا - سند یا ڈگری دینا - شرح آمدنی کے لحاظ سے ٹیکس قائم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Graduate",
+   "pron": "grad-ū-āt",
+   "pos": "n.",
+   "def": "One who holds academic degree",
+   "ur": "سند یافتہ - فاضل - فضیلت کا خطاب یافتہ - عطار کا دوا ناپنے کا گلاس -",
+   "ex": []
+  },
+  {
+   "w": "Graduation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "حصول سند - درجہ بندی -",
+   "ex": []
+  },
+  {
+   "w": "Graft",
+   "pron": "graft",
+   "pos": "n. & v.t.",
+   "def": "Shoot or scion inserted in another stock",
+   "ur": "قلم - پیوند - پیوند لگانے کا عمل - قلم یا پیوند لگانا - متحد کرنا - ایک ذات کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Graft",
+   "pron": "graft",
+   "pos": "n.",
+   "def": "Depth of earth thrown with spade",
+   "ur": "زمین کی وہ گہرائی جو ایکبار پھاوڑا چلا کر پیدا کی جائے -",
+   "ex": []
+  },
+  {
+   "w": "Graft",
+   "pron": "graft",
+   "pos": "n. & v.i.",
+   "def": "Illicit spoils",
+   "ur": "(بول چال) ناجائز فائدہ جو تجارت یا سیاست میں حاصل کیا جائے - تجارت یا سیاست میں ناجائز فائدہ اٹھانا -",
+   "ex": []
+  },
+  {
+   "w": "Grafter",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ناجائز فائدہ اٹھانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Grain",
+   "pron": "grān",
+   "pos": "n., v.t. & i.",
+   "def": "Fruit or corn of a cereal",
+   "ur": "بیج - تخم - اناج - غلہ - دانہ - ذرہ - ڈیڑھ رتی کا ایک وزن - خفیف مقدار - قرمزی یا سرخ رنگ - دانہ دار ہونا - ریشہ دار ہونا - دھاری دار ہونا - لکڑی کی اندرونی دھاریاں - طبیعت - مزاج - طبع - سرشت - دانہ دار بنانا - سرخ رنگ میں رنگنا - کھال کو بالوں سے صاف کرنا - دانہ دار سطح بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Grained",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "کھردرا - دھاری دار - دانہ دار -",
+   "ex": []
+  },
+  {
+   "w": "Grainless",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بے دھاری کا - بے دانہ - چکنا -",
+   "ex": []
+  },
+  {
+   "w": "Grainy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دانہ دار - دھاری دار -",
+   "ex": []
+  },
+  {
+   "w": "Gram",
+   "pron": "gram",
+   "pos": "n.",
+   "def": "Any pulse used as horse fodder",
+   "ur": "چنا - نخود - گھوڑے کا دانہ -",
+   "ex": []
+  },
+  {
+   "w": "Gramercy",
+   "pron": "gram-ər-si",
+   "pos": "interj.",
+   "def": "Thank you",
+   "ur": "شکر - شکریہ -",
+   "ex": []
+  },
+  {
+   "w": "Graminaceous",
+   "pron": "gra-min-i-shəs",
+   "pos": "adj.",
+   "def": "Of, like, grass",
+   "ur": "گھاس کا - گھاس جیسا - کاہی - پر گیاہ -",
+   "ex": []
+  },
+  {
+   "w": "Graminivorous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "گیاہ خور - چرنے والا - گھاس کھانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Grammalogue",
+   "pron": "gram-ə-log",
+   "pos": "n.",
+   "def": "Shorthand, words in signs",
+   "ur": "مختصر نویسی - لفظوں کی جگہ علامات -",
+   "ex": []
+  },
+  {
+   "w": "Grammar",
+   "pron": "gram-ər",
+   "pos": "n.",
+   "def": "Art and science of language",
+   "ur": "صرف و نحو - قواعد زبان - صرف و نحو کی کتاب - زبان کا صحیح استعمال - زبان کے محاورات اور ابتدائی اصول -",
+   "ex": []
+  },
+  {
+   "w": "Grammarian",
+   "pron": "gram-əri-ən",
+   "pos": "n.",
+   "def": "One versed in grammar",
+   "ur": "قواعد زبان کا جاننے والا - ماہر صرف و نحو -",
+   "ex": []
+  },
+  {
+   "w": "Grammatical",
+   "pron": "gram-ə-tik-əl",
+   "pos": "adj.",
+   "def": "Of grammar",
+   "ur": "صرف و نحو کے متعلق - قواعد زبان کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Grammatically",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "قواعد زبان کے لحاظ سے - ازروئے قواعد زبان -",
+   "ex": []
+  },
+  {
+   "w": "Gramme",
+   "pron": "gram",
+   "pos": "n.",
+   "def": "Unit of mass in metric system",
+   "ur": "حجم کا ایک وزن - ایک مکعب سنٹی میٹر پانی کا وزن -",
+   "ex": []
+  },
+  {
+   "w": "Gramophone",
+   "pron": "gram-ə-fon",
+   "pos": "n.",
+   "def": "A machine using flat discs for reproduction of sound",
+   "ur": "گراموفون باجہ جس پر دھاری دار ٹکیاں بجائی جاتی ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Granary",
+   "pron": "gran-əri",
+   "pos": "n.",
+   "def": "Store house for grain",
+   "ur": "کھتا - کھلیان - اناج - گودام - غلہ رکھنے کے کوٹھے - گنج - غلہ پیدا کرنے والا قطعہ زمین -",
+   "ex": []
+  },
+  {
+   "w": "Grand",
+   "pron": "grand",
+   "pos": "adj. & n.",
+   "def": "Of highest order",
+   "ur": "بڑا - بھاری - عظیم - پر تکلف - پرشوکت - خوبصورت - عالیشان - رئیسانہ - امیرانہ - بلند - رفیع - عالی حوصلہ - عظیم الشان - (بول چال) بہت اچھا - بہت خوب - اعلیٰ - اعظم - صدر - سب سے بڑا -",
+   "ex": []
+  },
+  {
+   "w": "Grandam",
+   "pron": "grand-əm",
+   "pos": "n.",
+   "def": "Grandmother, old woman",
+   "ur": "نانی - دادی - مائی - ضعیفہ - جانوروں کی نسل میں ماں باپ - نانا - نانی - دادا - دادی -",
+   "ex": []
+  },
+  {
+   "w": "Grandad",
+   "pron": "grand-əd",
+   "pos": "n.",
+   "def": "Grandfather",
+   "ur": "دادا کے لیے پیار کا لفظ -",
+   "ex": []
+  },
+  {
+   "w": "Grandee",
+   "pron": "grand-i",
+   "pos": "n.",
+   "def": "Spanish or Portuguese nobleman of highest rank",
+   "ur": "ہسپانوی یا پرتگالی امیر کبیر - بلند مرتبہ رئیس -",
+   "ex": []
+  },
+  {
+   "w": "Grandeur",
+   "pron": "grand-yər",
+   "pos": "n.",
+   "def": "Great rank, eminence",
+   "ur": "بڑائی - بزرگی - عظمت - شان و شوکت - شکوہ - دبدبہ - جاہ و جلال - آن بان - وقار - امیرانہ ٹھاٹ -",
+   "ex": []
+  },
+  {
+   "w": "Grandiloquent",
+   "pron": "grand-i-lo-kwent",
+   "pos": "adj.",
+   "def": "Pompous in language",
+   "ur": "جس کی تحریر میں شان و شوکت پائی جائے - رنگین قلم - جادو بیان -",
+   "ex": []
+  },
+  {
+   "w": "Grandiloquence",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "رنگین کلامی - تحریر کا شکوہ - جادو بیانی -",
+   "ex": []
+  },
+  {
+   "w": "Grandiose",
+   "pron": "grand-i-əs",
+   "pos": "adj.",
+   "def": "Pompous",
+   "ur": "اعلیٰ پیمانہ پر تجویز کیا ہوا - دھوم دھام کا - پرشکوہ -",
+   "ex": []
+  },
+  {
+   "w": "Grandiosely",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "طمطراق سے - دھوم دھام سے -",
+   "ex": []
+  },
+  {
+   "w": "Grandiosity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "طمطراق - شان و شکوہ -",
+   "ex": []
+  },
+  {
+   "w": "Grange",
+   "pron": "granj",
+   "pos": "n.",
+   "def": "Country house with farm buildings",
+   "ur": "ملے کی عمارتیں - مزرع کے مکان کی عمارتیں - مقطعہ کے کھیت کی عمارت - مزروعہ زمین کا مکان -",
+   "ex": []
+  },
+  {
+   "w": "Graniferous",
+   "pron": "gran-i-fe-rəs",
+   "pos": "adj.",
+   "def": "Producing grain",
+   "ur": "غلہ کی پیدا وار والا - غلہ پیدا کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Graniform",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "غلہ کے مانند - غلہ سا -",
+   "ex": []
+  },
+  {
+   "w": "Granivorous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "غلہ سے غلہ کھانے والا - اناج خور - غلہ خور - دانہ خور -",
+   "ex": []
+  },
+  {
+   "w": "Granite",
+   "pron": "gran-it",
+   "pos": "n.",
+   "def": "Hard stone",
+   "ur": "پتھر جو عمارت کے کام آتا ہے - سخت پتھر - سنگ خارا -",
+   "ex": []
+  },
+  {
+   "w": "Graniteware",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "لوہے کے برتن جن پر خاص قسم کا ملمع ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Granny",
+   "pron": "gran-i",
+   "pos": "n.",
+   "def": "Grandmother",
+   "ur": "(پیار کا لفظ) دادی - نانی - ایک طرح کی دھری گرہ -",
+   "ex": []
+  },
+  {
+   "w": "Grant",
+   "pron": "grant",
+   "pos": "v.t. & n.",
+   "def": "Bestow",
+   "ur": "حق دے دینا - منتقل کرنا - ہبہ کرنا - بخشنا - مرحمت کرنا - منظور کرنا - قبول کرنا - ماننا - تسلیم کرنا - فرض کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Grantable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قابل منظوری -",
+   "ex": []
+  },
+  {
+   "w": "Grantee",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جس کو عطا کیا گیا - لینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Grantor",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ہبہ کرنے والا - دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Granular",
+   "pron": "gran-u-lər",
+   "pos": "adj.",
+   "def": "Like grains",
+   "ur": "دانے کی شکل کا - دانہ دار -",
+   "ex": []
+  },
+  {
+   "w": "Granularity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دانہ دار ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Granulous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دانہ دار - دانہ کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Granulate",
+   "pron": "gran-u-lāt",
+   "pos": "v.t. & i.",
+   "def": "Form into grains",
+   "ur": "دانہ دار کرنا یا ہونا - انگور بندھنا - زخم بھرنا -",
+   "ex": []
+  },
+  {
+   "w": "Granulation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "آغاز اندمال - انگور بننا -",
+   "ex": []
+  },
+  {
+   "w": "Granule",
+   "pron": "gran-ūl",
+   "pos": "n.",
+   "def": "Small grain",
+   "ur": "چھوٹا دانہ -",
+   "ex": []
+  },
+  {
+   "w": "Grape",
+   "pron": "grāp",
+   "pos": "n.",
+   "def": "Green, purple berries growing on vine",
+   "ur": "انگور - داغ - رز - عنب -",
+   "ex": []
+  },
+  {
+   "w": "Grapery",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انگور پیدا کرنے والے باغ - انگور کی کثیر بیلیں - انگور کا باغ -",
+   "ex": []
+  },
+  {
+   "w": "Graphic",
+   "pron": "gra-fik",
+   "pos": "adj.",
+   "def": "Of drawing, painting",
+   "ur": "مشروح - واضح - ہو بہو - نقشہ کشی اور مصوری کا -",
+   "ex": []
+  },
+  {
+   "w": "Graphically",
+   "pron": "gra-fik-ə-li",
+   "pos": "adv.",
+   "def": "",
+   "ur": "نقشوں اور تصویروں کے ساتھ - تفصیلی طور پر - وضاحت کے ساتھ -",
+   "ex": []
+  },
+  {
+   "w": "Graphology",
+   "pron": "gra-fo-loji",
+   "pos": "n.",
+   "def": "Art of inferring character from handwriting",
+   "ur": "ہاتھ کی تحریر سے چال چلن، عادات و اطوار کا اندازہ لگانا - تحریر سے کردار و سیرت معلوم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Grapline, grapnel",
+   "pron": "grap-nəl",
+   "pos": "n.",
+   "def": "Iron-clawed instrument for seizing objects",
+   "ur": "ایک قسم کا خار دار آنکڑا جس سے دشمن کا جہاز اٹکا لیا جاتا ہے - چھوٹا لنگر -",
+   "ex": []
+  },
+  {
+   "w": "Grapple",
+   "pron": "grap-l",
+   "pos": "n., v.t. & i.",
+   "def": "Clutching instrument",
+   "ur": "کنڈا - کانٹا - آنکڑا - مڈ بھیڑ - ہاتھا پائی - گتھم گتھا - پکڑنا - گتھم گتھا ہونا - ہاتھا پائی کرنا - کسی مشکل مسئلہ پر غور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Grasp",
+   "pron": "grasp",
+   "pos": "v.t., i. & n.",
+   "def": "Try to seize",
+   "ur": "پکڑنا - گرفت میں لانا - پکڑنے کی کوشش کرنا - قبضہ کرنا - جنگل مارنا - جھپٹنا - حرص کے ساتھ چھیننا - قابو میں لانا - قبضہ کرنا - پکڑ - گرفت - عبور - ادراک - وسعت نظر -",
+   "ex": []
+  },
+  {
+   "w": "Graspable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قابل فہم - قابل گرفت -",
+   "ex": []
+  },
+  {
+   "w": "Grasping",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "طامع - لالچی - حریص -",
+   "ex": []
+  },
+  {
+   "w": "Graspingly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "ادراک سے - لالچ سے - حریصانہ -",
+   "ex": []
+  },
+  {
+   "w": "Grass",
+   "pron": "grās",
+   "pos": "n. & v.t.",
+   "def": "Herbage which is eaten by cattle",
+   "ur": "چری - گھاس - گیاہ - چارہ کے پودے - گرانا - جھاڑنا - مچھلی کو خشکی پر کھینچنا - پرندوں کو بندوق سے مار گرانا -",
+   "ex": []
+  },
+  {
+   "w": "Grass widow",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وہ عورت جس کا شوہر باہر گیا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Hear the grass grow",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اڑتی چڑیا کے پر گننا - ذہین ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Not let grass grow under one's feet",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "غفلت نہ کرنا - بر وقت کام کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Grassy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "گھاس سے ڈھکا ہوا - ہرا بھرا - پر گیاہ -",
+   "ex": []
+  },
+  {
+   "w": "Grassless",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چٹیل - بے گیاہ -",
    "ex": []
   }
  ],
