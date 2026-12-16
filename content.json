@@ -1,5 +1,5 @@
 {
- "version": 335,
+ "version": 336,
  "sections": [
   {
    "id": "asbaq",
@@ -854193,6 +854193,6423 @@
    "pron": "",
    "pos": "n.m.",
    "def": "A bed or garden of roses.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالہ فام",
+   "roman": "lālah fām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of bright red colour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالہ",
+   "roman": "lālah",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "See لا لا lā lā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لآلی",
+   "roman": "la'ālī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of لؤلؤ lo'lo') Pearls.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالی",
+   "roman": "lālī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Redness; blood; blear-eyes; reputation; honour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لالی رہ جانا",
+   "roman": "lālī rah jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Saving honour or good name.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لام",
+   "roman": "lām",
+   "pron": "",
+   "pos": "n.m. (Fr. larme)",
+   "def": "A line of troops; a brigade; a battle field; a ringlet; rank; row.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لام باندھنا",
+   "roman": "lām bāndhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To line up in ranks; to form a brigade; to array; to mobilize.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لام بندی",
+   "roman": "lām bandī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Mobilization; recruitment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لام کاف بکنا",
+   "roman": "lām kāf baknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To abuse; to revile.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لامسہ",
+   "roman": "lāmisah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Touching; feeling. n.f. The sense of touch or feeling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لامع",
+   "roman": "lāmi'",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Shining; bright; splendid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لانا",
+   "roman": "lānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bring; to induce; to introduce; to persuade; to apply; to carry over; to include; to yield; to buy; to win over, to import; to breed; to produce; to make.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لائحہ",
+   "roman": "lā'ihah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A shining thing; a self-evident matter; splendour; clause; index; programme.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لائحہ عمل",
+   "roman": "lā'ihah-ĕ 'amal",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Programme; rules of practice; procedure; constitution; modus operandi.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لائق",
+   "roman": "lā'iq",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Worthy; deserving; adapted; proper; suitable; becoming; expedient; able; capable; qualified; competent; decent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لائق ہونا",
+   "roman": "lā'iq honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To deserve; to merit; to suit; to be capable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لاؤ لشکر",
+   "roman": "lā'o lashkar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Army; a large army with its baggage and camp followers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب",
+   "roman": "lubb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The essence of anything; the heart; the soul; a kernel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب لباب",
+   "roman": "lubb-ĕ lubāb",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The pith; gist; the crux of the question.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب",
+   "roman": "lab",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "The lip; the moustache; saliva; brim; edge; verge; margin; shore; bank; brow (of a hill); coast.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب بند ہونا",
+   "roman": "lab band honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be silent; closing of the lips with sweet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب بستہ",
+   "roman": "lab bastah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "With lips sealed; quiet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب دریا",
+   "roman": "lab-ĕ daryā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Bank of a river; sea-shore. adv. Near the bank of a river.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب ریز",
+   "roman": "lab rez",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Brimful; overflowing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب کھولنا",
+   "roman": "lab kholna",
+   "pron": "",
+   "pos": "v.",
+   "def": "To open the mouth; to speak.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب گور",
+   "roman": "lab-ĕ gor",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Nearing death; with one foot in the grave.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب لگانا",
+   "roman": "lab lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To apply saliva; to flatter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لب و لہجہ",
+   "roman": "lab-ŏ lahjah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Tone; pronunciation; modulation; conversation; voice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبوں پہ جان ہونا",
+   "roman": "laboṅ peh jān honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be dying.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبیں لینا",
+   "roman": "labeṅ lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To shave or clip the moustache.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبادہ",
+   "roman": "libādah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A cloak; a wrapper; an outer garment; a gown; a waterproof cloak.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لباٹی، لباڑی",
+   "roman": "labāṭī, labāṛī",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A liar; a foolish talker; a babbler. adj. False; unreal; rascal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبڑیا",
+   "roman": "labāṛyā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A great talker; a rascal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لباس",
+   "roman": "libās",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Apparel; clothes; dress; attire; habit; a veil; costume; forgery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبالب",
+   "roman": "labālab",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Brimful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبر سبر",
+   "roman": "labaṛ sabaṛ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Nonsensical talk; gossip.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبلبی",
+   "roman": "lablabi",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The sere (sear) spring of a gun-lock.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبن",
+   "roman": "labn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Milk.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبوب",
+   "roman": "lubūb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of لب lubb) Essences; piths; a kind of confection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبھانا",
+   "roman": "lubhānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To entice; to attract; to allure; to charm; to seduce; to draw or win over; to tantalise; to fascinate; to excite desire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبیب",
+   "roman": "labib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Wise; intelligent; judicious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لبیک",
+   "roman": "labbaik",
+   "pron": "",
+   "pos": "intej. (A)",
+   "def": "'Here I am to do Thy bidding, my Lord'! is the declaration made by pilgrims during the Haj.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپ",
+   "roman": "lap",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A handful; as much as can be held in both palms joined together.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپ بھر",
+   "roman": "lap bhar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A handful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپ لپ کرنا",
+   "roman": "lap lap karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lap like a dog; to beat or throb with fear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپ لپ کھانا",
+   "roman": "lap lap khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To eat quickly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپاٹی، لپاٹیا",
+   "roman": "lapāṭī, lapāṭiyā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A liar; a boaster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپائی",
+   "roman": "lipā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Plastering; close writing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپٹ",
+   "roman": "lapaṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Flame; glow; warmth; sweet smell; scent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپٹا",
+   "roman": "lapṭā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of molasses; treacle; a kind of pudding; a grass; connection; relation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپٹانا",
+   "roman": "lipṭānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To embrace; to absorb; to intertwine; to fold; to wrap.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپٹنا",
+   "roman": "lipaṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cling; to adhere; to embrace; to stick; to persecute; to be folded; to coil round; to be smeared; to wrestle; to fight; to be rolled up; to be encased.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپڑ",
+   "roman": "lappaṛ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A slap; a blow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپڑ شپڑ",
+   "roman": "lapaṛ shapuṛ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Jumble; prevarication; confused or involved speech; equivocation; perversion of the truth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپڑی",
+   "roman": "lupṛī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Pap; poultice; a plaster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپک",
+   "roman": "lapak",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Spring; flash; bounce; match; dart; beat; throb; nimbleness; swiftness; elasticity; a bad habit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپک جھپک",
+   "roman": "lapak jhapak",
+   "pron": "",
+   "pos": "adv.",
+   "def": "With a leap or bound; swiftly; nimbly; briskly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپک کر",
+   "roman": "lapak kar",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Hurriedly; quickly; at once.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپکا",
+   "roman": "lapkā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A bad habit; vitiated taste.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپکا پڑنا",
+   "roman": "lapkā paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be addicted to a bad habit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپکنا",
+   "roman": "lapaknā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To flash; to spring; to bound; to rush forth (upon); to attack; to beat; to hurry; to catch; to attack; to bark; to snap at; to make haste; to step up.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپکی",
+   "roman": "lapki",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A stitch; a long stitch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپکی بھرنا",
+   "roman": "lapki bharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To baste; to stitch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپنا",
+   "roman": "lipnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be plastered or whitewashed; to be smeared; to bend (cane); to fit one like a cap.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپوانا",
+   "roman": "lipwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to be plastered, smeared or washed over; to cause to be whitewashed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپیٹ",
+   "roman": "lapeṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Fold; circumference; envelope; cover; complication; ambiguity; loss; evil influence; an attack (as, of an epidemic); a coil; entanglement; hardship; deception; damage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپیٹ لینا",
+   "roman": "lapeṭ lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To roll; to involve; to include in.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپیٹن",
+   "roman": "lapeṭan",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A roller on which cloth is wound.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپیٹنا",
+   "roman": "lapeṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To roll; to furl; to make into a ball; to enclose; to pack; to smear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لپیٹواں",
+   "roman": "lapeṭwāṅ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Twistable; wrapped up; ornamented with gold or silver thread; hidden roundabout; indirect (speech); Involved or ambiguous (speech).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لت",
+   "roman": "lat",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Bad habits; whim; vice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لت پڑنا",
+   "roman": "lat paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have a bad habit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لتا",
+   "roman": "lattā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A rag; scrap of cloth; clothes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لتے لینا",
+   "roman": "latte lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To scold; to threaten; to admonish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لتاڑ",
+   "roman": "latāṛ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Labour; fatigue; insult; misfortune; calamity; over-work; exhaustion; abusive treatment; reviling; rebuke.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لتاڑنا",
+   "roman": "latāṛnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To treat contemptuously; to revile; to over-work a person; to cause to toil; to rail at; to wear out; to insult; to affront; to bring down; to irritate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لت پت",
+   "roman": "lat pat",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Wet; soaked through.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لترا",
+   "roman": "lutrā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A flatterer; a mischief-maker; a back-biter; a babbler; a tell-tale; a sycophant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لترا پن",
+   "roman": "lutrā pan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Flattery; back-biting; deceit; mischief making.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لتھڑنا",
+   "roman": "lithaṛnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be draggled; to be besmeared.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لتھیڑنا",
+   "roman": "latheṛnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To draggle; to besmear with dirt; to mix together.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لتی",
+   "roman": "lattī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The string of a child's top; a rag; a cloth tied to the ends of a pole to direct the flight of pigeons; to kick when swimming.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لتیا",
+   "roman": "latyā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "A person of bad habit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لتیانا",
+   "roman": "latyānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To kick.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹ",
+   "roman": "laṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Tangled hair; a clotted lock; tangled thread.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹ دھاری",
+   "roman": "laṭ dhāri",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A faqir with matted hair.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹا پٹا",
+   "roman": "luṭā piṭā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Robbed and beaten; ruined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹاؤ",
+   "roman": "luṭā'ū",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "A spendthrift; a prodigal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹانا",
+   "roman": "liṭānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To lay.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹانا",
+   "roman": "luṭānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To squander away; to spend lavishly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹائی",
+   "roman": "loṭā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A roller on which the string of a kite is wound.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹ جانا",
+   "roman": "luṭ jānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "See لٹنا luṭnā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹس",
+   "roman": "luṭṭas",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Plundering; devastation; ruin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹس مچانا",
+   "roman": "luṭṭas machānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To plunder; to rob.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹک",
+   "roman": "laṭak",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Fashion; manner of talking, speaking or singing; dangling; an affected gait; a sudden fit; the influence of an evil spirit; hanging; an affected motion in blandishment and coquetry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹکا",
+   "roman": "laṭkā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Incantation; a magic wand; a trick; a simple remedy; a kind of charm.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹکانا",
+   "roman": "laṭkānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To hang; to suspend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹکن",
+   "roman": "laṭkan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Anything hanging; ear-drops; ringlet; a nose-ring; a pendant; pendulum; plummet; a stand for water pots.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹکنا",
+   "roman": "laṭaknā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To hang; to dangle; to delay; to be kept waiting; to be postponed; to swing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹنا",
+   "roman": "luṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be plundered; to be squandered; to be undone; to be defrauded; to be robbed (of); to be ruined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹو",
+   "roman": "laṭṭū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A top; a plummet; a governor (of a steam engine).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹو ہو جانا",
+   "roman": "laṭṭū ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fall in love with; to be enamoured.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹوانا",
+   "roman": "luṭwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to be plundered; to cause to be robbed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹھ",
+   "roman": "laṭh",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A club; a stick; a measuring rod; a cudgel; a stupid fellow; an illiterate man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹھ بازی",
+   "roman": "laṭh bāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Cudgelling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹھ مارنا",
+   "roman": "laṭh mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To strike with club; to speak harshly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹھا",
+   "roman": "laṭṭhā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A beam; a rafter; railway sleepers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹھا",
+   "roman": "laṭṭhā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A kind of cotton cloth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹھم لٹھا",
+   "roman": "laṭṭham laṭṭhā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Club-fighting; mutual cudgelling; beating with clubs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹھیا",
+   "roman": "laṭhyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A small club; a stick; a cudgel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹھیت",
+   "roman": "laṭhait",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Skilled in club-fighting; obstinate. n.m. A clubman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹیا",
+   "roman": "luṭyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A small brass pot with a spout.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹیا ڈبونا",
+   "roman": "luṭyā ḍabonā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bring disgrace upon oneself; to be ruined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹیا ڈوبنا",
+   "roman": "luṭyā ḍūbnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be utterly wrecked; to be entirely ruined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لٹیرا",
+   "roman": "luṭerā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A plunderer; a robber; a highway-man; a swindler; a gangster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لجا",
+   "roman": "lajjā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Shame; modesty; bashfulness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لجاجت",
+   "roman": "lajājat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Importunity; entreaty; adulation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لجالو",
+   "roman": "lajālū",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Bashful; ignominious; modest, n.m. A species of Touch-me-not plant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لجانا",
+   "roman": "lajānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be abashed; to be ashamed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لجلجا، لجلجا",
+   "roman": "lujlujā, lajlajā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Viscous; soft; clammy, glutinous; flabby.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچ",
+   "roman": "luch",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Bare; stark-naked; out and out; unmitigated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچ بہادر",
+   "roman": "luch bahādur",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A thorough vagabond.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچا",
+   "roman": "luchchā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A vagabond; rake; profligate; liberative; a mean fellow; a wicked man. adj. Low; mean; shameless; wicked; lewd; corrupt; given to gambling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچا پن",
+   "roman": "luchchā pan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Profligacy; wantonness; lasciviousness; rakishness; rascality; immorality; knavery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچر",
+   "roman": "lachar",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Meaningless; foolish; weak; loose; wanting force or vigour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچک",
+   "roman": "lachak",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Elasticity; bending; softness; flexibility; a sprain.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچک دار",
+   "roman": "lachak dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Elastic; soft; flexible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچکانا",
+   "roman": "lachkānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bend; to strain; to bow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچکنا",
+   "roman": "lachaknā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bend; to be sprained.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچھا",
+   "roman": "lachchhā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A skein; a ball; a tassel; thin shreds of anything.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچھے دار",
+   "roman": "lachchhe dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Shred-like; entangled; confused; involved; serial; consecutive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچھمی",
+   "roman": "lachhmī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The goddess of richness; prosperity; wealth; beauty; splendour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچھمی گھر میں آنا",
+   "roman": "lachhmi ghar meṅ ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To enjoy good fortune or prosperity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچھن",
+   "roman": "lachchhan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Sign; mark; fashion; manner; system; condition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچھن پکڑنا، سیکھنا",
+   "roman": "lachchhan pakaṛnā, sīkhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To learn bad or awkward manners.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچھن جھڑنا",
+   "roman": "lachchhan jhaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To degenerate; to lose one's beauty; to be corrupted; to be deprived of manners or beauty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچئی",
+   "roman": "lucha'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A kind of soft thin fine flour loaf fried in ghee.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لچھی",
+   "roman": "luchchī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A harlot; a pross; a bad character woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحاظ",
+   "roman": "liḥāẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A glance; respect; regard; attention; observation; consideration; honour; reference; relation; shame; modesty; deference.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحاظ اٹھا دینا",
+   "roman": "liḥāẓ uṭhā denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To throw modesty aside; to abandon shame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحاظ کرنا",
+   "roman": "liḥāẓ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To behold; to regard; to consider; to pay attention to; to pay respect to; to defer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحاظ نہ کرنا",
+   "roman": "liḥāẓ nah karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To become shameless; to disregard; to pay no attention; to lose the sense of shame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحاف",
+   "roman": "liḥāf",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A coverlet; a quilt; a counterpane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحد",
+   "roman": "laḥad",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Grave; tomb; a hollow in which the dead bodies are put.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحد بھرنا",
+   "roman": "laḥad bharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fill the tomb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحد کھودنا",
+   "roman": "laḥad khodnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To dig a grave.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحظہ",
+   "roman": "laḥẓah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The twinkling of an eye; a look; a glance; a moment; a minute.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحظہ بہ لحظہ",
+   "roman": "laḥẓah ba laḥẓah",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Every moment; minute by minute.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحظہ بھر",
+   "roman": "laḥẓah bhar",
+   "pron": "",
+   "pos": "adv.",
+   "def": "For a moment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحم",
+   "roman": "laḥm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Flesh; meat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحیم",
+   "roman": "laḥim",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Fleshy; corpulent; fat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لحن",
+   "roman": "laḥn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sound; voice; note; modulation; melody.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لخت",
+   "roman": "lakht",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A piece; a bit; a portion; a part; somewhat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لخت جگر",
+   "roman": "lakht-ĕ jigar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A piece of one's heart; a darling child; a darling; a son or daughter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لخ لخ",
+   "roman": "lakh lakh",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Weak; lean; feeble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لخ لخانا",
+   "roman": "lakh lakhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pant from thirst or hunger; to be reduced to extreme feebleness through hunger; to be starved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لخلخہ",
+   "roman": "lakhlakhah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A strong perfume; a censer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لدا پھندا، لدی پھندی",
+   "roman": "ladā phaṅdā, ladi phaṅdi",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Packed and loaded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لدانا",
+   "roman": "ladānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "See لدوانا ladwānā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لداوا، لداؤ",
+   "roman": "ladāwā, ladā'o",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A load; a cargo, a burden.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لدنا",
+   "roman": "ladnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To load; to be laden; to be carried to one's grave.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لدنی",
+   "roman": "ladunnī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Inspired; God given.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لدو",
+   "roman": "laddū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A beast of burden. adj. Fit to carry a load.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لدوانا",
+   "roman": "ladwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to load.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لدھڑ",
+   "roman": "laddhaṛ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Thick; heavy; unseemly; dull.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڈو",
+   "roman": "laḍḍū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of sweetmeat, rolled into balls; benefit; gain; stock.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڈو کھلانا",
+   "roman": "laḍḍū khilānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To feast one with لڈو laḍḍūs; to bribe a person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڈو ملنا",
+   "roman": "laḍḍū milnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To profit; to gain something; to make a profit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لذت",
+   "roman": "lazzat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Taste; flavour; joy; pleasure; deliciousness; enjoyment; (plu. لذات lazzāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لذت اٹھانا",
+   "roman": "lazzat uṭhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To taste; to enjoy oneself.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لذت نفسانی",
+   "roman": "lazzat-ĕ nafsāni",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sexual pleasure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لذت یاب",
+   "roman": "lazzat yāb",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Finding pleasure; getting enjoyment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لذیذ",
+   "roman": "laziz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Sweet; delicious; tasteful; savoury; nice; delightful; piquant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لر",
+   "roman": "lar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A measuring rod varying from 4½ to 6½ cubits.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لر",
+   "roman": "lur",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Stupid; silly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لرزاں",
+   "roman": "larzāṅ",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Trembling; tremulous; fearing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لرزانا",
+   "roman": "larzānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cause to shake; to quiver.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لرز جانا، لرزنا",
+   "roman": "laraz jānā, larazna",
+   "pron": "",
+   "pos": "v.",
+   "def": "To shake; to tremble; to shiver; to quake; to beat; to throb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لرزش",
+   "roman": "larzish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Trembling; quivering; quaking.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لرزہ",
+   "roman": "larzah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Shaking; an earthquake; tremor; quake.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑ",
+   "roman": "laṛ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A string; a row; a strand of a rope; a party; a chain; series; line; company.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑاک، لڑاکا، لڑاکو",
+   "roman": "laṛāk, laṛākā, laṛākū",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Quarrelsome; contentious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑانا",
+   "roman": "laṛānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to fight; to bait; to lead an army to battle; to play.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی",
+   "roman": "laṛā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Battle; war; fight; quarrel; fighting; wrestling; contest; enmity; hostility.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی باندھنا",
+   "roman": "laṛā'ī bāndhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a quarrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی بڑھانا",
+   "roman": "laṛā'ī baṛhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To foment a quarrel; to fan a fire; to put a stop to fighting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی بھڑائی",
+   "roman": "laṛā'ī bhiṛā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Quarrel; dissension; trouble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی بھڑائی پلے باندھنا",
+   "roman": "laṛā'ī bhiṛā'ī palle bāndhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To involve oneself in a quarrel; to quarrel habitually.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی ٹھاننا",
+   "roman": "laṛā'ī ṭhānnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To decide to fight out; to declare war.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی کا سامان",
+   "roman": "laṛā'ī kā sāmān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ammunition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی کا گھر",
+   "roman": "laṛā'ī kā ghar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A firebrand; cause of a quarrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی کا گیت",
+   "roman": "laṛā'ī kā gīt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Slogans of war; war-song.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی کا نعرہ",
+   "roman": "laṛā'ī kā na'rah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Warcry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی کرنا",
+   "roman": "laṛā'ī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fight; to quarrel; to contend; to wrangle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی لڑنا",
+   "roman": "laṛā'ī laṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To wage or carry on a war.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی لینا",
+   "roman": "laṛā'ī lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To invite war; to provoke quarrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی مارنا",
+   "roman": "laṛā'ī mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To win a battle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی مول لینا",
+   "roman": "laṛā'ī mol lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pick up a quarrel; to involve oneself in trouble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑائی ہونا",
+   "roman": "laṛā'ī honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have a quarrel; to be at war.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑبڑانا",
+   "roman": "laṛ baṛānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To stutter; to stammer; to stagger; to reel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑ پٹنا",
+   "roman": "laṛ paṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To fall out with; to give up friendship or connection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑکا",
+   "roman": "laṛkā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A boy; child; a babe; a son; a youngster. adj. Simple; inexperienced.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑکا بالا",
+   "roman": "laṛkā bālā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Child; children.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑکے بالے",
+   "roman": "laṛke bāle",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Family; household.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑکے والا",
+   "roman": "laṛke wālā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Father of the bridegroom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑکپن",
+   "roman": "laṛakpan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Childhood; boyhood; childishness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑکھڑانا",
+   "roman": "laṛkhaṛānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To stagger; to stammer; to reel; to trip; to stutter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑکی",
+   "roman": "laṛkī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A girl, a lass; a daughter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑکی والا",
+   "roman": "laṛkī wālā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Father of the bride.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑ مرنا",
+   "roman": "laṛ marnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To fight to death; to cope with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑنا",
+   "roman": "laṛnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To fight; to struggle; to wrangle; to clash with; to cope with; to collide with; to contend; to quarrel; to go to war; to give battle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑنا بھڑنا، لڑنا جھگڑنا",
+   "roman": "laṛnā bhiṛnā, laṛnā jhagaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fight; to wrangle; to quarrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑھکنا",
+   "roman": "luṛahknā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To roll; to fall off; to slip; to slide; to roll down; to lie down; to die.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑھکنی",
+   "roman": "luṛhkanī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Somersault.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لڑی",
+   "roman": "laṛī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A string; a link.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لزوم",
+   "roman": "luzūm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Necessity; compulsion; expediency; requisiteness; behaving.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لس",
+   "roman": "las",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Tenacity; viscosity; clamminess; glutinousness; stickiness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لس دار",
+   "roman": "las dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Viscous; sticky; clammy; glutinous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لس لسا",
+   "roman": "las lasā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Viscous; adhesive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لسان",
+   "roman": "lisān",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The tongue; language; dialect; speech; idiom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لسان العصر",
+   "roman": "lisān-ul-'asr",
+   "pron": "",
+   "pos": "",
+   "def": "The voice of the times; man of the moment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لسان الغیب",
+   "roman": "lisān-ul-ghaib",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A revelation; an oracle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لسان",
+   "roman": "lassān",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Eloquent; fluent; garrulous. n.m. An eloquent person; a talkative person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لسانیت",
+   "roman": "lassāniyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Eloquence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لس لسانا",
+   "roman": "las lasānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be clammy; to be viscous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لسن",
+   "roman": "lassan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "See لہسن lahsan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لسوڑا",
+   "roman": "lasūṛā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A glutinous fruit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لسی",
+   "roman": "lassī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Milk and water; diluted milk; whey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لشتم پشتم",
+   "roman": "lashtam pashtam",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Topsy-turvy; with difficulty; with much ado; somehow or other.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لشکارنا",
+   "roman": "lashkārnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To tallyho.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لشکر",
+   "roman": "lashkar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "An army; an encampment; a camp; crowd.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لشکر کشی",
+   "roman": "lashkar kashī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Levying of forces; conduct of an army; leading forth an army; invasion; a levy; an army.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لشکر گاہ",
+   "roman": "lashkar gāh",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A camp; cantonment; a camping ground.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لشکری",
+   "roman": "lashkarī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Military; of an army. n.m. A soldier; a military officer; a general.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطافت",
+   "roman": "laṭāfat",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Deliciousness; pleasantness; purity; fineness; elegance; delicateness; subtilty; exquisiteness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطائف",
+   "roman": "laṭā'if",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of لطیفہ laṭīfah) Wits; humours; jokes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطف",
+   "roman": "luṭf",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Kindness; courtesy; grace; benignity; favour; taste; elegance; grace; beauty; delicacy; pleasantness; pleasure; gratification; enjoyment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطمہ",
+   "roman": "laṭmah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A slap on the cheek; a box on the ear; a blow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطمۂ موج",
+   "roman": "laṭmah-ĕ mauj",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The buffeting waves; blast of wind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطیف",
+   "roman": "laṭīf",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Delicious; agreeable; subtile; light; witty; fine; delicate; courteous; elegant; kind; benevolent; minute; exquisite; savoury.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطیف طبع",
+   "roman": "laṭīf ṭaba'",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of gentle disposition; merry-hearted; of cheerful spirit; fine; rose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطیف غذا",
+   "roman": "laṭīf ghizā",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Light food; delicious food; spoon diet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطیفہ",
+   "roman": "laṭīfah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Pleasantry; jest; joke; raillery; elegance; witticism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطیفہ چھوڑنا",
+   "roman": "laṭīfah chhoṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To tell a new tale; to take humorously.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لطیفہ گو",
+   "roman": "laṭīfah go",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A witty person; a facetious person; a jester; a wit; bon-mot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعاب",
+   "roman": "lu'āb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Viscosity; sliminess; spittle; mucus; saliva.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعاب دار",
+   "roman": "lu'āb dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Slimy; viscous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعب",
+   "roman": "la'b",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Play; sport; game; playing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعبت",
+   "roman": "la'bat, lu'bat",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A doll; a puppet; a plaything; a toy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعبت بازی",
+   "roman": "lu'bat bāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Puppet-playing; theatrical representation; playing with dolls or toys.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعل",
+   "roman": "la'l",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A ruby; the lips of a mistress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعل اگلنا",
+   "roman": "la'l ugalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cast up rubies.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعن",
+   "roman": "la'n",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Cursing; imprecating; abuse; rebuke.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعن طعن",
+   "roman": "la'n ṭa'n",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Taunts and curses; abuses.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعن طعن کرنا",
+   "roman": "la'n ṭa'n karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To curse and to taunt; to abuse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعنت",
+   "roman": "la'nat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Abuse; curse; imprecation; anathema; execration; reproach; reproof.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعنت بھیجنا، کرنا",
+   "roman": "la'nat bhejnā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To imprecate; to curse; to forswear; to shun.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعنت کا مارا",
+   "roman": "la'nat kā mārā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Accursed; the accursed one.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعنت ملامت کرنا",
+   "roman": "la'nat malāmat karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To curse; to reproach.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعنتی",
+   "roman": "la'natī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Accursed; the cursed one; execrable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعوق",
+   "roman": "la'ūq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A medicine for licking or sucking.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لعین",
+   "roman": "la'īn",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Accursed; execrable; abominable; detested.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغات",
+   "roman": "lughāt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of لغت lughat) Dictionary; lexicon; languages; dialects; words.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغایت",
+   "roman": "laghāyat",
+   "pron": "",
+   "pos": "adv. & adj. (A)",
+   "def": "To the end of; upto; inclusive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغت",
+   "roman": "lughat",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Tongue; speech; dialect; word; language; dictionary; glossary; vocabulary; lexicon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغت تراشنا",
+   "roman": "lughat tarāshnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To coin big words; to use big words.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغت شناس",
+   "roman": "lughat shinās",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Philologist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغزش",
+   "roman": "laghzish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Slipping; shaking; a slip; equivocation; ambiguity; tottering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغزش آنا",
+   "roman": "laghzish ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To tremble; to slip.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغزش کرنا، کھانا",
+   "roman": "laghzish karnā, khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To slip; to equivocate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغو",
+   "roman": "laghv",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Absurd; false; foolish; nonsense.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغوی",
+   "roman": "lughwī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Literal or verbal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغوی معنی",
+   "roman": "lughwī ma'nī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The literal or verbal meaning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لغویت",
+   "roman": "laghwiyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Absurdity; foolishness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لف",
+   "roman": "laff",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Folded; wrapped; included; involved; mixed; joined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لف و نشر",
+   "roman": "laff-ō nashr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Folding and spreading; involution and evolution.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفاظ",
+   "roman": "laffāz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Eloquent; verbose; talkative; prolix; garrulous; wordy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفاظی",
+   "roman": "laffāzī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Eloquence; verbosity; pedantry; volubility.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفافہ",
+   "roman": "lifāfah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A cover; envelope; enclosure; a wrapper; an outward case; a secret; whitewash; outward show; anything frail.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفافہ بنانا",
+   "roman": "lifāfah banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make an envelope; to make a show or display.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفافہ کھل جانا",
+   "roman": "lifāfah khul jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be exposed; to be unmasked; to be laid bare; the disclosure of a secret.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفظ",
+   "roman": "lafz",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A word; a saying; a term.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفظ بہ لفظ",
+   "roman": "lafz bah lafz",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Word by word.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفظاً",
+   "roman": "lafzan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Literally; distinctly; verbally; expressly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفظی",
+   "roman": "lafzī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Verbal; literal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفظی بحث",
+   "roman": "lafzī bahs",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A wordy discussion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفظی ترجمہ",
+   "roman": "lafzī tarjumah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A literal translation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفظی معنی",
+   "roman": "lafzī ma'nī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Literal meaning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لفنگا",
+   "roman": "lafangā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A vain-glorious fellow; a braggart; a loose character.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقا",
+   "roman": "liqā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Act of meeting; seeing some one; encountering some one; the face; form; visage; countenance; death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقا",
+   "roman": "laqqā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The fan-tail pigeon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقب",
+   "roman": "laqab",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A title; a sur-name; by-name; application of honour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقلق",
+   "roman": "laqlaq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A stork.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقلقہ",
+   "roman": "laqlaqah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The cry of a stork; eloquence; pronunciation; a continual motion of the jaw or of the tongue (in serpents); many sweet smells mixed in one.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقمان",
+   "roman": "luqmān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A famous eastern fabulist (supposed to be the same as Aesop); a wise man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقمہ",
+   "roman": "luqmah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A morsel; a mouthful; a bit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقمۂ اجل ہونا",
+   "roman": "luqmah-ĕ ajal honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To go into the jaws of death; to die.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقمہ دینا",
+   "roman": "luqmah denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To put words in one's mouth; to prime.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقمہ کرنا",
+   "roman": "luqmah karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a mouthful of; to swallow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقندرا",
+   "roman": "luqaindrā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A vagabond; rake; a mean fellow; wicked one.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لق و دق",
+   "roman": "laqq-ō daqq",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Desolate; bleak and barren; dreary; a howling wilderness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقوہ",
+   "roman": "laqwah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Facial paralysis; a spasmodic distortion of the face.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقوہ مار جانا",
+   "roman": "laqwah mār jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have paralytic stroke.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لقہ",
+   "roman": "luqqah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "See لقندرا luqaindrā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لک",
+   "roman": "luk",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Varnish, tarcoal; bitumen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکڑ",
+   "roman": "lakkaṛ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Wood; cudgel; beam; box; log; raft; club.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکڑ ہارا",
+   "roman": "lakkaṛ hārā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A wood-cutter; a wood-seller.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکڑی",
+   "roman": "lakṛī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Wood; timber; a staff; stick; fuel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکڑی پھینکنا",
+   "roman": "lakṛī pheṅknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Club playing; fencing; to play with cudgels.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکڑیاں دینا",
+   "roman": "lakkṛiyān denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To perform one's obsequies (among Hindus); to place wood on the funeral pyre.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکشمی",
+   "roman": "lakshmī",
+   "pron": "",
+   "pos": "n.f. (S)",
+   "def": "See لچھمی lachhmī.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکنت",
+   "roman": "luknat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Stammering; stuttering; impediment in speech.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکہ",
+   "roman": "lakkah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Spot; stain; blot; speck; part.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکۂ ابر",
+   "roman": "lakkah-ĕ abr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A speck of a cloud.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھ",
+   "roman": "lakh",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "One hundred thousand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھ پتی",
+   "roman": "lakh patī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Rich; possessing lākhs of rupees; a millionaire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھا",
+   "roman": "likhā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Written. n.m. Fate; destiny.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھا پڑھا",
+   "roman": "likhā paṛhā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Educated person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھا پورا کرنا",
+   "roman": "likhā pūrā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lead a life as one is destined to live; to pass one's days in hardship; to suffer what fate has ordained.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھانا",
+   "roman": "likhānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To have something recorded; to dictate; to cause to write; to teach to write.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھائی",
+   "roman": "likhā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Act of writing; the wages of writing; the art of writing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھت",
+   "roman": "likhat",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Anything written; penmanship; inscription; writing; a letter; a deed; missive; scripture; a letter; document.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھت پڑھت ہونا",
+   "roman": "likhat paṛhat honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be reduced to writing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھنا",
+   "roman": "likhnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To write; to copy; to register; to delineate; to make a draught; to paint; to compose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھنا پڑھنا",
+   "roman": "likhnā paṛhnā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Education. v. To read and to write; to receive education.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکھوانا",
+   "roman": "likhwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "See لکھانا likhānā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکیر",
+   "roman": "lakīr",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A line; lineament; streak; stripe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکیر پیٹنا",
+   "roman": "lakīr pīṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To follow the beaten path; to follow the footprints of one's ancestors; to be a slave to old customs and rites.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لکیر کھینچنا",
+   "roman": "lakīr kheṅchnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To draw a line; to fix a boundary; to rule; to strike out (with a pen &c).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگا",
+   "roman": "laggā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A long bamboo; a pole used to impel a boat; friendship; similarity; affection, attachment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگا کھانا",
+   "roman": "laggā khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be consistent with; to compete (with); to be equal (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگا لگانا",
+   "roman": "laggā lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To commence; to form an attachment or intimacy; to begin; to start.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگا نہ کھانا",
+   "roman": "laggā nah khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be incompatible; to be inconsistent with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگا بندھا",
+   "roman": "lagā bandhā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Fixed. n.m. A friend; a companion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگا تار",
+   "roman": "lagā tār",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Constantly; continually; successively; uninterruptedly; ad seriatim. adj. Successive; incessant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگا دینا",
+   "roman": "lagā denā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To apply; to put to work; to fix; to hoard up.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگا رہنا",
+   "roman": "lagā rehnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To persevere; to continue in close contact with; to stick to; to lie in wait; to continue; to be engaged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگا لگایا",
+   "roman": "lagā lagāyā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Fixed; settled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگام",
+   "roman": "lagām",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A bridle; rein.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگام دینا",
+   "roman": "lagām denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bridle; to curb; to control; to check.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگان",
+   "roman": "lagān",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Land revenue; assessment on land; rent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگانا",
+   "roman": "lagānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To apply; to attach; to join; to ascribe; to impose; to plant; to set; to inflict; to plaster; to put to work; to employ; to engage; to impute; to report anything in the way of scandal or malice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگانا بجھانا",
+   "roman": "lagānā bujhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sow dissension; to excite quarrels.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگاوٹ",
+   "roman": "lagāwaṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Connection; relation; attachment; application; adherence; affection; sexual intercourse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگاؤ",
+   "roman": "lagā'o",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Relation; connection; intercourse; inclination; affection; adherence; application; contact; attachment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگائی",
+   "roman": "lugā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A woman; wife.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگائی بجھائی",
+   "roman": "lagā'ī bujhā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Back-biting; creating differences between two persons and then making peace between them.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگ بھگ",
+   "roman": "lag bhag",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "About; approximately; almost by; thereabout; near.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگدی",
+   "roman": "lugdī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A lump of something powdered and moistened.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگڑ بگڑ، لگڑ بھگا",
+   "roman": "lagaṛ bagaṛ, lagaṛ bhaggā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A beast of prey; hyena.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگن",
+   "roman": "lagan",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A copper trough; a candlestand; a basin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگن",
+   "roman": "lagan",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Affection; friendship; attachment; love; desire; longing. n.m. Appointing the day of marriage; the rising of a sign of the zodiac; a moment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگن لگنا",
+   "roman": "lagan lagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be attached to; to be in love with; to fall in love; to be fond of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگنا",
+   "roman": "lagnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be attached (to); to be applied; to be connected (with); to come to anchor; to break out (fire); to be planted or set (trees); to be added or appended; to take root or become rooted; to have effect; to lie in wait; to be invested (money); to be expended or consumed (on); to be employed; to be close or contiguous (to); to come into contact (with); to have sexual intercourse (with); to close or shut (doors etc.); to hurt or wound; to be caught or overtaken by (disease); to bear (fruit).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگوانا",
+   "roman": "lagwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to be applied; to get fixed; to cause to be put in; to cause to apply.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگی",
+   "roman": "lagī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Desire; love; passion; hunger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگی کو بجھانا",
+   "roman": "lagī ko bujhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To satisfy one's longing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگی لپٹی",
+   "roman": "lagī lipṭī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Obscure; indistinct; partial; prejudiced.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لگی لپٹی کہنا",
+   "roman": "lagī lipṭī kahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To show partiality; to speak ambiguously; to take sides.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "للت",
+   "roman": "lalit",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A musical mode; adj. beautiful; charming; pleasant; agreeable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "للچانا",
+   "roman": "lalchānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To covet; to excite desire; to be tantalized; to long for.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "للکار",
+   "roman": "lalkār",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Calling; shouting; cry; challenge; threat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "للکارنا",
+   "roman": "lalkārnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To call out; to bawl; to challenge; to threaten.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "للو پتو",
+   "roman": "lallo patto",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Coaxing; adulation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "للو پتو کرنا",
+   "roman": "lallo patto karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To flatter; to coax.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "للہ",
+   "roman": "lillah",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "For God's sake; in the name of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "للہ الحمد",
+   "roman": "lilla hil ḥamd",
+   "pron": "",
+   "pos": "intj.",
+   "def": "To God be the praise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لم",
+   "roman": "lam",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "(contraction of لمبا lambā) Long; tail.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لم ٹنگو",
+   "roman": "lam ṭingū",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Long legged. n.m. A crane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لم چھڑ",
+   "roman": "lam chhaṛ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Long thin stick. adj. Tall.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لم کنا",
+   "roman": "lam kannā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Having long-ears. n.m. A hare.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لم",
+   "roman": "lim",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Cause; knack; trick; false accusation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبا",
+   "roman": "lambā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Long; tall; great; expanded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبا چوڑا",
+   "roman": "lambā chauṛā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Spacious; long and wide; extensive; of commanding stature.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبا دفتر",
+   "roman": "lambā daftar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A long tale.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبان، لمبائی",
+   "roman": "lambān, lambā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Length; tallness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبائی چوڑائی",
+   "roman": "lambā'ī chauṛā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Length and breadth; size; surface.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبر",
+   "roman": "lambar",
+   "pron": "",
+   "pos": "n.m. (corr. from English)",
+   "def": "Number; marks; position; rank; turn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبردار",
+   "roman": "lambar dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The headman of a village.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبو",
+   "roman": "lambū",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Long; long-legged; tall.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبوترا",
+   "roman": "lambotrā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Very long; very tall.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبی",
+   "roman": "lambī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A long stride in a horse. adj. Long.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبی تاننا",
+   "roman": "lambī tānnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be down; to die; to sleep at ease; to stretch oneself full length in sleeping.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبی چوڑی ہانکنا",
+   "roman": "lambī chauṛī hāṅknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To boast; to brag; to tell a tall story.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمبی سانس بھرنا",
+   "roman": "lambī sāṅs bharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To heave a deep sigh; to lament; to repent; to regret.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمحہ",
+   "roman": "lamḥah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A minute; moment; twinkling of an eye.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمحہ بھر",
+   "roman": "lamḥah bhar",
+   "pron": "",
+   "pos": "adv.",
+   "def": "For a minute; for a while.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمس",
+   "roman": "lams",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The sense of touch; touch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لمعہ",
+   "roman": "lama'h",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Brightness; glow; light; glimpse. (plu. of لمعات lama'āt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لن ترانی",
+   "roman": "lan tarānī",
+   "pron": "",
+   "pos": "(A)",
+   "def": "\"Thou shalt never see me.\" This was the answer given by God when Moses made the request \"Lord show thyself to me that I may behold thee\". n.f. Boasting; bragging; conceitedness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنجا، لنجی",
+   "roman": "lunja, lunji",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Without hands and feet; crippled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنڈ",
+   "roman": "laṅḍ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Penis; the male organ.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنڈا",
+   "roman": "luṅḍā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Tail-cropped; stripped of leaves; without friends; tailless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنڈ منڈ",
+   "roman": "luṅḍ muṅḍ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Tailless and bald; without leaves (tree).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنڈورا",
+   "roman": "laṅḍorā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Tailless; forlorn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنڈھانا",
+   "roman": "luṅḍhānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To spill; to overturn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگ",
+   "roman": "laṅg",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Lameness; limp. adj. Lame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگ کرنا",
+   "roman": "laṅg karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To go lame; to limp (generally animals).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگ",
+   "roman": "liṅg",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "Male organ of generation; Shiva's genital organ worshipped by Hindus; the sign of gender or sex; (in Gram.) gender; a distinguishing mark; a religious mark.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگ",
+   "roman": "luṅg",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A cloth worn round the loins; a cloth worn between the legs like a دھوتی dhotī.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگر",
+   "roman": "laṅgar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Anchor; a cable; a thick rope; a thick rope for supporting a tent; alms; alms-house; victuals distributed to the poor; a public kitchen; a long strip of cloth worn by wrestlers round the loins.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگر اٹھانا",
+   "roman": "laṅgar uṭhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To weigh anchor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگر جاری کرنا",
+   "roman": "laṅgar jārī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To set up an alms-house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگر خانہ",
+   "roman": "laṅgar khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An alms-house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگر ڈالنا",
+   "roman": "laṅgar ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To let go the anchor; to cast anchor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگر لنگوٹا",
+   "roman": "laṅgar laṅgoṭā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A cloth worn by wrestlers round the loins.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگڑا",
+   "roman": "laṅgṛā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A kind of mango.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگڑا، لنگڑی",
+   "roman": "laṅgṛā, laṅgṛī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Lame; crippled; limping.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگڑانا",
+   "roman": "laṅgṛānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To limp; to become lame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگوٹ، لنگوٹا",
+   "roman": "laṅgoṭ, laṅgoṭā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A cloth generally worn by wrestlers between the legs to conceal nakedness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگوٹ باندھنا",
+   "roman": "laṅgoṭ bāndhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To gird up one's loins; to be ready to fight.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگوٹ بند",
+   "roman": "laṅgoṭ baṅd",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One devoted to celibacy; a confirmed bachelor; bachelor; one who is faithful to the marriage tie.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگوٹ کا سچا",
+   "roman": "laṅgoṭ kā sachchā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "An ascetic; a confirmed bachelor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگوٹی",
+   "roman": "laṅgoṭī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "See لنگوٹ laṅgoṭ.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگوٹیا",
+   "roman": "laṅgoṭiyā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An old friend; a friend from childhood; a playmate; a crony.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگور",
+   "roman": "laṅgūr",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A baboon; a long tailed, black-faced monkey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لنگی",
+   "roman": "luṅgī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "See لنگ luṅg; a turban.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لو",
+   "roman": "lo",
+   "pron": "",
+   "pos": "interj. (H)",
+   "def": "Lo! look! take! there! now.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لو",
+   "roman": "lū",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A hot wind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لو لگنا",
+   "roman": "lū lagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be struck down by hot wind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لو",
+   "roman": "lau",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The flame of a candle; any pointed flame; the lobe of the ear; attachment; bent of mind; ardent desire; deep meditation; love.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لو لگانا",
+   "roman": "lau lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have a constant desire (for); to fix the attention (on); to be constant in devotion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لو لگنا",
+   "roman": "lau lagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be bent on; to be devoted to; to be constant in devotion (to).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوا",
+   "roman": "lavā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A kind of bird; clove.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوا",
+   "roman": "livā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A standard; a banner.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لواحق",
+   "roman": "lawāḥiq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of لاحق lāḥiq) Relations; dependants; family; appurtenances; kindred; followers; domestic servants.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوازم، لوازمات",
+   "roman": "lawāzim, lawāzimāt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of لازمہ lāzimah). Necessaries; baggage; ingredients; requisites; essentials.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لواطت",
+   "roman": "liwāṭat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Sodomy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوبان",
+   "roman": "lobān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A kind of incense; frankincense; benzoin; a kind of gum or resin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوبان جلانا",
+   "roman": "lobān jalānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To burn incense.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوبان دانی",
+   "roman": "lobān dānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A censer; a receptacle for incense.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوبھ",
+   "roman": "lobh",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "Avarice; ambition; greediness; covetousness; temptation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوبھی",
+   "roman": "lobhī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Covetous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوبیا",
+   "roman": "lobiyā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of bean.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوتھڑا",
+   "roman": "lothṛā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A lump of flesh.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹ آنا",
+   "roman": "lauṭ ānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To return; to come back.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹانا",
+   "roman": "lauṭānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To invert; to return; to send back; to turn over.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹ جانا",
+   "roman": "lauṭ jānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To turn back; to go back.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹ پوٹ",
+   "roman": "loṭ poṭ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Tumble and toss; rolling and tossing about; restless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹ پوٹ ہونا",
+   "roman": "loṭ poṭ honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To roll and toss restlessly; to be taken with; to die suddenly; to be in love.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹ",
+   "roman": "lūṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Plunder; booty; spoil; robbery; prize; rapine; unfair dealing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹ پڑنا",
+   "roman": "lūṭ paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be plundered; to be robbed; to be pillaged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹ کا مال",
+   "roman": "lūṭ kā māl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Booty; plunder; prize; gain.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹ کھسوٹ",
+   "roman": "lūṭ khasoṭ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Plundering and looting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹ مار",
+   "roman": "lūṭ mār",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Pillage; havoc; devastation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹ مچانا",
+   "roman": "lūṭ machānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To plunder; to rob; to sack.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹن",
+   "roman": "loṭan",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Tumbling; rolling. n.m. The ground tumbler pigeon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹنا",
+   "roman": "lauṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To turn back or over; to return; to retreat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹنا",
+   "roman": "lūṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To plunder; to ruin; to rob; to riot; to charge a high price.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوٹنا",
+   "roman": "loṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To roll; to toss about; to sprawl; to wallow; to lie in bed; to be charmed; to be agitated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوث",
+   "roman": "lauṣ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Contamination; pollution; defilement; impurity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوچ",
+   "roman": "loch",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Starch; stickiness; sweetness; delicacy; viscosity; softness; elasticity; beauty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوچ دار",
+   "roman": "loch dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Starchy; soft; elastic; agreeable; delicate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوچن",
+   "roman": "lochan",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "The eye; eye-disease.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوح",
+   "roman": "lauh",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A plank; a table; a board; a tablet; a title page.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوحِ تربت",
+   "roman": "lauh-ĕ turbat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Gravestone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوحِ طلسم",
+   "roman": "lauh-ĕ ṭalism",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Talismanic tablet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوحِ محفوظ",
+   "roman": "lauh-ĕ maḥfūẓ",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The guarded table on which according to Muslim belief, the doings of mankind have been recorded from eternity; the knowledge of the Unseen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوحِ مشق",
+   "roman": "lauh-ĕ mashq",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Practising tablet (used by school boys).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوح و قلم",
+   "roman": "lauh-ō qalam",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The tablet and the pen (especially those with which the decrees of God are written).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لودی، لودھی",
+   "roman": "lodī, lodhī",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Name of a caste of the Pathans.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوری",
+   "roman": "lorī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A kind of song; a lullaby.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوری دینا",
+   "roman": "lorī denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lull a child to sleep; to sing a lullaby.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوز",
+   "roman": "lauz",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An almond; a kind of sweetmeat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوطی",
+   "roman": "lūṭī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An inhabitant of Sodom; a sodomite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوک",
+   "roman": "lok",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "People; world; region; country.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوک سبھا",
+   "roman": "lok sabhā",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "People's House; the House of the People (Indian Parliament).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوکا",
+   "roman": "lūkā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Flame; fire; spark; pieces of burning matter thrown out from a conflagration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوکا لگانا، دینا",
+   "roman": "lūkā lagānā, denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To set fire to; to inflame or excite quarrels.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوکاٹ",
+   "roman": "lokāṭ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of fruit; 'loquat'.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوکی",
+   "roman": "laukī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A pumpkin; a bottle gourd.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوگ",
+   "roman": "log",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "People; folk; caste; husband; man; mankind; family, household.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوگ باگ",
+   "roman": "log bāg",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "People, great and small.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لولا، لولی",
+   "roman": "lūlā, lūlī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Having no hands; crippled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لولا لنگڑا، لولی لنگڑی",
+   "roman": "lūlā laṅgṛā, lūlī laṅgṛī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Lame and crippled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لولاک",
+   "roman": "laulāk",
+   "pron": "",
+   "pos": "(A)",
+   "def": "(Had it not been thee) The beginning of a sentence which means, \"If I had not intended to create thee (the Holy Prophet) I would not have created the world\".",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لؤلؤ",
+   "roman": "lo'l'o",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A pearl.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لولی",
+   "roman": "lolī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A prostitute; a people in Persia, called also gurji.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لولیِ فلک",
+   "roman": "lolī-ĕ falak",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The planet Venus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لومڑی",
+   "roman": "lomṛī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A fox.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لون",
+   "roman": "lun",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Salt; common salt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوند",
+   "roman": "lauṅd",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "An intercalary month; an extra month.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لونڈا",
+   "roman": "lauṅḍā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A boy; a slave boy; a lad; a brat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لونڈے بازی",
+   "roman": "lauṅḍe bāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sodomy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لونڈی",
+   "roman": "lauṅḍī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A slave-girl; a bondmaid; a servant girl.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لونڈیا",
+   "roman": "lauṅḍyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A girl; a lass; a daughter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لونگ",
+   "roman": "lauṅg",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Cloves; a nose pin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لونگ چڑے",
+   "roman": "lauṅg chaṛe",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A kind of dish prepared from peasemeal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہ",
+   "roman": "loh",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "(contraction of لوہا lohā) Iron.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہ چون",
+   "roman": "loh chūn",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Iron filings.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہا",
+   "roman": "lohā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Iron.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہا بجانا",
+   "roman": "lohā bajānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fight with sword.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہا برسنا",
+   "roman": "lohā barasnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have a free use of swords; to have a general massacre.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہا دینا، کرنا",
+   "roman": "lohā denā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To iron (a cloth).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہا لاٹھ",
+   "roman": "lohā lāṭh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An iron bound club. adj. Hard; strong; difficult; rigid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہا مان جانا",
+   "roman": "lohā mān jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To acknowledge the superiority of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہے کی چھاتی کر لینا",
+   "roman": "lohe kī chhātī kar lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be adamant; to have a heart to suffer a misfortune; to put up a bold front.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہے کے چنے چبانا",
+   "roman": "lohe ke chane chabānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To inflict severe punishment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہار",
+   "roman": "lohār",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A blacksmith; a worker in iron.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہار خانہ",
+   "roman": "lohār khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Smithy; iron factory; a black-smith's workshop.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہار کی بھٹی",
+   "roman": "lohār kī bhaṭṭī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A furnace; a blacksmith's forge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوہیا",
+   "roman": "lohiyā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "An iron seller. adj. Of iron.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لوئی",
+   "roman": "lo'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A blanket; flannel; splendour of the countenance; honour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہارن",
+   "roman": "luhāran",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A female blacksmith; wife of a blacksmith.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہان",
+   "roman": "luhān",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Bloody; blood stained.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہجہ",
+   "roman": "lahjah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The tongue; tone; voice; sound; accent; accentuation; cadence; speech; talk.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہٰذا",
+   "roman": "lihāẓā",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Therefore; consequently; for this reason; because.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہر",
+   "roman": "lahar",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A wave; undulation; whim; fancy; vision; a waving pattern in embroidery; a waving line in cloth; emotion; rapture; excitement; frenzy; fit; the effect of the poison of a snake.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہر آنا",
+   "roman": "lahar ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To undulate; to wave to and fro; to fluctuate; to play loosely; to put off; to raise delusive hopes in one's mind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہر بہر",
+   "roman": "lahar bahar",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Prosperity; prime and vigour; glow and glory.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہرا",
+   "roman": "lahrā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A quaver; a lively tune; a trill in music.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہرانا",
+   "roman": "lahrānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To wave; to fluctuate; to bloom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہری",
+   "roman": "lahrī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Odd; merry; emotional; capricious; fantastic; inconstant; whimsical; fanciful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہریا",
+   "roman": "lahriyā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Wave-like embroidery; watered silk; striped cloth. adj. Serpentine; striped; wavy; waved; a mode of dyeing or painting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہسن",
+   "roman": "lahsan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Garlic; a freckle; a blotch; a prickle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہک",
+   "roman": "lahak",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Glitter; flash; blaze.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہک لہک کے بولنا",
+   "roman": "lahak lahak ke bolnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To speak aloud.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہکارنا",
+   "roman": "lahkārnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To fondle; to pat and encourage a horse etc.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہکانا",
+   "roman": "lahkānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To warble; to quaver; to cause to shine or glitter; to blow up a fire; to make a flame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہکنا",
+   "roman": "lahaknā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be kindled or lighted; to rise up into a flame; to glitter; to flash; to shine; to wave; to speak aloud; to warble; to chirp; to sing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہلوٹ",
+   "roman": "lahloṭ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Borrowing and never paying; a bad paymaster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہلہانا",
+   "roman": "lahlahānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bloom; to be verdant; to flourish; to wave.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہلہاہٹ",
+   "roman": "lahlahāhaṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Waving; blooming; waving of corn etc. before the wind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہنگا",
+   "roman": "lahaṅgā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A petticoat; a skirt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو",
+   "roman": "lahū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Blood.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو آنا",
+   "roman": "lahū ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pass blood (by stool).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو اترنا",
+   "roman": "lahū utarnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be blood shot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو پانی ایک کرنا",
+   "roman": "lahū pānī ek karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To work very hard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو پینا",
+   "roman": "lahū pīnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To drink one's own blood; to worry a great deal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو تھوکنا، ڈالنا",
+   "roman": "lahū thūknā, ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To spit blood; to be suffering from consumption.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو کا پیاسا",
+   "roman": "lahū kā piyāsā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Bloodthirsty; bitter enemy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو کے گھونٹ پینا",
+   "roman": "lahū ke ghuṅṭ pīnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To suffer patiently.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو لہان",
+   "roman": "lahū luhān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Blood stained; covered with blood.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو",
+   "roman": "lahw",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Play; anything ludicrous or jocular; sport.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لہو و لعب",
+   "roman": "lahw-ō la'ab",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Play; sport; mirth; amusement; game; fun; pastime.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لئیم",
+   "roman": "la'īm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Sordid; miserly; reprehensible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے",
+   "roman": "lae",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A tune; air; desire; modulation; affection; taste; equal time in music and dancing; melody; symphony; ardent affection or desire; immersion; absorption.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے",
+   "roman": "le",
+   "pron": "",
+   "pos": "interj. (H)",
+   "def": "Take! come! well.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے آنا",
+   "roman": "le ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bring; to produce; to fetch; to import.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیا دیا",
+   "roman": "liyā diyā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Reward of good deeds; a good deed done.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے اڑنا",
+   "roman": "le uṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To set off; to run away with; to carry tales.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیاقت",
+   "roman": "liyāqat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Worth; ability; fitness; capability; capacity; aptitude; adherence; connection; merit; skill; knack; proficiency; suitability.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے بھاگنا",
+   "roman": "le bhāgnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To run away with; to abduct.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیپ",
+   "roman": "lep",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Ointment; plaster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیپ کرنا، لگانا",
+   "roman": "lep karnā, lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To apply a plaster or ointment; to plaster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیپا پوتا",
+   "roman": "lepā potā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Fully plastered and whitewashed; completed; scrabbled; clean.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے پالک",
+   "roman": "le pālak",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Adopted (child).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیپنا",
+   "roman": "lepnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To plaster; to gloss over; to besmear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیت و لعل",
+   "roman": "lait-ŏ la'll",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Subterfuge; evasion; procrastination; prevarication.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیٹنا",
+   "roman": "leṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To lie down; to rest; to submit; to melt; to repose; to lie prostrate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے جانا",
+   "roman": "le jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take away with; to run away with; to convey; to win; to submit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیچڑ",
+   "roman": "līchaṛ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Stingy; niggardly; miser; a bad paymaster. n.m. A stingy fellow; a bad paymaster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیچڑ پن",
+   "roman": "līchaṛ pan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Stinginess; niggardliness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیچی",
+   "roman": "līchī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A fruit, scytalia litchi.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لید",
+   "roman": "līd",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The dung of horses, donkeys, elephants &c.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے دے کرنا",
+   "roman": "le de karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To rebuke; to reprove; to try hard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے دے کے",
+   "roman": "le de ke",
+   "pron": "",
+   "pos": "adv.",
+   "def": "With great difficulty; after making all efforts; altogether.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے ڈوبنا",
+   "roman": "le ḍūbnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To ruin another person along with oneself.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیر",
+   "roman": "lir",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A strip or slip of cloth; a rag.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیر لیر کرنا",
+   "roman": "lir lir karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To tear to shreds or pieces.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیر لیر ہونا",
+   "roman": "lir lir honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be in rags.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیس",
+   "roman": "lais",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Ready; dressed; finished; n.m. A spring; an arrow; a kind of vinegar. n.f. Lace.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیس ہونا",
+   "roman": "lais honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be ready.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیس",
+   "roman": "les",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Stickiness; viscosity; smallness; littleness; plaster; mark.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیسدار",
+   "roman": "les dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Glutinous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیس",
+   "roman": "les",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Licking (used in comps. as in کاسہ لیس kāsā les; a plate-licker).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیسنا",
+   "roman": "lesnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To plaster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیک",
+   "roman": "līk",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Marks; path; rut; traces of carriage wheels left on roads.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیک پر چلنا، لیک لیک چلنا",
+   "roman": "līk par chalnā, līk līk chalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To follow the beaten path; to adhere to old established customs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیک، لیکن",
+   "roman": "lek, lekin",
+   "pron": "",
+   "pos": "conj. (P)",
+   "def": "But; yet; however; still; nevertheless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیکھ",
+   "roman": "līkh",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The egg of a louse; a small louse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیل، لیلۃ",
+   "roman": "lail, lailat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Night.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیل و نہار",
+   "roman": "lail-ŏ nahār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Night and day; circumstances; position.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیلۃ الاسریٰ",
+   "roman": "laila-tul-asrā",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The night on which the Holy Prophet ascended from Jerusalem to Heaven.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیلۃ البدر",
+   "roman": "laila-tul-badr",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The night of the full moon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیلۃ القدر",
+   "roman": "laila-tul-qadr",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The night of power; the twenty seventh night of the month of رمضان Ramazān when the Quran began to be revealed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیلا",
+   "roman": "lelā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A lamb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیلا",
+   "roman": "līlā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Sport; play; diversion; theatre performance; amorous sport; phenomenon; wonders.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیلا وتی",
+   "roman": "līlāwatī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A playful woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیلیٰ، لیلی",
+   "roman": "lailā, lailī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Black. n.f. Name of the celebrated beloved of مجنوں Majnūn; a sweetheart; a mistress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے لینا",
+   "roman": "le lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To receive; to accept; to take; to take by force; to extort; to bereave; to take back.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لے مرنا",
+   "roman": "le marnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To try hard and succeed in getting something; to involve one falsely; to calumniate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیمو",
+   "roman": "līmū",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A lemon; lime.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لین",
+   "roman": "len",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Taking; receiving.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لینا",
+   "roman": "lenā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To receive; to take; to accept; to assume; to buy; to borrow; to win; to conquer; to usurp; to take hold of; to catch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لینا ایک نہ دینا دو",
+   "roman": "lenā ek nah denā do",
+   "pron": "",
+   "pos": "id.",
+   "def": "To have nothing to do (with); to have no connection whatever (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لینے کے دینے پڑنا",
+   "roman": "lene ke dene paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have tables turned on one.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لینے میں نہ دینے میں",
+   "roman": "lene meṅ nah dene meṅ",
+   "pron": "",
+   "pos": "id.",
+   "def": "Unconcerned; having nothing to do (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لینڈ",
+   "roman": "leṅḍ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Filth; excrement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لینڈی",
+   "roman": "leṅḍī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Filth. adj. Coward.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لینڈی تر ہونا",
+   "roman": "leṅḍī tar honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be very proud; to be puffed up.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لینڈی کتا",
+   "roman": "leṅḍī kuttā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A country dog.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیوا",
+   "roman": "lewā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "One who receives or takes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لیے",
+   "roman": "liye",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "For; on account of; instead of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "لئی",
+   "roman": "la'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Paste; cement; starch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "م",
+   "roman": "mīm",
+   "pron": "",
+   "pos": "",
+   "def": "is the twenty-fourth letter of the Arabic, twenty-eighth of the Persian and thirty-first letter of the Urdu alphabet. In abjad it stands for 40.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مآب",
+   "roman": "maāb",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The centre or point to which a thing or person returns; fixed abode or seat (of); a repository; receptacle; (also used in comp. as, عزت مآب 'izzat maāb, honourable; the seat of grandeur and glory).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مآثر",
+   "roman": "maāṣir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of ماثرت māṣaraṭ) Generous qualities handed down by tradition or from ancestors; worthy actions; glories; excellencies; memorable deeds.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مآل",
+   "roman": "maāl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "End; aim; consequence; termination; result.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مآل اندیش",
+   "roman": "maāl andesh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Prudent; circumspect.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مآل اندیشی",
+   "roman": "maāl andeshī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Prudence; minding the consequences.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما",
+   "roman": "mā",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Which; what; that which; whatsoever; something; as far as; as long as; whilst; during; as much as; why; wherefore; what; how; no; not.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما بعد",
+   "roman": "mā ba'd",
+   "pron": "",
+   "pos": "adj.",
+   "def": "That which follows after; following.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مابقا، مابقیٰ",
+   "roman": "mā baqā",
+   "pron": "",
+   "pos": "adj. n.m.",
+   "def": "The rest, remainder; remnant; balance; arrears.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما بہ الاحتیاج",
+   "roman": "mā bihil-iḥtiyāj",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Whatever is necessary; necessary articles; required things.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما بہ الامتیاز",
+   "roman": "mā bihil-imtiyāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Distinctive characteristic or feature.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما بہ النزاع",
+   "roman": "mā bihin-nizāa'",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Bone of contention; reasons of the quarrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مابین",
+   "roman": "mā bain",
+   "pron": "",
+   "pos": "adj. & adv.",
+   "def": "Internal; interim; space between two bodies; intermediate; intervening; between; among; during; mean-time.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتحت",
+   "roman": "mā taḥat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Subordinate; inferior; dependent; subject.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتقدم",
+   "roman": "mā taqaddum",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What has gone before or what has afore-said; stated above; passed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماجرا",
+   "roman": "mā jarā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Happening; occurrence; state; condition; circumstance; event; incident; accident; adventure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماحصل",
+   "roman": "mā ḥaṣal",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Inference; result; profit; produce; the harvest; conclusion; the sum and substance; abstract.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماحضر",
+   "roman": "mā ḥaẓar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Whatever (of the victuals) is ready or prepared or present; pot-luck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماحول",
+   "roman": "mā ḥaul",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Surroundings; environments; prevalent conditions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماسبق",
+   "roman": "mā sabaq",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What precedes or has preceded something; above-mentioned; preceding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماسلف",
+   "roman": "mā salaf",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What is past; what has gone before; before mentioned or done.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماسوا",
+   "roman": "mā siwā",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Besides; moreover; over and above.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماشاء اللہ",
+   "roman": "mā shā' allah",
+   "pron": "",
+   "pos": "intj.",
+   "def": "(Lit. what God wills); may God preserve him or it from the evil eye! may God preserve it!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مافات",
+   "roman": "mā fāt",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What is past or dead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مافوق",
+   "roman": "mā fauq",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What is superior or excelling; what is excellent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما فی الضمیر",
+   "roman": "mā fiz ẓamīr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Intention; motive; design; secret.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مافیہا",
+   "roman": "mā fīhā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "What it contains.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماقبل",
+   "roman": "mā qabl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What is before; preceding; before.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما قبل الذکر",
+   "roman": "mā qabl uz-zikr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Above-mentioned.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما لا کلام",
+   "roman": "mā lā kalām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What cannot be told; inexpressible; indescribable; unutterable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما لا یطاق",
+   "roman": "mā lā yuṭāq",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Intolerable; unbearable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما لا ینحل",
+   "roman": "mā lā yanḥal",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What cannot be solved; insoluble; inextricable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما لہ و ما علیہ",
+   "roman": "mā lahū wā mā 'alaih",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The pros and cons of a matter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مامضیٰ",
+   "roman": "mā maẓā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What is past.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماورا",
+   "roman": "mā warā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What is behind or beyond. adv. Besides; over and above.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مایحتاج",
+   "roman": "mā yuḥtāj",
+   "pron": "",
+   "pos": "adj.",
+   "def": "What is necessary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما",
+   "roman": "mā",
+   "pron": "",
+   "pos": "pron. (P)",
+   "def": "We; us; our.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما و شما",
+   "roman": "mā-ŏ shumā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Every body; every one of us.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما و من",
+   "roman": "mā-ŏ man",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Self-praise; pride; egotism. n.m. All and sundry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ما",
+   "roman": "mā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "See ماں māṅ.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماپ",
+   "roman": "māp",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "See ناپ nāp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماپنا",
+   "roman": "māpnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "See ناپنا nāpnā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مات",
+   "roman": "māt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Defeat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مات دینا، کرنا",
+   "roman": "māt denā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To checkmate; to confound; to outdo; to win.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مات کھانا، ہونا",
+   "roman": "māt khānā, honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be defeated; to be beaten.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "شہ مات",
+   "roman": "shah māt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Checkmate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتا",
+   "roman": "mātā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Mother; small-pox.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتا پتا",
+   "roman": "mātā pitā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Parents.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتا نکلنا",
+   "roman": "mātā nikalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get small-pox.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماترا",
+   "roman": "mātrā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A vowel or diacritical mark; a measure; a dose; an ingredient; wealth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتم",
+   "roman": "mātam",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Mourning; grief.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتم پرسی",
+   "roman": "mātam pursī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Condolence; oblations; funeral obsequies.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتم پرسی کرنا",
+   "roman": "mātam pursī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To condole.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتم خانہ، سرائے، کدہ",
+   "roman": "mātam khānah, sarāe, kadah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A house of mourning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتم دار",
+   "roman": "mātam dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A mourner; mourning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتم داری",
+   "roman": "mātam dārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Mourning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتم زدہ",
+   "roman": "mātam zadah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Bereaved; afflicted; mourning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتم کرنا",
+   "roman": "mātam karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lament; to mourn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتمی",
+   "roman": "mātamī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of or concerning mourning; mournful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتمی لباس",
+   "roman": "mātamī libās",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Mourning dress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتھا",
+   "roman": "māthā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The forehead; the head; the ridge of the thatch; the prow of a boat; the front of a house; top; summit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتھا پیٹنا",
+   "roman": "māthā pīṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To beat forehead; to make strenuous efforts; to grieve over one's inability or bad luck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتھا ٹھونکنا",
+   "roman": "māthā ṭhonaknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Throbbing of the forehead; to have a presentiment of the coming evil.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتھا رگڑنا",
+   "roman": "māthā ragaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To rub the forehead on the ground; to prostrate; to supplicate; to implore humbly; to beseech.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماتھے مارنا، متھے مارنا",
+   "roman": "māthe mārnā, matthe mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To return (with bad grace); to throw back (at); to reject.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماٹ",
+   "roman": "māṭ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "An earthen jar; an indigo vat; an article of food.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماٹ کا ماٹ ہی بگڑا ہے",
+   "roman": "māṭ kā māṭ hī bigrā hai",
+   "pron": "",
+   "pos": "prov. (H)",
+   "def": "The entire vat is spoiled; the whole family is spoiled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماجد، ماجدہ",
+   "roman": "mājid, mājidah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Glorious; honourable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماجو پھل",
+   "roman": "mājū phal",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A gall-nut; oak-apple.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماجور",
+   "roman": "mājūr",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Rewarded; blessed; compensated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماچا",
+   "roman": "māchā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "See مچان machān.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماچس",
+   "roman": "māchis",
+   "pron": "",
+   "pos": "n.f. (corr. from English)",
+   "def": "A match-stick; a match-box.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماخذ",
+   "roman": "mākhaz",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Source; origin; derivation; the place from which something is taken; basis.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماخوذ",
+   "roman": "mākhūz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Seized; derived; involved; accused; called to account; punished; adopted; received.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادر",
+   "roman": "mādar",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Mother.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادر بخطا",
+   "roman": "mādar bakhaṭā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Illegitimate; bastard; mischievous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادر زاد",
+   "roman": "mādar zād",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Born of the same mother; innate; inborn; natural.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادر زاد برہنہ",
+   "roman": "mādar zād barahnah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Stark naked; nude.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادر زاد نابینا",
+   "roman": "mādar zād nābīnā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Born blind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادری",
+   "roman": "mādarī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Motherly; maternal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادری زبان",
+   "roman": "mādarī zabān",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Mother tongue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادہ",
+   "roman": "mādah",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A female.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادہ",
+   "roman": "māddah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Matter; substance; subject; essence; faculty; power; root; etymology; article; clause.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادہ پرست",
+   "roman": "māddah parast",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A materialist; a naturalist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادہ پرستی",
+   "roman": "māddah parastī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Materialism; naturalism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادی",
+   "roman": "māddī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Material; natural.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادیان",
+   "roman": "mādiyān",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Mare; a she-ass.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادیت",
+   "roman": "māddiyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Materiality; substantialness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مادین",
+   "roman": "mādīn",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A female.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار",
+   "roman": "mār",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A snake; a serpent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار آستین",
+   "roman": "mār-ĕ āstīn",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An enemy in the guise of a friend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار گزیدہ",
+   "roman": "mār gazīdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Snake bitten.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار گیسو",
+   "roman": "mār-ĕ gesū",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ringlets; tresses; locks.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار مہرہ",
+   "roman": "mār mohrah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A ball taken out of the head of a serpent; an antidote for snake poison.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار",
+   "roman": "mār",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Beating; striking; a blow; stroke; punishment; affliction; bombardment; rushing upon; curse; abundance; severity; remedy; lure; a black loamy soil; a rich black loam.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار بھگانا",
+   "roman": "mār bhagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To drive away; to put to flight; to put to rout.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار بیٹھنا",
+   "roman": "mār baiṭhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To beat; to strike; to embezzle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار پڑنا",
+   "roman": "mār paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be beaten.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار پیٹ، دھاڑ، کٹائی",
+   "roman": "mār pīṭ, dhāṛ, kuṭā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Fight; affray; struggle; beating and bruising; assault and battery; drubbing; fighting; thumping and beating severely.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار دینا",
+   "roman": "mār denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To smite; to beat; to kill.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار ڈالنا",
+   "roman": "mār ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To kill; to slay; to murder.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار رکھنا",
+   "roman": "mār rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To slay; to kill; to withhold payments wrongfully; to usurp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار کھانا",
+   "roman": "mār khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be beaten.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار گرانا",
+   "roman": "mār girānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To knock down; to kill; to complete the destruction of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مار لانا",
+   "roman": "mār lānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To obtain by plunder; to rob.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مارا",
+   "roman": "mārā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Beaten; smitten; struck down; killed; slain; destroyed; received; spoilt; foundered; overturned; cut off; lost. n.m. One who is beaten or stricken; a victim.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مارا جانا",
+   "roman": "mārā jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be slain or killed; to be destroyed or ruined; to be lost.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مارا مار",
+   "roman": "mārā mār",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Varied and toilsome efforts; hurrying; bustle; tumult; rush.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مارا مارا پھرنا",
+   "roman": "mārā mārā phirnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To wander about; to knock about aimlessly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مارا مار کرنا",
+   "roman": "mārā mār karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bustle about; to make all haste; to toil hard; to try one's best; to push on; to hurry up.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مارتول",
+   "roman": "mārtol",
+   "pron": "",
+   "pos": "n.m. (Portug. martello)",
+   "def": "A hammer; a turn-screw.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مارکا",
+   "roman": "mārkā",
+   "pron": "",
+   "pos": "n.m. (corr. from English)",
+   "def": "Mark; trade mark; brand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مارنا",
+   "roman": "mārnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To beat; to strike; to hit; to punish; to kill; to slaughter; to destroy; to ruin; to deaden or blunt the edge (of); to embezzle; to withhold wrongfully; to quench; to suppress; to smother; to counteract poison etc.; to throw; to shoot; to discharge a gun; to dart or hurl a missile; to make a sudden assault; to raise or set up a cry; to mortify; to mar; to stamp; to sting; to win; to conquer; to copulate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مارو",
+   "roman": "mārū",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A smiter; slayer; killer; a kettledrum; a warlike musical instrument. n.f. Name of a musical mode or راگنی rāgnī.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مارے",
+   "roman": "māre",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "By reason of; on account of; for the sake of; for.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماڑی",
+   "roman": "māṛī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Starch; gruel; congee water; upper room; balcony; a shrine sacred to an inferior deity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماس",
+   "roman": "māss",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "A month; moon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ماس",
+   "roman": "mās",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Flesh; meat.",
    "ur": "",
    "ex": []
   }
