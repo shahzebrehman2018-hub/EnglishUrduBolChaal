@@ -1,5 +1,5 @@
 {
- "version": 334,
+ "version": 335,
  "sections": [
   {
    "id": "asbaq",
@@ -644459,6 +644459,1326 @@
    "pos": "n.",
    "def": "",
    "ur": "اپنے آپ کو ذلیل کرنے والا - زمین بوس ہونے والا -",
+   "ex": []
+  },
+  {
+   "w": "Grow",
+   "pron": "gro",
+   "pos": "v.i. & t.",
+   "def": "Develop",
+   "ur": "اگنا - پیدا ہونا - بڑھنا - بڑا ہونا - پھلنا - پھولنا - پنپنا - بتدریج بڑھانا - اگانا - کاشت کرنا - ہونا - ہو جانا - پھیلنا - پھیلانا -",
+   "ex": []
+  },
+  {
+   "w": "Grower",
+   "pron": "gro-ər",
+   "pos": "n.",
+   "def": "Plant that grows, person growing",
+   "ur": "اگنے والا - اگانے والا - بونے والا - کاشت کرنے والا - کاشتکار -",
+   "ex": []
+  },
+  {
+   "w": "Growl",
+   "pron": "growl",
+   "pos": "v.i., t. & n.",
+   "def": "Make guttural sound of anger",
+   "ur": "غرانا - بڑبڑانا - غصہ کی آواز نکالنا - گرجنا - گرج کر کہنا - غراہٹ - غصہ - شکایت - گرج -",
+   "ex": []
+  },
+  {
+   "w": "Growlingly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "گرجتے ہوئے - غراتے ہوئے -",
+   "ex": []
+  },
+  {
+   "w": "Growler",
+   "pron": "grow-lər",
+   "pos": "n.",
+   "def": "Four-wheeled cab",
+   "ur": "غرانے والا - چرخ چوں گاڑی - ایک قسم کی مچھلی -",
+   "ex": []
+  },
+  {
+   "w": "Growth",
+   "pron": "gro-th",
+   "pos": "n.",
+   "def": "Development",
+   "ur": "بالیدگی - باڑھ - نشو و نما - کاشت - زراعت - کھیتی - پیداوار - ایک فاسد پھوڑا -",
+   "ex": []
+  },
+  {
+   "w": "Grub",
+   "pron": "grub",
+   "pos": "n.",
+   "def": "Larva of insect",
+   "ur": "گھن - کیڑے - بونا - ناٹا - بیل کی طرح کام کرنے والا - کرایہ کا منشی - بد سلیقہ (بول چال) غذا - خوراک -",
+   "ex": []
+  },
+  {
+   "w": "Grub",
+   "pron": "grub",
+   "pos": "v.i. & t.",
+   "def": "Dig, clear ground of roots",
+   "ur": "کھود ڈالنا - جڑیں اکھاڑنا - کھود کر نکالنا - چھان مارنا - محنت کرنا - (بول چال) کھلانا - کھانا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Grudge",
+   "pron": "gruj",
+   "pos": "v.t. & n.",
+   "def": "Be unwilling to give",
+   "ur": "حسد کرنا - بخل کرنا - جلنا - دریغ کرنا - بغض - کینہ - حسد - عداوت - عناد - دشمنی -",
+   "ex": []
+  },
+  {
+   "w": "Grudging",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بے مرضی کا - بے دلی کا -",
+   "ex": []
+  },
+  {
+   "w": "Grudgingly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بخل سے - بغض و حسد سے - بادل ناخواستہ -",
+   "ex": []
+  },
+  {
+   "w": "Gruel",
+   "pron": "groo-əl",
+   "pos": "n. & v.t.",
+   "def": "Liquid food chiefly for invalids",
+   "ur": "دلیا - آش - لئی - کھیر - ساگودانہ - سزا دینا - سختی کرنا - مار ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Gruesome",
+   "pron": "groo-səm",
+   "pos": "adj.",
+   "def": "Disgusting",
+   "ur": "مہیب - ہولناک - نفرت انگیز - مکروہ -",
+   "ex": []
+  },
+  {
+   "w": "Gruesomeness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ہیبت ناکی - ہولناکی -",
+   "ex": []
+  },
+  {
+   "w": "Gruff",
+   "pron": "gruff",
+   "pos": "adj.",
+   "def": "Rough-mannered",
+   "ur": "کڑا - تند - چڑچڑا - سخت مزاج - دریدہ دہن -",
+   "ex": []
+  },
+  {
+   "w": "Gruffish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "تلخ کلام - تند مزاج - اکھڑ -",
+   "ex": []
+  },
+  {
+   "w": "Gruffness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اکھڑپن - تند مزاجی - تلخ کلامی -",
+   "ex": []
+  },
+  {
+   "w": "Grumble",
+   "pron": "grum-bl",
+   "pos": "v.i., t. & n.",
+   "def": "Growl, complain",
+   "ur": "بڑبڑانا - بڑ بڑ کرنا - گھورنا - گرجنا - شکایت کرنا - شکایتاً کہنا - بڑبڑاہٹ - غراہٹ - شکایت -",
+   "ex": []
+  },
+  {
+   "w": "Grumbler",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بڑبڑانے والا - شکایت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Grumblingly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بڑبڑا کر - شکایت کے طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Grumpy",
+   "pron": "grum-pi",
+   "pos": "adj.",
+   "def": "Ill-tempered",
+   "ur": "ترشرو - چڑچڑا - تند خو - بد مزاج -",
+   "ex": []
+  },
+  {
+   "w": "Grumpiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چڑچڑاپن - ترشروئی - بد مزاجی -",
+   "ex": []
+  },
+  {
+   "w": "Grumpily",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بدمزاجی سے - چڑچڑاپن سے -",
+   "ex": []
+  },
+  {
+   "w": "Grunt",
+   "pron": "grunt",
+   "pos": "v.i., t. & n.",
+   "def": "Utter low gruff sound like pigs",
+   "ur": "سؤر کی سی بھاری آواز نکالنا - غرانا - ناراضگی کا اظہار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Gry",
+   "pron": "gri",
+   "pos": "n.",
+   "def": "Measure of land",
+   "ur": "جریب کا دسواں حصہ -",
+   "ex": []
+  },
+  {
+   "w": "Guano",
+   "pron": "gwano",
+   "pos": "n. v.t.",
+   "def": "Excrement of a sea-fowl used as manure",
+   "ur": "ایک پرند کی بیٹ جو کھاد کے کام آتی ہے - مچھلی کی کھاد - کھیت میں یہ کھاد ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Guarantee",
+   "pron": "gar-ən-ti",
+   "pos": "v.t. & n.",
+   "def": "Person giving security, give security",
+   "ur": "ضمانت - کفالت - ذمہ داری - ضمانت دینے والا - وہ چیز جس کی ضمانت دی جائے - ضامن ہونا - ذمہ دار ہونا - تصدیق کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Guarantor",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ذمہ دار - کفیل - ضامن -",
+   "ex": []
+  },
+  {
+   "w": "Guard",
+   "pron": "gard",
+   "pos": "n.",
+   "def": "Defensive posture, sentry, protector",
+   "ur": "پاسبان - نگہبان - پہرے والا - نگرانی کرنے والا - حفاظت کرنے والا - چوکیدار - روک - حفاظت کرنے والی چیز - محافظ - فوج - چوکی - پہرہ - نگہبانی - حفاظت -",
+   "ex": []
+  },
+  {
+   "w": "Guard",
+   "pron": "gard",
+   "pos": "v.t. & i.",
+   "def": "Keep safe, stand guard over",
+   "ur": "حفاظت کرنا - محفوظ رکھنا - نگہبانی کرنا - پاسبانی کرنا - مصلح دوا دینا - بدرقہ استعمال کرنا - زبان روکنا - احتیاط سے کہنا - حفاظتی تدابیر اختیار کرنا - (شطرنج) مہرے کو زور دینا -",
+   "ex": []
+  },
+  {
+   "w": "Guardian",
+   "pron": "gard-ən",
+   "pos": "n.",
+   "def": "Keeper, defender",
+   "ur": "محافظ - سرپرست - والی - مربی - امین - حامی - نگہبان - نگران - رکھوالا -",
+   "ex": []
+  },
+  {
+   "w": "Guardianship",
+   "pron": "gard-ən-ship",
+   "pos": "n.",
+   "def": "Office of guardian",
+   "ur": "حمایت - امانت - ولایت - محافظت - سرپرستی -",
+   "ex": []
+  },
+  {
+   "w": "Guava",
+   "pron": "gwava",
+   "pos": "n.",
+   "def": "Tropical tree yielding acid fruit",
+   "ur": "امرود - جام -",
+   "ex": []
+  },
+  {
+   "w": "Gubernatorial",
+   "pron": "gu-bər-nato-riəl",
+   "pos": "adj.",
+   "def": "Of a governor",
+   "ur": "صوبہ دار کا - گورنر کا - گورنری کا -",
+   "ex": []
+  },
+  {
+   "w": "Gudgeon",
+   "pron": "guj-ən",
+   "pos": "n.",
+   "def": "Small freshwater fish used as bait",
+   "ur": "ایک چھوٹی مچھلی جو چارہ کے طور پر استعمال کی جاتی ہے - چلیا - سادہ لوح - بھولا - زود اعتقاد آدمی - دھرا - لوہے کا کڑا جو پتھروں کو جوڑنے کے لیے دیا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Guebre",
+   "pron": "gəbər",
+   "pos": "n.",
+   "def": "Fire-worshipper",
+   "ur": "پارسی - گبر - آتش پرست - زر دشت کا پیرو -",
+   "ex": []
+  },
+  {
+   "w": "Guer(r)illa",
+   "pron": "gur-i-la",
+   "pos": "n.",
+   "def": "Irregular war, man engaged in this",
+   "ur": "بے ترتیب لڑائی - چھاپہ ماری - گوریلا - گوریلا جنگ -",
+   "ex": []
+  },
+  {
+   "w": "Guess",
+   "pron": "ges",
+   "pos": "v.i., t. & n.",
+   "def": "Conjecture",
+   "ur": "قیاس کرنا - گمان کرنا - اندازہ کرنا - اٹکل سے بتانا - تاڑ لینا - بھانپ لینا - قیاس - اندازہ - سرسری تخمینہ -",
+   "ex": []
+  },
+  {
+   "w": "Guest",
+   "pron": "gest",
+   "pos": "n.",
+   "def": "Person entertained at another's house",
+   "ur": "ضیف - پاؤنا - مہمان - مقیم مسافر - وہ پودا جو کسی دوسرے پودے سے لگا رہے - علقی پودا -",
+   "ex": []
+  },
+  {
+   "w": "Guide",
+   "pron": "gid",
+   "pos": "n. & v.t.",
+   "def": "One who shows the way",
+   "ur": "رہنما - راہبر - پیش رو - راستہ دکھانے والا - راستہ دریافت کرنے والا - فوجی دستہ - صلاح کار - ہادی - منتظم - منصرم - کارکن - راہبری کرنا - قیادت کرنا - راستہ دکھانا - اہتمام کرنا - انجام دینا -",
+   "ex": []
+  },
+  {
+   "w": "Guidance",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "راہ نمائی - ہدایت -",
+   "ex": []
+  },
+  {
+   "w": "Guild",
+   "pron": "gild",
+   "pos": "n.",
+   "def": "Society for mutual aid",
+   "ur": "ہم پیشہ لوگ - ہم پیشہ لوگوں کی انجمن -",
+   "ex": []
+  },
+  {
+   "w": "Guile",
+   "pron": "gil",
+   "pos": "n.",
+   "def": "Cunning, treachery",
+   "ur": "دغا - حیلہ - مکر - فریب - دغا بازی - دھوکہ - چالاکی -",
+   "ex": []
+  },
+  {
+   "w": "Guileful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مکار - فریبی -",
+   "ex": []
+  },
+  {
+   "w": "Guilefully",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "فریب سے - دغا بازی سے -",
+   "ex": []
+  },
+  {
+   "w": "Guileless",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بے ریا - سیدھا سادا -",
+   "ex": []
+  },
+  {
+   "w": "Guilelessness",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بھولا پن - بے ریائی -",
+   "ex": []
+  },
+  {
+   "w": "Guillotine",
+   "pron": "gil-ə-tən",
+   "pos": "n. & v.t.",
+   "def": "Machine with knife-blade for beheading",
+   "ur": "آدمیوں کے سر قلم کرنے کی مشین - گلوٹین سے موت کی سزا پوری کرنا - (مجلس قانون) رائے زنی اور تقاریر کے لیے وقت کا تعین کرنا تاکہ لمبی تقریریں نہ ہوں - کسی معاملہ کا فیصلہ کرانا -",
+   "ex": []
+  },
+  {
+   "w": "Guilt",
+   "pron": "gilt",
+   "pos": "n.",
+   "def": "Offence, culpability",
+   "ur": "تقصیر - گناہ - خطا - قصور - جرم -",
+   "ex": []
+  },
+  {
+   "w": "Guiltless",
+   "pron": "gilt-les",
+   "pos": "adj.",
+   "def": "Innocent",
+   "ur": "انجان - معصوم - بے گناہ - بے قصور -",
+   "ex": []
+  },
+  {
+   "w": "Guilty",
+   "pron": "gult-i",
+   "pos": "adj.",
+   "def": "Criminal, culpable",
+   "ur": "قصور وار - خاطی - مجرم - مجرمانہ - خطا وارانہ -",
+   "ex": []
+  },
+  {
+   "w": "Guiltily",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "تقصیر واری سے - نیت جرم سے -",
+   "ex": []
+  },
+  {
+   "w": "Guiltiness",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "گنہگاری - قصور واری -",
+   "ex": []
+  },
+  {
+   "w": "Guinea",
+   "pron": "gin-i",
+   "pos": "n.",
+   "def": "Part of West Africa, gold coin",
+   "ur": "افریقہ کا ایک ملک - ایک طلائی سکہ جو پندرہ روپے کے برابر ہوتا ہے - گنی -",
+   "ex": []
+  },
+  {
+   "w": "Guinea pig",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وہ شخص جس کی فیس ایک گنی ہو - امریکی چوہا -",
+   "ex": []
+  },
+  {
+   "w": "Guise",
+   "pron": "giz",
+   "pos": "n.",
+   "def": "Style of attire, garb",
+   "ur": "لباس - بھیس - وضع - صورت - پوشاک - چلن - طور - طریقہ - وضع قطع - قاعدہ - اسلوب - ڈھنگ - ریت -",
+   "ex": []
+  },
+  {
+   "w": "Guitar",
+   "pron": "gitar",
+   "pos": "n.",
+   "def": "Six-stringed lute played with hand",
+   "ur": "ستار - چھتار - ایک باجہ جو دونوں ہاتھوں سے بجایا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Guitarist",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ستار نواز - چھتار باز -",
+   "ex": []
+  },
+  {
+   "w": "Gulf",
+   "pron": "gulf",
+   "pos": "n. & v.t.",
+   "def": "Portion of sea narrower at mouth than bay",
+   "ur": "خلیج - کھاڑی - بھنور - گرداب - نا قابل عبور گڑھا یا فاصلہ - غرق کر دینا - آنرز کورس کے ناکام طالب علم کو معمولی سند دینا -",
+   "ex": []
+  },
+  {
+   "w": "Gulfy",
+   "pron": "gulf-i",
+   "pos": "adj.",
+   "def": "Full of whirls",
+   "ur": "بھنور سے بھرا ہوا - پُر از گرداب -",
+   "ex": []
+  },
+  {
+   "w": "Gull",
+   "pron": "gul",
+   "pos": "v.t. & n.",
+   "def": "A kind of long-winged web-footed marine bird",
+   "ur": "مرغابی - بڑے پروں کی بط - دھوکا کھانے والا - سادہ لوح - بے وقوف - احمق بنانا - دھوکا دینا - ٹھگنا -",
+   "ex": []
+  },
+  {
+   "w": "Gullible",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جو آسانی سے بیوقوف بنایا جا سکے - سادہ لوح -",
+   "ex": []
+  },
+  {
+   "w": "Gullibility",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "حمق - سادہ لوحی -",
+   "ex": []
+  },
+  {
+   "w": "Gullet",
+   "pron": "gul-it",
+   "pos": "n.",
+   "def": "Food passage",
+   "ur": "نرخرا - حلقوم - ٹیٹوا - نکاس - نالی - نالہ - پانی کا راستہ -",
+   "ex": []
+  },
+  {
+   "w": "Gully",
+   "pron": "gul-i",
+   "pos": "v.t. & n.",
+   "def": "Water-worn ravine, fielding position between point and slip",
+   "ur": "تنگ گھاٹی - درہ - بد رو - نالہ - نالی بنانا - پانی سے درہ بن جانا - (کرکٹ) سلپ اور پوائنٹ کے درمیان فیلڈر کا مقام -",
+   "ex": []
+  },
+  {
+   "w": "Gulp",
+   "pron": "gulp",
+   "pos": "v.t., i. & n.",
+   "def": "Swallow hastily",
+   "ur": "نگلنا - ہڑپ کر جانا - ایک گھونٹ میں سب ہی جانا - دم گھٹنا - ہانپنا - بڑا نوالہ یا گھونٹ - نگلنے کی عجلت -",
+   "ex": []
+  },
+  {
+   "w": "Gum",
+   "pron": "gum",
+   "pos": "n.",
+   "def": "Viscid secretion of some trees, firm flesh of mouth",
+   "ur": "بعض درختوں کا گوند - مسوڑا -",
+   "ex": []
+  },
+  {
+   "w": "Gumboil",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مسوڑے کا ابھار - مسوڑے کا ورم -",
+   "ex": []
+  },
+  {
+   "w": "Gum",
+   "pron": "gum",
+   "pos": "n., v.t. & i.",
+   "def": "Vegetable secretion of resin",
+   "ur": "گوند - صمغ - آنکھوں کی چیپ یا چپڑ - درختوں کی ایک بیماری - گوند نکالنا - گوند جمع کرنا - گوند کا جمنا -",
+   "ex": []
+  },
+  {
+   "w": "Gummy",
+   "pron": "gum-i",
+   "pos": "adj.",
+   "def": "Sticky",
+   "ur": "لس دار - چپچپا - چیپ دار - گوند پیدا کرنے والا - متورم - سوجا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Gumption",
+   "pron": "gum(p)shən",
+   "pos": "n.",
+   "def": "Practical sense",
+   "ur": "(بول چال) سمجھ بوجھ - منجھلا پن - کام نکالنے کی صلاحیت (مصوری) وہ چیز جس سے رنگوں کی آمیزش کی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gun",
+   "pron": "gun",
+   "pos": "n.",
+   "def": "Metal barrel for throwing missiles",
+   "ur": "بندوق - قرابین - توپ - تفنگ - کسی قسم کی بندوق بور مار - کارتوس - ہوائی - شکار پارٹی کا رکن -",
+   "ex": []
+  },
+  {
+   "w": "Blow great guns",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آندھی چلنا - سخت طوفان آنا -",
+   "ex": []
+  },
+  {
+   "w": "Great, big, gun",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اہم شخصیت - بڑا آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Gun-shy",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بندوق کی آواز سے ڈرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Son of a gun",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بے وقوف - حقیر شخص -",
+   "ex": []
+  },
+  {
+   "w": "Stick to one's guns",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اپنی بات پر اڑے رہنا -",
+   "ex": []
+  },
+  {
+   "w": "Gunned",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بندوق سے مارا ہوا - بندوق والا -",
+   "ex": []
+  },
+  {
+   "w": "Gunner",
+   "pron": "gun-ər",
+   "pos": "n.",
+   "def": "Man of artillery",
+   "ur": "توپ خانہ کا افسر - توپ خانہ کا سپاہی - بندوقچی - توپچی - شکاری - بندوق سے شکار کھیلنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Gunnery",
+   "pron": "gun-əri",
+   "pos": "n.",
+   "def": "Construction and management of large guns",
+   "ur": "توپ بنانے اور چلانے کا فن - گولہ اندازی - آتش بازی -",
+   "ex": []
+  },
+  {
+   "w": "Gunny",
+   "pron": "gun-i",
+   "pos": "n.",
+   "def": "Coarse sacking",
+   "ur": "بورا - بوری - ٹاٹ کا تھیلا -",
+   "ex": []
+  },
+  {
+   "w": "Gup",
+   "pron": "gup",
+   "pos": "n.",
+   "def": "Gossip",
+   "ur": "بے بنیاد افواہ - گپ -",
+   "ex": []
+  },
+  {
+   "w": "Gurgle",
+   "pron": "gur-gl",
+   "pos": "v.i., t. & n.",
+   "def": "Make bubbling sound",
+   "ur": "غر غر کی آواز نکالنا - غر غرانا - غر غر کے ساتھ کہنا - غر غر کی آواز -",
+   "ex": []
+  },
+  {
+   "w": "Gurnard-gurnet",
+   "pron": "gur-nərd",
+   "pos": "n.",
+   "def": "A kind of big sea-fish with big head",
+   "ur": "بڑے سر کی ایک سمندری مچھلی -",
+   "ex": []
+  },
+  {
+   "w": "Gush",
+   "pron": "gush",
+   "pos": "v.i., t. & n.",
+   "def": "Send forth copious stream",
+   "ur": "پھوٹ نکلنا - ابلنا - زور سے اچھلنا - فوارہ کی طرح بہنا - جوش سے تقریر کرنا - طوفان کی طرح اٹھنا - مستعدی سے کام کرنا - فوارہ - جوش - ولولہ -",
+   "ex": []
+  },
+  {
+   "w": "Gushy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "طوفان خیز - پُر جوش -",
+   "ex": []
+  },
+  {
+   "w": "Gusset",
+   "pron": "gus-it",
+   "pos": "n.",
+   "def": "Triangular piece let into garment",
+   "ur": "تکونا کپڑا جو لباس کو مضبوط بنانے کے لیے لگائیں - سنگھاڑا - چڑیا -",
+   "ex": []
+  },
+  {
+   "w": "Gust",
+   "pron": "gust",
+   "pos": "n. & v.i.",
+   "def": "Sudden violent rush of wind, sense of taste",
+   "ur": "زور کا ہوا کا جھونکا - جھکڑ - مینہ کا جھلا - مزا - ذائقہ - لذت - جوش - زور - جھپٹ - تماچہ -",
+   "ex": []
+  },
+  {
+   "w": "Gusty",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پُر جوش - طوفانی - زور کا -",
+   "ex": []
+  },
+  {
+   "w": "Gusto",
+   "pron": "gus-tō",
+   "pos": "n.",
+   "def": "Special flavour, zest",
+   "ur": "مذاق - ذائقہ - چاشنی - شوق - جوش -",
+   "ex": []
+  },
+  {
+   "w": "Gut",
+   "pron": "gut",
+   "pos": "n., v.t. & i.",
+   "def": "Bowels, entrails, pluck",
+   "ur": "آدمی - انتڑیاں - اوجھڑی - آنت - تانت - دم - حوصلہ - آنتیں نکالنا - صاف کرنا - اندر کا مال لوٹ لینا - نچوڑ لینا - نگلنا - جرأت و ہمت کا ثبوت دینا -",
+   "ex": []
+  },
+  {
+   "w": "Gutter",
+   "pron": "gut-er",
+   "pos": "n., v.t. & i.",
+   "def": "Track of running water, carry water",
+   "ur": "نالہ - موری - پرنالہ - نال بنانا - پانی کا بہنا - پانی بہنے کا راستہ بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Guttural",
+   "pron": "gut-ər-əl",
+   "pos": "adj. & n.",
+   "def": "Of the throat",
+   "ur": "گلے سے نکلنے والی - حلق کی - حلق سے ادا کیا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Guy",
+   "pron": "gī",
+   "pos": "n. & v.t.",
+   "def": "Rope and chain for crane",
+   "ur": "جہاز کا سامان - طناب - آلات - جرثقیل کی زنجیر - زنجیر سے جرثقیل کے بار کو متوازن رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Guy",
+   "pron": "gī",
+   "pos": "n., v.t. & i.",
+   "def": "Grotesquely-dressed person",
+   "ur": "گائی فاکس کا پتلا جو نومبر میں جلایا جاتا ہے - مضحکہ خیز لباس پہننے والا - ہوا - (بول چال) فرار ہو جانا - رفو چکر ہونا - پتلا بنانا - مذاق اڑانا - فراری -",
+   "ex": []
+  },
+  {
+   "w": "Guzzle",
+   "pron": "guz-l",
+   "pos": "v.i. & t.",
+   "def": "Drink, eat greedily",
+   "ur": "بے طرح کھانا اور شراب پینا - کھانے پینے میں روپیہ اڑا دینا - کھا پی کر برابر کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Guzzler",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مسرف - خراج - بہت کھانے پینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Gymkhana",
+   "pron": "jim-ka-na",
+   "pos": "n.",
+   "def": "Public place for sports",
+   "ur": "مختلف کھیلوں کی جگہ -",
+   "ex": []
+  },
+  {
+   "w": "Gymnasium",
+   "pron": "jim-na-zi-əm",
+   "pos": "n.",
+   "def": "Place, room or building for gymnastics",
+   "ur": "ورزش گاہ - دنگل - اکھاڑہ - جمناسٹک کی مشق کا مقام -",
+   "ex": []
+  },
+  {
+   "w": "Gymnast",
+   "pron": "jim-nast",
+   "pos": "n.",
+   "def": "Expert in gymnastics",
+   "ur": "ورزش کا استاد - دنگل یا اکھاڑے کا خلیفہ -",
+   "ex": []
+  },
+  {
+   "w": "Gymnastic",
+   "pron": "jim-nas-tik",
+   "pos": "adj. & n.",
+   "def": "Involving bodily exercises",
+   "ur": "ورزش کا طریقہ - کسرت کے متعلق - ورزشی موڑ توڑ - جسمانی موڑ توڑ -",
+   "ex": []
+  },
+  {
+   "w": "Gymnic-al",
+   "pron": "jim-nik",
+   "pos": "adj.",
+   "def": "About exercises",
+   "ur": "کسرت کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Gymnosophist",
+   "pron": "jim-no-sə-fist",
+   "pos": "n.",
+   "def": "Mystic",
+   "ur": "منی - تیاگی - جوگی جو تقریباً برہنہ رہتے ہیں - بھگت - برہنہ درویش -",
+   "ex": []
+  },
+  {
+   "w": "Gynaecocracy",
+   "pron": "jin-ə-krasi",
+   "pos": "n.",
+   "def": "Woman rule",
+   "ur": "عورت کی حکومت - تریا راج -",
+   "ex": []
+  },
+  {
+   "w": "Gypsum",
+   "pron": "jip-sem",
+   "pos": "",
+   "def": "Hydrated calcium sulphate",
+   "ur": "جپسم - کھریا مٹی - کھریا جس سے پلاسٹر آف پیرس تیار کیا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Gypsy",
+   "pron": "jip-si",
+   "pos": "n.",
+   "def": "Gipsy",
+   "ur": "دیکھو",
+   "ex": []
+  },
+  {
+   "w": "Gyrate",
+   "pron": "jir-āt",
+   "pos": "adj.",
+   "def": "Arranged in rings",
+   "ur": "پیچدار - چکر دار - چھلے دار -",
+   "ex": []
+  },
+  {
+   "w": "Gyration",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دوران - گردش - چکر -",
+   "ex": []
+  },
+  {
+   "w": "Gyratory",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "گھومنے والا - گردش کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Gyre",
+   "pron": "jīr",
+   "pos": "v.i. & n.",
+   "def": "Ring",
+   "ur": "گھومنا - گردش کرنا - چکر کھانا - چکر - گردش -",
+   "ex": []
+  },
+  {
+   "w": "Gyro",
+   "pron": "jir-ō",
+   "pos": "comb.",
+   "def": "Form",
+   "ur": "جزوی ترکیب بمعنی گردش - چکر - دور -",
+   "ex": []
+  },
+  {
+   "w": "Gyve",
+   "pron": "jīv",
+   "pos": "n. & v.t.",
+   "def": "Fetter",
+   "ur": "بیڑی - ہتھکڑی - پیڑی ڈالنا - ہتھکڑی پہنانا - پابجولاں کرنا -",
+   "ex": []
+  },
+  {
+   "w": "H",
+   "pron": "āch",
+   "pos": "n.",
+   "def": "Eighth letter of the English alphabet",
+   "ur": "انگریزی حروف تہجی کا آٹھواں حرف - اسی حرف کی شکل کے لوہے کے شہتیر -",
+   "ex": []
+  },
+  {
+   "w": "Ha",
+   "pron": "hà",
+   "pos": "interj.",
+   "def": "Expressing surprise or joy",
+   "ur": "اہا - واہ وا - بہت خوب - سبحان اللہ -",
+   "ex": []
+  },
+  {
+   "w": "Habeas corpus",
+   "pron": "habi-as-kor-pəs",
+   "pos": "n.",
+   "def": "Writ requiring a body to be brought before judge",
+   "ur": "حکم نامہ جس میں کسی شخص کو حاضر عدالت ہونے کا حکم دیا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Haberdasher",
+   "pron": "hab-ər-dash-ər",
+   "pos": "n.",
+   "def": "Dealer in small articles of dress",
+   "ur": "سوئی پوت والا - بساطی -",
+   "ex": []
+  },
+  {
+   "w": "Haberdashery",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بزار کی دوکان - خوردہ فروش - بساطی کی دوکان -",
+   "ex": []
+  },
+  {
+   "w": "Habergeon",
+   "pron": "hab-ər-jən",
+   "pos": "n.",
+   "def": "Sleeveless coat of mail",
+   "ur": "گلے اور سینے کا بغیر آستین کا بکتر بند -",
+   "ex": []
+  },
+  {
+   "w": "Habile",
+   "pron": "hə-bīl",
+   "pos": "adj.",
+   "def": "Skilful",
+   "ur": "ہنرمند - استاد - ماہر - ہوشیار - چست و چالاک -",
+   "ex": []
+  },
+  {
+   "w": "Habiliment",
+   "pron": "hə-bil-i-mənt",
+   "pos": "n.",
+   "def": "Dress suited to any occasion",
+   "ur": "تقریبی لباس - پوشاک - لباس - آرائشی ساز و سامان - کپڑے لتے -",
+   "ex": []
+  },
+  {
+   "w": "Habilitate",
+   "pron": "hə-bil-i-tāt",
+   "pos": "v.t. & i.",
+   "def": "Furnish with working capital",
+   "ur": "تیار کرنا - سرانجام کرنا - کسی کاروبار میں سرمایہ لگانا - کسی ملازمت کے لیے اپنے آپ کو تیار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Habilitation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کام کی تیاری - کاروباری سرمایہ کی فراہمی - عہدے کی تیاری -",
+   "ex": []
+  },
+  {
+   "w": "Habit",
+   "pron": "hab-it",
+   "pos": "n.",
+   "def": "Settled tendency or practice",
+   "ur": "عادت - خو - طبیعت - خاصیت - خصلت - چال ڈھال - طور طریقہ - حالت - نشو و نما - روش - پادریوں کا لباس - پوشاک -",
+   "ex": []
+  },
+  {
+   "w": "Habit",
+   "pron": "hab-it",
+   "pos": "v.t.",
+   "def": "Clothe",
+   "ur": "لباس پہنانا - رہنا - سکونت اختیار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Habitable",
+   "pron": "hab-it-əbl",
+   "pos": "adj.",
+   "def": "That can be inhabited",
+   "ur": "قابل رہائش - رہنے کے قابل - سکونت کے قابل - آباد کرنے کے لائق -",
+   "ex": []
+  },
+  {
+   "w": "Habitability, habitableness",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سکونت پذیری - رہائشی قابلیت -",
+   "ex": []
+  },
+  {
+   "w": "Habitant",
+   "pron": "hab-it-ənt",
+   "pos": "n.",
+   "def": "Inhabitant",
+   "ur": "باشندہ - رہنے والا - بسیرا کرنے والا - باسی - کینیڈا کا فرانسیسی نسل کا باشندہ -",
+   "ex": []
+  },
+  {
+   "w": "Habitation",
+   "pron": "hab-it-a-shən",
+   "pos": "n.",
+   "def": "Place of abode",
+   "ur": "گھر - مکان - مسکن - مقام - استھان - پودے کی اصل زمین -",
+   "ex": []
+  },
+  {
+   "w": "Habitual",
+   "pron": "hab-it-ū-əl",
+   "pos": "adj.",
+   "def": "Customary",
+   "ur": "سداسی - معمول کے مطابق - رسمی - خوگر - عادی -",
+   "ex": []
+  },
+  {
+   "w": "Habitually",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حسب معمول - عادتاً -",
+   "ex": []
+  },
+  {
+   "w": "Habitualness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عادت - معمول -",
+   "ex": []
+  },
+  {
+   "w": "Habituate",
+   "pron": "hab-it-ū-āt",
+   "pos": "v.t.",
+   "def": "Accustom",
+   "ur": "سدھانا - عادت ڈالنا - خوگر کرنا - عادی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Habituation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "استمرارى - خو پذیری -",
+   "ex": []
+  },
+  {
+   "w": "Habitude",
+   "pron": "hab-it-ūd",
+   "pos": "n.",
+   "def": "Custom, tendency",
+   "ur": "دستور - طریق عمل - رجحان - رسم - میلان - رغبت -",
+   "ex": []
+  },
+  {
+   "w": "Hacienda",
+   "pron": "as-i-en-dä",
+   "pos": "n.",
+   "def": "Estate",
+   "ur": "وسیع میدان - کھیت - مزرع جس میں مکان بھی ہو - جاگیر - جائداد -",
+   "ex": []
+  },
+  {
+   "w": "Hack",
+   "pron": "hak",
+   "pos": "n.",
+   "def": "Horse let out for hire",
+   "ur": "کرایہ کی گاڑی - بھاڑے کا گھوڑا - مریل گھوڑا یا ٹٹو - اجرت پر دوسروں کے لیے اپنی طبیعت کے خلاف کام کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Hack",
+   "pron": "hak",
+   "pos": "v.t. & i.",
+   "def": "Cut",
+   "ur": "ٹکڑے ٹکڑے کرنا - پاش پاش کرنا - کچومر نکال دینا - بری طرح کاٹنا - (فٹ بال) حریف کی پنڈلی پر ٹھوکر مارنا - شدید وار کرنا - آہستہ آہستہ کھانسنا -",
+   "ex": []
+  },
+  {
+   "w": "Hack",
+   "pron": "hak",
+   "pos": "n.",
+   "def": "Board for hawk's meat",
+   "ur": "تختہ جس پر باز یا شکرے کے لیے گوشت رکھا جائے - اینٹیں خشک کرنے کا چوبی چوکھٹا -",
+   "ex": []
+  },
+  {
+   "w": "Hack",
+   "pron": "hak",
+   "pos": "v.t. & i.",
+   "def": "Make common",
+   "ur": "کثرت استعمال سے فرسودہ کر دینا - کرایہ کے گھوڑے سے کام لینا - معمولی چال سے گھوڑا چلانا -",
+   "ex": []
+  },
+  {
+   "w": "Hackery",
+   "pron": "hake-ri",
+   "pos": "n.",
+   "def": "Indian bullock cart",
+   "ur": "ہندوستانی بیل گاڑی - چھکڑا - بنڈی -",
+   "ex": []
+  },
+  {
+   "w": "Hackle",
+   "pron": "hak-l",
+   "pos": "n. & v.t.",
+   "def": "Steel flax-comb",
+   "ur": "سن کی دھنکی - لوہے کا کنگھا جس سے سن صاف کیا جاتا ہے - پالتو مرغ کی گردن پر پروں کا گچھا - مچھلی پکڑنے کی مکھی - سن کو کنگھے سے صاف کرنا - ٹکڑے ٹکڑے کرنا - کچومر نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "With his hackles up",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "غصے میں -",
+   "ex": []
+  },
+  {
+   "w": "Hackney",
+   "pron": "hak-ni",
+   "pos": "n. & v.t.",
+   "def": "Horse of middle size",
+   "ur": "معمولی گھوڑا - ٹٹو - بھاڑے کا گھوڑا - اجرت پر کام کرنے والا - حیثیت بگاڑ دینا - بے وقت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Hackney-carriage, coach",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کرایہ کی گاڑی -",
+   "ex": []
+  },
+  {
+   "w": "Had",
+   "pron": "had",
+   "pos": "v.",
+   "def": "",
+   "ur": "دیکھو Have",
+   "ex": []
+  },
+  {
+   "w": "Hade",
+   "pron": "hād",
+   "pos": "v.i.",
+   "def": "Incline from the vertical",
+   "ur": "نشيب کی طرف مائل ہونا - جھکنا - ڈھلنا -",
+   "ex": []
+  },
+  {
+   "w": "Hades",
+   "pron": "hā-dīz",
+   "pos": "n.",
+   "def": "Abode of departed spirits",
+   "ur": "برزخ - عالم ارواح - شہر خموشاں -",
+   "ex": []
+  },
+  {
+   "w": "Haematic",
+   "pron": "hem-a-tik",
+   "pos": "adj. & n.",
+   "def": "Containing blood",
+   "ur": "دوا جو خون پر عمل کرے - خون آمیز - مصفی خون -",
+   "ex": []
+  },
+  {
+   "w": "Haemorrhage",
+   "pron": "hem-ə-raj",
+   "pos": "n.",
+   "def": "Bleeding",
+   "ur": "جریان خون - ادرار خون -",
+   "ex": []
+  },
+  {
+   "w": "Haft",
+   "pron": "haft",
+   "pos": "n. & v.t.",
+   "def": "Wooden shaft of pick-axe",
+   "ur": "قبضہ - دستہ - دستہ لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Hag",
+   "pron": "hag",
+   "pos": "n.",
+   "def": "Ugly old woman",
+   "ur": "چڑیل - ڈائن - جادو گرنی - بوڑھی عورت -",
+   "ex": []
+  },
+  {
+   "w": "Haggish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "چڑیل سی - بد صورت سی -",
+   "ex": []
+  },
+  {
+   "w": "Hag",
+   "pron": "hag",
+   "pos": "n.",
+   "def": "Soft place in moor",
+   "ur": "سخت زمین میں نرم جگہ - دلدل میں سخت جگہ -",
+   "ex": []
+  },
+  {
+   "w": "Haggard",
+   "pron": "hag-ərd",
+   "pos": "adj. & n.",
+   "def": "Wild looking",
+   "ur": "ندزور - دبلا پتلا - وحشت زدہ - پریشان حال - وہ شکرا جو گریز کر رہا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Haggardness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "لاغری - سرکشی - پریشان حالی - بد حالی -",
+   "ex": []
+  },
+  {
+   "w": "Haggle",
+   "pron": "hag-l",
+   "pos": "v.i. & n.",
+   "def": "Dispute",
+   "ur": "جھگڑا کرنا - تکرار کرنا - بھاؤ تاؤ کرنا - قیمت چکانے میں تکرار کرنا - بھاؤ تاؤ - تکرار -",
+   "ex": []
+  },
+  {
+   "w": "Haggler",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چم چپڑ - حجتی - بھاؤ چکانے والا - تکرار کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Hagiarchy",
+   "pron": "hag-i-archi",
+   "pos": "n.",
+   "def": "Rule of saints",
+   "ur": "اولیا اور بزرگان دین کی حکومت -",
+   "ex": []
+  },
+  {
+   "w": "Hagiocracy",
+   "pron": "hag-i-o-krasi",
+   "pos": "n.",
+   "def": "Government of holy persons",
+   "ur": "بزرگان دین کا راج - پیری مریدی -",
+   "ex": []
+  },
+  {
+   "w": "Hagiographa",
+   "pron": "hag-i-o-grə-fä",
+   "pos": "n.",
+   "def": "Religious books of Jews",
+   "ur": "یہود کی مقدس کتابیں -",
+   "ex": []
+  },
+  {
+   "w": "Hagiologist",
+   "pron": "hag-i-o-lə-gist",
+   "pos": "n.",
+   "def": "Author or writer of religious books",
+   "ur": "مقدس کتابوں کا لکھنے والا - سوانح و احادیث انبیا تحریر کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Hah",
+   "pron": "hà",
+   "pos": "interj.",
+   "def": "Laughter",
+   "ur": "اہا - اوہو - ہنسی - قہقہہ -",
+   "ex": []
+  },
+  {
+   "w": "Haha",
+   "pron": "hä-hä",
+   "pos": "interj. & n.",
+   "def": "Laughter, sunk fence",
+   "ur": "قہقہہ کی آواز - اہاہا - باغ کے گرد گڑا ہوا احاطہ یا باڑہ -",
+   "ex": []
+  },
+  {
+   "w": "Hail",
+   "pron": "hāl",
+   "pos": "n.",
+   "def": "Pellets of frozen rain, shower of missiles",
+   "ur": "ژالہ - اولہ - اولوں یا گولیوں کی بوچھاڑ -",
+   "ex": []
+  },
+  {
+   "w": "Hail",
+   "pron": "hāl",
+   "pos": "v. & i.t.",
+   "def": "Fall or pour down",
+   "ur": "ژالہ باری ہونا - اولے پڑنا - بوچھاڑ ہونا - بوچھاڑ کرنا -",
    "ex": []
   }
  ],
