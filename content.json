@@ -1,5 +1,5 @@
 {
- "version": 344,
+ "version": 345,
  "sections": [
   {
    "id": "asbaq",
@@ -652971,6 +652971,1350 @@
    "pos": "v.t. & i.",
    "def": "Make higher, rise",
    "ur": "اونچا یا بلند کرنا - بلند ہونا - بہتر کرنا - اصلاح کرنا - بھاری کرنا - سنگین بنانا - زیادہ کرنا - مبالغہ کرنا - عروج پر پہنچنا -",
+   "ex": []
+  },
+  {
+   "w": "Heinous",
+   "pron": "ha-nəs",
+   "pos": "adj.",
+   "def": "Odious",
+   "ur": "عظیم - سخت - بڑا - قابل نفرت - نفرت انگیز - وحشیانہ - بہیمانہ -",
+   "ex": []
+  },
+  {
+   "w": "Heinousness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نفرت انگیزی - وحشت ناکی -",
+   "ex": []
+  },
+  {
+   "w": "Heir",
+   "pron": "ār",
+   "pos": "n.",
+   "def": "Person entitled to receive property belonging to former owner",
+   "ur": "وارث - والی - حق دار - جانشین - مستحق -",
+   "ex": []
+  },
+  {
+   "w": "Heirless",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "لاولد - لاوارث -",
+   "ex": []
+  },
+  {
+   "w": "Heirship",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وراثت - میراث -",
+   "ex": []
+  },
+  {
+   "w": "Heirloom",
+   "pron": "ār-loom",
+   "pos": "n.",
+   "def": "Piece of personal property that has been in the family for generations",
+   "ur": "ورثہ - ترکہ - اسباب منقولہ - کوئی ایسی چیز جو پشتہا پشت سے خاندان میں چلی آئی ہو - موروثی تحفہ - موروثی خصوصیت یا قابلیت -",
+   "ex": []
+  },
+  {
+   "w": "Hejra",
+   "pron": "hej(i)ra",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Hegira",
+   "ex": []
+  },
+  {
+   "w": "Held",
+   "pron": "eld",
+   "pos": "v.",
+   "def": "",
+   "ur": "دیکھو Hold",
+   "ex": []
+  },
+  {
+   "w": "Heliacal",
+   "pron": "he-li-ək-əl",
+   "pos": "adj.",
+   "def": "Relating to Sun",
+   "ur": "سورج کے متعلق - آفتابی -",
+   "ex": []
+  },
+  {
+   "w": "Helianthus",
+   "pron": "he-li-an-thəs",
+   "pos": "n.",
+   "def": "Genus including sunflower",
+   "ur": "سورج مکھی کی قسم کے پھول -",
+   "ex": []
+  },
+  {
+   "w": "Helical",
+   "pron": "he-li-kal",
+   "pos": "adj.",
+   "def": "Spiral",
+   "ur": "مرغولہ دار - پیچاں - پیچ دار -",
+   "ex": []
+  },
+  {
+   "w": "Helicon",
+   "pron": "he-li-kən",
+   "pos": "n.",
+   "def": "Boeotian mountain sacred to Muses",
+   "ur": "شاعری کی دیوی کا مسکن - شعرا کے فیضان کا سرچشمہ -",
+   "ex": []
+  },
+  {
+   "w": "Helicopter",
+   "pron": "he-li-kop tər",
+   "pos": "n.",
+   "def": "Flying-machine",
+   "ur": "ہیلی کوپٹر -",
+   "ex": []
+  },
+  {
+   "w": "Heliocentric",
+   "pron": "he-li-o-sent-rik",
+   "pos": "adj.",
+   "def": "About the centre or the Sun",
+   "ur": "آفتاب کے مرکزی نقطہ کے لحاظ سے - مرکز آفتاب سے - مرکز آفتاب کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Helix",
+   "pron": "he-liks",
+   "pos": "n.",
+   "def": "Spiral thing",
+   "ur": "کان دار یا پیچ دار چیز - مرغولہ نما نقش و نگار - کان کے بیرونی حصہ کا کنارہ -",
+   "ex": []
+  },
+  {
+   "w": "Hell",
+   "pron": "hel",
+   "pos": "n.",
+   "def": "Abode of condemned spirits",
+   "ur": "تحت الثریٰ - عالم اسفل - پاتال - دوزخ - جہنم - نرک - مصائب کا گھر - مختلف کھیلوں میں چور کی جگہ - قمار خانہ - جوئے کا اڈہ -",
+   "ex": []
+  },
+  {
+   "w": "Hell-cat",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چڑیل - بد مزاج عورت -",
+   "ex": []
+  },
+  {
+   "w": "Hellish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "شیطانی - جہنمی - دوزخی -",
+   "ex": []
+  },
+  {
+   "w": "Hellward",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "جہنم کی طرف -",
+   "ex": []
+  },
+  {
+   "w": "Hellebore",
+   "pron": "hel-i-bōr",
+   "pos": "n.",
+   "def": "Ancient name of plants supposed to cure madness",
+   "ur": "وہ پودے یا درخت جو دافع جنون سمجھے جاتے تھے -",
+   "ex": []
+  },
+  {
+   "w": "Hellene",
+   "pron": "hel-en",
+   "pos": "n.",
+   "def": "Ancient Greek",
+   "ur": "قدیم یونانی باشندہ - خالص یونانی - یونانی -",
+   "ex": []
+  },
+  {
+   "w": "Hellenic",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "یونانی نژاد - خالص یونانی -",
+   "ex": []
+  },
+  {
+   "w": "Hellenism",
+   "pron": "hel-en-izm",
+   "pos": "n.",
+   "def": "Grecian culture",
+   "ur": "یونانی ثقافت - یونانی تہذیب اور زبان -",
+   "ex": []
+  },
+  {
+   "w": "Hellenist",
+   "pron": "hel-en-ist",
+   "pos": "n.",
+   "def": "Greek scholar",
+   "ur": "یونانی ادیب - یونانی زبان کا محقق -",
+   "ex": []
+  },
+  {
+   "w": "Hello",
+   "pron": "hel-ō",
+   "pos": "n. & v.",
+   "def": "",
+   "ur": "دیکھو Hallo",
+   "ex": []
+  },
+  {
+   "w": "Helm",
+   "pron": "helm",
+   "pos": "n. & v.t.",
+   "def": "Helmet, stormy cloud",
+   "ur": "مغفر - خود - پتوار - سکان - رہبری - قیادت - رہنائی کرنا - پتوار چلانا - کھینا -",
+   "ex": []
+  },
+  {
+   "w": "Helmsman",
+   "pron": "helm-s-mən",
+   "pos": "n.",
+   "def": "Steersman",
+   "ur": "پتوار چلانے والا - سکان گیر - رہنما -",
+   "ex": []
+  },
+  {
+   "w": "Helmet",
+   "pron": "hel-met",
+   "pos": "n.",
+   "def": "Defensive head-cover for firemen and soldiers",
+   "ur": "مغفر - خود - لوہے کی ٹوپی - سپاہی یا آگ بجھانے والوں کی ٹوپی - قرنبیق کا بالائی حصہ - گھونگھے کا خول - پھول کا خود -",
+   "ex": []
+  },
+  {
+   "w": "Helot",
+   "pron": "hel-ət",
+   "pos": "n.",
+   "def": "A class of serfs in ancient Sparta",
+   "ur": "قدیم اسپارٹا کے غلام کسان - غلام -",
+   "ex": []
+  },
+  {
+   "w": "Help",
+   "pron": "help",
+   "pos": "v.t.",
+   "def": "Aid, assist",
+   "ur": "مدد دینا - مدد کرنا - اعانت کرنا - دستگیری کرنا - ہاتھ بٹانا - دکھ دور کرنا - چارہ سازی کرنا - کھانا اٹھا کر دینا - کسی کے سامنے کھانے کی پلیٹ بڑھانا - کھانا تقسیم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Do not be longer than you can help",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جہاں تک ہو سکے دیر نہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Help me out",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مجھے مشکل سے نجات دلاؤ -",
+   "ex": []
+  },
+  {
+   "w": "I cannot help doing that",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "میں ایسا کرنے پر مجبور ہوں -",
+   "ex": []
+  },
+  {
+   "w": "So help me God",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "انشاء اللہ -",
+   "ex": []
+  },
+  {
+   "w": "Help",
+   "pron": "help",
+   "pos": "n.",
+   "def": "Assistance",
+   "ur": "مدد - سہارا - امداد - تقویت - دستگیری - اعانت - حمایت - علاج - چارہ - تدبیر - چارہ کار - ایک دفعہ کا کھانا - ملازم - نوکر - خادم - خادمہ -",
+   "ex": []
+  },
+  {
+   "w": "Helpful",
+   "pron": "help-ful",
+   "pos": "adj.",
+   "def": "Useful",
+   "ur": "مددگار - ممدو معاون - مفید - کار آمد - کام کا -",
+   "ex": []
+  },
+  {
+   "w": "Helpfulness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "امداد - اعانت - چارہ کاری - فائدہ مندی -",
+   "ex": []
+  },
+  {
+   "w": "Helping",
+   "pron": "help-ing",
+   "pos": "n.",
+   "def": "Portion of food served",
+   "ur": "کھانے کی وہ مقدار جو کسی شخص کو ایک بار دی جائے - دستگیری - اعانت -",
+   "ex": []
+  },
+  {
+   "w": "Helpless",
+   "pron": "help-les",
+   "pos": "adj.",
+   "def": "Unable to help oneself",
+   "ur": "محتاج - بے کس - بے وسیلہ - لاچار - بے یار و مددگار - لاعلاج -",
+   "ex": []
+  },
+  {
+   "w": "Helplessness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے کسی - لاچاری - مجبوری - بے بسی -",
+   "ex": []
+  },
+  {
+   "w": "Helpmate",
+   "pron": "help-mat",
+   "pos": "n.",
+   "def": "Helpful companion",
+   "ur": "ساتھی - مددگار - مونس - شریک رنج و راحت -",
+   "ex": []
+  },
+  {
+   "w": "Helter-skelter",
+   "pron": "hel-tər-skel-tər",
+   "pos": "adv., adj. & n.",
+   "def": "Disordered haste",
+   "ur": "گھبراہٹ - کھلبلی - گرتے پڑتے - افتان و خیزاں - بد حواسی میں -",
+   "ex": []
+  },
+  {
+   "w": "Helve",
+   "pron": "helv",
+   "pos": "n.",
+   "def": "Handle of a tool",
+   "ur": "کلہاڑی وغیرہ کا دستہ - قبضہ - بینٹ -",
+   "ex": []
+  },
+  {
+   "w": "Hem",
+   "pron": "hem",
+   "pos": "n.",
+   "def": "Border",
+   "ur": "سنجاف - مغزی - گوٹ - جھالر - حاشیہ - کنارہ -",
+   "ex": []
+  },
+  {
+   "w": "Hem",
+   "pron": "hem",
+   "pos": "v.t.",
+   "def": "Enclose, confine",
+   "ur": "مغزی لگانا - حاشیہ لگانا - جھالر ٹانکنا -",
+   "ex": []
+  },
+  {
+   "w": "Hem",
+   "pron": "hem",
+   "pos": "interj., n. & v.i.",
+   "def": "Calling attention",
+   "ur": "کھنکارنا - متوجہ کرنا - بولتے وقت حلق صاف کرنا - کھنکار کر متوجہ کرنا - تقریر میں اٹکتے وقت کھنکارنا -",
+   "ex": []
+  },
+  {
+   "w": "Hemi",
+   "pron": "hem-i",
+   "pos": "prefix",
+   "def": "Half",
+   "ur": "سابقہ - نصف یا نیم -",
+   "ex": []
+  },
+  {
+   "w": "Hemicrania",
+   "pron": "hemi-krə-ni-ə",
+   "pos": "n.",
+   "def": "Headache in one part of the head",
+   "ur": "آدھے سر کا درد - درد شقیقہ -",
+   "ex": []
+  },
+  {
+   "w": "Hemiplegia",
+   "pron": "hemi-pli-giə",
+   "pos": "n.",
+   "def": "Paralysis of one side",
+   "ur": "آدھے دھڑ کا فالج - لقوہ -",
+   "ex": []
+  },
+  {
+   "w": "Hemisphere",
+   "pron": "hem-is-fer",
+   "pos": "n.",
+   "def": "Half the earth",
+   "ur": "نصف کرہ ارض - نصف کرہ فلکی - نصف الارض -",
+   "ex": []
+  },
+  {
+   "w": "Hemistich",
+   "pron": "hemi-stik",
+   "pos": "n.",
+   "def": "Half of the verse",
+   "ur": "نصف مصرعہ - مصرعہ نا تمام - آدھا بول -",
+   "ex": []
+  },
+  {
+   "w": "Hemlock",
+   "pron": "hem-lok",
+   "pos": "n.",
+   "def": "A poisonous plant",
+   "ur": "ایک زہریلا درخت جس کا عرق مسکن ہوتا ہے - شیکران -",
+   "ex": []
+  },
+  {
+   "w": "Hemorrhage",
+   "pron": "hem-o-raj",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Haemorrhage",
+   "ex": []
+  },
+  {
+   "w": "Hemp",
+   "pron": "hemp",
+   "pos": "n.",
+   "def": "Herbaceous plant giving stout fibres",
+   "ur": "سن - پٹ سن - ریشہ دار پودا جس کے ریشوں سے رسے اور کپڑے تیار کئے جاتے ہیں - حشیش - بھنگ - پھانسی کا پھندا یا رسی -",
+   "ex": []
+  },
+  {
+   "w": "Hemistitch",
+   "pron": "hem i stik",
+   "pos": "v.t. & n.",
+   "def": "Hem cloth with ornamental stitch",
+   "ur": "کشیدہ کاڑھنا - کشید کاری - ایک طرح کا کشیدہ -",
+   "ex": []
+  },
+  {
+   "w": "Hen",
+   "pron": "hen",
+   "pos": "n.",
+   "def": "Female domestic fowl",
+   "ur": "مرغی - ماکیان - یہ لفظ بعض دوسرے پرندوں کے ساتھ لگانے سے مادہ کے معنی دیتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Like a hen with one chicken",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ذرا سی بات پر اودھم مچانا -",
+   "ex": []
+  },
+  {
+   "w": "Hence",
+   "pron": "hens",
+   "pos": "adv.",
+   "def": "From here, from this, therefore",
+   "ur": "چنانچہ - یہاں سے - ادھر سے - اب سے - بعد ازاں - اس لیے - اس واسطے -",
+   "ex": []
+  },
+  {
+   "w": "Henchman",
+   "pron": "hen(t)sh-mən",
+   "pos": "n.",
+   "def": "Trusty follower",
+   "ur": "معتمد خاص - رفیق - ملازم - ساتھی -",
+   "ex": []
+  },
+  {
+   "w": "Henley",
+   "pron": "hen-li",
+   "pos": "n.",
+   "def": "Annual boat race at Henley",
+   "ur": "جامعہ آکسفورڈ اور کیمبرج کا سالانہ کشتی رانی کا مقابلہ جو بمقام ہنلے ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Henna",
+   "pron": "hen-ə",
+   "pos": "n.",
+   "def": "Egyptian privet",
+   "ur": "حنا - مہندی - عطر حنا - برگ حنا -",
+   "ex": []
+  },
+  {
+   "w": "Henotheism",
+   "pron": "hen-ö-the-izm",
+   "pos": "n.",
+   "def": "Belief in one God without asserting that He is the only God",
+   "ur": "نیم توحید - خدا کو واحد سمجھنا مگر لاشریک لہ کا قائل نہ ہونا - شرک کی ایک قسم -",
+   "ex": []
+  },
+  {
+   "w": "Hepatic",
+   "pron": "he-pat-ik",
+   "pos": "adj.",
+   "def": "Of, good for, the liver",
+   "ur": "جگری - جگر کے متعلق - مقوی جگر - کلیجی کے رنگ کا -",
+   "ex": []
+  },
+  {
+   "w": "Hepta",
+   "pron": "hep-tə",
+   "pos": "prefix",
+   "def": "Seven",
+   "ur": "سابقہ بمعنی سات - ہفت - سبع -",
+   "ex": []
+  },
+  {
+   "w": "Heptagon",
+   "pron": "hep-tə-gən",
+   "pos": "n.",
+   "def": "Plane of seven sides",
+   "ur": "ہفت پہلو خاکہ - ست کونیا خاکہ -",
+   "ex": []
+  },
+  {
+   "w": "Heptarchy",
+   "pron": "hep-tar-ki",
+   "pos": "n.",
+   "def": "Government by seven rulers",
+   "ur": "سات بادشاہوں کی حکومت - تاریخ برطانیہ کا ایک دور -",
+   "ex": []
+  },
+  {
+   "w": "Her",
+   "pron": "hər",
+   "pos": "pron.",
+   "def": "Possessive subjective and objective of she",
+   "ur": "اس عورت کا - اس عورت کو - اسے - اس کا - اس کی -",
+   "ex": []
+  },
+  {
+   "w": "Herald",
+   "pron": "her-əld",
+   "pos": "n.",
+   "def": "Officer who proclaims",
+   "ur": "نقیب - نقیب سرکار - نقیب شاہی - شاہی پیام لے جانے والا - قاصد - پیام رساں - پیش رو - خبر دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Herald",
+   "pron": "her-əld",
+   "pos": "v.t.",
+   "def": "Proclaim, usher in",
+   "ur": "منادی کرنا - اعلان کرنا - کسی فرمان کا اعلان کرنا - کسی معزز مہمان کو استقبال کر کے لے جانا اور تعارف کرانا -",
+   "ex": []
+  },
+  {
+   "w": "Heraldry",
+   "pron": "her-əl-dri",
+   "pos": "n.",
+   "def": "Science of a herald",
+   "ur": "فن نقابت - ایلچی گری - امراء کے اعزازی نشانات - کروفر -",
+   "ex": []
+  },
+  {
+   "w": "Herb",
+   "pron": "hərb",
+   "pos": "n.",
+   "def": "Plant whose stem is not woody",
+   "ur": "جڑی بوٹی - نرم پتوں کے پودے جو تر و تازہ یا خشک ادویہ کے طور پر استعمال ہوتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Herbaceous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جڑی بوٹی کا - نباتاتی -",
+   "ex": []
+  },
+  {
+   "w": "Herbage",
+   "pron": "hərb-əj",
+   "pos": "n.",
+   "def": "All kinds of herbs",
+   "ur": "نباتات - کھاس پات - جڑی بوٹیاں - رس دار پودے - دوسروں کی زمین پر مویشی چرانے کا حق -",
+   "ex": []
+  },
+  {
+   "w": "Herbal",
+   "pron": "hə-rb-əl",
+   "pos": "adj. & n.",
+   "def": "Book of description of herbs",
+   "ur": "نباتات یا جڑی بوٹیوں کی کتاب - جڑی بوٹیوں کا - کتاب الادویہ -",
+   "ex": []
+  },
+  {
+   "w": "Herbalist",
+   "pron": "hər-bə-list",
+   "pos": "n.",
+   "def": "One skilled in herbs",
+   "ur": "جڑی بوٹیوں کے خواص جاننے والا -",
+   "ex": []
+  },
+  {
+   "w": "Herby",
+   "pron": "herb-i",
+   "pos": "adj.",
+   "def": "Full of herbs",
+   "ur": "جڑی بوٹیوں کی خاصیت والا - جڑی بوٹیوں سے بھرا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Herculean",
+   "pron": "hər-ku-li-ən",
+   "pos": "adj.",
+   "def": "Strong as Hercules",
+   "ur": "ہرکولیس کا - ہرکولیس کی طرح قوی ہیکل - دشوار - صبر آزما - مشقت طلب -",
+   "ex": []
+  },
+  {
+   "w": "Hercules",
+   "pron": "hər-ku-li-əs",
+   "pos": "n.",
+   "def": "Greek hero of prodigious strength",
+   "ur": "یونانی رستم ہرکولیس جس میں بلا کی طاقت تھی - شہ زور - قوی ہیکل آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Herd",
+   "pron": "hərd",
+   "pos": "n.",
+   "def": "Company of animals",
+   "ur": "غول - گلہ - ڈار - مندا - جھنڈ - اشخاص کا گروہ -",
+   "ex": []
+  },
+  {
+   "w": "Herd",
+   "pron": "hərd",
+   "pos": "n.",
+   "def": "Herdsman",
+   "ur": "چرواہا - گڈریا - گلہ بان -",
+   "ex": []
+  },
+  {
+   "w": "Herd",
+   "pron": "hərd",
+   "pos": "v.i. & t.",
+   "def": "Go in a herd",
+   "ur": "گلہ میں مل کر رہنا - گلہ بنانا - اکٹھا کرنا - اکٹھا ہونا - جمع کرنا - مویشی کی نگہبانی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Here",
+   "pron": "her",
+   "pos": "adv. & n.",
+   "def": "In this place",
+   "ur": "ادھر - اس طرف - اس جگہ - حاضر - موجود - اس عالم میں - اس مقام پر - اس موقع پر - اس امر میں -",
+   "ex": []
+  },
+  {
+   "w": "Hereditable",
+   "pron": "here-dit-əbl",
+   "pos": "adj.",
+   "def": "That may be inherited",
+   "ur": "جو وراثتاً منتقل ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Hereditament",
+   "pron": "he-red-it-ə-mənt",
+   "pos": "n.",
+   "def": "Inheritance",
+   "ur": "مال موروثی - جائداد منقولہ - میراث -",
+   "ex": []
+  },
+  {
+   "w": "Hereditary",
+   "pron": "he-ri-di-təri",
+   "pos": "adj.",
+   "def": "Descending by inheritance",
+   "ur": "موروثی - جدی - آبائی - باپ دادا کا -",
+   "ex": []
+  },
+  {
+   "w": "Heredity",
+   "pron": "he-ri-di-ti",
+   "pos": "n.",
+   "def": "Tendency of like to beget like",
+   "ur": "موروثیت - باپ پر پوت پتا پر گھوڑا -",
+   "ex": []
+  },
+  {
+   "w": "Heresy",
+   "pron": "her-i-si",
+   "pos": "n.",
+   "def": "Opinion contrary to church",
+   "ur": "مسیحی عقائد کے خلاف - بدعت - کفر - خلاف شرع -",
+   "ex": []
+  },
+  {
+   "w": "Heretic",
+   "pron": "her-i-tik",
+   "pos": "n.",
+   "def": "Holder of unorthodox opinion",
+   "ur": "مذہب کے مسلمہ عقائد کا مخالف - ملحد - بدعتی - خارجی -",
+   "ex": []
+  },
+  {
+   "w": "Heriot",
+   "pron": "her-i-ət",
+   "pos": "n.",
+   "def": "Money payment to landlord on the death of a tenant",
+   "ur": "اسامی یا پٹہ دار کے انتقال پر جو چیز یا روپیہ زمیندار کو دیا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Heritable",
+   "pron": "her-it-əbl",
+   "pos": "adj.",
+   "def": "Transmissible from parent to child",
+   "ur": "قابل وراثت - قابل منتقلی - مستحق وراثت -",
+   "ex": []
+  },
+  {
+   "w": "Heritage",
+   "pron": "her-it-ij",
+   "pos": "n.",
+   "def": "What is or may be inherited",
+   "ur": "ورثہ - میراث - موروثی جائداد (انجیل) بنی اسرائیل - حصہ میراث -",
+   "ex": []
+  },
+  {
+   "w": "Hermaphrodite",
+   "pron": "hər-maf-rod-it",
+   "pos": "n. & adj.",
+   "def": "Animal having characteristics of both sexes",
+   "ur": "ہیجڑا - مخنث - خنثا - وہ انسان، جانور یا درخت جس میں نر اور مادہ دونوں کی علامتیں موجود ہوں - مجمع الضدین -",
+   "ex": []
+  },
+  {
+   "w": "Hermeneutic",
+   "pron": "hər-mə-nu-tic",
+   "pos": "adj. & n.",
+   "def": "Of interpretation of Scriptures",
+   "ur": "کتاب مقدس کی تشریح و تاویل کے متعلق - تشریح و تاویل -",
+   "ex": []
+  },
+  {
+   "w": "Hermes",
+   "pron": "her-mez",
+   "pos": "n.",
+   "def": "Son of Zeus and Maia god of eloquence and science",
+   "ur": "یونانی خدا زوس اور مایا کا لڑکا - علم خطابت کا دیوتا - منشی فلک عطارد - دیوتاؤں کا قاصد -",
+   "ex": []
+  },
+  {
+   "w": "Hermetic",
+   "pron": "her-met-ik",
+   "pos": "adj.",
+   "def": "Of alchemy",
+   "ur": "کیمیا سازی کا - ہوا بستہ - ہوا روک -",
+   "ex": []
+  },
+  {
+   "w": "Hermit",
+   "pron": "hər-mit",
+   "pos": "n.",
+   "def": "Recluse",
+   "ur": "زاہد - گوشہ نشین - تارک الدنیا - جوگی - تیاگی - راہب -",
+   "ex": []
+  },
+  {
+   "w": "Hermitage",
+   "pron": "hər-mit-əg",
+   "pos": "n.",
+   "def": "Hermit's abode",
+   "ur": "حجرہ - کٹیا - جھگی - خانقاہ - گوشہ تنہائی - ایک فرانسیسی شراب -",
+   "ex": []
+  },
+  {
+   "w": "Hern",
+   "pron": "hern",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Heron",
+   "ex": []
+  },
+  {
+   "w": "Hernia",
+   "pron": "hər-ni-ə",
+   "pos": "n.",
+   "def": "Rupture",
+   "ur": "آنت کا خصیہ میں اتر جانا - فتق - باد خایہ -",
+   "ex": []
+  },
+  {
+   "w": "Hero",
+   "pron": "he-rō",
+   "pos": "n.",
+   "def": "Man of superhuman qualities",
+   "ur": "بہادر - شجاع - غازی - سورما - پہلوان - رستم - غازی مرد - برگزیدہ انسان - وہ شخص جو اپنی شریفانہ خصوصیات اور کارناموں کی وجہ سے مشہور ہو - میر افسانہ -",
+   "ex": []
+  },
+  {
+   "w": "Heroic",
+   "pron": "he-ro-ik",
+   "pos": "adj.",
+   "def": "Having the qualities of a hero",
+   "ur": "بہادرانہ - غازیانہ - اولوالعزمانہ - رستم صفت - غازی - رجز یہ (شاعری) پر شوکت (زبان) -",
+   "ex": []
+  },
+  {
+   "w": "Heroically",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "جوانمردی سے - عالی ہمتی سے -",
+   "ex": []
+  },
+  {
+   "w": "Heroine",
+   "pron": "he-ro-in",
+   "pos": "n.",
+   "def": "Heroic woman, goddess",
+   "ur": "شیر دل عورت - ملکہ افسانہ - دیوی - محبوبہ -",
+   "ex": []
+  },
+  {
+   "w": "Heroism",
+   "pron": "he-ro-izm",
+   "pos": "n.",
+   "def": "Heroic conduct",
+   "ur": "شجاعانہ کردار - بہادری - دلیری - جرأت -",
+   "ex": []
+  },
+  {
+   "w": "Heroize",
+   "pron": "he-ro-īz",
+   "pos": "v.t. & i.",
+   "def": "Make a hero of",
+   "ur": "غازی بنانا - سورما بنانا - ناٹک میں میر ناٹک کا کردار ادا کرنا - ہیرو بننا یا بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Heron",
+   "pron": "her-n",
+   "pos": "n.",
+   "def": "Long-legged wading bird",
+   "ur": "بگلا - بوتیمار -",
+   "ex": []
+  },
+  {
+   "w": "Herpes",
+   "pron": "her-pez",
+   "pos": "n.",
+   "def": "Skin disease",
+   "ur": "تبخالہ - کھجلی - گنج - خارش - داد -",
+   "ex": []
+  },
+  {
+   "w": "Herpetology",
+   "pron": "hər-pi-tol-ə-ji",
+   "pos": "n.",
+   "def": "Study of reptiles",
+   "ur": "حشرات الارض کا علم - حشراتیات -",
+   "ex": []
+  },
+  {
+   "w": "Herr",
+   "pron": "her",
+   "pos": "n.",
+   "def": "German equivalent of Mr.",
+   "ur": "جناب - حضرت - صاحب -",
+   "ex": []
+  },
+  {
+   "w": "Herring",
+   "pron": "her-ing",
+   "pos": "n.",
+   "def": "North Atlantic fish",
+   "ur": "ایک قسم کی چھوٹی مچھلی جو بڑی تعداد میں کنارے آ جاتی ہے - لہر دار باریک جھبہ - لہر دار ترتیب -",
+   "ex": []
+  },
+  {
+   "w": "Hers",
+   "pron": "hers",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دیکھو Her",
+   "ex": []
+  },
+  {
+   "w": "Herself",
+   "pron": "her-self",
+   "pos": "pron.",
+   "def": "Emphatic form of she",
+   "ur": "اپنے تئیں - آپ - خود اس عورت نے -",
+   "ex": []
+  },
+  {
+   "w": "Hesitant",
+   "pron": "hez-i-tənt",
+   "pos": "adj.",
+   "def": "Irresolute",
+   "ur": "شش و پنج کرنے والا - ہچکچانے والا - غیر مستقل مزاج - کمزور ارادے کا انسان -",
+   "ex": []
+  },
+  {
+   "w": "Hesitance, hesitancy",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تامل - تردد - شش و پنج -",
+   "ex": []
+  },
+  {
+   "w": "Hesitate",
+   "pron": "hez-i-tāt",
+   "pos": "v.i.",
+   "def": "Show indecision",
+   "ur": "پس و پیش کرنا - تامل کرنا - ہچکچانا -",
+   "ex": []
+  },
+  {
+   "w": "Hesitation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تامل - توقف -",
+   "ex": []
+  },
+  {
+   "w": "Hesitative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "کمزور ارادے کا - ہچکچانے والا - غیر مستقل -",
+   "ex": []
+  },
+  {
+   "w": "Hetero",
+   "pron": "het-ər-ō",
+   "pos": "prefix.",
+   "def": "Other, different",
+   "ur": "سابقہ بمعنی دوسرا - مختلف -",
+   "ex": []
+  },
+  {
+   "w": "Heteroclite",
+   "pron": "het-ərō-klit",
+   "pos": "adj. & n.",
+   "def": "Irregular",
+   "ur": "بے قاعدہ - خلاف دستور (قواعد) جس کی گردان بے قاعدہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Heterodox",
+   "pron": "het-ərō-doks",
+   "pos": "n.",
+   "def": "Person not orthodox",
+   "ur": "خلاف دین - خلاف شرع - آزاد خیال - غیر مقلد -",
+   "ex": []
+  },
+  {
+   "w": "Heterodoxy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کفر - الحاد - اعتزال - آزاد خیال - بدعت -",
+   "ex": []
+  },
+  {
+   "w": "Heterogeneous",
+   "pron": "het-əro-ji-ni-əs",
+   "pos": "adj.",
+   "def": "Diverse in character",
+   "ur": "غیر جنس - مخالف جنس - نا موافق اجزا یا غیر جنس چیزوں کا بنا ہوا - غیر متجانس -",
+   "ex": []
+  },
+  {
+   "w": "Hew",
+   "pron": "hū",
+   "pos": "v.t. & i.",
+   "def": "Chop, cut",
+   "ur": "کاٹنا - تراشنا - پھاڑنا - ٹکڑے ٹکڑے کرنا - پے در پے وار کرنا - لگاتار ضرب لگانا - زخمی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Hewer",
+   "pron": "hū-ər",
+   "pos": "n.",
+   "def": "Man who cuts coal from seam",
+   "ur": "لکڑی کاٹنے والا - کان میں کوئلہ کھودنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Hewers of wood and drawers of water",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "محنت کرنے والے - مزدور -",
+   "ex": []
+  },
+  {
+   "w": "Hexa",
+   "pron": "heks-ə",
+   "pos": "prefix.",
+   "def": "In combination, six",
+   "ur": "سابقہ جوڑ میں بمعنی شش - چھ -",
+   "ex": []
+  },
+  {
+   "w": "Hexagon",
+   "pron": "heks-ə-gon",
+   "pos": "n.",
+   "def": "A thing of six sides",
+   "ur": "چھ کونیا - شش پہلو -",
+   "ex": []
+  },
+  {
+   "w": "Hexameter",
+   "pron": "heks-ə-meter",
+   "pos": "n.",
+   "def": "Line of six metrical feet",
+   "ur": "چھ رکن کے وزن کا شعر -",
+   "ex": []
+  },
+  {
+   "w": "Hexangular",
+   "pron": "heks-ang-lər",
+   "pos": "adj.",
+   "def": "Of six angles",
+   "ur": "شش زاویہ - مسدسی -",
+   "ex": []
+  },
+  {
+   "w": "Hexapod",
+   "pron": "heks-ə-pod",
+   "pos": "n.",
+   "def": "Insect of six feet",
+   "ur": "چھ پیروں کا کیڑا -",
+   "ex": []
+  },
+  {
+   "w": "Hey",
+   "pron": "hā",
+   "pos": "interj.",
+   "def": "Calling attention",
+   "ur": "اجی دیکھنا - دیکھو - ہوت -",
+   "ex": []
+  },
+  {
+   "w": "Hey-day",
+   "pron": "hā-dā",
+   "pos": "interj.",
+   "def": "Expressing joy",
+   "ur": "کیا کہنے ہیں - واہ وا - او ہو - آہاہ -",
+   "ex": []
+  },
+  {
+   "w": "Hey-day",
+   "pron": "hā-dā",
+   "pos": "n.",
+   "def": "Full bloom",
+   "ur": "شباب - بہار - عروج - کمال - ترنگ -",
+   "ex": []
+  },
+  {
+   "w": "Hiatus",
+   "pron": "hi-ə-təs",
+   "pos": "n.",
+   "def": "Break, gap",
+   "ur": "رخنہ - شگاف - ٹوٹی ہوئی کڑی - کسی بیان یا افسانے کی ٹوٹی ہوئی کڑی - نقص - سکہ -",
+   "ex": []
+  },
+  {
+   "w": "Hibernal",
+   "pron": "hi-bər-nəl",
+   "pos": "adj.",
+   "def": "About winter",
+   "ur": "جاڑوں کا - سرما کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Hibernate",
+   "pron": "hi-bər-nāt",
+   "pos": "v.i.",
+   "def": "Spend the winter in torpid state",
+   "ur": "بند جگہ میں بے حس و حرکت موسم سرما گزار دینا - سست پڑا رہنا - بے حس و حرکت پڑے رہنا -",
+   "ex": []
+  },
+  {
+   "w": "Hicough-cup",
+   "pron": "hi-kəf",
+   "pos": "n., v.i. & t.",
+   "def": "Involuntary spasm of respiratory organs",
+   "ur": "ہچکی - ہچکی آنا - ہچکی لے کر کہنا -",
+   "ex": []
+  },
+  {
+   "w": "Hid, Hidden",
+   "pron": "hid",
+   "pos": "v.",
+   "def": "",
+   "ur": "دیکھو Hide",
+   "ex": []
+  },
+  {
+   "w": "Hidalgo",
+   "pron": "hi-dal-gō",
+   "pos": "n.",
+   "def": "Spanish gentleman",
+   "ur": "ہسپانیہ کا خوش رویہ مرد -",
+   "ex": []
+  },
+  {
+   "w": "Hide",
+   "pron": "hīd",
+   "pos": "n. & v.t.",
+   "def": "Animal's skin, flog",
+   "ur": "کھال - چمڑا - پوست - کاٹی ہوئی کھال - انسان کی کھال (بول چال) کوڑے مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Hide",
+   "pron": "hīd",
+   "pos": "v.t. & i.",
+   "def": "Keep a thing from view",
+   "ur": "چھپانا - مخفی کرنا - اوجھل ہونا - پوشیدہ کرنا یا ہونا - راز داری کرنا - کسی بات کو ظاہر نہ ہونے دینا -",
+   "ex": []
+  },
+  {
+   "w": "Hide-bound",
+   "pron": "hīd-bownd",
+   "pos": "adj.",
+   "def": "Of cattle with skin clinging close",
+   "ur": "لاغر - چمٹی ہوئی کھال - وہ جانور جس کی کھال کمی غذا کی وجہ سے گوشت سے چمٹ جائے - تنگ نظر - تنگ خیال -",
+   "ex": []
+  },
+  {
+   "w": "Hideous",
+   "pron": "hid-i-əs",
+   "pos": "adj.",
+   "def": "Repulsive",
+   "ur": "ڈراؤنا - بھیانک - مہیب - وحشت انگیز - برا - کریہہ - کھناؤنا - مکروہ - غلیظ -",
+   "ex": []
+  },
+  {
+   "w": "Hideousness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کھناؤنا پن - ہیبت ناکی -",
+   "ex": []
+  },
+  {
+   "w": "Hiding",
+   "pron": "hīd-ing",
+   "pos": "n.",
+   "def": "Thrashing",
+   "ur": "بید یا چابک کی مار -",
+   "ex": []
+  },
+  {
+   "w": "Hiding",
+   "pron": "hīd-ing",
+   "pos": "n.",
+   "def": "Place of concealment",
+   "ur": "پوشیدگی - چھپنے کی جگہ -",
+   "ex": []
+  },
+  {
+   "w": "Hie",
+   "pron": "hi",
+   "pos": "v.i.",
+   "def": "Go quickly",
+   "ur": "جلدی کرنا - جلد چلنا - دوڑ کر جانا - جلد پہنچنا -",
+   "ex": []
+  },
+  {
+   "w": "Hierarch",
+   "pron": "hi-ər-ark",
+   "pos": "n.",
+   "def": "Chief priest",
+   "ur": "مرشد - پیر - گرو - بڑا مذہبی پیشوا - بڑا پادری - اسقف -",
+   "ex": []
+  },
+  {
+   "w": "Hierarchy",
+   "pron": "hi-ər-arki",
+   "pos": "n.",
+   "def": "Priestly government",
+   "ur": "پیری - پیشوائی - مذہبی حکومت - کلیسائی راج - فرشتوں کا سلسلہ مدارج - پادریوں کا نظام - کلیسا کا نظام و مراتب -",
+   "ex": []
+  },
+  {
+   "w": "Hierarchism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "حکومت الٰہیہ - مذہبی حکومت کا اصول -",
+   "ex": []
+  },
+  {
+   "w": "Hiero",
+   "pron": "hi-ər-ō",
+   "pos": "prefix.",
+   "def": "Sacred, priestly",
+   "ur": "سابقہ بہ معنی پاک - مقدس -",
+   "ex": []
+  },
+  {
+   "w": "Hieroglyph",
+   "pron": "hi-ər-o-glif",
+   "pos": "n.",
+   "def": "Figure of an object standing for a word",
+   "ur": "علاماتی زبان - نقشی یا تصویری زبان - ایسی زبان جس میں کسی چیز کی شکل الفاظ کا کام دیتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Hieroglyphic",
+   "pron": "hi-ər-o-glif-ik",
+   "pos": "adj.",
+   "def": "Symbolical",
+   "ur": "تصویری تحریر کا - تصویری - علاماتی - قدیم مصری -",
+   "ex": []
+  },
+  {
+   "w": "Hierogram",
+   "pron": "hi-ər-o-gram",
+   "pos": "n.",
+   "def": "Sacred writing",
+   "ur": "مقدس کتبہ - مقدس تحریر - نقش یا علامت رمز -",
+   "ex": []
+  },
+  {
+   "w": "Higgle",
+   "pron": "hig-l",
+   "pos": "v.i.",
+   "def": "Dispute about price",
+   "ur": "قیمت اور بھاؤ میں تکرار کرنا - بھاؤ تاؤ کرنا - بھاؤ چکانا - حجت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Higgledy-piggledy",
+   "pron": "hig-l-di-pig-l-di",
+   "pos": "adv., adj. & n.",
+   "def": "Utter confusion",
+   "ur": "گڈ مڈ - درہم برہم - الٹا سیدھا - ابتر - گڑ بڑ کا کام -",
+   "ex": []
+  },
+  {
+   "w": "High",
+   "pron": "hī",
+   "pos": "adj., n. & adv.",
+   "def": "Situated far above ground",
+   "ur": "بلند - اونچا - لمبا - عالی - عمدہ - قوی - عظیم - مشکل - دشوار - دقیق - شدید - گراں - مغرور - متکبر - مدمغ - اعلیٰ درجہ کا - برتر - کسی قدر اترا ہوا گوشت - انتہا پسند - صدر - اعلیٰ - بلندی پر - بہت اونچا - تیز آواز میں - شدت کے ساتھ -",
+   "ex": []
+  },
+  {
+   "w": "High and dry",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "واقعات کی رو سے محفوظ - جھکڑے بکھیڑے سے پاک -",
+   "ex": []
+  },
+  {
+   "w": "High and mighty",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مغرور - خود پسند - خود بین -",
+   "ex": []
+  },
+  {
+   "w": "High-brow",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عوام کو حقارت سے دیکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "High life",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "امیرانہ ٹھاٹھ -",
+   "ex": []
+  },
+  {
+   "w": "High-strung",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جلد مشتعل ہونے والا -",
+   "ex": []
+  },
+  {
+   "w": "High tea",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چائے جس کے ساتھ گوشت بھی ہو -",
+   "ex": []
+  },
+  {
+   "w": "High-water mark",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جوار یا مد کے پانی کی انتہائی بلندی -",
+   "ex": []
+  },
+  {
+   "w": "High words",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تو تو میں میں - سخت کلامی -",
+   "ex": []
+  },
+  {
+   "w": "Play high",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بڑا پتہ ڈالنا - بڑی رقم کی شرط لگا کر کھیلنا -",
+   "ex": []
+  },
+  {
+   "w": "Highly",
+   "pron": "hī-li",
+   "pos": "adv.",
+   "def": "In a high degree",
+   "ur": "بڑے پیمانہ پر - بہت اچھی طرح - اعلیٰ طرز کا -",
+   "ex": []
+  },
+  {
+   "w": "Highness",
+   "pron": "hī-nes",
+   "pos": "n.",
+   "def": "Title of various princes",
+   "ur": "جناب عالی - حضور والا - حضور پر نور - بعض شہزادوں اور ہند کے والیان ریاست کا خطاب - اعلیٰ حضرت - مہاراج -",
    "ex": []
   }
  ],
