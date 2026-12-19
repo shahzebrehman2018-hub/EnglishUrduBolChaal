@@ -1,5 +1,5 @@
 {
- "version": 354,
+ "version": 355,
  "sections": [
   {
    "id": "asbaq",
@@ -660659,6 +660659,1246 @@
    "pos": "v.i. & t.",
    "def": "Make continuous murmuring sound",
    "ur": "گنگنانا - بھنبھنانا - منہ میں گانا - غنغنانا - چرخے کا چوں چوں کرنا - کھنکھارنا - (بول چال) حرکت پیدا کرنا - چہل پہل ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Human",
+   "pron": "hū-mən",
+   "pos": "adj.",
+   "def": "Belonging to man",
+   "ur": "انسان کا - انسانی - بشری - انسان جس میں انسانیت ہو - بھلا آدمی - بشر - آدم زاد -",
+   "ex": []
+  },
+  {
+   "w": "Humane",
+   "pron": "hū-mān",
+   "pos": "adj.",
+   "def": "Compassionate",
+   "ur": "ملائم - نرم دل - حلیم - ہمدرد - شفیق - تہذیب اور شائستگی سکھانے والے (علوم) -",
+   "ex": []
+  },
+  {
+   "w": "Humanely",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "انسانیت سے - درد مندی سے - رحم دلی سے -",
+   "ex": []
+  },
+  {
+   "w": "Humanism",
+   "pron": "hū-mən-izm",
+   "pos": "n.",
+   "def": "Devotion to human interests",
+   "ur": "انسانی محبت - انسان دوستی - حقوق انسانی کی حمایت - مذہب انسانیت جس کا پیرو خدا کا قائل نہیں ہوتا اور صرف انسانی فلاح و بہبود کو مقصد حیات سمجھتا ہے - علم و ادب کا مطالعہ -",
+   "ex": []
+  },
+  {
+   "w": "Humanist",
+   "pron": "hū-mən-ist",
+   "pos": "n.",
+   "def": "Student of human affairs",
+   "ur": "انسانی فطرت اور زندگی کا مطالعہ کرنے والا - روما اور یونان کے علم و ادب کا ماہر -",
+   "ex": []
+  },
+  {
+   "w": "Humanitarian",
+   "pron": "hū-mən-i-ta-riən",
+   "pos": "n. & adj.",
+   "def": "One who professes humanism",
+   "ur": "مذہب انسانیت کا پیرو - انسان دوست - انسان دوستی کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Humanitarianism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انسان دوستی - مذہب انسانیت -",
+   "ex": []
+  },
+  {
+   "w": "Humanity",
+   "pron": "hū-mən-i-ti",
+   "pos": "n.",
+   "def": "Human race",
+   "ur": "نسل انسانی - بشریت - بشری خصائل - انسانی ہمدردی - یہ عقیدہ کہ انسان کی خدمت ہی ذریعۂ نجات ہے -",
+   "ex": []
+  },
+  {
+   "w": "Humanize",
+   "pron": "hū-mən-īz",
+   "pos": "v.t. & i.",
+   "def": "Make, become, humane",
+   "ur": "آدمی بنانا - انسانیت کا جامہ پہنانا - انسانوں اور قوموں کو انسانی صفات سے متصف کرنا - رحم دل بننا اور بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Humankind",
+   "pron": "hū-mən-kin",
+   "pos": "n.",
+   "def": "Mankind",
+   "ur": "آدم زاد - بنی آدم - نوع انسانی -",
+   "ex": []
+  },
+  {
+   "w": "Humanly",
+   "pron": "hū-mən-li",
+   "pos": "adv.",
+   "def": "By human means",
+   "ur": "بقدر طاقت بشری - تاحد امکان - انسانوں کی طرح - انسانی ذرائع سے - انسانی جذبات اور احساسات کے ساتھ -",
+   "ex": []
+  },
+  {
+   "w": "Humble",
+   "pron": "hum-bl",
+   "pos": "adj. & v.t.",
+   "def": "Of modest pretensions",
+   "ur": "فروتن - خاکسار - منکسر مزاج - متحمل مزاج - اپنے آپ کو کم سمجھنا - خاکساری کرنا - ذلیل کرنا - نیچا دکھانا -",
+   "ex": []
+  },
+  {
+   "w": "Humbleness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عاجزی - انکساری -",
+   "ex": []
+  },
+  {
+   "w": "Humbly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "نیاز مندانہ - عاجزانہ - خاکساری سے -",
+   "ex": []
+  },
+  {
+   "w": "Humble-bee",
+   "pron": "hum-bl-be",
+   "pos": "n.",
+   "def": "Bumble-bee",
+   "ur": "زنبور - بھونرا -",
+   "ex": []
+  },
+  {
+   "w": "Humbug",
+   "pron": "hum-bug",
+   "pos": "n., v.t. & i.",
+   "def": "Fraud",
+   "ur": "فریب - جھوٹ - مکر - مکار - فریب دینا - دھوکا دینا - ریا کاری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Humdrum",
+   "pron": "hum-drum",
+   "pos": "adj., n. & v.i.",
+   "def": "Commonplace, dull",
+   "ur": "اکتا دینے والا - بے لطف - بے کیف - بے لطفی - بے رنگی - ایش پا افتادہ طریقہ اختیار کرنا - بے لطفی سے زندگی بسر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Humid",
+   "pron": "hu-mid",
+   "pos": "adj.",
+   "def": "Damp",
+   "ur": "تر - گیلا - مرطوب - سیلا ہوا - نمناک -",
+   "ex": []
+  },
+  {
+   "w": "Humidity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نمی - ہوا میں رطوبت - رطوبت -",
+   "ex": []
+  },
+  {
+   "w": "Humiliate",
+   "pron": "hu-mil-i-at",
+   "pos": "v.t.",
+   "def": "Lower the dignity",
+   "ur": "ذلیل کرنا - خفیف کرنا - خود داری کو صدمہ پہنچانا - غرور توڑنا - نیچا دکھانا -",
+   "ex": []
+  },
+  {
+   "w": "Humiliating",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ذلت آمیز - شرمناک -",
+   "ex": []
+  },
+  {
+   "w": "Humiliation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تذلیل - اہانت - ذلت -",
+   "ex": []
+  },
+  {
+   "w": "Humility",
+   "pron": "hu-mil-i-ti",
+   "pos": "n.",
+   "def": "Meekness",
+   "ur": "انکسار - فروتنی - عاجزی - برا حال -",
+   "ex": []
+  },
+  {
+   "w": "Humming",
+   "pron": "hum-ing",
+   "pos": "adj.",
+   "def": "Murmuring",
+   "ur": "گنگناتا ہوا - (بول چال) زور کا زناٹے کا ہاتھ -",
+   "ex": []
+  },
+  {
+   "w": "Hummock",
+   "pron": "hum-ək",
+   "pos": "n.",
+   "def": "Hillock",
+   "ur": "ٹیلا - ٹبہ - پہاڑی - ٹیکرا - برف میں ابھرا ہوا ٹیلہ -",
+   "ex": []
+  },
+  {
+   "w": "Humoral",
+   "pron": "hū-mə-ral",
+   "pos": "adj.",
+   "def": "Of bodily humours",
+   "ur": "خلطوں کا - انسانی جسم کے اخلاط کا -",
+   "ex": []
+  },
+  {
+   "w": "Humorist",
+   "pron": "hū-mər-ist",
+   "pos": "n.",
+   "def": "Humorous talker, writer, actor",
+   "ur": "ظریف - خوش طبع - خوش مزاج - بذلہ سنج - لطیفہ گو - ظرافت نگار -",
+   "ex": []
+  },
+  {
+   "w": "Humorous",
+   "pron": "hū-mər-əs",
+   "pos": "adj.",
+   "def": "Full of humour",
+   "ur": "خوش طبع - ظریفانہ -",
+   "ex": []
+  },
+  {
+   "w": "Humorousness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خوش طبعی - ظرافت نگاری -",
+   "ex": []
+  },
+  {
+   "w": "Humour",
+   "pron": "hū-mər",
+   "pos": "n.",
+   "def": "State of mind",
+   "ur": "جسم انسانی کی چار خلطیں - خون - بلغم - صفرا - سودا - خوش طبعی - ظرافت - مزاج - خیال - لہر - موج - رغبت - رجحان - ذوق ظرافت -",
+   "ex": []
+  },
+  {
+   "w": "Humourless",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ذوق ظرافت سے عاری - افسردہ دل - بے ذوق - روکھا - پھیکا -",
+   "ex": []
+  },
+  {
+   "w": "Humour",
+   "pron": "hū-mər",
+   "pos": "v.t.",
+   "def": "Gratify",
+   "ur": "خاطر کرنا - خوش کرنا - طبیعت کا لحاظ کرنا - دلجوئی کرنا - پاس کرنا - عنایت کرنا - مہربانی کرنا - نباہنا -",
+   "ex": []
+  },
+  {
+   "w": "Humoursome",
+   "pron": "hū-mər-səm",
+   "pos": "adj.",
+   "def": "Capricious",
+   "ur": "متلون مزاج - زود رنج - چڑ چڑا -",
+   "ex": []
+  },
+  {
+   "w": "Hump",
+   "pron": "hump",
+   "pos": "n. & v.t.",
+   "def": "Deformity",
+   "ur": "کب - کوز - کبڑا پن - کبڑا بنانا - افسردہ کرنا - صدمہ پہنچانا - تکلیف دینا -",
+   "ex": []
+  },
+  {
+   "w": "Humpback",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "خمیدہ پشت - کبڑا -",
+   "ex": []
+  },
+  {
+   "w": "Humped",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "خمیدہ پشت - کوز پشت -",
+   "ex": []
+  },
+  {
+   "w": "Humpy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جس میں بہت سے کوہان یا ٹیلے ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Humpty dumpty",
+   "pron": "hum-ti-dum-ti",
+   "pos": "n.",
+   "def": "Short dumpy person",
+   "ur": "پستہ قد موٹا آدمی - اتنا بھاری کہ گرنے کے بعد اٹھ نہ سکے -",
+   "ex": []
+  },
+  {
+   "w": "Hun",
+   "pron": "hun",
+   "pos": "n.",
+   "def": "One of the Asiatic nomad race",
+   "ur": "ہن - ایشیا کی ایک وحشی خانہ بدوش قوم جس نے پانچویں صدی میں یورپ پر حملہ کیا تھا - حقارت کی طور پر آسٹریا، جرمنی اور پروشیا کے لوگوں کو ہن کہتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Hunch",
+   "pron": "hunsh",
+   "pos": "v.t.",
+   "def": "Bend, thrust out",
+   "ur": "کب یا کوہان نکالنا - کوز پشت بنانا - کہنی مارنا - کہنی سے دھکیلنا -",
+   "ex": []
+  },
+  {
+   "w": "Hunch",
+   "pron": "hunsh",
+   "pos": "n.",
+   "def": "Hump",
+   "ur": "موٹا ٹکڑا - کب - کوہان -",
+   "ex": []
+  },
+  {
+   "w": "Hunchy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جس میں بہت سے ابھار ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Hundred",
+   "pron": "hun-d-rəd",
+   "pos": "n. & adj.",
+   "def": "Ten times ten",
+   "ur": "سو - سیکڑہ - صد - سو کی رقم یا تعداد - بہت سے -",
+   "ex": []
+  },
+  {
+   "w": "One in a hundred",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہزاروں میں ایک - سو میں ایک -",
+   "ex": []
+  },
+  {
+   "w": "Hundredfold",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سو گنا -",
+   "ex": []
+  },
+  {
+   "w": "Hunger",
+   "pron": "hun-gər",
+   "pos": "n.",
+   "def": "Uneasy sensation",
+   "ur": "بھوک - اشتہا - گرسنگی - شدید خواہش - آرزو - اشتیاق -",
+   "ex": []
+  },
+  {
+   "w": "Hunger",
+   "pron": "hun-gər",
+   "pos": "v.i. & t.",
+   "def": "Have craving for",
+   "ur": "بھوک لگنا - بھوکا ہونا - خواہش ہونا - فاقے کرانا - بھوکوں مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Hungry",
+   "pron": "hun-gəri",
+   "pos": "adj.",
+   "def": "Feeling hunger",
+   "ur": "بھوکا - گرسنہ - مشتاق - تمنائی - حریص - طامع - لالچی - بنجر - کلر (زمین) -",
+   "ex": []
+  },
+  {
+   "w": "Hungrily",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "للچائی ہوئی نظروں سے - بھوکوں کی طرح -",
+   "ex": []
+  },
+  {
+   "w": "Hungriness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بھوکا ہونا - بنجر کرنا - بھوک کی حالت - بے تابی - بے قراری -",
+   "ex": []
+  },
+  {
+   "w": "Hunks",
+   "pron": "hun-gks",
+   "pos": "n.",
+   "def": "Miser",
+   "ur": "خسیس - بخیل - کنجوس -",
+   "ex": []
+  },
+  {
+   "w": "Hunt",
+   "pron": "hunt",
+   "pos": "v.i. & t.",
+   "def": "Pursue wild animals",
+   "ur": "شکار کرنا - صید کرنا - تلاش کرنا - کھوج لگانا - باہر نکال دینا - بھگا دینا - شکار کی تلاش کرنا - رگیدنا - تعاقب کرنا - پیچھا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Hunt",
+   "pron": "hunt",
+   "pos": "n.",
+   "def": "Hunting",
+   "ur": "شکار - صید - تعاقب - تلاش - شکاریوں کا گروہ - شکار کا علاقہ - شکار گہ - شکاری کتوں کا منڈا -",
+   "ex": []
+  },
+  {
+   "w": "Hunter",
+   "pron": "hunt-ər",
+   "pos": "n.",
+   "def": "One who hunts",
+   "ur": "شکاری - صیاد - تعاقب کرنے والا - پیچھا کرنے والا - شکاری گھوڑا یا ہاتھی - شکاری کتا - شکاری گھوڑی -",
+   "ex": []
+  },
+  {
+   "w": "Hunting",
+   "pron": "hunt-ing",
+   "pos": "n.",
+   "def": "Pursuing wild animals",
+   "ur": "شکار - تعاقب - تلاش -",
+   "ex": []
+  },
+  {
+   "w": "Huntsman",
+   "pron": "hunts-mən",
+   "pos": "n.",
+   "def": "Man in charge of hounds",
+   "ur": "شکاری کتوں کا نگران - شکاری -",
+   "ex": []
+  },
+  {
+   "w": "Hurdle",
+   "pron": "hur-dl",
+   "pos": "n. & v.t.",
+   "def": "Temporary wooden frame to be jumped over",
+   "ur": "ٹٹی - جنگلا - گھوڑ دوڑ کی ٹٹی - چوکھٹا جس میں باغیوں کو جکڑ کر قتل گاہ میں گھسیٹتے ہوئے لے جاتے تھے - ٹٹی پھاندنا -",
+   "ex": []
+  },
+  {
+   "w": "Hurdler",
+   "pron": "hur-dlər",
+   "pos": "n.",
+   "def": "One who runs in a hurdle race",
+   "ur": "جنگلا یا ٹٹیاں بنانے والا - ٹٹیوں کی دوڑ میں حصہ لینے والا - ٹٹی کودنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Hurly-burly",
+   "pron": "hur-li-bur-li",
+   "pos": "n.",
+   "def": "Commotion",
+   "ur": "کھلبلی - اڑبڑی - ہاڑ - طوفان بے تمیزی -",
+   "ex": []
+  },
+  {
+   "w": "Hurrah-ay",
+   "pron": "hur-ā",
+   "pos": "Interj., n. & v.t.",
+   "def": "Approbation cry",
+   "ur": "واہ وا - آفریں - شاباش - نعرہ ہائے تحسین و مسرت - نعرے بلند کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Hurricane",
+   "pron": "hur-i-kin",
+   "pos": "n.",
+   "def": "Storm with violent wind",
+   "ur": "طوفانی آندھی - ہوا کا تیز جھکڑ - طوفان باد و باراں - طوفان -",
+   "ex": []
+  },
+  {
+   "w": "Hurry",
+   "pron": "hur-i",
+   "pos": "n.",
+   "def": "Undue haste",
+   "ur": "جلد بازی - کہاہلی - بے تابی -",
+   "ex": []
+  },
+  {
+   "w": "Hurry",
+   "pron": "hur-i",
+   "pos": "v.t. & i.",
+   "def": "Carry or drive a person with undue haste",
+   "ur": "جلدی کرنا - گھبرا دینا - کسی شخص کو جلد لے جانا - کوئی کام عجلت سے کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Hurriedly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "گھبراہٹ سے - جلدی جلدی - عجلت سے -",
+   "ex": []
+  },
+  {
+   "w": "Hurst",
+   "pron": "hurst",
+   "pos": "n.",
+   "def": "Hillock, sand bank in river or sea",
+   "ur": "ٹیلا - پہاڑی - ریت کا ٹاپو - بلند جھاڑی کا گھنا جنگل - جنگل - صحرا -",
+   "ex": []
+  },
+  {
+   "w": "Hurt",
+   "pron": "hurt",
+   "pos": "n.",
+   "def": "Wound, harm",
+   "ur": "زخم - نقصان - چوٹ - گھاٹا - ضرر - آسیب - حق تلفی - بد سلوکی -",
+   "ex": []
+  },
+  {
+   "w": "Hurtful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "تکلیف دہ - زیاں کار - نقصان دہ - مضر -",
+   "ex": []
+  },
+  {
+   "w": "Hurtless",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بے زیاں - بے ضرر -",
+   "ex": []
+  },
+  {
+   "w": "Hurt",
+   "pron": "hurt",
+   "pos": "v.t. & i.",
+   "def": "Cause injury or damage",
+   "ur": "تکلیف دینا - نقصان پہنچانا - مجروح کرنا - بد سلوکی کرنا - حق تلفی کرنا - جذبات کو ٹھیس لگنا - (بول چال) صدمہ یا مصیبت برداشت کرنا - رنج سہنا -",
+   "ex": []
+  },
+  {
+   "w": "Hurtle",
+   "pron": "hurt-l",
+   "pos": "v.t., i. & n.",
+   "def": "Hurl swiftly",
+   "ur": "دھکا دینا - تیزی سے پھینکنا - متصادم ہونا - دھم سے گرنا - کھڑکھڑاتے ہوئے چلنا - کھڑکھڑ کی آواز -",
+   "ex": []
+  },
+  {
+   "w": "Husband",
+   "pron": "huz-bənd",
+   "pos": "n.",
+   "def": "Man joined to woman in marriage",
+   "ur": "شوہر - خاوند - زوج - میاں - پی - بالم - ساجن - کفایت شعار - مالک جہاز - کسان - کاشتکار - مزارع -",
+   "ex": []
+  },
+  {
+   "w": "Husband",
+   "pron": "huz-bənd",
+   "pos": "v.t.",
+   "def": "Manage thriftily",
+   "ur": "کفایت شعاری سے چلانا - احتیاط کرنا - کھیتی باڑی کرنا - شوہر تلاش کرنا - شادی کرنا - بیاہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Husbandman",
+   "pron": "huz-bənd-mən",
+   "pos": "n.",
+   "def": "Farmer",
+   "ur": "کسان - کاشتکار -",
+   "ex": []
+  },
+  {
+   "w": "Husbandry",
+   "pron": "huz-bənd-ri",
+   "pos": "n.",
+   "def": "Careful management",
+   "ur": "خانہ داری - کفایت شعارانہ انتظام - کھیتی باڑی - زراعت -",
+   "ex": []
+  },
+  {
+   "w": "Hush",
+   "pron": "hush",
+   "pos": "interj., v.t. & i.",
+   "def": "Silence",
+   "ur": "خاموش - منہ بند کرنا - خاموش کرنا - چپ ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Hush money",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "منہ بھرائی - چپ رکھنے کے لیے رشوت -",
+   "ex": []
+  },
+  {
+   "w": "Hush up",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "معاملہ کو رفع دفع کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Husk",
+   "pron": "husk",
+   "pos": "n. & v.t.",
+   "def": "Dry outer covering",
+   "ur": "چھلکا - بھوسی - پوست - چھال - چھلکا اتارنا - بھوسی صاف کرنا - مقشر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Husky",
+   "pron": "husk-i",
+   "pos": "adj.",
+   "def": "Full of husk",
+   "ur": "چھلکے دار - بھوسی والا - چھلکے کی طرح خشک - روکھا سوکھا - کھردرا - بھرائی ہوئی (آواز) -",
+   "ex": []
+  },
+  {
+   "w": "Huskiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "آواز کا بھرائی ہوئی ہونا - آواز کا روکھا پن -",
+   "ex": []
+  },
+  {
+   "w": "Husky",
+   "pron": "husk-i",
+   "pos": "n.",
+   "def": "Eskimo dog",
+   "ur": "اسکیمو قوم کا کتا - اسکیمو نسل کا آدمی - اسکیمو زبان -",
+   "ex": []
+  },
+  {
+   "w": "Hussar",
+   "pron": "hoo-zar",
+   "pos": "n.",
+   "def": "Soldier of light cavalry regiment",
+   "ur": "ولایتی رسالہ کا سپاہی - پندرہویں صدی کے ملک ہنگری کا سوار جو ہلکے اسلحہ سے مسلح ہوتا تھا -",
+   "ex": []
+  },
+  {
+   "w": "Hussy",
+   "pron": "huz-i",
+   "pos": "n.",
+   "def": "Woman of worthless character",
+   "ur": "قطامہ - قحبہ - آوارہ - شوخ چنچل لڑکی -",
+   "ex": []
+  },
+  {
+   "w": "Hustings",
+   "pron": "hus-tingz",
+   "pos": "n.",
+   "def": "Platform from which candidates for parliament were nominated before 1872 AD.",
+   "ur": "وہ چبوترہ جہاں 1872ء تک پارلیمنٹ کے اراکین نامزد کیے جاتے تھے - انتخابی کاروائی -",
+   "ex": []
+  },
+  {
+   "w": "Hustle",
+   "pron": "hus-l",
+   "pos": "v.t., i. & n.",
+   "def": "Push roughly",
+   "ur": "دھکیلنا - زور سے دھکا دینا - دھکا کھانا - دھکم دھکا کرکے آگے بڑھنا - کسی سے زبردستی کوئی کام کرانا - عجلت - بڑبڑی -",
+   "ex": []
+  },
+  {
+   "w": "Hut",
+   "pron": "hut",
+   "pos": "n., v.t. & i.",
+   "def": "Small house of rude construction",
+   "ur": "جھونپڑا - کٹیا - بودا مکان - لکڑی کا عارضی مکان جو فوجیوں کے لیے بنایا جاتا ہے - فوج کو جھونپڑوں میں ٹھہرانا - پڑاؤ ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Hutch",
+   "pron": "huch",
+   "pos": "n.",
+   "def": "Box-like pen for rabbits",
+   "ur": "صندوق - پنجرہ - ڈربا - ٹھیلا -",
+   "ex": []
+  },
+  {
+   "w": "Huzza",
+   "pron": "hooz-ā",
+   "pos": "interj., n., v.t. & i.",
+   "def": "Hurrah",
+   "ur": "دیکھو Hurrah",
+   "ex": []
+  },
+  {
+   "w": "Hyacinth",
+   "pron": "hi-ə-sinth",
+   "pos": "n.",
+   "def": "A kind of bulbous plant with bell-shaped flowers",
+   "ur": "سنبل کے قسم کے پودے - سنبل کے پھولوں کا رنگ - ایک قسم کا قیمتی پتھر -",
+   "ex": []
+  },
+  {
+   "w": "Hyades",
+   "pron": "hi-ə-dez",
+   "pos": "",
+   "def": "Group of stars",
+   "ur": "خوشۂ عنقود - ستاروں کا جھمکا جو عقد ثریا کے قریب ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Hyaena",
+   "pron": "hi-ē-nā",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Hyena",
+   "ex": []
+  },
+  {
+   "w": "Hyaline",
+   "pron": "hi-ə-lin",
+   "pos": "adj. & n.",
+   "def": "Glass-like",
+   "ur": "زجاجی - بلور نما - شیشے کا سا - بلورین - آئینۂ فلک - آئینۂ بحر -",
+   "ex": []
+  },
+  {
+   "w": "Hybrid",
+   "pron": "hi-brid",
+   "pos": "n. & adj.",
+   "def": "Person of mixed nationality",
+   "ur": "دونسلا - دوغلا - دونسلا انسان، جانور یا آدمی - مختلف عناصر والی چیز -",
+   "ex": []
+  },
+  {
+   "w": "Hybridize",
+   "pron": "hi-brid-iz",
+   "pos": "v.t. & i.",
+   "def": "Subject to cross-breeding",
+   "ur": "دونسلوں کو ملانا - دوغلی نسل پیدا کرنا - پودوں اور جانوروں سے اس طرح نئی نسل نکالنا - قلم لگانا - پیوند لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Hydra",
+   "pron": "hi-dra",
+   "pos": "n.",
+   "def": "Snake of a hundred heads which grew again when cut off",
+   "ur": "ایک اساطیری سو سر والا سانپ - وہ برائی جس کی بیخ کنی نہ ہو سکے - ناقابل استعمال شر - آسمان کا ایک برج -",
+   "ex": []
+  },
+  {
+   "w": "Hydrant",
+   "pron": "hi-drənt",
+   "pos": "n.",
+   "def": "Pipe with nozzle",
+   "ur": "پانی کا نل جس میں ربڑ کی نالی لگائی جا سکے -",
+   "ex": []
+  },
+  {
+   "w": "Hydrate",
+   "pron": "hi-drət",
+   "pos": "n. & v.t.",
+   "def": "Compound of water with another element",
+   "ur": "مرکب جس میں پانی اور کوئی دوسرا عنصر ہو - پانی ملانا -",
+   "ex": []
+  },
+  {
+   "w": "Hydraulic",
+   "pron": "hi-drawlik",
+   "pos": "adj.",
+   "def": "Of water conveyed through pipes",
+   "ur": "پانی کی طاقت سے چلنے والا - پانی سے سخت ہونے والا - پانی کی حرکت کی قوت -",
+   "ex": []
+  },
+  {
+   "w": "Hydraulics",
+   "pron": "hi-drawliks",
+   "pos": "n.",
+   "def": "Science of conveyance of water through pipes",
+   "ur": "پانی کی قوت کا علم - علم الماء -",
+   "ex": []
+  },
+  {
+   "w": "Hydro",
+   "pron": "hī-drō",
+   "pos": "prefix",
+   "def": "Combination form of water",
+   "ur": "سابقہ - پانی کا - پانی سے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Hydrogen",
+   "pron": "hī-drō-jən",
+   "pos": "n.",
+   "def": "Colourless odourless gas",
+   "ur": "وہ ہوائے لطیف جو پانی کا جز ہے - ہائیڈروجن - بغیر رنگ و بو کی ایک گیس - مائین -",
+   "ex": []
+  },
+  {
+   "w": "Hydrogenate",
+   "pron": "hī-drō-jən-āt",
+   "pos": "v.t.",
+   "def": "Combine with hydrogen",
+   "ur": "ہائیڈروجن سے مرکب کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Hydromel",
+   "pron": "hi-dro-məl",
+   "pos": "n.",
+   "def": "Mixture of honey and water",
+   "ur": "شہد اور پانی - شہد کا شربت -",
+   "ex": []
+  },
+  {
+   "w": "Hydropathic",
+   "pron": "hī-drō-pathik",
+   "pos": "adj. & n.",
+   "def": "Concerned with hydropathy",
+   "ur": "پانی سے - پانی کا علاج - علاج الماء کا (شفا خانہ) -",
+   "ex": []
+  },
+  {
+   "w": "Hydropathy",
+   "pron": "hī-drō-pathi",
+   "pos": "n.",
+   "def": "Medical treatment by water",
+   "ur": "پانی کا علاج - علاج الماء -",
+   "ex": []
+  },
+  {
+   "w": "Hydrophobia",
+   "pron": "hī-drō-fo-bia",
+   "pos": "n.",
+   "def": "Aversion to water",
+   "ur": "پانی سے خوف - ایک مرض جس میں پانی سے ڈر لگتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Hydropic",
+   "pron": "hī-drō-pik",
+   "pos": "adj.",
+   "def": "Dropsical",
+   "ur": "نزول آب کا - استسقائی -",
+   "ex": []
+  },
+  {
+   "w": "Hydropsy",
+   "pron": "hī-drop-si",
+   "pos": "n.",
+   "def": "Dropsy",
+   "ur": "نزول آب - پانی اترنا - جلندر - استسقا -",
+   "ex": []
+  },
+  {
+   "w": "Hyena",
+   "pron": "hi-e-na",
+   "pos": "n.",
+   "def": "Quadruped allied to dog tribe",
+   "ur": "چرخ - لکڑ بگھا - تڑس - دغاباز - لوٹنے والا آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Hygeia",
+   "pron": "hī-ji-ā",
+   "pos": "n.",
+   "def": "Goddess of health",
+   "ur": "صحت و تندرستی کی دیوی - مجسمۂ صحت -",
+   "ex": []
+  },
+  {
+   "w": "Hygiene",
+   "pron": "hī-ji-en",
+   "pos": "n.",
+   "def": "Principles of health",
+   "ur": "اصول صحت - حفظان صحت -",
+   "ex": []
+  },
+  {
+   "w": "Hygienic",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "حفظان صحت کا - مفید صحت -",
+   "ex": []
+  },
+  {
+   "w": "Hygienics",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "علم حفظان صحت -",
+   "ex": []
+  },
+  {
+   "w": "Hygrology",
+   "pron": "hī-gro-lo-ji",
+   "pos": "n.",
+   "def": "Study of humidity",
+   "ur": "رطوبات ہوا اور جسم کا علم -",
+   "ex": []
+  },
+  {
+   "w": "Hygrometer",
+   "pron": "hī-gro-meter",
+   "pos": "n.",
+   "def": "Instrument for measuring humidity of air",
+   "ur": "ہوا میں رطوبت کی پیمائش کا آلہ -",
+   "ex": []
+  },
+  {
+   "w": "Hylozoic",
+   "pron": "hī-lo-zik",
+   "pos": "n.",
+   "def": "One who regards God and matter as identical",
+   "ur": "مادے کو قدیم سمجھنے والا - مادے اور خدا کو ایک ماننے والا -",
+   "ex": []
+  },
+  {
+   "w": "Hymen",
+   "pron": "hi-men",
+   "pos": "n.",
+   "def": "Virginal membrane",
+   "ur": "شادی کا دیوتا - پردۂ بکر - وہ جھلی جو فرج کے اندر باکرہ عورتوں کو ہوتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Hymn",
+   "pron": "him",
+   "pos": "n., v.t. & i.",
+   "def": "Song of praise to God",
+   "ur": "حمد - بھجن - حمد کے گیت گانا -",
+   "ex": []
+  },
+  {
+   "w": "Hymnology",
+   "pron": "him-nə-ləji",
+   "pos": "n.",
+   "def": "Study of hymns",
+   "ur": "علم مناجات - مجموعۂ مناجات - حمد کی نظموں اور گیتوں کا مطالعہ -",
+   "ex": []
+  },
+  {
+   "w": "Hyp",
+   "pron": "hip",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Hip",
+   "ex": []
+  },
+  {
+   "w": "Hyperbaton",
+   "pron": "hī-pər-bə-shn",
+   "pos": "n.",
+   "def": "Inversion of normal order of words",
+   "ur": "ایک صنعت جس میں لفظوں کی ترتیب بدل جاتی ہے - ترتیب معکوس -",
+   "ex": []
+  },
+  {
+   "w": "Hyperbola",
+   "pron": "hī-per-bo-la",
+   "pos": "n.",
+   "def": "Curve produced when cone is cut",
+   "ur": "شکل ہذلولی - قطعۂ ہذلولی - قطعۂ زائد -",
+   "ex": []
+  },
+  {
+   "w": "Hyperbole",
+   "pron": "hī-pər-bo-le",
+   "pos": "n.",
+   "def": "Exaggerated statement",
+   "ur": "مبالغہ - حد سے زائد تعریف -",
+   "ex": []
+  },
+  {
+   "w": "Hyperbolist",
+   "pron": "hī-per-bo-list",
+   "pos": "n.",
+   "def": "One who indulges in exaggeration",
+   "ur": "اغراق سے کام لینے والا - مدحیہ شاعر جو مبالغہ سے کام لے",
+   "ex": []
+  },
+  {
+   "w": "Hyperborean",
+   "pron": "hī-pər-bor-yen",
+   "pos": "adj. & n.",
+   "def": "Inhabitant of extreme north",
+   "ur": "انتہائی شمال کا باشندہ - سخت سرد -",
+   "ex": []
+  },
+  {
+   "w": "Hypercritical",
+   "pron": "hī-pər-kri-ti-kal",
+   "pos": "adj.",
+   "def": "Too critical",
+   "ur": "سختی سے تنقید کرنے والا - سخت نکتہ چیں - خوردہ گیر -",
+   "ex": []
+  },
+  {
+   "w": "Hyphen",
+   "pron": "hī-fən",
+   "pos": "n. & v.t.",
+   "def": "Sign used to join two words",
+   "ur": "نشان الحاق (-)",
+   "ex": []
+  },
+  {
+   "w": "Hypno",
+   "pron": "hip-no",
+   "pos": "prefix",
+   "def": "Combination form of sleep",
+   "ur": "سابقہ خواب - خوابی - نیند کا -",
+   "ex": []
+  },
+  {
+   "w": "Hypnosis",
+   "pron": "hip-no-sis",
+   "pos": "n.",
+   "def": "Artificially produced sleep",
+   "ur": "مصنوعی طریقوں سے لائی ہوئی نیند - وہ نومی حالت جو عمل توجہ سے پیدا کی جاتی ہے - نوم توجہ کی حالت -",
+   "ex": []
+  },
+  {
+   "w": "Hypnotic",
+   "pron": "hip-no-tik",
+   "pos": "adj.",
+   "def": "Of hypnotism",
+   "ur": "نومی - نیند لانے والی - نوم توجہ کی حالت میں -",
+   "ex": []
+  },
+  {
+   "w": "Hypnotism",
+   "pron": "hip-no-tizm",
+   "pos": "n.",
+   "def": "State resembling deep sleep",
+   "ur": "توجہ سے نیند لانے کا عمل - عمل توجہ - اثر پذیر حالت نوم - علم نومیات -",
+   "ex": []
+  },
+  {
+   "w": "Hypnotize",
+   "pron": "hip-no-tīz",
+   "pos": "v.t.",
+   "def": "Produce sleep by suggestion",
+   "ur": "نوم توجہ پیدا کرنا - عمل توجہ سے اثر پذیر حالت نوم پیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Hypochondria",
+   "pron": "hīpo-kon-dri-a",
+   "pos": "n.",
+   "def": "Morbid depression",
+   "ur": "پستی جو خیالات فاسدہ یا خرابی صحت سے پیدا ہو - مراق کی حالت -",
+   "ex": []
+  },
+  {
+   "w": "Hypochondriac",
+   "pron": "hipo-kon-dri-ək",
+   "pos": "adj. & n.",
+   "def": "Affected by hypochondria",
+   "ur": "مراق - مراق میں مبتلا - جنونی -",
+   "ex": []
+  },
+  {
+   "w": "Hypocrisy",
+   "pron": "hī-pok-ri-si",
+   "pos": "n.",
+   "def": "Pretence",
+   "ur": "فریب - مکر - ریا - حیلہ سازی -",
+   "ex": []
+  },
+  {
+   "w": "Hypocritical",
+   "pron": "hīpo-kri-ti-kəl",
+   "pos": "adj.",
+   "def": "Dissembling",
+   "ur": "ریا کارانہ - مکارانہ - پر فریب -",
+   "ex": []
+  },
+  {
+   "w": "Hypostasis",
+   "pron": "hīp-os-tə-sis",
+   "pos": "n.",
+   "def": "Excess of blood",
+   "ur": "جوہر - شخصیت مسیح - ذات مسیح - جسم میں خون کی زیادتی -",
+   "ex": []
+  },
+  {
+   "w": "Hypotenuse",
+   "pron": "hīpo-ten-us",
+   "pos": "n.",
+   "def": "Side opposite to right angle of triangle",
+   "ur": "وتر - مثلث قائم الزاویہ کا وتر -",
+   "ex": []
+  },
+  {
+   "w": "Hypothecate",
+   "pron": "hīpo-thi-kāt",
+   "pos": "v.t.",
+   "def": "Pledge",
+   "ur": "مکفول کرنا - گرو رکھنا - رہن کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Hypothesis",
+   "pron": "hī-poth-i-sis",
+   "pos": "n.",
+   "def": "Supposition",
+   "ur": "قیاس - مفروضہ نظریہ - مفروضہ -",
+   "ex": []
+  },
+  {
+   "w": "Hypothesize",
+   "pron": "hī-poth-i-sīz",
+   "pos": "v.t.",
+   "def": "Frame a hypothesis",
+   "ur": "نظریہ قائم کرنا - مفروضہ قائم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Hyrax",
+   "pron": "hi-raks",
+   "pos": "n.",
+   "def": "A small rabbit",
+   "ur": "چھوٹا جنگلی یا پہاڑی خرگوش - شمالی افریقہ کا بجو -",
+   "ex": []
+  },
+  {
+   "w": "Hyssop",
+   "pron": "his-əp",
+   "pos": "n.",
+   "def": "Bushy aromatic herb",
+   "ur": "جھوٹا خوشبودار پودا - پودا جس کی پتیاں اور شاخیں یہودیوں کے مذہبی رسوم میں کام آتی ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Hysteria",
+   "pron": "his-te-ri-ā",
+   "pos": "n.",
+   "def": "Functional disturbance of nervous system",
+   "ur": "اختناق الرحم - ہسٹیریا - ہسٹیریا کے دورے - اعصابی تناؤ -",
+   "ex": []
+  },
+  {
+   "w": "Hysteric",
+   "pron": "his-te-rik",
+   "pos": "adj. & n.",
+   "def": "Hysterical fits, affected by hysteria",
+   "ur": "باؤ گولے کی مریضہ - ہسٹیریائی - ہسٹیریا سے متاثر -",
+   "ex": []
+  },
+  {
+   "w": "Hysterics",
+   "pron": "his-te-riks",
+   "pos": "n.",
+   "def": "Fits",
+   "ur": "شدت جذبات - غشی اور بے ہوشی کے دورے - ہسٹیریا کے دورے -",
+   "ex": []
+  },
+  {
+   "w": "Hythe",
+   "pron": "hidh",
+   "pos": "n.",
+   "def": "Harbour",
+   "ur": "بندرگاہ -",
+   "ex": []
+  },
+  {
+   "w": "I",
+   "pron": "ī",
+   "pos": "n.",
+   "def": "Ninth letter of the English alphabet",
+   "ur": "انگریزی حروف تہجی کا نواں حرف - رومن عدد ایک کے برابر -",
+   "ex": []
+  },
+  {
+   "w": "I",
+   "pron": "ī",
+   "pos": "pron. & n.",
+   "def": "Subjective case of first person, ego",
+   "ur": "میں - من - انا - ذات - نفس - بعض الفاظ کی جمع بنانے میں بطور لاحقہ استعمال ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Iambic",
+   "pron": "i-am-bik",
+   "pos": "adj. & n.",
+   "def": "Of iambuses",
+   "ur": "انگریزی نظموں کی ایک بحر جس میں ایک رکن چھوٹا اور دوسرا بڑا ہوتا ہے - ایسی نظم جس کا پہلا جز غیر تاکیدی ہو اور دوسرا تاکیدی -",
+   "ex": []
+  },
+  {
+   "w": "Iberian",
+   "pron": "ī-bē-ri-ən",
+   "pos": "adj. & n.",
+   "def": "Of ancient Iberia",
+   "ur": "ہسپانیہ اور پرتگال کے جزیرہ نما کا قدیم نام - ایبریا کی زبان اور باشندہ -",
+   "ex": []
+  },
+  {
+   "w": "Ibex",
+   "pron": "ī-beks",
+   "pos": "n.",
+   "def": "Wild goat of Alps and Apennines",
+   "ur": "کوہ الپس اور اپنائن کا بکرا -",
+   "ex": []
+  },
+  {
+   "w": "Ibis",
+   "pron": "ī-bis",
+   "pos": "n.",
+   "def": "Stork-like bird of Egypt",
+   "ur": "ایک قسم کا پرندہ مصر میں جس کا احترام کیا جاتا تھا -",
+   "ex": []
+  },
+  {
+   "w": "Ice",
+   "pron": "īs",
+   "pos": "n.",
+   "def": "Frozen water",
+   "ur": "برف - جمائی ہوئی برف - قدرتی برف - یخ بستہ - آئس کریم - ملائی کی برف - قلفی -",
+   "ex": []
+  },
+  {
+   "w": "Ice",
+   "pron": "īs",
+   "pos": "v.t. & i.",
+   "def": "Freeze, cover with ice",
+   "ur": "برف ہو جانا - جمنا - برف جمانا - برف سے ڈھک دینا - کیک پر چینی جمانا - شکر کی تہہ جمانا -",
    "ex": []
   }
  ],
