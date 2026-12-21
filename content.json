@@ -1,5 +1,5 @@
 {
- "version": 367,
+ "version": 368,
  "sections": [
   {
    "id": "asbaq",
@@ -671235,6 +671235,1166 @@
    "pos": "adj.",
    "def": "Not compact",
    "ur": "جو ٹھوس نہ ہو - ڈھیلا - ناپیوسته - وہ اسلوب بیان جس میں جدت اور ربط نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Incomparable",
+   "pron": "in-kom-pər-əbl",
+   "pos": "adj.",
+   "def": "Matchless",
+   "ur": "بے نظیر - بے مثل - لاثانی - عدیم المثال - بہترین -",
+   "ex": []
+  },
+  {
+   "w": "Incompatible",
+   "pron": "in-kəm-pat-ibl",
+   "pos": "adj.",
+   "def": "Inconsistent",
+   "ur": "متضاد - خلاف - ناموافق - بے جوڑ -",
+   "ex": []
+  },
+  {
+   "w": "Incompetent",
+   "pron": "in-kom-pi-tənt",
+   "pos": "adj.",
+   "def": "Not qualified",
+   "ur": "نا اہل - ناقابل - بے مقدور - غیر مجاز -",
+   "ex": []
+  },
+  {
+   "w": "Incompetence-cy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے مقدوری - ناقابلیت - نااہلی -",
+   "ex": []
+  },
+  {
+   "w": "Incomplete",
+   "pron": "in-kəm-plet",
+   "pos": "adj.",
+   "def": "Not complete",
+   "ur": "نامکمل - ناتمام - ادھورا - ناقص -",
+   "ex": []
+  },
+  {
+   "w": "Incompleteness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کمی - ادھوراپن - نقص - ناتمامی -",
+   "ex": []
+  },
+  {
+   "w": "Incomprehensible",
+   "pron": "in-kom-pri-hens-ibl",
+   "pos": "adj.",
+   "def": "That cannot be understood",
+   "ur": "ناقابل فہم - بعید از قیاس - خارج از فہم و قیاس - سمجھ سے بالاتر -",
+   "ex": []
+  },
+  {
+   "w": "Incomprehension",
+   "pron": "in-kom-pri-hen-shən",
+   "pos": "n.",
+   "def": "Failure to understand",
+   "ur": "نا فہمی - فہم کا قصور -",
+   "ex": []
+  },
+  {
+   "w": "Incompressible",
+   "pron": "in-kəm-press-i-bl",
+   "pos": "adj.",
+   "def": "That cannot be compressed",
+   "ur": "جو دب نہ سکے - جو دبایا نہ جا سکے - جو مختصر نہ ہو سکے - کڑا - سخت -",
+   "ex": []
+  },
+  {
+   "w": "Incomputable",
+   "pron": "in-kəm-put-əbl",
+   "pos": "adj.",
+   "def": "That cannot be computed",
+   "ur": "بے اندازہ - بے حساب - جس کا حساب یا شمار نہ ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Inconceivable",
+   "pron": "in-kən-siv-əbl",
+   "pos": "adj.",
+   "def": "That cannot be imagined",
+   "ur": "سمجھ یا تخیل سے باہر - ناقابل تصور - بعید از فہم و ادراک - (بول چال) - عجیب و غریب -",
+   "ex": []
+  },
+  {
+   "w": "Inconclusive",
+   "pron": "in-kən-kloos-iv",
+   "pos": "adj.",
+   "def": "Not decisive",
+   "ur": "غیر فیصلہ کن - ناتمام - ناقص - نامکمل -",
+   "ex": []
+  },
+  {
+   "w": "Incondensable",
+   "pron": "in-kən-dens-əbl",
+   "pos": "adj.",
+   "def": "That cannot be condensed",
+   "ur": "جو جم نہ سکے - جو بستہ نہ ہو سکے - جو مائع کی شکل میں نہ آسکے - ناقابل انعقاد -",
+   "ex": []
+  },
+  {
+   "w": "Inconformity",
+   "pron": "in-kən-ferm-i-ti",
+   "pos": "n.",
+   "def": "Dissimilarity",
+   "ur": "عدم مطابقت - غیر مناسبت - کلیسائے انگلستان کی عدم پیروی -",
+   "ex": []
+  },
+  {
+   "w": "Incongruous",
+   "pron": "in-kong-groo-əs",
+   "pos": "adj.",
+   "def": "Out of place",
+   "ur": "بے موقع - بے محل - غیر مطابق - ناموافق -",
+   "ex": []
+  },
+  {
+   "w": "Incongruity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے میل ہونا - بے جوڑ ہونا - ناموزونیت - نامطابقت -",
+   "ex": []
+  },
+  {
+   "w": "Inconsequent",
+   "pron": "in-kon-si-kwent",
+   "pos": "adj.",
+   "def": "Disconnected",
+   "ur": "بے ترتیب - بے ربط - بے سلسلہ - قدرتی تسلسل کے خلاف - جس میں منطقی ترتیب نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Inconsequence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عدم ترتیب - عدم تسلسل - بے ربطی - بے سروپائی -",
+   "ex": []
+  },
+  {
+   "w": "Inconsequential",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بے تکا - غیر منطقی - بے ربط - بلا دلیل -",
+   "ex": []
+  },
+  {
+   "w": "Inconsiderable",
+   "pron": "in-kən-sid-ər-əbl",
+   "pos": "adj.",
+   "def": "Not worth considering",
+   "ur": "ناقابل لحاظ - ناقابل غور - تھوڑا - خفیف - ادنیٰ - چھوٹا -",
+   "ex": []
+  },
+  {
+   "w": "Inconsiderate",
+   "pron": "in-kən-sid-er-āt",
+   "pos": "adj.",
+   "def": "Thoughtless",
+   "ur": "دوسروں کے جذبات کا لحاظ نہ کرنے والا - لاابالی - بے پروا - ناعاقبت اندیش -",
+   "ex": []
+  },
+  {
+   "w": "Inconsideration",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تغافل - بے فکری - بے اعتنائی -",
+   "ex": []
+  },
+  {
+   "w": "Inconsistent",
+   "pron": "in-kən-sist-ənt",
+   "pos": "adj.",
+   "def": "Incompatible",
+   "ur": "مخالف - متضاد - غیر مطابق - اپنے اصولوں کے خلاف - سابقہ طرز عمل کے خلاف - بے ربط - بے اصول -",
+   "ex": []
+  },
+  {
+   "w": "Inconsistency",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تضاد - تناقض -",
+   "ex": []
+  },
+  {
+   "w": "Inconsolable",
+   "pron": "in-kən-sol-əbl",
+   "pos": "adj.",
+   "def": "That cannot be consoled",
+   "ur": "غمگین - آزردہ - ناقابل تسکین - غم زدہ -",
+   "ex": []
+  },
+  {
+   "w": "Inconspicuous",
+   "pron": "in-kən-spik-u-əs",
+   "pos": "adj.",
+   "def": "Not remarkable",
+   "ur": "غیر معروف - غیر ممتاز - معمولی - پوشیدہ - چھپا ہوا - مخفی - جو نمایاں نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Inconstant",
+   "pron": "in-kon-stənt",
+   "pos": "adj.",
+   "def": "Fickle",
+   "ur": "متلون مزاج - گھڑی میں کچھ گھڑی میں کچھ - غیر مستقل - بے وفا - غیر وضع دار - تغیر پذیر - بے قاعدہ - بے اصول -",
+   "ex": []
+  },
+  {
+   "w": "Inconstancy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عدم استقلال - بے وفائی - متلون مزاجی -",
+   "ex": []
+  },
+  {
+   "w": "Inconsumable",
+   "pron": "in-kən-sūm-əbl",
+   "pos": "adj.",
+   "def": "That cannot be consumed by fire",
+   "ur": "جس کو آگ نہ جلا سکے - جو ہضم نہ ہو سکے - جو استعمال کے قابل نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Incontestible",
+   "pron": "in-kən-test-i-bl",
+   "pos": "adj.",
+   "def": "That cannot be disputed",
+   "ur": "مسلمہ - تسلیم شدہ - ناقابل تردید - لا کلام - جس کے لیے دلائل و براہین کی ضرورت نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Incontinent",
+   "pron": "in-kən-ti-nənt",
+   "pos": "adj.",
+   "def": "Wanting in self-restraint",
+   "ur": "نفس پرست - بے لگام - بے عصمت - شہوت پرست - عیاش - بدکار - جو ضبط نہ کر سکے -",
+   "ex": []
+  },
+  {
+   "w": "Incontrovertible",
+   "pron": "in-kon-trə-vərt-i-bl",
+   "pos": "adj.",
+   "def": "Not to be disputed",
+   "ur": "مسلم - صریح - ناقابل تردید - تسلیم شدہ - بلا شبہ - بلا اختلاف -",
+   "ex": []
+  },
+  {
+   "w": "Inconvenience",
+   "pron": "in-kən-vin-yəns",
+   "pos": "n. & v.t.",
+   "def": "Want of ease and personal requirement",
+   "ur": "دقت - تکلیف - حرج - زحمت - تکلیف دینا - آرام میں خلل ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Inconvenient",
+   "pron": "in-kən-vin-yənt",
+   "pos": "adj.",
+   "def": "Unfavourable to comfort",
+   "ur": "تکلیف دہ - بے آرام و آسائش - آرام و سکون کے خلاف - ناموافق - نامناسب -",
+   "ex": []
+  },
+  {
+   "w": "Inconvertible",
+   "pron": "in-kən-vərt-i-bl",
+   "pos": "adj.",
+   "def": "Not changeable",
+   "ur": "ناقابل تبادلہ (سکہ) - غیر متبادل -",
+   "ex": []
+  },
+  {
+   "w": "Inconvincible",
+   "pron": "in-kən-vin-si-bl",
+   "pos": "adj.",
+   "def": "Not to be convinced",
+   "ur": "جس کو قائل نہ کیا جا سکے - جو قائل نہ ہو - جو نہ مانے -",
+   "ex": []
+  },
+  {
+   "w": "Incorporate",
+   "pron": "in-kor-pər-āt",
+   "pos": "adj.",
+   "def": "Formed into a corporation",
+   "ur": "مشترکہ - متحدہ - ملا ہوا - ادارہ کا - انجمن کا - بے جسم - غیر مادی -",
+   "ex": []
+  },
+  {
+   "w": "Incorporate",
+   "pron": "in-kor-pər-āt",
+   "pos": "v.t.",
+   "def": "Unite, combine",
+   "ur": "یکجا کرنا - ملانا - اکٹھا کرنا - شامل کرنا - مختلف اجزا کو ملا کر ایک چیز بنانا - متحدہ جماعت قائم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Incorporation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شمولیت - اتحاد - ہیئت اجتماعی - تشکیل -",
+   "ex": []
+  },
+  {
+   "w": "Incorporeal",
+   "pron": "in-kor-por-i-əl",
+   "pos": "adj.",
+   "def": "Not composed of matter",
+   "ur": "غیر مادی - غیر جسمانی -",
+   "ex": []
+  },
+  {
+   "w": "Incorrect",
+   "pron": "in-kər-əkt",
+   "pos": "adj.",
+   "def": "Faulty",
+   "ur": "غلط - غیر صحیح - خلاف واقعہ - جھوٹ - ناجائز - ناقص -",
+   "ex": []
+  },
+  {
+   "w": "Incorrigible",
+   "pron": "in-kər-i-gi-bl",
+   "pos": "adj.",
+   "def": "Incurably bad",
+   "ur": "جو اصلاح پذیر نہ ہو - جس کی اصلاح ناممکن ہو -",
+   "ex": []
+  },
+  {
+   "w": "Incorruptible",
+   "pron": "in-kər-upt-i-bl",
+   "pos": "adj.",
+   "def": "That cannot be corrupted",
+   "ur": "خراب نہ ہونے والا - لازوال - غیر فانی - جسے رشوت نہ دی جا سکے - دیانت دار - بے لوث - کھرا - جس پر بری صحبت کا اثر نہ ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Incorruption",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تدین - لازوال ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Increase",
+   "pron": "in-krēs",
+   "pos": "v.i. & t.",
+   "def": "Become greater",
+   "ur": "بڑھنا - افزوں ہونا - زیادہ ہونا - اضافہ کرنا - ایزاد کرنا - ترقی دینا - ترقی کرنا - نسل بڑھنا -",
+   "ex": []
+  },
+  {
+   "w": "Increase",
+   "pron": "in-krēs",
+   "pos": "n.",
+   "def": "Growth, enlargement",
+   "ur": "اضافہ - بیشی - بڑا ہو جانا - ترقی - کمال - افزائش نسل - چاند کا چڑھاؤ - تعداد میں اضافہ -",
+   "ex": []
+  },
+  {
+   "w": "Incredible",
+   "pron": "in-krēd-i-bl",
+   "pos": "adj.",
+   "def": "Unbelievable",
+   "ur": "ناقابل یقین - خارج از قیاس - غیر معتبر -",
+   "ex": []
+  },
+  {
+   "w": "Incredulous",
+   "pron": "in-krəd-ū-ləs",
+   "pos": "adj.",
+   "def": "Unbelieving",
+   "ur": "یقین نہ کرنے والا - غیر معتقد - بے عقیدہ - منکر -",
+   "ex": []
+  },
+  {
+   "w": "Incredulity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ایمان نہ لانا - یقین نہ کرنا - بے اعتباری - بے اعتقادی -",
+   "ex": []
+  },
+  {
+   "w": "Increment",
+   "pron": "in-kre-mənt",
+   "pos": "n.",
+   "def": "Increase",
+   "ur": "زیادتی - ترقی - آمدنی یا تنخواہ میں اضافہ - بیشی -",
+   "ex": []
+  },
+  {
+   "w": "Incriminate",
+   "pron": "in-kre-min-āt",
+   "pos": "v.t.",
+   "def": "Charge with crime",
+   "ur": "الزام لگانا - ملزم ٹھہرانا - الزام میں ماخوذ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Incriminatory",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ملزم قرار دینے والی - اتہامی - الزامی -",
+   "ex": []
+  },
+  {
+   "w": "Incubate",
+   "pron": "ing-ku-bāt",
+   "pos": "v.t. & i.",
+   "def": "Hatch eggs",
+   "ur": "انڈے سینا - انڈوں سے بچے نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Incubation",
+   "pron": "ing-ku-bā-shən",
+   "pos": "n.",
+   "def": "Hatching, development phase of germs",
+   "ur": "انڈوں سے بچے نکلنا یا نکالنا - جراثیم کی نمو قبل علامت مرض -",
+   "ex": []
+  },
+  {
+   "w": "Artificial incubation",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مشین سے بچے نکالنا - مصنوعی حرارت سے بچے نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Incubator",
+   "pron": "ing-ku-bā-tər",
+   "pos": "n.",
+   "def": "Apparatus for hatching",
+   "ur": "بچے نکالنے کا آلہ - بچہ کشی -",
+   "ex": []
+  },
+  {
+   "w": "Incubus",
+   "pron": "ing-ku-bəs",
+   "pos": "n.",
+   "def": "Nightmare, evil spirit",
+   "ur": "ڈراؤنے خواب - کابوس - خبیث روح جو سونے والوں کو پریشان کرتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Inculcate",
+   "pron": "in-kul-kāt",
+   "pos": "v.t.",
+   "def": "Impress",
+   "ur": "دل نشین کرنا - ذہن نشین کرنا - سمجھانا - کسی بات کی تاکید کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Inculcation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نصیحت - دل نشین کرنا - فہمائش - تعلیم -",
+   "ex": []
+  },
+  {
+   "w": "Inculpable",
+   "pron": "in-kulp-əbl",
+   "pos": "adj.",
+   "def": "Innocent",
+   "ur": "بے گناہ - بے قصور - بے تقصیر -",
+   "ex": []
+  },
+  {
+   "w": "Inculpate",
+   "pron": "in-kul-pat",
+   "pos": "v.t.",
+   "def": "Accuse",
+   "ur": "تہمت لگانا - الزام لگانا - بدنام کرنا - ملزم قرار دینا -",
+   "ex": []
+  },
+  {
+   "w": "Incumbency",
+   "pron": "in-kum-bən-si",
+   "pos": "n.",
+   "def": "Office, tenure",
+   "ur": "عہدہ - اسامی - تسلط - قبضہ - پادری کا حلقہ -",
+   "ex": []
+  },
+  {
+   "w": "Incumbent",
+   "pron": "in-kum-bənt",
+   "pos": "n.",
+   "def": "Holder of office",
+   "ur": "عہدہ دار - مذہبی عہدہ دار - پادری -",
+   "ex": []
+  },
+  {
+   "w": "Incumbent",
+   "pron": "in-kum-bənt",
+   "pos": "adj.",
+   "def": "Pressing",
+   "ur": "سر پر رکھا ہوا - ادائے فرض کا - واجب - لازم - لابد -",
+   "ex": []
+  },
+  {
+   "w": "Incur",
+   "pron": "in-kūr",
+   "pos": "v.t.",
+   "def": "Bring on oneself",
+   "ur": "اپنے اوپر لینا - ذمہ داری قبول کرنا - سزاوار ہونا - اپنے آپ کو خطرے میں ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Incurable",
+   "pron": "in-kūr-əbl",
+   "pos": "adj.",
+   "def": "That cannot be cured",
+   "ur": "لاعلاج - بیمار جس کا مرض لاعلاج ہو - جو اچھا نہ ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Incurious",
+   "pron": "in-ku-ri-əs",
+   "pos": "adj.",
+   "def": "Not interested",
+   "ur": "بے پرواہ - بے التفات - بے شوق - جس میں تجسس اور تحقیق کا مادہ نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Incursion",
+   "pron": "in-kur-shən",
+   "pos": "n.",
+   "def": "Sudden attack",
+   "ur": "چڑھائی - آنت - یلغار - حملہ - دھاوا -",
+   "ex": []
+  },
+  {
+   "w": "Incursive",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "حملہ آور کا - حملے کا - حملہ کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Indebted",
+   "pron": "in-det-id",
+   "pos": "adj.",
+   "def": "Owing money",
+   "ur": "مقروض - قرض دار - دین دار - احسان مند - مشکور - ممنون - مرہون -",
+   "ex": []
+  },
+  {
+   "w": "Indebtedness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "قرض داری - احسان مندی - ممنونیت -",
+   "ex": []
+  },
+  {
+   "w": "Indecent",
+   "pron": "in-de-sənt",
+   "pos": "adj.",
+   "def": "Obscene",
+   "ur": "بے شرم - بے حیا - سوقیانہ - نازیبا - فحش - نامناسب - ناشائستہ -",
+   "ex": []
+  },
+  {
+   "w": "Indecency",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "آوارگی - بدلحاظی - بے شرمی - بے حیائی -",
+   "ex": []
+  },
+  {
+   "w": "Indeciduous",
+   "pron": "in-di-sed-u-əs",
+   "pos": "adj.",
+   "def": "Not deciduous",
+   "ur": "سدا بہار - بارہ ماسی - بے خزاں - جس کے پتے نہ گرتے ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Indecipherable",
+   "pron": "in-di-si-fər-əbl",
+   "pos": "adj.",
+   "def": "That cannot be deciphered",
+   "ur": "جو پڑھا نہ جا سکے - لایُحل - (پرانی تحریر - کتبہ وغیرہ) -",
+   "ex": []
+  },
+  {
+   "w": "Indecision",
+   "pron": "in-di-si-zhən",
+   "pos": "n.",
+   "def": "Hesitation",
+   "ur": "تذبذب - پس و پیش - ہچکچاہٹ - جھجک -",
+   "ex": []
+  },
+  {
+   "w": "Indecisive",
+   "pron": "in-di-sī-siv",
+   "pos": "adj.",
+   "def": "Undecided",
+   "ur": "غیر فیصل شدہ - گومگو - مذبذب - غیر فیصلہ کن - پس و پیش میں -",
+   "ex": []
+  },
+  {
+   "w": "Indeclinable",
+   "pron": "in-di-klin-əbl",
+   "pos": "adj.",
+   "def": "Having no inflexions",
+   "ur": "ناقابل گردان - غیر صرفی - جس کی گردان نہ ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Indecomposable",
+   "pron": "in-de-kəm-poz-əbl",
+   "pos": "adj.",
+   "def": "That cannot be decomposed",
+   "ur": "جس کے ٹکڑے نہ ہو سکیں - ناقابل تجزیہ - ناقابل تحلیل - لایتجزّیٰ - نہ ٹوٹنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Indecorous",
+   "pron": "in-de-ko-rəs",
+   "pos": "adj.",
+   "def": "In bad taste",
+   "ur": "ناشائستہ - نازیبا - بد تمیز - بد تہذیب - ناسزا - بد مزاق - سوقیانہ - بیہودہ -",
+   "ex": []
+  },
+  {
+   "w": "Indecorum",
+   "pron": "in-de-ko-rəm",
+   "pos": "n.",
+   "def": "Improper proceeding",
+   "ur": "ناشائستگی - بے سلیقگی - بد مزاقی -",
+   "ex": []
+  },
+  {
+   "w": "Indeed",
+   "pron": "in-dēd",
+   "pos": "adv.",
+   "def": "In truth",
+   "ur": "یقیناً - فی الحقیقت - در اصل - تحقیقاً - لا کلام - فی الواقع - ہاں - البتہ - ضرور - بلا شک - ٹھیک - واقعی - جی ہاں اور کیا -",
+   "ex": []
+  },
+  {
+   "w": "Indefatigable",
+   "pron": "in-de-fat-ig-əbl",
+   "pos": "adj.",
+   "def": "That cannot be tired out",
+   "ur": "نہ تھکنے والا - ان تھک - قوی - مستقل - بے حد سرگرم -",
+   "ex": []
+  },
+  {
+   "w": "Indefeasible",
+   "pron": "in-di-fēs-i-bl",
+   "pos": "adj.",
+   "def": "That cannot be forfeited",
+   "ur": "لازوال - ناقابل منسوخی - جو رد یا منسوخ نہ کیا جا سکے - پکا - مستحکم -",
+   "ex": []
+  },
+  {
+   "w": "Indefensible",
+   "pron": "in-di-fens-i-bl",
+   "pos": "adj.",
+   "def": "Admitting of no defence",
+   "ur": "جس کا بچاؤ نہ کیا جا سکے - ناقابل مدافعت - جس کی حفاظت ناممکن ہو -",
+   "ex": []
+  },
+  {
+   "w": "Indefinable",
+   "pron": "in-di-fin-əbl",
+   "pos": "adj.",
+   "def": "That cannot be defined",
+   "ur": "جس کی تعریف نہ ہو سکے - جس کا تعین نہ ہو سکے - غیر متعین -",
+   "ex": []
+  },
+  {
+   "w": "Indefinite",
+   "pron": "in-di-fin-it",
+   "pos": "adj.",
+   "def": "Vague, undefined",
+   "ur": "غیر مقرر - غیر معین - مبہم - غیر واضح - لامحدود - بے انتہا - وہ فعل جو زمان و مکان سے محدود نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Indelible",
+   "pron": "in-del-əbl",
+   "pos": "adj.",
+   "def": "That cannot be blotted out",
+   "ur": "انمٹ - نہ مٹنے والا - لازوال - پکا - راسخ -",
+   "ex": []
+  },
+  {
+   "w": "Indelicate",
+   "pron": "in-del-i-kit",
+   "pos": "adj.",
+   "def": "Unrefined",
+   "ur": "ناشائستہ - غیر مہذب - بد نما - بیہودہ - بے حجابانہ - بے شرمانہ -",
+   "ex": []
+  },
+  {
+   "w": "Indemnify",
+   "pron": "in-dem-ni-fī",
+   "pos": "v.t.",
+   "def": "Protect, secure",
+   "ur": "نقصان کی ضمانت دینا - نقصان کی تلافی کرنا - نقصان سے محفوظ کر دینا - ہرجانہ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Indemnity",
+   "pron": "in-dem-ni-ti",
+   "pos": "n.",
+   "def": "Security against damage",
+   "ur": "نقصان کی ضمانت - دلجمعی - حفاظت - قانونی ذمہ داری سے بریت - تاوان - زر تاوان - ہرجانہ -",
+   "ex": []
+  },
+  {
+   "w": "Indemonstrable",
+   "pron": "in-dem-ən-strəbl",
+   "pos": "adj.",
+   "def": "That cannot be proved",
+   "ur": "ناقابل ثبوت - جس کا ثابت کرنا محال ہو -",
+   "ex": []
+  },
+  {
+   "w": "Indent",
+   "pron": "in-dent",
+   "pos": "v.t. & i.",
+   "def": "Make tooth-like notches",
+   "ur": "دندانے بنانا - گہری شگاف ڈالنا - دستاویز کا مثنیٰ تیار کرنا - مال کی فرمائش بذریعہ تحریر کرنا - تحریر پہلی سطر کا حاشیہ چھوڑ کر شروع کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Indent",
+   "pron": "in-dent",
+   "pos": "n.",
+   "def": "Order for goods",
+   "ur": "دندانہ - خط - شگاف - اشیائے مطلوبہ - فرمائشی سامان کی فہرست - تجارتی آرڈر - فرمائشی خریداری -",
+   "ex": []
+  },
+  {
+   "w": "Indentation",
+   "pron": "in-dent-ā-shən",
+   "pos": "n.",
+   "def": "Cut, notch",
+   "ur": "دندانے - شکستہ ساحل - گہرے شگاف -",
+   "ex": []
+  },
+  {
+   "w": "Indenture",
+   "pron": "in-dent-ur",
+   "pos": "n. & v.t.",
+   "def": "Indented document",
+   "ur": "اقرار نامہ - عہد نامہ - مثنیٰ دار دستاویز - ساحل کے گہرے شگاف - قول و قرار کرنا - تجارتی معاملہ بذریعہ تحریر طے کرنا - شرائط لکھوانا -",
+   "ex": []
+  },
+  {
+   "w": "Independence-cy",
+   "pron": "in-di-pend-əns",
+   "pos": "n.",
+   "def": "Being independent",
+   "ur": "آزادی - خود مختاری - خود سری - بے پروائی - بے نیازی - بے تعلقی - استغنا - مستقل ذاتی آمدنی - آزاد حکومت - خود مختار ریاست -",
+   "ex": []
+  },
+  {
+   "w": "Independent",
+   "pron": "in-di-pend-ənt",
+   "pos": "adj.",
+   "def": "Efficient, self-ruling",
+   "ur": "آزاد - خود مختار - خودسر - فارغ البال - مستغنی - آسودہ - مستقل ذاتی آمدنی رکھنے والا - (سیاست) وہ شخص جس کا تعلق کسی سیاسی جماعت سے نہ ہو - آزاد رکن -",
+   "ex": []
+  },
+  {
+   "w": "Indescribable",
+   "pron": "in-di-scrīb-əbl",
+   "pos": "adj.",
+   "def": "Vague, indefinite, sublime",
+   "ur": "ناقابل بیان - مبہم - عجیب و غریب - بے حد - عظیم - حسین -",
+   "ex": []
+  },
+  {
+   "w": "Indestructible",
+   "pron": "in-di-strukt-i-bl",
+   "pos": "adj.",
+   "def": "That cannot be destroyed",
+   "ur": "لازوال - غیر فانی - جسے فنا یا زوال نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Indeterminable",
+   "pron": "in-di-tər-min-əbl",
+   "pos": "adj.",
+   "def": "That cannot be ascertained",
+   "ur": "بلا تعین - نامعلوم - غیر معین - بے انتہا - ناقابل دریافت - ناقابل ثبوت - ناقابل انفصال -",
+   "ex": []
+  },
+  {
+   "w": "Indetermination",
+   "pron": "in-di-tərm-inā-shən",
+   "pos": "n.",
+   "def": "Want of determination",
+   "ur": "ابہام - عدم ثبوت - تذبذب - تشنگی - عدم استقلال -",
+   "ex": []
+  },
+  {
+   "w": "Indeterminism",
+   "pron": "in-di-tər-min-izm",
+   "pos": "n.",
+   "def": "Theory that human action is not wholly determined by motives",
+   "ur": "یہ نظریہ کہ افعال انسانی کلی طور پر متعین نہیں ہوتے - عدم تعین کا عقیدہ - قدریت -",
+   "ex": []
+  },
+  {
+   "w": "Index",
+   "pron": "in-deks",
+   "pos": "n. & v.t.",
+   "def": "Pointer showing details",
+   "ur": "انگشت شہادت - نشان - دلیل - علامت - گھڑی کی سوئی - رستہ بتانے کا ہاتھ کا نشان - معیار عمل - اصول عمل - فہرست مضامین - حروف تہجی کے لحاظ سے ترتیب دینا - کتابوں میں فہرست لگانا - (الجبرا) عدد قوت نما -",
+   "ex": []
+  },
+  {
+   "w": "India",
+   "pron": "in-di-ə",
+   "pos": "n.",
+   "def": "Country of South Asia",
+   "ur": "ہند - ہندوستان -",
+   "ex": []
+  },
+  {
+   "w": "Indian",
+   "pron": "in-di-ən",
+   "pos": "adj. & n.",
+   "def": "Native of India",
+   "ur": "ہندوستان کا - ہندوستانی -",
+   "ex": []
+  },
+  {
+   "w": "Indicate",
+   "pron": "in-di-kāt",
+   "pos": "v.t.",
+   "def": "Point out",
+   "ur": "ظاہر کرنا - دلالت کرنا - اشارہ کرنا - علامت بتانا - مجمل طور پر بیان کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Indication",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اظہار - دلیل - نشان - علامت -",
+   "ex": []
+  },
+  {
+   "w": "Indicative",
+   "pron": "in-di-kā-tiv",
+   "pos": "adj.",
+   "def": "Suggestive",
+   "ur": "دکھانے والا - جتانے والا - مظہر - دلالت کرنے والا - (گرامر) بیانیہ -",
+   "ex": []
+  },
+  {
+   "w": "Indicator",
+   "pron": "in-di-kā-tər",
+   "pos": "n.",
+   "def": "Recording instrument",
+   "ur": "بتانے والا - جتانے والا - دکھانے والا - ظاہر کرنے والا - عدد نما - مقدار نما -",
+   "ex": []
+  },
+  {
+   "w": "Indict",
+   "pron": "in-dikt",
+   "pos": "v.t.",
+   "def": "Accuse",
+   "ur": "الزام لگانا - ملزم قرار دینا - متہم کرنا - ماخوذ کرنا - مقدمہ چلانا -",
+   "ex": []
+  },
+  {
+   "w": "Indictable",
+   "pron": "in-dikt-əbl",
+   "pos": "adj.",
+   "def": "Liable to be indicted",
+   "ur": "ماخوذ ہونے کے قابل - ایسا ملزم جو مقدمہ میں ماخوذ ہو - قابل الزام -",
+   "ex": []
+  },
+  {
+   "w": "Indictment",
+   "pron": "in-dikt-mənt",
+   "pos": "n.",
+   "def": "Formal accusation",
+   "ur": "استغاثہ - فرد جرم - چالان - باضابطہ الزام قائم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Indifference",
+   "pron": "in-dif-ər-əns",
+   "pos": "n.",
+   "def": "Absence of interest",
+   "ur": "بے اعتنائی - بے توجہی - غیر جانب داری - بے قدری - نزاعی مسئلوں میں دلچسپی نہ لینا -",
+   "ex": []
+  },
+  {
+   "w": "Indifferent",
+   "pron": "in-dif-ər-ənt",
+   "pos": "adj. & n.",
+   "def": "Having no interest",
+   "ur": "ادنیٰ - ہلکا - غیر اہم - معمولی - بے غرض - بے سروکار - دلچسپی نہ لینے والا - ناقابل اطمینان -",
+   "ex": []
+  },
+  {
+   "w": "Indifferentism",
+   "pron": "in-dif-ər-ənt-izm",
+   "pos": "n.",
+   "def": "Spirit of indifference in religious matters",
+   "ur": "معاملات میں بالخصوص مذہبی معاملات میں لاپرواہی - آزاد روی - آزاد منشی -",
+   "ex": []
+  },
+  {
+   "w": "Indigenous",
+   "pron": "in-dij-in-əs",
+   "pos": "adj.",
+   "def": "Native",
+   "ur": "دیسی - ملکی - دماوری - قدرتی علاقہ رکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Indigent",
+   "pron": "in-di-jənt",
+   "pos": "adj.",
+   "def": "Needy, poor",
+   "ur": "کنگال - مفلس - غریب - نادار - مسکین -",
+   "ex": []
+  },
+  {
+   "w": "Indigence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ناداری - تنگ دستی - افلاس -",
+   "ex": []
+  },
+  {
+   "w": "Indigestible",
+   "pron": "in-di-jest-i-bl",
+   "pos": "adj.",
+   "def": "Not digestible",
+   "ur": "ثقیل - دیر ہضم - بھاری - ناگوار - ناقابل ہضم - جو ذہن نشین نہ ہو سکے - ناقابل برداشت -",
+   "ex": []
+  },
+  {
+   "w": "Indigestion",
+   "pron": "in-di-jest-yən",
+   "pos": "n.",
+   "def": "Difficulty in digesting",
+   "ur": "بد ہضمی - ضعف معدہ - سوئے ہضم - وہ چیز جو ہضم نہ ہوئی ہو -",
+   "ex": []
+  },
+  {
+   "w": "Indignant",
+   "pron": "in-dig-nənt",
+   "pos": "adj.",
+   "def": "Moved by anger and scorn",
+   "ur": "خفا - غضب ناک - نفرت کناں - برہم - طیش میں -",
+   "ex": []
+  },
+  {
+   "w": "Indignation",
+   "pron": "in-dig-nā-shən",
+   "pos": "n.",
+   "def": "Anger excited by injustice",
+   "ur": "غضب - طیش - غصہ - خفگی - سزا - نفرت خیز غصہ -",
+   "ex": []
+  },
+  {
+   "w": "Indignity",
+   "pron": "in-dig-ni-ti",
+   "pos": "n.",
+   "def": "Insult",
+   "ur": "ذلت - بے قدری - ہتک - تحقیر - خفت - سبکی -",
+   "ex": []
+  },
+  {
+   "w": "Indigo",
+   "pron": "in-di-gō",
+   "pos": "n.",
+   "def": "Blue powder from plants",
+   "ur": "پودوں سے نکالا ہوا رنگ - نیل - نیلا رنگ -",
+   "ex": []
+  },
+  {
+   "w": "Indirect",
+   "pron": "in-di-rekt",
+   "pos": "adj.",
+   "def": "Not straight",
+   "ur": "ٹیڑھا - بتوسط - بہ واسطہ - ضمنی - ذیلی -",
+   "ex": []
+  },
+  {
+   "w": "Indirectness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ضمنی ہونا - ذیلی ہونا - چکر - پھیر - واسطہ - توسط -",
+   "ex": []
+  },
+  {
+   "w": "Indiscernible",
+   "pron": "in-dis-sern-əbl",
+   "pos": "adj. & n.",
+   "def": "Thing that cannot be distinguished from others",
+   "ur": "جو ممتاز نہ ہو - جو دوسروں سے الگ نہ کی جا سکے - غیر ممتاز - غیر محسوس - غیر ممیز یا غیر محسوس شے -",
+   "ex": []
+  },
+  {
+   "w": "Indiscerptible",
+   "pron": "in-di-sərp-ti-bl",
+   "pos": "adj.",
+   "def": "Incapable of dissolution of parts",
+   "ur": "ناقابل تحلیل - جس کے اجزا ناقابل تحلیل ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Indiscipline",
+   "pron": "in-dis-i-plin",
+   "pos": "n.",
+   "def": "Want of discipline",
+   "ur": "بد انتظامی - بد نظمی - نظم و ضبط کا فقدان - بے انضباطی -",
+   "ex": []
+  },
+  {
+   "w": "Indiscreet",
+   "pron": "in-dis-kret",
+   "pos": "adj.",
+   "def": "Injudicious",
+   "ur": "غیر محتاط - جس کے اجزا نمایاں نہ ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Indiscretion",
+   "pron": "in-dis-kre-shən",
+   "pos": "n.",
+   "def": "Injudicious conduct",
+   "ur": "بے احتیاطی - بے شعوری - نادانی - نا فہمی کی حرکت - سرکاری راز کا افشا - لغزش -",
+   "ex": []
+  },
+  {
+   "w": "Indiscriminate",
+   "pron": "in-dis-krim-i-nit",
+   "pos": "adj.",
+   "def": "Confused",
+   "ur": "بے شعور - بے اصول - امتیاز نہ کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Indiscrimination",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے شعوری - بے اصولی - بے امتیازی -",
+   "ex": []
+  },
+  {
+   "w": "Indiscriminative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بے شعور - بے تمیز -",
+   "ex": []
+  },
+  {
+   "w": "Indispensable",
+   "pron": "in-dis-pens-əbl",
+   "pos": "adj.",
+   "def": "Absolutely necessary",
+   "ur": "جس کے بغیر نہ بن پڑے - ناگزیر - اٹل - واجبی - لا بدی -",
+   "ex": []
+  },
+  {
+   "w": "Indispose",
+   "pron": "in-dis-pōz",
+   "pos": "v.t.",
+   "def": "Render unfit",
+   "ur": "نا قابل کرنا - نا ساز کرنا - بیمار ڈالنا - منحرف کرنا - برگشتہ کرنا - دل پھیر دینا - نفرت دلانا - ناراض کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Indisposition",
+   "pron": "in-dis-poz-i-shən",
+   "pos": "n.",
+   "def": "Ill health",
+   "ur": "علالت - نا سازی مزاج - معمولی علالت - بے رغبتی - بے دلی - نفرت - کراہت -",
+   "ex": []
+  },
+  {
+   "w": "Indisputable",
+   "pron": "in-dis-pūt-əbl",
+   "pos": "adj.",
+   "def": "That cannot be disputed",
+   "ur": "ناقابل اعتراض - مسلمہ - غیر متنازعہ فیہ - جس میں بحث کی گنجائش نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Indissoluble",
+   "pron": "in-dis-ol(y)oo-bl",
+   "pos": "adj.",
+   "def": "Lasting, stable",
+   "ur": "ناقابل تحلیل - دیر پا - گلنے یا گھلنے سے محفوظ - مستحکم - راسخ - پکا -",
+   "ex": []
+  },
+  {
+   "w": "Indistinct",
+   "pron": "in-dis-tingkt",
+   "pos": "adj.",
+   "def": "Obscure",
+   "ur": "مبہم - غیر واضح - دھندلا - مخلوط - ملا ہوا - گڈ مڈ -",
+   "ex": []
+  },
+  {
+   "w": "Indistinctive",
+   "pron": "in-dis-tingkt-iv",
+   "pos": "adj.",
+   "def": "Not distinctive",
+   "ur": "ناقابل امتیاز - غیر مخصوص - مبہم سا - دھندلا سا -",
+   "ex": []
+  },
+  {
+   "w": "Indistinguishable",
+   "pron": "in-dis-ting-gwish-əbl",
+   "pos": "adj.",
+   "def": "Not distinguishable",
+   "ur": "جس کی شناخت نہ ہو سکے - ناقابل امتیاز - ناقابل تفریق -",
+   "ex": []
+  },
+  {
+   "w": "Indistributable",
+   "pron": "in-dis-trib-ūt-əbl",
+   "pos": "adj.",
+   "def": "That cannot be distributed",
+   "ur": "ناقابل تقسیم -",
+   "ex": []
+  },
+  {
+   "w": "Indite",
+   "pron": "in-dīt",
+   "pos": "v.t.",
+   "def": "Put into words",
+   "ur": "لکھوانا - املا لکھانا - لکھنا - تصنیف کرنا - نظم لکھنا یا لکھانا -",
    "ex": []
   },
   {
