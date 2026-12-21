@@ -1,5 +1,5 @@
 {
- "version": 365,
+ "version": 366,
  "sections": [
   {
    "id": "asbaq",
@@ -669955,6 +669955,1278 @@
    "pos": "adj.",
    "def": "Not compact",
    "ur": "جو ٹھوس نہ ہو - ڈھیلا - ناپیوسته - وہ اسلوب بیان جس میں جدت اور ربط نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Indivertible",
+   "pron": "in-di-vert-i-bl",
+   "pos": "adj.",
+   "def": "That cannot be turned aside",
+   "ur": "نہ ٹلنے والی - اٹل - مبرم -",
+   "ex": []
+  },
+  {
+   "w": "Individual",
+   "pron": "in-di-vid-u-əl",
+   "pos": "adj. & n.",
+   "def": "Single, particular",
+   "ur": "ذاتی - شخصی - انفرادی - مخصوص - آدمی - نفر - بشر - انسان -",
+   "ex": []
+  },
+  {
+   "w": "Individualism",
+   "pron": "in-di-vid-u-əl-izm",
+   "pos": "n.",
+   "def": "Egoism",
+   "ur": "یہ نظریہ کہ افراد کو عمل کی آزادی ہونی چاہیے - انفرادیت - یہ نظریہ اشتراکیت اور اجتماعیت کے خلاف ہے -",
+   "ex": []
+  },
+  {
+   "w": "Individualist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انفرادیت کا حامی -",
+   "ex": []
+  },
+  {
+   "w": "Individuality",
+   "pron": "in-di-vid-u-əliti",
+   "pos": "n.",
+   "def": "Separate existence",
+   "ur": "انفرادی وجود - جداگانہ شخصیت -",
+   "ex": []
+  },
+  {
+   "w": "Individually",
+   "pron": "in-di-vid-u-əli",
+   "pos": "adv.",
+   "def": "Separately",
+   "ur": "فرداً فرداً - علیحدہ علیحدہ - الگ الگ -",
+   "ex": []
+  },
+  {
+   "w": "Individuate",
+   "pron": "in-di-vid-ū-āt",
+   "pos": "v.t.",
+   "def": "Form into an individual",
+   "ur": "فرد بنانا - شخصیت کی تعمیر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Individuation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انفرادیت گری - تعمیر شخصیت -",
+   "ex": []
+  },
+  {
+   "w": "Indivisible",
+   "pron": "in-di-viz-i-bl",
+   "pos": "adj. & n.",
+   "def": "Infinitely small particle",
+   "ur": "نا قابل تقسیم - سب سے چھوٹا ذرہ - جوہر -",
+   "ex": []
+  },
+  {
+   "w": "Indivisibility",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جو نا قابل تقسیم ہو - جوہریت - سالمیت -",
+   "ex": []
+  },
+  {
+   "w": "Indocile",
+   "pron": "in-do-sīl",
+   "pos": "adj.",
+   "def": "Not docile",
+   "ur": "سرکش - وحشی - جو جانور سدھایا نہ جا سکے -",
+   "ex": []
+  },
+  {
+   "w": "Indolent",
+   "pron": "in-də-lənt",
+   "pos": "adj.",
+   "def": "Lazy",
+   "ur": "مردہ - آلکس - کاہل - سست - آرام طلب -",
+   "ex": []
+  },
+  {
+   "w": "Indolence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "آرام طلبی - بیکاری - سستی - کاہلی -",
+   "ex": []
+  },
+  {
+   "w": "Indomitable",
+   "pron": "in-dom-it-əbl",
+   "pos": "adj.",
+   "def": "Unyielding",
+   "ur": "منہ زور - نہ دبنے والا - بے قابو - غیر مغلوب -",
+   "ex": []
+  },
+  {
+   "w": "Indoor",
+   "pron": "in-dor",
+   "pos": "adj.",
+   "def": "Carried on within doors",
+   "ur": "گھر کا - مکان کے اندر کا - ایسے کھیلوں کا جو گھروں میں کھیلے جا سکیں -",
+   "ex": []
+  },
+  {
+   "w": "Indorsation",
+   "pron": "in-dor-sa-shən",
+   "pos": "n.",
+   "def": "Endorsement",
+   "ur": "توثیقی عبارت - تصدیقی تحریر - کاغذ کی پشت کے دستخط - ظہری دستخط - سکار -",
+   "ex": []
+  },
+  {
+   "w": "Indorsee",
+   "pron": "in-dor-si",
+   "pos": "n.",
+   "def": "One in whose favour bill is endorsed",
+   "ur": "جس کا نام کاغذ کی پشت پر لکھا جائے - جس کے نام کی ہنڈی یا چیک ہو -",
+   "ex": []
+  },
+  {
+   "w": "Indri",
+   "pron": "ind-ri",
+   "pos": "n.",
+   "def": "Babacoote",
+   "ur": "لنگور کی جنس کا جانور - اندری -",
+   "ex": []
+  },
+  {
+   "w": "Indubitable",
+   "pron": "in-du-bit-ə-bl",
+   "pos": "adj.",
+   "def": "That cannot be doubted",
+   "ur": "بے شک - بلا شبہ - بدیہی - صریحی - یقینی - مسلمہ -",
+   "ex": []
+  },
+  {
+   "w": "Induce",
+   "pron": "in-dūs",
+   "pos": "v.t.",
+   "def": "Persuade",
+   "ur": "مائل کرنا - جھکانا - ترغیب دینا - برپا کرنا - اٹھانا - باعث ہونا - موجب ہونا - راغب کرنا - آمادہ کرنا - استقراء سے نتیجہ اخذ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Inducement",
+   "pron": "in-dus-mənt",
+   "pos": "n.",
+   "def": "Persuasion",
+   "ur": "آمادگی - تحریک - رغبت - ترغیب -",
+   "ex": []
+  },
+  {
+   "w": "Induct",
+   "pron": "in-dukt",
+   "pos": "v.t.",
+   "def": "Initiate",
+   "ur": "لانا - قبضہ دینا - جائزہ دینا - مقرر کرنا - داخل کرنا - آشنا کرنا - روشناس کرنا - ابتدائی مراحل طے کرانا -",
+   "ex": []
+  },
+  {
+   "w": "Induction",
+   "pron": "in-duk-shən",
+   "pos": "n.",
+   "def": "Production of facts to prove general statement",
+   "ur": "انفرادی واقعات سے کلیہ قائم کرنا - استقراء - مراد - قیاس - کلیہ کے ثبوت میں واقعات پیش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Inductive",
+   "pron": "in-duk-tiv",
+   "pos": "adj.",
+   "def": "Of reasoning based on induction",
+   "ur": "استقرائی -",
+   "ex": []
+  },
+  {
+   "w": "Inductor",
+   "pron": "in-duk-tər",
+   "pos": "n.",
+   "def": "One who inducts clergyman",
+   "ur": "وہ شخص جو پادری کا تقرر کرے - بجلی کی مشین کا کوئی حصہ -",
+   "ex": []
+  },
+  {
+   "w": "Indulge",
+   "pron": "in-dulj",
+   "pos": "v.t. & i.",
+   "def": "Entertain",
+   "ur": "عادت ڈالنا - راضی کرنا - خوش کرنا - دینا - بخشنا - مشغول ہونا - جائز یا روا رکھنا - راضی ہونا - اختیار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Indulgent",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "شفیق - مہربان - روا دارانہ - مشفقانہ - کریمانہ -",
+   "ex": []
+  },
+  {
+   "w": "Indulgence",
+   "pron": "in-dulj-əns",
+   "pos": "n.",
+   "def": "Privilege granted",
+   "ur": "نفس پروری - شوق - اختیار - ناز برداری - دل جوئی - مروت - شفقت - پادریوں کے خاص حقوق",
+   "ex": []
+  },
+  {
+   "w": "Indurate",
+   "pron": "in-du-rāt",
+   "pos": "v.t. & i.",
+   "def": "Make, become, hard and unfeeling",
+   "ur": "سخت کرنا - سخت ہونا - دل کڑا کر لینا - سخت دل ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Induration",
+   "pron": "in-du-rā-shən",
+   "pos": "n.",
+   "def": "Callousness",
+   "ur": "سنگینی - بے حسی - سنگدلی -",
+   "ex": []
+  },
+  {
+   "w": "Industrial",
+   "pron": "in-dəs-tri-əl",
+   "pos": "adj. & n.",
+   "def": "Of industries",
+   "ur": "صنعت و حرفت کے متعلق - محنت کے بارے میں - کارخانے کے مزدور اور مالک - اہل حرفہ - مشترکہ کمپنی کے حصے -",
+   "ex": []
+  },
+  {
+   "w": "Industrialism",
+   "pron": "in-dəs-tri-əl-izm",
+   "pos": "n.",
+   "def": "System by which each industry should provide for its employees",
+   "ur": "صنعتی نظام - یورپ کا موجودہ صنعتی نظام جس میں مزدوروں کا خاص خیال رکھا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Industrialist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "صنعتی کارخانہ کا مالک - آجر -",
+   "ex": []
+  },
+  {
+   "w": "Industrious",
+   "pron": "in-dəs-tri-əs",
+   "pos": "adj.",
+   "def": "Hard working",
+   "ur": "جفا کش - سخت محنت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Industry",
+   "pron": "in-dəs-tri",
+   "pos": "n.",
+   "def": "Habitual employment",
+   "ur": "صنعت و حرفت - محنت - مشقت - کارکردگی - مشغولیت -",
+   "ex": []
+  },
+  {
+   "w": "Indwell",
+   "pron": "in-dwel",
+   "pos": "v.t. & i.",
+   "def": "Inhabit, occupy",
+   "ur": "اندر رہنا - گھر کر لینا - جا گزیں ہونا - تہہ میں جم جانا -",
+   "ex": []
+  },
+  {
+   "w": "Indweller",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گھر گھسنا - باشندہ - باسی - اندر رہنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Inebriate",
+   "pron": "in-e-bri-āt",
+   "pos": "adj. & n.",
+   "def": "Drunken, habitual drunkard",
+   "ur": "مخمور - مدہوش - مست - نشے میں متوالا - مے نوش آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Inebriate",
+   "pron": "in-e-bri-at",
+   "pos": "v.t.",
+   "def": "Make drunk",
+   "ur": "متوالا کرنا - پلا کر مست بنا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Inebriation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مے نوشی - مدہوشی - سرمستی -",
+   "ex": []
+  },
+  {
+   "w": "Inebriety",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مخمور رہنے کی عادت - شراب خوری -",
+   "ex": []
+  },
+  {
+   "w": "Inedible",
+   "pron": "in-ed-i-bl",
+   "pos": "adj.",
+   "def": "Not edible",
+   "ur": "جو کھایا نہ جا سکے - کھانے کے نا قابل -",
+   "ex": []
+  },
+  {
+   "w": "Ineffable",
+   "pron": "in-ef-əbl",
+   "pos": "adj.",
+   "def": "Too great for words",
+   "ur": "ناقابل بیان - جس کے لیے الفاظ نہ ملیں -",
+   "ex": []
+  },
+  {
+   "w": "Ineffaceable",
+   "pron": "in-i-fes-əbl",
+   "pos": "adj.",
+   "def": "That cannot be effaced",
+   "ur": "جو مٹایا نہ جا سکے - انمٹ -",
+   "ex": []
+  },
+  {
+   "w": "Ineffective",
+   "pron": "in-i-fek-tiv",
+   "pos": "adj.",
+   "def": "Lacking desired effect",
+   "ur": "غیر موثر - بے کار - بے سود - جو کارگر یا کارآمد نہ ہو - بے تاثیر - بے لطف -",
+   "ex": []
+  },
+  {
+   "w": "Ineffectiveness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ناقابلیت - ناکارگی - غیر موثر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Ineffectual",
+   "pron": "in-e-fek-tuəl",
+   "pos": "adj.",
+   "def": "Without effect",
+   "ur": "بے تاثیر - بے کار - بے سود - سست - ضعیف -",
+   "ex": []
+  },
+  {
+   "w": "Inefficacious",
+   "pron": "in-e-fik-ə-shəs",
+   "pos": "adj.",
+   "def": "Not effective",
+   "ur": "بے اثر - بے تاثیر - جس سے حسب امید نتیجہ نہ نکلے -",
+   "ex": []
+  },
+  {
+   "w": "Inefficient",
+   "pron": "in-i-shənt",
+   "pos": "adj.",
+   "def": "Not capable",
+   "ur": "نا اہل - کاہل - مجہول - نکما - بے صلاحیت -",
+   "ex": []
+  },
+  {
+   "w": "Inefficiency",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نا اہلی - ناقابلیت - عدم کارگزاری -",
+   "ex": []
+  },
+  {
+   "w": "Inelastic",
+   "pron": "in-i-las-tik",
+   "pos": "adj.",
+   "def": "Unyielding",
+   "ur": "جو پھیل نہ سکے - جس میں لوچ اور لچک نہ ہو - جس میں سازگاری کا مادہ نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Inelasticity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "لوچ اور لچک کا نہ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Inelegant",
+   "pron": "in-ele-gənt",
+   "pos": "adj.",
+   "def": "Ungraceful",
+   "ur": "بھدا - بے ڈول - بے ہنگم - بد نما - نا شائستہ - نا تراشیدہ - بے رونق - نا موزوں - نا زیبا -",
+   "ex": []
+  },
+  {
+   "w": "Inelegance",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بد اسلوبی - بد صورتی - بھونڈا پن - بھدا پن -",
+   "ex": []
+  },
+  {
+   "w": "Ineligible",
+   "pron": "in-eli-gi-bl",
+   "pos": "adj.",
+   "def": "Unfit",
+   "ur": "نا قابل تقرر - غیر مستحق - غیر مستند - نالائق -",
+   "ex": []
+  },
+  {
+   "w": "Inept",
+   "pron": "in-ept",
+   "pos": "adj.",
+   "def": "Out of place",
+   "ur": "ناموزوں - ناموافق - ناکارہ - مہمل -",
+   "ex": []
+  },
+  {
+   "w": "Ineptitude",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ناموزونیت - ناقابلیت -",
+   "ex": []
+  },
+  {
+   "w": "Ineptness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے محل ہونا - ناموزونیت - نااہلیت -",
+   "ex": []
+  },
+  {
+   "w": "Inequality",
+   "pron": "in-e-kwal-i-ti",
+   "pos": "n.",
+   "def": "Irregularity",
+   "ur": "فرق - تفاوت - عدم مساوات - نا ہمواری - نشیب و فراز - ناموافقت -",
+   "ex": []
+  },
+  {
+   "w": "Inequitable",
+   "pron": "in-e-kwit-əbl",
+   "pos": "adj.",
+   "def": "Unjust",
+   "ur": "غیر منصفانہ - خلاف انصاف - خارج از انصاف -",
+   "ex": []
+  },
+  {
+   "w": "Inequity",
+   "pron": "in-e-kwi-ti",
+   "pos": "n.",
+   "def": "Unfairness",
+   "ur": "بے انصافی -",
+   "ex": []
+  },
+  {
+   "w": "Ineradicable",
+   "pron": "in-i-rad-i-kə-bl",
+   "pos": "adj.",
+   "def": "That cannot be rooted out",
+   "ur": "جس کی بیخ کنی نہ ہو سکے - جسے جڑ سے نہ اکھاڑ سکیں - نا قابل استیصال -",
+   "ex": []
+  },
+  {
+   "w": "Inerrable",
+   "pron": "in-er-əbl",
+   "pos": "adj.",
+   "def": "Not liable to err",
+   "ur": "جس سے غلطی نہ ہو سکے - جو بھول چوک سے بالا تر ہو - بے خطا - معصوم -",
+   "ex": []
+  },
+  {
+   "w": "Inerrant",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "غلطیوں سے دور - بے سہو - بے خطا -",
+   "ex": []
+  },
+  {
+   "w": "Inert",
+   "pron": "in-ərt",
+   "pos": "adj.",
+   "def": "Sluggish, slow",
+   "ur": "سست - غیر متحرک - بے عمل - آلکس -",
+   "ex": []
+  },
+  {
+   "w": "Inertness",
+   "pron": "in-ərt-nes",
+   "pos": "n.",
+   "def": "Slowness",
+   "ur": "سستی - کاہلی - حرکت کا فقدان - غیر موثر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Inertia",
+   "pron": "in-ər-shia",
+   "pos": "n.",
+   "def": "State of rest",
+   "ur": "سکون - جمود - آلکسی - سستی - کاہلی -",
+   "ex": []
+  },
+  {
+   "w": "Inescapable",
+   "pron": "in-is-kap-ə-bl",
+   "pos": "adj.",
+   "def": "Not to be escaped",
+   "ur": "جس سے گریز نہ ہو - جس سے مفر نہ ہو - ناگزیر -",
+   "ex": []
+  },
+  {
+   "w": "Inessential",
+   "pron": "in-es-en-shəl",
+   "pos": "",
+   "def": "Not indispensable",
+   "ur": "غیر ضروری - غیر اہم - غیر ذاتی - خارجی -",
+   "ex": []
+  },
+  {
+   "w": "Inestimable",
+   "pron": "in-es-tim-əbl",
+   "pos": "adj.",
+   "def": "Precious",
+   "ur": "بے اندازہ - بے قیاس - بیش قیمت - انمول - عمدہ - لاثانی -",
+   "ex": []
+  },
+  {
+   "w": "Inevitable",
+   "pron": "in-ev-it-ə-bl",
+   "pos": "adj.",
+   "def": "Unavoidable",
+   "ur": "لاعلاج - ناگزیر - اٹل - مبرم - عین فطرت کے مطابق -",
+   "ex": []
+  },
+  {
+   "w": "Inevitability / Inevitableness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فطرت کے مطابق ہونا - ناگزیر ہونا - مبدل ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Inevitably",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "چار نا چار - لابدی - فطرتی عمل کے مطابق - ناگزیر طور پر - لازماً -",
+   "ex": []
+  },
+  {
+   "w": "Inexact",
+   "pron": "in-igz-akt",
+   "pos": "adj.",
+   "def": "Not exact",
+   "ur": "نا درست - غیر صحیح - غلط - جو بالکل ٹھیک نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Inexcusable",
+   "pron": "in-iks-kuz-əbl",
+   "pos": "adj.",
+   "def": "That cannot be justified",
+   "ur": "ناقابل معافی - ناقابل عذر - خلاف انصاف - مستوجب سزا -",
+   "ex": []
+  },
+  {
+   "w": "Inexecutable",
+   "pron": "in-igzē-kut-əbl",
+   "pos": "adj.",
+   "def": "That cannot be carried out",
+   "ur": "ناقابل تعمیل - ناقابل عمل - جسے عملی جامہ نہ پہنایا جا سکے - نا ممکن العمل -",
+   "ex": []
+  },
+  {
+   "w": "Inexhaustible",
+   "pron": "in-egs-awst-i-bl",
+   "pos": "adj.",
+   "def": "That cannot be exhausted",
+   "ur": "لا متناہی - لازوال - بے انتہا - جو کبھی ختم نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Inexorable",
+   "pron": "in-eks-ər-əbl",
+   "pos": "adj.",
+   "def": "Relentless",
+   "ur": "سخت - بے رحم - سنگدل - بے مہر -",
+   "ex": []
+  },
+  {
+   "w": "Inexpedient",
+   "pron": "in-eks-pi-di-ənt",
+   "pos": "adj.",
+   "def": "Not expedient",
+   "ur": "نامناسب - ناموافق - بے جا - بے موقع - خلاف مصلحت - بے محل -",
+   "ex": []
+  },
+  {
+   "w": "Inexpediency",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خلاف مصلحت ہونا - بے موقع و محل ہونا - بے احتیاطی -",
+   "ex": []
+  },
+  {
+   "w": "Inexpensive",
+   "pron": "in-eks-pens-iv",
+   "pos": "adj.",
+   "def": "Cheap",
+   "ur": "کم خرچ - کم قیمت - ارزان - سستا -",
+   "ex": []
+  },
+  {
+   "w": "Inexperience",
+   "pron": "in-eks-peri-əns",
+   "pos": "n.",
+   "def": "Want of experience",
+   "ur": "نا تجربہ کاری - نا آزمودہ کاری - ناواقفیت - اناڑی پن - خامی -",
+   "ex": []
+  },
+  {
+   "w": "Inexpert",
+   "pron": "in-iks-pərt",
+   "pos": "adj.",
+   "def": "Unskilled",
+   "ur": "نا واقف - نا تجربہ کار - اناڑی - بے سلیقہ -",
+   "ex": []
+  },
+  {
+   "w": "Inexpiable",
+   "pron": "in-eks-pi-əbl",
+   "pos": "adj.",
+   "def": "That cannot be expiated",
+   "ur": "نا قابل معافی - نا قابل عفو - نا قابل تلافی - جس کا کفارہ نہ ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Inexplicable",
+   "pron": "in-eks-pli-kə-bl",
+   "pos": "adj.",
+   "def": "That cannot be explained",
+   "ur": "نا قابل تشریح - نا قابل انکشاف - نا قابل بیان -",
+   "ex": []
+  },
+  {
+   "w": "Inexplicit",
+   "pron": "in-iks-plis-it",
+   "pos": "adj.",
+   "def": "Not clearly expressed",
+   "ur": "غیر واضح - مبہم - مکدر - گول مول -",
+   "ex": []
+  },
+  {
+   "w": "Inexpressible",
+   "pron": "in-iks-pres-ibl",
+   "pos": "adj. & n.",
+   "def": "That cannot be expressed in words",
+   "ur": "جو الفاظ میں بیان نہ کیا جا سکے - نا ممکن البیان - بیان سے باہر - (مزاح) پتلون - پائجامہ -",
+   "ex": []
+  },
+  {
+   "w": "Inexpressive",
+   "pron": "in-iks-pres-iv",
+   "pos": "adj. & n.",
+   "def": "Not expressive",
+   "ur": "جو مطلب خیز نہ ہو - جو تشنہ رہے - جو اچھی طرح سمجھ میں نہ آئے - کج مج بیان -",
+   "ex": []
+  },
+  {
+   "w": "Inextensible",
+   "pron": "in-eks-tens-i-bl",
+   "pos": "adj.",
+   "def": "Not extensible",
+   "ur": "ناقابل توسیع - جسے وسعت نہ دی جا سکے -",
+   "ex": []
+  },
+  {
+   "w": "Inextinguishable",
+   "pron": "in-eks-ting-guish-əbl",
+   "pos": "",
+   "def": "Unquenchable",
+   "ur": "جو بجھ نہ سکے - جو بجھائی نہ جا سکے - جو بجھنے کے لائق نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Inextricable",
+   "pron": "in-eks-tri-kə-bl",
+   "pos": "adj.",
+   "def": "That cannot be unravelled",
+   "ur": "جو سلجھ نہ سکے - جو کھولی نہ جاسکے - پیچیدہ - لاینحل - جس سے رہائی نہ ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Infallible",
+   "pron": "in-fal-i-bl",
+   "pos": "adj.",
+   "def": "Unfailing",
+   "ur": "تیر بہدف - بے خطا - معتبر - یقینی - حکمی -",
+   "ex": []
+  },
+  {
+   "w": "Infallibility",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تیر بہدف ہونا - سہو و خطا سے بریت - قطعیت -",
+   "ex": []
+  },
+  {
+   "w": "Infamous",
+   "pron": "in-fam-əs",
+   "pos": "adj.",
+   "def": "Notorious",
+   "ur": "بد نام - رسوا - بے عزت - مکروہ - مردود - ذلیل - قابل نفرت - حقوق شہریت سے محروم -",
+   "ex": []
+  },
+  {
+   "w": "Infamy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ذلت و خواری - بے عزتی - روسیاہی - بدنامی - رسوائی -",
+   "ex": []
+  },
+  {
+   "w": "Infancy",
+   "pron": "in-fən-si",
+   "pos": "n.",
+   "def": "Early childhood",
+   "ur": "بچپن - طفلی - شیر خوارگی - خورد سالی -",
+   "ex": []
+  },
+  {
+   "w": "Infant",
+   "pron": "in-fənt",
+   "pos": "n.",
+   "def": "Babe",
+   "ur": "بچہ - چھوٹا لڑکا - سات سال سے کم عمر بچہ - ننھا -",
+   "ex": []
+  },
+  {
+   "w": "Infanta",
+   "pron": "in-fən-tā",
+   "pos": "n.",
+   "def": "Daughter usually eldest of the king of Spain and Portugal who is not heir to throne",
+   "ur": "اسپین اور پرتگال کی بڑی شہزادی جو وارث تخت و تاج نہیں ہو سکتی -",
+   "ex": []
+  },
+  {
+   "w": "Infanticide",
+   "pron": "in-fən-ti-sid",
+   "pos": "n.",
+   "def": "Murder of infant after birth",
+   "ur": "طفل کشی - پیدا ہوتے ہی بچے کو مار ڈالنا - بعض قوموں کی قدیم رسم طفل کشی -",
+   "ex": []
+  },
+  {
+   "w": "Infantile",
+   "pron": "in-fən-tīl",
+   "pos": "adj.",
+   "def": "Of infants",
+   "ur": "طفلانہ - لڑکوں کا - بچوں کا - نوزائیدہ -",
+   "ex": []
+  },
+  {
+   "w": "Infantile paralysis",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فالج جو کم عمری میں ہوتا ہے - بچوں کا فالج -",
+   "ex": []
+  },
+  {
+   "w": "Infantry",
+   "pron": "in-fənt-ri",
+   "pos": "n.",
+   "def": "Foot soldiers",
+   "ur": "سپاہ - پیدل فوج - لال کرتی -",
+   "ex": []
+  },
+  {
+   "w": "Infatuate",
+   "pron": "in-fat-u-āt",
+   "pos": "v.t.",
+   "def": "Inspire with extravagant passion",
+   "ur": "بے عقل کرنا - بے شعور کرنا - فریفتہ کرنا - محبت میں اندھا کر دینا - والہ و شیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Infatuation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جنون عشق - والہانہ محبت - از خود رفتگی -",
+   "ex": []
+  },
+  {
+   "w": "Infect",
+   "pron": "in-fekt",
+   "pos": "v.t.",
+   "def": "Fill with germs",
+   "ur": "بیماری کی چھوت لگا دینا - بیماری کے جراثیم پھیلانا - فضا کو مسموم بنا دینا - بیمار کرنا - روگ لگانا - متاثر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Infective",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "اڑ کر لگنے والی - متعدی -",
+   "ex": []
+  },
+  {
+   "w": "Infection",
+   "pron": "in-fek-shən",
+   "pos": "n.",
+   "def": "Communication of disease",
+   "ur": "چھوت - آلودگی - بیماری کا لگ جانا - پھیل جانا - عفونت - گندگی - متعدی مرض -",
+   "ex": []
+  },
+  {
+   "w": "Infectious",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Liable to be transmitted",
+   "ur": "وبائی - ایک سے دوسرے کو لگنے والی - متعدی - اثر کرنے والا - سرایت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Infelicitous",
+   "pron": "in-fi-lis-i-təs",
+   "pos": "adj.",
+   "def": "Not felicitous",
+   "ur": "روحانی مسرت سے عاری - بے کیف - بے لطف - بد نصیب - سعادت سے محروم -",
+   "ex": []
+  },
+  {
+   "w": "Infelicity",
+   "pron": "in-felis-i-ti",
+   "pos": "n.",
+   "def": "Unhappiness",
+   "ur": "شامت - بد نصیبی - نا خوشی - بد بختی -",
+   "ex": []
+  },
+  {
+   "w": "Infer",
+   "pron": "in-fər",
+   "pos": "v.t.",
+   "def": "Conclude",
+   "ur": "نتیجہ نکالنا - بات سے بات نکالنا - قیاس کرنا - استنباط کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Inferable",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "قابل استنباط - قابل استخراج",
+   "ex": []
+  },
+  {
+   "w": "Inference",
+   "pron": "in-fər-əns",
+   "pos": "n.",
+   "def": "Inferring",
+   "ur": "استخراج - استدلال - خلاصہ - مفہوم - نتیجہ -",
+   "ex": []
+  },
+  {
+   "w": "Inferior",
+   "pron": "in-fe-ri-ər",
+   "pos": "adj. & n.",
+   "def": "Lower in rank and quality",
+   "ur": "ادنیٰ - گھٹیا - کم رتبہ - ماتحت - زیر دست - سفلی - کم رتبہ آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Inferiority",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کم رتبہ ہونا - گھٹیا پن -",
+   "ex": []
+  },
+  {
+   "w": "Inferiority complex",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چھوٹا ہونے کا تصور - احساس کمتری -",
+   "ex": []
+  },
+  {
+   "w": "Infernal",
+   "pron": "in-fər-nəl",
+   "pos": "adj.",
+   "def": "Hellish",
+   "ur": "جہنمی - دوزخی - شیطانی - طاغوتی - جہنم کا - دوزخ کا - (بول چال) کم بخت - منحوس - ناشدنی -",
+   "ex": []
+  },
+  {
+   "w": "Inferno",
+   "pron": "in-fər-no",
+   "pos": "n.",
+   "def": "Hell specially with reference to Dante's Divine Comedy",
+   "ur": "جہنم - شاعر دانتے کی کتاب سے یہ اصطلاح لی گئی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Infertile",
+   "pron": "in-fər-tīl",
+   "pos": "adj.",
+   "def": "Not fertile",
+   "ur": "غیر زرخیز - بنجر - مرغی کے وہ انڈے جن سے بچے نہیں نکلتے -",
+   "ex": []
+  },
+  {
+   "w": "Infest",
+   "pron": "in-fest",
+   "pos": "v.t.",
+   "def": "Haunt",
+   "ur": "ایذا دینا - ستانا - ناک میں دم کرنا - تکلیف دینا - (مچھروں، کھٹملوں کا)",
+   "ex": []
+  },
+  {
+   "w": "Infidel",
+   "pron": "in-fi-dl",
+   "pos": "n. & adj.",
+   "def": "Disbeliever in religion",
+   "ur": "کافر - بے دین - منکر - زندیق - کافروں کا - منکروں کا - بے دینوں کا -",
+   "ex": []
+  },
+  {
+   "w": "Infidelity",
+   "pron": "in-fid-eli-ti",
+   "pos": "n.",
+   "def": "Disloyalty",
+   "ur": "الحاد - کفر - بے دینی - نا شکری - بے اعتقادی - زندقہ - الحاد - بے وفائی - بے حیائی - حرام کاری - نمک حرامی -",
+   "ex": []
+  },
+  {
+   "w": "Infiltrate",
+   "pron": "in-fil-trāt",
+   "pos": "v.t. & i.",
+   "def": "Permeate",
+   "ur": "سرایت کرنا - جذب ہونا - داخل ہونا - مقطر ہونا - مخفی طور پر ایک ایک کسی ملک میں داخل ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Infinite",
+   "pron": "in-fin-it",
+   "pos": "adj. & n.",
+   "def": "Boundless",
+   "ur": "بے حد - بے انتہا - بسیط - لا محدود - بے پایاں - بے شمار - بے نہایت -",
+   "ex": []
+  },
+  {
+   "w": "Infinitely",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بے حد و حساب - بے پایاں - لا انتہا -",
+   "ex": []
+  },
+  {
+   "w": "Infinitesimal",
+   "pron": "in-fin-it-esi-məl",
+   "pos": "adj. & n.",
+   "def": "Very small",
+   "ur": "چھوٹا - خفیف - چھوٹی چیز یا رقم -",
+   "ex": []
+  },
+  {
+   "w": "Infinitive",
+   "pron": "in-fin-it-iv",
+   "pos": "adj. & n.",
+   "def": "Expressing verbal notion",
+   "ur": "فعل مطلق - مصدر",
+   "ex": []
+  },
+  {
+   "w": "Infinity",
+   "pron": "in-fin-i-ti",
+   "pos": "n.",
+   "def": "Infinite quantity",
+   "ur": "بے حد - بے پایاں - ازل - ابد - بڑی بھیڑ - لا انتہائی -",
+   "ex": []
+  },
+  {
+   "w": "Infirm",
+   "pron": "in-fərm",
+   "pos": "adj.",
+   "def": "Physically weak",
+   "ur": "کمزور - ضعیف - ناتواں - منہنی - کمزور ارادے کا - بودا -",
+   "ex": []
+  },
+  {
+   "w": "Infirmity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ضعیفی - نقاہت - ضعف - کمزوری -",
+   "ex": []
+  },
+  {
+   "w": "Infirmary",
+   "pron": "in-fərm-a-ri",
+   "pos": "n.",
+   "def": "Hospital",
+   "ur": "دارالشفا - شفا خانہ - بیماروں کے رہنے کی عمارت -",
+   "ex": []
+  },
+  {
+   "w": "Inflame",
+   "pron": "in-flām",
+   "pos": "v.t. & i.",
+   "def": "Set ablaze",
+   "ur": "جلانا - روشن کرنا - شعلہ زن کرنا - بھڑکانا - اشتعال دینا - برافروختہ کرنا - خون میں ہیجان پیدا کرنا - جوش میں آنا - آنکھ میں سوزش اور سرخی پیدا کرنا - آنکھ آنا -",
+   "ex": []
+  },
+  {
+   "w": "Inflammable",
+   "pron": "in-flam-ə-bl",
+   "pos": "adj. & n.",
+   "def": "Easily set on fire",
+   "ur": "آتش گیر - جلد بھڑک اٹھنے والا - تند مزاج - شعلہ خو - آتش گیر مادہ -",
+   "ex": []
+  },
+  {
+   "w": "Inflammation",
+   "pron": "in-flam-a-shən",
+   "pos": "n.",
+   "def": "Swelling",
+   "ur": "آتش زنی - اشتعال - ورم - آماس - سوزش - جلن -",
+   "ex": []
+  },
+  {
+   "w": "Inflammatory",
+   "pron": "in-flam-ət-əri",
+   "pos": "adj.",
+   "def": "Tending to inflame",
+   "ur": "سوزاں - محرق - آتش افروز - اشتعال انگیز - برانگیختہ کرنے والی/والا (تقریر) سوزش اور ورم پیدا کرنے والی -",
+   "ex": []
+  },
+  {
+   "w": "Inflate",
+   "pron": "in-flāt",
+   "pos": "v.t.",
+   "def": "Distend with air or gas",
+   "ur": "پھونکنا - پھلانا - ہوا بھرنا - گیس یا ہوا سے پھلانا - مغرور کرنا - دماغ آسمان پر چڑھا دینا - ملک میں زر کاغذی کی مقدار بڑھا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Inflation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مغرور ہونا - نفخ - اپھار - زر کاغذی کا غیر معمولی اضافہ جس سے اشیا کی قیمتیں چڑھ جاتی ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Inflect",
+   "pron": "in-flekt",
+   "pos": "v.t.",
+   "def": "Bend inward",
+   "ur": "جھکانا - موڑنا - اندر کو خم کرنا - گردان کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Inflexible",
+   "pron": "in-flek-si-bl",
+   "pos": "adj.",
+   "def": "Unbendable",
+   "ur": "جو جھک نہ سکے - سخت - نا ملائم - کڑا - غیر اثر پذیر - غیر تغیر پذیر -",
+   "ex": []
+  },
+  {
+   "w": "Inflict",
+   "pron": "in-flikt",
+   "pos": "v.t.",
+   "def": "Impose suffering",
+   "ur": "لگانا - ڈالنا - عاید کرنا - مبتلا کرنا - سر ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Infliction",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اذیت دینا - تکلیف دینا - عقوبت - سزا -",
+   "ex": []
+  },
+  {
+   "w": "Influence",
+   "pron": "in-floo-əns",
+   "pos": "n. & v.t.",
+   "def": "Power, effect",
+   "ur": "اخلاق یا روحانی اثر - اثر - تاثیر - ترغیب - غلبہ - اختیار - زور - رسوخ - رسائی - اثر ڈالنا - قوت استعمال کرنا - دباؤ ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Influent",
+   "pron": "in-floo-ənt",
+   "pos": "adj.",
+   "def": "Flowing in",
+   "ur": "معاون - اچھل کر یا بہہ کر اندر آنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Influential",
+   "pron": "in-floo-ən-shəl",
+   "pos": "adj.",
+   "def": "Having great influence",
+   "ur": "ذی اثر - صاحب اختیار - با رسوخ -",
+   "ex": []
+  },
+  {
+   "w": "Influenza",
+   "pron": "in-floo-ən-za",
+   "pos": "n.",
+   "def": "Infectious disease with severe catarrh",
+   "ur": "انفلوئنزا - وبائی زکام - ذات الصدور - کوئی خیال جو وبا کی طرح پھیلے -",
+   "ex": []
+  },
+  {
+   "w": "Influx",
+   "pron": "in-fluks",
+   "pos": "v.t. & n.",
+   "def": "Flowing in",
+   "ur": "اندر گھسنا - سرایت کرنا - کسی جگہ پر ہجوم کرنا - داخل ہونا - ریل پیل - بہتات - زیادتی - ہجوم -",
+   "ex": []
+  },
+  {
+   "w": "Inform",
+   "pron": "in-form",
+   "pos": "v.t. & i.",
+   "def": "Tell, or bring charge",
+   "ur": "مطلع کرنا - خبر دینا - بتلانا - جتلانا - آگاہ کرنا - مخبری کرنا - جاسوسی کرنا - روح کو بیدار کرنا - القا ہونا - جذبات میں جان ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Informant",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جاسوس - خبر رساں - مخبر - خبر دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Informal",
+   "pron": "in-form-əl",
+   "pos": "adj.",
+   "def": "Without formality",
+   "ur": "خلاف دستور - خلاف معمول - خلاف قاعدہ - بے تکلف - غیر رسمی - سادہ -",
+   "ex": []
+  },
+  {
+   "w": "Information",
+   "pron": "in-form-a-shən",
+   "pos": "n.",
+   "def": "Knowledge, items of knowledge",
+   "ur": "خبر - اطلاع - مخبری - روداد - رپورٹ - دعویٰ - نالش -",
+   "ex": []
+  },
+  {
+   "w": "Informative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پر از معلومات - مفید -",
+   "ex": []
+  },
+  {
+   "w": "Informed",
+   "pron": "in-form-d",
+   "pos": "adj.",
+   "def": "Instructed",
+   "ur": "باخبر - جاننے والا - ہدایت یافتہ - ذکی - ذہین -",
+   "ex": []
+  },
+  {
+   "w": "Informer",
+   "pron": "in-form-ər",
+   "pos": "n.",
+   "def": "One who informs against another",
+   "ur": "خبر رساں - خبر دہندہ - پولیس کا گوئندہ - غماز - چغل خور - پیشہ ور مخبر -",
+   "ex": []
+  },
+  {
+   "w": "Infra",
+   "pron": "in-frā",
+   "pos": "adv.",
+   "def": "Below, lower down",
+   "ur": "نیچے - زیر - آگے - تحت میں -",
+   "ex": []
+  },
+  {
+   "w": "Infraction",
+   "pron": "in-frak-shən",
+   "pos": "n.",
+   "def": "Violation",
+   "ur": "خلاف ورزی - انحراف - رخنہ - شکست - انفساخ -",
+   "ex": []
+  },
+  {
+   "w": "Infra dig",
+   "pron": "in-fra-dig",
+   "pos": "adv.",
+   "def": "Below dignity",
+   "ur": "خلاف شان - خلاف مرتبہ -",
+   "ex": []
+  },
+  {
+   "w": "Infrequent",
+   "pron": "in-fre-kwənt",
+   "pos": "adj.",
+   "def": "Not frequent",
+   "ur": "کم - کم کم - کبھی کبھی - خال خال -",
+   "ex": []
+  },
+  {
+   "w": "Infringe",
+   "pron": "in-frinj",
+   "pos": "v.t.",
+   "def": "Transgress",
+   "ur": "توڑنا - کھنڈت کرنا - خلل ڈالنا - خلاف ورزی کرنا - انحراف کرنا - تجاوز کرنا - غفلت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Infringement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دست اندازی - خلاف ورزی - انحراف -",
    "ex": []
   }
  ],
