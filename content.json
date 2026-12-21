@@ -1,5 +1,5 @@
 {
- "version": 366,
+ "version": 367,
  "sections": [
   {
    "id": "asbaq",
@@ -668619,6 +668619,1286 @@
    "pos": "adv.",
    "def": "",
    "ur": "(بول چال) بہت - بے حد - نہایت - ہمیشہ کے لیے - ابداً -",
+   "ex": []
+  },
+  {
+   "w": "Immovable",
+   "pron": "im-oov-əbl",
+   "pos": "adj.",
+   "def": "Motionless",
+   "ur": "غیر متحرک - بے حرکت - ساکن - منجمد - بے حس - مستقل مزاج - غیر متزلزل - اٹل - سنگ دل - غیر منقولہ (جائداد) -",
+   "ex": []
+  },
+  {
+   "w": "Immune",
+   "pron": "im-ūn",
+   "pos": "adj. & n.",
+   "def": "Exempted",
+   "ur": "محفوظ - مامون - وہ شخص جو ٹیکس وغیرہ سے بچا ہوا ہو - وہ شخص جو متعدی بیماریوں سے مامون ہو -",
+   "ex": []
+  },
+  {
+   "w": "Immunity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چھٹکارا - بے خوفی - آزادی - معافی - استثنا -",
+   "ex": []
+  },
+  {
+   "w": "Immunize",
+   "pron": "",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "مستثنیٰ کرنا - معاف دینا - محفوظ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Immure",
+   "pron": "im-ūr",
+   "pos": "v.t.",
+   "def": "Shut oneself up",
+   "ur": "چار دیواری میں بند کرنا - گھیرنا - قید کرنا - قید یا بند کرنا - اپنے آپ کو مقید کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Immutable",
+   "pron": "im-ūt-əbl",
+   "pos": "adj.",
+   "def": "Unchangeable",
+   "ur": "امٹ - ناقابل تغیر - غیر متغیر -",
+   "ex": []
+  },
+  {
+   "w": "Immutability",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ایک حال میں رہنا - دوام - ایک حالت - ناقابل تغیر -",
+   "ex": []
+  },
+  {
+   "w": "Imp",
+   "pron": "imp",
+   "pos": "n.",
+   "def": "Mischievous child",
+   "ur": "شریر لڑکا - شیطان کا بچہ -",
+   "ex": []
+  },
+  {
+   "w": "Imp",
+   "pron": "imp",
+   "pos": "v.t.",
+   "def": "Mend broken feather",
+   "ur": "ٹوٹے بازوؤں میں پر لگانا - باز کے ٹوٹے پروں کی جگہ دوسرے پر لگا دینا - اڑنے کے قابل بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Impact",
+   "pron": "im-pakt",
+   "pos": "v.t. & n.",
+   "def": "Collision, press",
+   "ur": "دبانا - زور سے دبانا - تصادم ہونا - جکڑنا - تصادم - ٹکر -",
+   "ex": []
+  },
+  {
+   "w": "Impair",
+   "pron": "im-pār",
+   "pos": "v.t.",
+   "def": "Damage, weaken",
+   "ur": "بگاڑنا - خراب کرنا - اتارنا - گھٹانا - نقصان پہنچانا - کمزور کرنا - خلل ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Impale",
+   "pron": "im-pāl",
+   "pos": "v.t.",
+   "def": "Transfix upon stakes",
+   "ur": "جسم میں میخیں ٹھونک کر ہلاک کرنا - میخیں ٹھونک کر قتل کرنا - نوک دار لکڑیوں کا جنگلا لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Impalement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جنگلا بندی - سزا - ضرر - نقصان",
+   "ex": []
+  },
+  {
+   "w": "Impalpable",
+   "pron": "im-pal-pə-bl",
+   "pos": "adj.",
+   "def": "Imperceptible",
+   "ur": "غیر محسوس - مہین - نامعلوم - باریک - جس کا ادراک نہ ہو سکے - جسے چھو نہ سکیں -",
+   "ex": []
+  },
+  {
+   "w": "Impanel",
+   "pron": "im-pan-əl",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "دیکھو Empanel",
+   "ex": []
+  },
+  {
+   "w": "Imparadise",
+   "pron": "im par-ə-dīs",
+   "pos": "v.t.",
+   "def": "Bring into state of supreme happiness",
+   "ur": "روحانی خوشی بخشنا - انتہائی مسرت حاصل ہونا - بہشت میں پہنچا دینا - بہشت بنا دینا - گلزار بنا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Impark",
+   "pron": "im-park",
+   "pos": "v.t.",
+   "def": "Enclose in park",
+   "ur": "سیر گاہ میں جانوروں کو بند کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Imparkation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جانوروں کی حفاظت گاہ تیار کرنا - جانوروں کا باڑہ بنانے کے لیے زمین گھیرنا -",
+   "ex": []
+  },
+  {
+   "w": "Impart",
+   "pron": "im-part",
+   "pos": "v.t.",
+   "def": "Give to",
+   "ur": "دینا - بخشنا - عنایت کرنا - عطا کرنا - ظاہر کرنا - بتلانا - سمجھانا - کہنا -",
+   "ex": []
+  },
+  {
+   "w": "Impartial",
+   "pron": "im-par-shl",
+   "pos": "adj.",
+   "def": "Fair, unprejudiced",
+   "ur": "غیر متعصب - غیر جانب دار - بے لاگ - کھرا - منصفانہ - عادلانہ -",
+   "ex": []
+  },
+  {
+   "w": "Impartiality",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "منصفانہ عمل - بے لاگ رویہ - غیر جانب داری -",
+   "ex": []
+  },
+  {
+   "w": "Impartible",
+   "pron": "im-part-əbl",
+   "pos": "adj.",
+   "def": "Not divisible",
+   "ur": "ناقابل تقسیم - بتلائے جانے کے قابل - کہنے کے لائق - سمجھائے جانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Impassable",
+   "pron": "im-pas-əbl",
+   "pos": "adj.",
+   "def": "That cannot be traversed",
+   "ur": "ناقابل گزر - مسدود - بند - جس سے گزرنا ناممکن ہو -",
+   "ex": []
+  },
+  {
+   "w": "Impasse",
+   "pron": "im-pa-si",
+   "pos": "n.",
+   "def": "Position from which there is no escape",
+   "ur": "سخت مشکل - کوچہ سربستہ - بند گلی - سخت پیچیدگی - لاینحل مسئلہ - گتھی -",
+   "ex": []
+  },
+  {
+   "w": "Impassible",
+   "pron": "im-pa-si-bl",
+   "pos": "adj.",
+   "def": "Incapable of suffering",
+   "ur": "بے حس - بے احساس - تکلیف سے آزاد - رنج و غم سے بری -",
+   "ex": []
+  },
+  {
+   "w": "Impassion",
+   "pron": "im-pa-shən",
+   "pos": "v.t.",
+   "def": "Excite strongly",
+   "ur": "نفسانی خواہشات کو برانگیختہ کرنا - جذبات کو بھڑکانا - اشتعال دلانا - جوش دلانا -",
+   "ex": []
+  },
+  {
+   "w": "Impassive",
+   "pron": "im-pas-iv",
+   "pos": "adj.",
+   "def": "Deficient in feeling",
+   "ur": "بے حس - جذبات سے معریٰ -",
+   "ex": []
+  },
+  {
+   "w": "Impassiveness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جذبات سے عاری ہونا - عدم احساس - بے حسی -",
+   "ex": []
+  },
+  {
+   "w": "Impaste",
+   "pron": "im-pāst",
+   "pos": "v.t.",
+   "def": "Enclose as with paste",
+   "ur": "آٹے یا گارے سے بند کرنا - گوند سے چپکانا - گندھا آٹا یا گارا تیار کرنا - تصویر پر رنگ تھوپنا -",
+   "ex": []
+  },
+  {
+   "w": "Impatient",
+   "pron": "im-pa-shənt",
+   "pos": "adj.",
+   "def": "Restless",
+   "ur": "بے صبر - بے چین - بے تاب - بے قرار - مضطرب - حد سے زیادہ خواہش مند -",
+   "ex": []
+  },
+  {
+   "w": "Impatience",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے تابی - بے صبری -",
+   "ex": []
+  },
+  {
+   "w": "Impatiently",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بے قراری سے - بے صبری سے -",
+   "ex": []
+  },
+  {
+   "w": "Impawn",
+   "pron": "im-pawn",
+   "pos": "v.t.",
+   "def": "Pledge",
+   "ur": "گروی رکھنا - رہن رکھنا - قول دینا - ضمانت دینا -",
+   "ex": []
+  },
+  {
+   "w": "Impayable",
+   "pron": "im-pa-əbl",
+   "pos": "adj.",
+   "def": "Beyond price",
+   "ur": "بیش قیمت - بے بہا - انمول - حد سے زیادہ -",
+   "ex": []
+  },
+  {
+   "w": "Impeach",
+   "pron": "im-pēch",
+   "pos": "v.t.",
+   "def": "Accuse",
+   "ur": "الزام لگانا - جرم میں لپیٹنا - ملزم گرداننا - اعتراض کرنا - کسی کے کردار پر حملہ کرنا - باز پرس کرنا - جواب طلب کرنا - بغاوت یا کوئی اور سنگین الزام لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Impeachable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "لائق باز پرس - قابل مواخذہ - قابل الزام -",
+   "ex": []
+  },
+  {
+   "w": "Impeachment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بغاوت کا الزام - مقدمہ - بہتان - تہمت - الزام - مواخذہ -",
+   "ex": []
+  },
+  {
+   "w": "Impeccable",
+   "pron": "im-pek-əbl",
+   "pos": "adj.",
+   "def": "Not liable to sin",
+   "ur": "پاک - بے گناہ - بے خطا - گناہ کے ناقابل - وہ جس پر حرف رکھنے کی گنجائش نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Impecunious",
+   "pron": "im-pi-ku-ni-əs",
+   "pos": "adj.",
+   "def": "Having little or no money",
+   "ur": "غریب - مفلس - نادار -",
+   "ex": []
+  },
+  {
+   "w": "Impede",
+   "pron": "im-pēd",
+   "pos": "v.t.",
+   "def": "Retard, hinder",
+   "ur": "باز رکھنا - روکنا - روک دینا - انسداد کرنا - حائل ہونا - روڑے اٹکانا - سد راہ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Impediment",
+   "pron": "im-pe-di-mənt",
+   "pos": "n.",
+   "def": "Hindrance",
+   "ur": "روک - اڑچن - مزاحمت - رکاوٹ - لکنت - ہکلاہٹ - (جمع) سامان - اسباب (فوج کا) -",
+   "ex": []
+  },
+  {
+   "w": "Impel",
+   "pron": "im-pel",
+   "pos": "v.t.",
+   "def": "Drive, force",
+   "ur": "ریلنا - دھکیلنا - چلانا - برانگیختہ کرنا - اکسانا -",
+   "ex": []
+  },
+  {
+   "w": "Impellent",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "حرکت میں لانے کی قوت رکھنے والا - محرک - دھکیلنے یا چلانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Impend",
+   "pron": "im-pend",
+   "pos": "v.i.",
+   "def": "Hang",
+   "ur": "آویزاں ہونا - سر پر چھانا یا منڈلانا - قریب ہونا - نزدیک ہونا - قریب الوقوع ہونا - آنے کے قریب ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Impendence, impendency",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "معلق ہونا - قربت - نزدیکی -",
+   "ex": []
+  },
+  {
+   "w": "Impendent",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "سر پر منڈلاتا ہوا - قریب الوقوع -",
+   "ex": []
+  },
+  {
+   "w": "Impenetrable",
+   "pron": "im-peni-trə-bl",
+   "pos": "adj.",
+   "def": "Unfathomable",
+   "ur": "جس میں داخلہ یا تاثیر غیر ممکن ہو - ناقابل دخول - ناقابل گزر - ناقابل فہم - فہم و ادراک سے بالاتر - جو خیالات کو قبول نہ کر سکے -",
+   "ex": []
+  },
+  {
+   "w": "Impenetrability / Impenetrableness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ناقابل فہم ہونا - ناقابل دخول ہونا - ناقابل گزر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Impenetrate",
+   "pron": "",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "بہت گہرا اتر جانا - اندر چلا جانا - گھس جانا -",
+   "ex": []
+  },
+  {
+   "w": "Impenitent",
+   "pron": "im-pen-i-tənt",
+   "pos": "adj.",
+   "def": "Not penitent",
+   "ur": "جو توبہ نہ کرے - جو اپنے کیے پر نادم نہ ہو - بے حیا - ناقابل اصلاح -",
+   "ex": []
+  },
+  {
+   "w": "Impenitence-ency",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عدم ندامت - بے حیائی - ڈھٹائی -",
+   "ex": []
+  },
+  {
+   "w": "Imperative",
+   "pron": "im-per-ə-tiv",
+   "pos": "adj. & n.",
+   "def": "Commanding",
+   "ur": "(قواعد) صیغۂ امر - بصورت امر - آمرانہ - حاکمانہ - واجب - ضروری - لازمی - اہم -",
+   "ex": []
+  },
+  {
+   "w": "Imperativeness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "قطعیت - آمریت - اہمیت - تحکم -",
+   "ex": []
+  },
+  {
+   "w": "Imperator",
+   "pron": "im-per-ə-tər",
+   "pos": "n.",
+   "def": "Commander",
+   "ur": "میر عسکر - قائد - امیر - فاتح سپہ سالار کا خطاب -",
+   "ex": []
+  },
+  {
+   "w": "Imperceptible",
+   "pron": "im-pər-sipt-i-bl",
+   "pos": "adj.",
+   "def": "That cannot be perceived",
+   "ur": "غیر محسوس - نامعلوم - ناقابل فہم - باریک - مہین سا - خفیف سا -",
+   "ex": []
+  },
+  {
+   "w": "Imperfect",
+   "pron": "im-per-fikt",
+   "pos": "adj.",
+   "def": "Faulty",
+   "ur": "ناقص - ادھورا - ناتمام - کچا - خام - کمزور - عیب دار -",
+   "ex": []
+  },
+  {
+   "w": "Imperfection",
+   "pron": "im-per-fik-shən",
+   "pos": "n.",
+   "def": "Faultiness",
+   "ur": "نقص - کھوٹ - ادھورا پن - عیب - قصور - خامی -",
+   "ex": []
+  },
+  {
+   "w": "Imperforate",
+   "pron": "im-pər-fə-rit",
+   "pos": "adj.",
+   "def": "Not perforated",
+   "ur": "ان چھدا - ناسفتہ - بے منہ - بے سوراخ - بند -",
+   "ex": []
+  },
+  {
+   "w": "Imperial",
+   "pron": "im-pe-ri-əl",
+   "pos": "adj. & n.",
+   "def": "Of an empire",
+   "ur": "شاہی - خسروی - شہنشاہی - شاہانہ - سلطنت کے متعلق - برطانیہ کے بابت - سفری ٹرنک - کاغذ کی تقطیع -",
+   "ex": []
+  },
+  {
+   "w": "Imperially",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "شان و شوکت سے - شاہانہ طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Imperialism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "برطانیہ کی توسیع سلطنت کی پالیسی - حکومت خسروی - شہنشاہی - نوآبادیات کو محکوم رکھنے کی پالیسی -",
+   "ex": []
+  },
+  {
+   "w": "Imperialist",
+   "pron": "im-pe-ri-əl-ist",
+   "pos": "n.",
+   "def": "Advocate of imperial rule",
+   "ur": "شہنشاہی حکومت کا حامی - برطانوی شہنشاہیت کا حامی -",
+   "ex": []
+  },
+  {
+   "w": "Imperil",
+   "pron": "im-pe-ril",
+   "pos": "v.t.",
+   "def": "Bring into danger",
+   "ur": "جوکھوں میں ڈالنا - خطرہ مول لینا -",
+   "ex": []
+  },
+  {
+   "w": "Imperious",
+   "pron": "im-pe-ri-əs",
+   "pos": "adj.",
+   "def": "Overbearing",
+   "ur": "مغرور - اپنے کو زور کھینچنے والا - منہ زور - تحکم پسند - جری - نادری -",
+   "ex": []
+  },
+  {
+   "w": "Imperishable",
+   "pron": "im-per-ish-əbl",
+   "pos": "adj.",
+   "def": "That cannot perish",
+   "ur": "لازوال - دیرپا - غیر فانی - دائم -",
+   "ex": []
+  },
+  {
+   "w": "Impermanent",
+   "pron": "im-per-ma-nənt",
+   "pos": "adj.",
+   "def": "Not permanent",
+   "ur": "تغیر پذیر - غیر مستقل -",
+   "ex": []
+  },
+  {
+   "w": "Impermeable",
+   "pron": "im-per-mi-əbl",
+   "pos": "adj.",
+   "def": "That cannot be passed through",
+   "ur": "غیر جاذب - غیر نفوذ پذیر - مانع دخول -",
+   "ex": []
+  },
+  {
+   "w": "Impersonal",
+   "pron": "im-pər-sə-nəl",
+   "pos": "adj.",
+   "def": "Not personal",
+   "ur": "(صرف و نحو) فعل جس میں صیغۂ متکلم یا حاضر نہیں ہوتا - وہ فعل جو صیغۂ غائب میں استعمال ہوتا ہے - غیر شخصی - لا شخصی -",
+   "ex": []
+  },
+  {
+   "w": "Impersonate",
+   "pron": "im-pər-sən-āt",
+   "pos": "v.t.",
+   "def": "Personify",
+   "ur": "اپنے کو دوسرا ظاہر کرنا - دوسرے کا نام اختیار کرنا - دوسرے کی شکل بنانا - صورت بنانا - بھیس بدلنا - روپ بھرنا - اداکاری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Impersonation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تبدیل ہیئت - تلبیس - دوسری شخصیت اختیار کرنا - فرضی شخص بننا -",
+   "ex": []
+  },
+  {
+   "w": "Impersonator",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تلبیس کرنے والا - دوسرے کی شخصیت اختیار کرنے والا - روپ بھرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Imperspicuity",
+   "pron": "im-pərs-pi-kwiti",
+   "pos": "n.",
+   "def": "Ambiguity",
+   "ur": "الجھن - کدورت - میلا پن - ابہام -",
+   "ex": []
+  },
+  {
+   "w": "Impertinent",
+   "pron": "im-pər-ti-nənt",
+   "pos": "adj.",
+   "def": "Absurd, insolent",
+   "ur": "خارج از بحث - بے تعلق - بے میل - گستاخ - شوخ چشم - بے ادب - بد لحاظ - بے محل - بے موقع -",
+   "ex": []
+  },
+  {
+   "w": "Impertinence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے ادبی - شوخی - مغائرت - بے تعلقی - گستاخی - ڈھٹائی - ارژہ سرائی - بے معنی کلام - بے ہودگی -",
+   "ex": []
+  },
+  {
+   "w": "Imperturbable",
+   "pron": "im-per-ter-bə-bl",
+   "pos": "adj.",
+   "def": "Calm",
+   "ur": "پر سکون - مطمئن - مستقل مزاج -",
+   "ex": []
+  },
+  {
+   "w": "Imperturbableness / Imperturbability",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سکون - اطمینان - استقلال - توازن طبع -",
+   "ex": []
+  },
+  {
+   "w": "Imperturbation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اطمینان - قرار - مستقل مزاجی -",
+   "ex": []
+  },
+  {
+   "w": "Impervious",
+   "pron": "im-par-vi-əs",
+   "pos": "adj.",
+   "def": "Not affording passage",
+   "ur": "ناقابل گزر - دشوار گزار -",
+   "ex": []
+  },
+  {
+   "w": "Impervious to argument",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ڈھیٹ - نامعقول طبیعت والا - جو کسی دلیل کو نہ مانے -",
+   "ex": []
+  },
+  {
+   "w": "Imperviousness",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ناقابل گزر ہونا - ڈھیٹ پن - دشوار گزاری -",
+   "ex": []
+  },
+  {
+   "w": "Impetuous",
+   "pron": "im-pet-u-əs",
+   "pos": "adj.",
+   "def": "Moving rapidly",
+   "ur": "تیز - تند - شدید - سخت - سر گرم - پرجوش - جلدباز - آندھی کی طرح کام کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Impetuosity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جوش - شدت - تیزی - سختی -",
+   "ex": []
+  },
+  {
+   "w": "Impetuousness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جلد بازی - تند خوئی - تیز مزاجی -",
+   "ex": []
+  },
+  {
+   "w": "Impetus",
+   "pron": "im-pi-təs",
+   "pos": "n.",
+   "def": "Moving force",
+   "ur": "قوت رفتار - حرکت کا زور - قوت - تیزی -",
+   "ex": []
+  },
+  {
+   "w": "Impiety",
+   "pron": "im-pī-ə-ti",
+   "pos": "n.",
+   "def": "Ungodliness",
+   "ur": "ناپرہیزگاری - ناپارسائی - ناخدا ترسی - فسق و فجور - الحاد - کفر - گنہگاری - رندی - ناپاکی - بے ادبی -",
+   "ex": []
+  },
+  {
+   "w": "Impinge",
+   "pron": "im-pinj",
+   "pos": "v.t. & i.",
+   "def": "Make impact upon",
+   "ur": "ٹکر دینا - تصادم ہونا - ٹکرانا - ایک چیز کو دوسری چیز سے ٹکرانا -",
+   "ex": []
+  },
+  {
+   "w": "Impingement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "صدمہ - ٹکر - تصادم -",
+   "ex": []
+  },
+  {
+   "w": "Impious",
+   "pron": "im-pī-əs",
+   "pos": "adj.",
+   "def": "Wicked",
+   "ur": "ناترس - فاسق - فاجر - ناخدا ترس - بے دین -",
+   "ex": []
+  },
+  {
+   "w": "Impish",
+   "pron": "im-pish",
+   "pos": "adj.",
+   "def": "Mischievous",
+   "ur": "شریر لڑکے کی طرح - شیطانی -",
+   "ex": []
+  },
+  {
+   "w": "Impishness",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "شرارت - شیطنت -",
+   "ex": []
+  },
+  {
+   "w": "Implacable",
+   "pron": "im-plak-ə-bl",
+   "pos": "adj.",
+   "def": "That cannot be appeased",
+   "ur": "سخت - سنگ دل - کٹھور - جسے تسکین نہ دی جا سکے -",
+   "ex": []
+  },
+  {
+   "w": "Implacability",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کٹر پن - سنگ دلی -",
+   "ex": []
+  },
+  {
+   "w": "Implant",
+   "pron": "im-plant",
+   "pos": "v.t.",
+   "def": "Insert",
+   "ur": "جمانا - لگانا - بونا - دل میں داخل کر دینا - دماغ میں بٹھا دینا - ذہن نشین کرنا - نقش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Implantation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اثر پذیری - ذہن نشینی - دل نشینی -",
+   "ex": []
+  },
+  {
+   "w": "Implement",
+   "pron": "im-pli-mənt",
+   "pos": "n.",
+   "def": "Household articles",
+   "ur": "گھر کے سامان میں سے کوئی چیز - اوزار - ہتھیار - سامان - ساز و سامان -",
+   "ex": []
+  },
+  {
+   "w": "Implement",
+   "pron": "im-pli-mənt",
+   "pos": "v.t.",
+   "def": "Complete, supplement",
+   "ur": "پورا کرنا - کمی پوری کرنا - وعدے کے مطابق عمل کرنا - پر کرنا - بھرنا - مکمل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Implicate",
+   "pron": "im-pli-kāt",
+   "pos": "v.t.",
+   "def": "Entangle",
+   "ur": "پیچ میں ڈالنا - الجھانا - ماخوذ کرنا - مبتلا کرنا - پھانسنا - معنی نکلنا - نتیجہ نکلنا -",
+   "ex": []
+  },
+  {
+   "w": "Implication",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "پوشیدہ معنی - منشا - الجھاؤ - پیچ - لپیٹ - اشارا - کنایہ - مقصد -",
+   "ex": []
+  },
+  {
+   "w": "Implicative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "نتیجہ خیز - پر معنی - پیچ دار - کنایہ دار -",
+   "ex": []
+  },
+  {
+   "w": "Implicit",
+   "pron": "im-plis-it",
+   "pos": "adj.",
+   "def": "Absolute",
+   "ur": "کامل - پورا - اعتباری - جس کی طرف اشارہ ہو - مضمر - کامل یقین - کامل عقیدہ -",
+   "ex": []
+  },
+  {
+   "w": "Implicit faith",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کامل ایمان - کامل یقین -",
+   "ex": []
+  },
+  {
+   "w": "Implore",
+   "pron": "im-plōr",
+   "pos": "v.t.",
+   "def": "Beg earnestly for",
+   "ur": "منت کرنا - التجا کرنا - آرزو کرنا - درخواست کرنا - گڑگڑا کر مانگنا -",
+   "ex": []
+  },
+  {
+   "w": "Imply",
+   "pron": "im-plī",
+   "pos": "v.t.",
+   "def": "Hint",
+   "ur": "دلالت کرنا - معنی کی طرف اشارہ کرنا - مفہوم ہونا - مراد ہونا - نتیجہ نکلنا -",
+   "ex": []
+  },
+  {
+   "w": "Impliedly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "کنایتاً - اشارتاً -",
+   "ex": []
+  },
+  {
+   "w": "Impolite",
+   "pron": "im-pa-līt",
+   "pos": "adj.",
+   "def": "Uncivil, rude",
+   "ur": "بے ادب - بد تہذیب - بد اخلاق - ناشائستہ - نامعقول - کج خلق -",
+   "ex": []
+  },
+  {
+   "w": "Impoliteness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "روکھا پن - ناشائستگی - بد تمیزی - بد اخلاقی -",
+   "ex": []
+  },
+  {
+   "w": "Impolitic",
+   "pron": "im-pol-i-tik",
+   "pos": "adj.",
+   "def": "Inexpedient",
+   "ur": "خلاف مصلحت - نا مناسب - کوتاہ اندیش - بے تدبیر - بیجا - نا عاقبت اندیش -",
+   "ex": []
+  },
+  {
+   "w": "Imponderable",
+   "pron": "im-pon-dər-əbl",
+   "pos": "adj. & n.",
+   "def": "Having no weight",
+   "ur": "ہلکا - بے وزن - گہرا - ناقابل فہم -",
+   "ex": []
+  },
+  {
+   "w": "Import",
+   "pron": "im-port",
+   "pos": "v.t.",
+   "def": "Bring goods from foreign country",
+   "ur": "درآمد کرنا - دوسرے ملکوں سے لانا - دلالت کرنا - مفہوم رکھنا - ظاہر کرنا - خبر دینا - بتانا - اہمیت رکھنا - اہم ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Importable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قابل درآمد -",
+   "ex": []
+  },
+  {
+   "w": "Importation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "درآمد - چیزیں باہر سے لانا - اشیائے درآمد -",
+   "ex": []
+  },
+  {
+   "w": "Importer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "باہر سے مال لانے والا - درآمد کنندہ -",
+   "ex": []
+  },
+  {
+   "w": "Import",
+   "pron": "im-port",
+   "pos": "n.",
+   "def": "Meaning, thing imported",
+   "ur": "معنی - مفہوم - مطلب - اشیائے درآمد -",
+   "ex": []
+  },
+  {
+   "w": "Importance",
+   "pron": "im-por-təns",
+   "pos": "n.",
+   "def": "Significance",
+   "ur": "اہمیت - قدر و قیمت - رتبہ - وقار - فضیلت - مرتبہ - بوجھ - وزن - وقعت -",
+   "ex": []
+  },
+  {
+   "w": "Important",
+   "pron": "im-por-tənt",
+   "pos": "adj.",
+   "def": "Weighty",
+   "ur": "اہم - بھاری - قابل لحاظ - قابل غور - ضروری - وقیع - خود پسند - عالی مرتبہ -",
+   "ex": []
+  },
+  {
+   "w": "Importunate",
+   "pron": "im-por-tun-ət",
+   "pos": "adj.",
+   "def": "Persistent",
+   "ur": "سخت اصرار کرنے والا - سر ہو جانے والا - اڑیل - ضدی - چم چپڑ - چمٹو - نہایت ضروری -",
+   "ex": []
+  },
+  {
+   "w": "Importunity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ضد - اصرار - تقاضا -",
+   "ex": []
+  },
+  {
+   "w": "Impose",
+   "pron": "im-pōz",
+   "pos": "v.t. & i.",
+   "def": "Exert influence",
+   "ur": "کسی شے پر رکھنا - سر پر رکھنا - ذمے کرنا - کسی پر اثر ڈالنا - مجبور کرنا - عاید کرنا - جوڑنا - ترتیب دینا - تھوپنا - گلے منڈھنا - مرعوب کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Impose upon",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دباؤ ڈالنا - آنکھوں میں خاک ڈالنا - ٹھگنا -",
+   "ex": []
+  },
+  {
+   "w": "Imposingly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "دباؤ ڈالتے ہوئے - مرعوب کرتے ہوئے -",
+   "ex": []
+  },
+  {
+   "w": "Imposition",
+   "pron": "im-pō-zi-shən",
+   "pos": "n.",
+   "def": "Work set at school as punishment",
+   "ur": "لگانا - مقرر کرنا - عاید کرنا - محصول - لگان - ٹیکس - کلیسا کی رسموں میں سر پر ہاتھ رکھنا - وہ کام جو طالب علموں کو مدرسہ میں بطور سزا دیا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Impossible",
+   "pron": "im-pos-i-bl",
+   "pos": "adj.",
+   "def": "Not easy or convenient",
+   "ur": "غیر ممکن - محال - مشکل - (بول چال) تکلیف دہ - ناقابل برداشت -",
+   "ex": []
+  },
+  {
+   "w": "Impossibility",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عدم امکان - نا ممکن ہونا - امر محال -",
+   "ex": []
+  },
+  {
+   "w": "Impost",
+   "pron": "im-pōst",
+   "pos": "n.",
+   "def": "Tax, duty",
+   "ur": "محصول - ٹیکس - چنگی - گھوڑ دوڑ میں گھوڑوں پر وزن - ستون کی لگر -",
+   "ex": []
+  },
+  {
+   "w": "Imposter",
+   "pron": "im-pōst-ər",
+   "pos": "n.",
+   "def": "Swindler",
+   "ur": "دغا باز - ٹھگ - مکار - پاکھنڈی - بہروپیا -",
+   "ex": []
+  },
+  {
+   "w": "Imposture",
+   "pron": "im-pōst-er",
+   "pos": "n.",
+   "def": "Fraudulent deception",
+   "ur": "فریب - چھل - مکر - عیاری - دغا بازی - حیلہ سازی -",
+   "ex": []
+  },
+  {
+   "w": "Impotent",
+   "pron": "im-pə-tənt",
+   "pos": "adj.",
+   "def": "Lacking in sexual power",
+   "ur": "ضعیف - ناتواں - کمزور - بے مقدور - مجبور - نامرد - رجولیت سے محروم -",
+   "ex": []
+  },
+  {
+   "w": "Impotency, Impotence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کمزوری - ضعف - نامردی -",
+   "ex": []
+  },
+  {
+   "w": "Impound",
+   "pron": "im-pownd",
+   "pos": "v.t.",
+   "def": "Shut up in pound",
+   "ur": "مویشی باڑے میں رکھنا - چار دیواری میں بند کر دینا - کانجی ہاؤس میں بند رکھنا - قبضہ کر لینا - ضبط کر لینا -",
+   "ex": []
+  },
+  {
+   "w": "Impoverish",
+   "pron": "im-pov-ər-ish",
+   "pos": "v.t.",
+   "def": "Make poor",
+   "ur": "کنگال کر دینا - غریب بنانا - مفلس کرنا - دبلا کرنا - ضعیف کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Impoverishment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تہی دستی - کمزوری - افلاس - ناداری -",
+   "ex": []
+  },
+  {
+   "w": "Impracticable",
+   "pron": "im-prak-tik-əbl",
+   "pos": "adj.",
+   "def": "Impossible in practice",
+   "ur": "ناقابل عمل - ناممکن الوقوع - منہ زور - سرکش - مشکل سے قابو میں آنے والا - دشوار گزار -",
+   "ex": []
+  },
+  {
+   "w": "Impracticability / Impracticableness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ضدی ہونا - ناقابل عمل ہونا - دشوار گزار ہونا - عملی طور پر ناممکن ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Imprecate",
+   "pron": "im-pri-kāt",
+   "pos": "v.t.",
+   "def": "Invoke, call down",
+   "ur": "لعنت بھیجنا - بد دعا کرنا - کوسنا - برا بھلا کہنا -",
+   "ex": []
+  },
+  {
+   "w": "Imprecation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "لعنت - نفرین -",
+   "ex": []
+  },
+  {
+   "w": "Imprecatory",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "لعنت کی - بد دعا کی -",
+   "ex": []
+  },
+  {
+   "w": "Impregnable",
+   "pron": "im-pregn-əbl",
+   "pos": "adj.",
+   "def": "Proof against attack",
+   "ur": "ناقابل تسخیر - فتح نہ ہونے والا - مستحکم - مضبوط - جس پر حملہ نہ ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Impregnate",
+   "pron": "im-preg-nət",
+   "pos": "v.t.",
+   "def": "Make pregnant",
+   "ur": "حاملہ کرنا - گابھن کرنا - بار بردار بنانا - زرخیز بنانا - لبریز کر دینا - کوٹ کوٹ کر بھرنا -",
+   "ex": []
+  },
+  {
+   "w": "Impregnate",
+   "pron": "im-preg-nət",
+   "pos": "adj.",
+   "def": "Pregnant",
+   "ur": "حاملہ - گابھن - پیٹ سے - بچے سے - نتیجہ خیز - بھرا ہوا - لبریز -",
+   "ex": []
+  },
+  {
+   "w": "Impregnation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گابھ - حمل -",
+   "ex": []
+  },
+  {
+   "w": "Impresario",
+   "pron": "im-pre-sa-ri-ō",
+   "pos": "n.",
+   "def": "Organizer of public entertainment",
+   "ur": "کھیل تماشے کا منتظم - گانے بجانے کی محفل کا مینجر",
+   "ex": []
+  },
+  {
+   "w": "Impress",
+   "pron": "im-pres",
+   "pos": "n.",
+   "def": "Mark of seal",
+   "ur": "مہر - ٹھپا - نشان - خاص نشانی -",
+   "ex": []
+  },
+  {
+   "w": "Impress",
+   "pron": "im-pres",
+   "pos": "v.t.",
+   "def": "Stamp, Imprint",
+   "ur": "نقش کرنا - ثبت کرنا - مہر لگانا - ذہن نشین کرنا - گہرا اثر ڈالنا - بیکار میں پکڑنا - کڑی خدمت لینا -",
+   "ex": []
+  },
+  {
+   "w": "Impress",
+   "pron": "im-pres",
+   "pos": "v.t.",
+   "def": "Enlist forcibly",
+   "ur": "فوج میں جبراً بھرتی کرنا - مفاد عامہ کے لیے اسباب وغیرہ ضبط کر لینا - دلیل کے طور پر استعمال کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Impression",
+   "pron": "im-pre-shən",
+   "pos": "n.",
+   "def": "Effect produced",
+   "ur": "داب - ٹھپا - نقش - مہر - اثر - چھپی ہوئی نقل - ایڈیشن - گمان - خیال - تصور -",
+   "ex": []
+  },
+  {
+   "w": "Impressionable",
+   "pron": "im-pre-shən-əbl",
+   "pos": "adj.",
+   "def": "Easily influenced",
+   "ur": "جلد متاثر ہونے والا - اثر پذیر -",
+   "ex": []
+  },
+  {
+   "w": "Impressionism",
+   "pron": "im-pre-shən-izm",
+   "pos": "n.",
+   "def": "Method of painting and writing to give general impression",
+   "ur": "مصوری یا بیان کا طریقہ جس میں مجموعی اثر پر زور دیا جاتا ہے نہ کہ تفصیلات پر - اثریت -",
+   "ex": []
+  },
+  {
+   "w": "Impressive",
+   "pron": "im-pre-siv",
+   "pos": "adj.",
+   "def": "Able to excite feelings",
+   "ur": "صورت پذیر - پر اثر - موثر - دلنشین -",
+   "ex": []
+  },
+  {
+   "w": "Impressiveness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "موثر ہونا - دل نشینی - دلنشین ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Imprest",
+   "pron": "im-prest",
+   "pos": "n.",
+   "def": "Money advanced for state business",
+   "ur": "پیشگی - رقم جو سرکاری کاموں کے لیے پیشگی دی جائے -",
+   "ex": []
+  },
+  {
+   "w": "Imprimatur",
+   "pron": "im-pre-ma-tur",
+   "pos": "n.",
+   "def": "Official sanction to print",
+   "ur": "کتاب وغیرہ چھاپنے کی سرکاری اجازت - اجازت طبع - منظوری -",
+   "ex": []
+  },
+  {
+   "w": "Imprint",
+   "pron": "im-print",
+   "pos": "n.",
+   "def": "Impression",
+   "ur": "ٹھپا - مہر - ناشر کا نام و مقام - چھاپہ خانہ -",
+   "ex": []
+  },
+  {
+   "w": "Imprint",
+   "pron": "im-print",
+   "pos": "v.t.",
+   "def": "Stamp, Impress",
+   "ur": "کسی چیز پر نقش کا ٹھپا لگانا - ٹھپا چھاپنا - دل نشین کرنا - ذہن نشین کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Imprison",
+   "pron": "im-prizn",
+   "pos": "v.t.",
+   "def": "Put into prison",
+   "ur": "قید کرنا - اسیر کرنا - قید میں رکھنا - محبوس کرنا - روکنا - باز رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Imprisonment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اسیری - حبس - بندی - قید -",
+   "ex": []
+  },
+  {
+   "w": "Improbable",
+   "pron": "im-prob-əbl",
+   "pos": "adj.",
+   "def": "Not likely to happen",
+   "ur": "ناممکن الوقوع - بعید از قیاس - خلاف قیاس -",
+   "ex": []
+  },
+  {
+   "w": "Improbity",
+   "pron": "im-prob-iti",
+   "pos": "n.",
+   "def": "Dishonesty",
+   "ur": "بد معاشی - شرارت - بے ایمانی - بد دیانتی -",
+   "ex": []
+  },
+  {
+   "w": "Impromptu",
+   "pron": "im-promp-tu",
+   "pos": "adv. n. & adj.",
+   "def": "Extempore",
+   "ur": "بے ساختہ - بر جستہ - بر محل - فی البدیہہ - بر جستہ گیت - عین وقت پر ترتیب دیا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Improper",
+   "pron": "im-prop-ər",
+   "pos": "adj.",
+   "def": "Indecent, wrong",
+   "ur": "بے جا - نا مناسب - بے موقع - نا سزاوار - غلط - نا واجب - نا شائستہ - نا معقول - بے ہودہ -",
+   "ex": []
+  },
+  {
+   "w": "Impropriate",
+   "pron": "im-pro-pri-ət",
+   "pos": "v.t.",
+   "def": "Annex",
+   "ur": "پادریوں کی یا کلیسا کی جائیداد ضبط کرنا - کلیسا کی اراضی دوسروں کو دے دینا -",
    "ex": []
   },
   {
