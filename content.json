@@ -1,5 +1,5 @@
 {
- "version": 371,
+ "version": 372,
  "sections": [
   {
    "id": "asbaq",
@@ -903660,6 +903660,6144 @@
    "pron": "",
    "pos": "adj.",
    "def": "In straitened circumstance; indigent; poor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مفوضہ",
+   "roman": "mufawwaẓah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Ceded; entrusted; delivered; consigned; resigned.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مفہوم",
+   "roman": "mafhūm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Meaning; sense; tenor; acceptation (of a word or expression). adj. Understood; comprehended.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مفید",
+   "roman": "mufid",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Profitable; useful; of use; beneficial; salutary; advantageous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقابر",
+   "roman": "maqābir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of مقبرہ maqbarah) Tombs; sepulchres; mausoleums; graves; burial places; graveyards.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقابل",
+   "roman": "muqābil",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Opposite; converse; confronting; against; matching; comparing; opposing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقابلہ",
+   "roman": "muqābalah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Comparison; collision; competition; opposition; confronting; contest; contending; presence; facing; meeting face to face; putting side by side.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقاتلہ",
+   "roman": "muqātalah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Slaughter; carnage; battle; conflict.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقادیر",
+   "roman": "maqādīr",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of مقدار miqdār) Quantities; expressions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقادیر غیر متماثلہ",
+   "roman": "maqādīr-ĕ ghair mutamāṣilah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Heterogeneous expressions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقادیر متماثلہ",
+   "roman": "maqādīr-ĕ mutamāṣilah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "homogeneous expressions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقادیر مجہولہ",
+   "roman": "maqādīr-ĕ majhūlah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Unknown quantities.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقادیر معلومہ",
+   "roman": "maqādīr-ĕ ma'lumah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Known quantities.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقاربت",
+   "roman": "muqārabat",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Approximation; showing affinity; drawing near (to); having sexual intercourse (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقارنت",
+   "roman": "muqāranat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Connection; conjunction; familiarity; companionship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقاصد",
+   "roman": "maqāṣid",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of مقصد maqṣad) Objects; aims; purposes; attempts; enterprises; designs; wishes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقاطعہ",
+   "roman": "muqāṭa‘ah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Disconnection; separation; cutting off; detachment; strike; boycott.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقال",
+   "roman": "maqāl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A word; speech; discourse; a sentence; a saying; an adage; a proverb.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقالہ",
+   "roman": "maqālah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A book; an article; a treatise; a discourse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقام",
+   "roman": "maqām",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Dwelling; station; place; abode; a place of residence or encamping; a residence; mansion; site; situation; position; halt; occasion; opportunity; basis; dignity; a musical tune; halting of an army.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقام کرنا",
+   "roman": "maqām karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To halt; to stay; to put up; to stop; to abide; to settle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقامی",
+   "roman": "maqāmī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Local; stationary; residing. n.m. A native; resident; local.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقاومت",
+   "roman": "muqāwamat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Resistance; opposition; competition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقبرہ",
+   "roman": "maqbarah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A tomb; a mausoleum; sepulchre.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقبوضہ",
+   "roman": "maqbūẓah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Seized; captured; possessed; occupied.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقبول",
+   "roman": "maqbūl",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Accepted; chosen; received; admitted; pleasing; grateful; taken in good part.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقبولیت",
+   "roman": "maqbūliyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Acceptance; admission; agreeableness; agreement; popularity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقتدا",
+   "roman": "muqtadā",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Followed; initiated; imitable. n.m. Leader.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقتدر",
+   "roman": "muqtadir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Powerful; strong; able.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقتدی",
+   "roman": "muqtadi",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A follower; an imitator.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقتضا",
+   "roman": "muqtaẓā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Demand; necessity; expediency; requisition; inclination. adj. Exacted; required; demanded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقتضی",
+   "roman": "muqtaẓi",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Requiring; demanding; exacting; advisable; proper; necessary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقتل",
+   "roman": "maqtal",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A place of slaughter or of execution.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقتول",
+   "roman": "maqtūl",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Killed; slain. n.m. One who is slain.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدار",
+   "roman": "miqdār",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Quantity; magnitude; measure; size; dimension; space; number; amount; rate; term (of life).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدار متغیرہ",
+   "roman": "miqdār-ĕ mutaghayyirah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A variable quantity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدار مجہول",
+   "roman": "miqdār-ĕ majhūl",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "An unknown quantity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدار مرکب",
+   "roman": "miqdār-ĕ murakkab",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A compound quantity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدار معروف",
+   "roman": "miqdār-ĕ ma‘rūf",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A known quantity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدار مقررہ",
+   "roman": "miqdār-ĕ muqarrarah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A fixed amount or quantity; a constant quantity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدار منفیہ",
+   "roman": "miqdār-ĕ manfiyyah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A negative quantity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدر",
+   "roman": "muqaddar",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Fate; destiny. adj. Predestined; ordained; destined by God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدر آزمانا",
+   "roman": "muqaddar āzmānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To try one's luck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدر برگشتہ ہونا",
+   "roman": "muqaddar bargash­tah honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be ill-starred; to be unlucky.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدر چمکنا",
+   "roman": "muqaddar chamaknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be well-off; to be thriving; to be prosperous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدرت",
+   "roman": "maqdirat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Power; ability; capacity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدس",
+   "roman": "muqaddas",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Holy; consecrated; sanctified; hallowed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدم",
+   "roman": "muqaddam",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Antecedent; prior; preceding; first; superior; more important; chief; placed before. n.m. The advanced guard of an army; a chief; a leader; a village headman; an official of agriculture department; major premise of a syllogism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدم جاننا، سمجھنا",
+   "roman": "muqaddam jānnā, samajhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To consider more important; to consider superior; to regard as preferable; to prefer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدم رکھنا",
+   "roman": "muqaddam rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To place first on the list; to give priority; to give preference.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدم ہونا",
+   "roman": "muqaddam honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To precede; to top the list; to be first; to be most binding; to stand before.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدم",
+   "roman": "maqdam",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Arrival; reception; a place to step in.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدمہ",
+   "roman": "muqaddamah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The first part; preamble; preface; preliminary; introduction; proceedings; a law suit; a case; litigation; business; subject; affair; matter; thesis; (plu. مقدمات muqaddamāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدمۃ الجیش",
+   "roman": "muqaddamah-tul-jaish",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Advanced guard of an army.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدمہ باز",
+   "roman": "muqaddamah bāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A litigant; a person engaged in law suits; contending at law; litigator.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدمہ بازی",
+   "roman": "muqaddamah bāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Litigation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدمہ قابل دست اندازی پولیس",
+   "roman": "muqaddamah qābil-ĕ dast andāzī-ĕ polis",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A cognizable case; a case capable of falling under judicial notice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدور",
+   "roman": "maqdūr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Power; means; resources; capacity; possibility; ability.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدور بھر، تا بہ مقدور، حتی المقدور",
+   "roman": "maqdūr bhar, ṭā-bah maqdūr, ḥattal-maqdūr",
+   "pron": "",
+   "pos": "adv.",
+   "def": "To the best of one's power or ability.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدور چلنا",
+   "roman": "maqdūr chalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To exercise power or authority.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدور نہ رکھنا",
+   "roman": "maqdūr nah rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be unable to (do a thing).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقدور ہونا",
+   "roman": "maqdūr honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have power or ability.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقر",
+   "roman": "maqarr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Abode; residence; station; place of rest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقر",
+   "roman": "muqir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Confessing; professing; admitting; affirming; acknowledging. n.m. A confessor; a professor; an affirmer; one who fixes or establishes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقر ہونا",
+   "roman": "muqir honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To admit; to confess; to avow; to plead guilty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقراض",
+   "roman": "miqrāẓ",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Scissors; shears.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقراضہ",
+   "roman": "miqrāẓah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Snuffers; a kind of sweetmeat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقرب",
+   "roman": "muqarrab",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Admitted; approximate. n.m. A relative; an intimate friend; a favourite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقرب الخدمت، مقرب بارگاہ",
+   "roman": "muqarrab-ul-khidmat, muqarrab-ĕ bārgāh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A personal and private servant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقرر",
+   "roman": "muqarrar",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Established; fixed; ascertained; certain; infallible; unquestionable; appointed; employed; confirmed; determined; imposed; agreed upon; customary; permanent. adv. Assuredly; positively; certainly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقرر",
+   "roman": "muqarrir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "One who speaks; a speaker; a lecturer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقررہ",
+   "roman": "muqarrarah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Fixed; prescribed; defined; usual; permanent; established.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقروض",
+   "roman": "maqrūẓ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Cut; lent; burdened with debt; indebted. n.m. Debtor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقروق، مقروقہ",
+   "roman": "maqrūq, maqrūqah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Seized; attached; mortgaged; confiscated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقرون",
+   "roman": "maqrūn",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Near; connected; joined; contiguous; amounting to; related.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقسوم",
+   "roman": "maqsūm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Divided; distributed; apportioned; allotted. n.m. A portion; fate; destiny; allotment; the dividend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقسوم علیہ",
+   "roman": "maqsūm ‘alaih",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The divisor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقسوم علیہ اعظم",
+   "roman": "maqsūm ‘alaih a‘ẓam",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Greatest common measure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقسم",
+   "roman": "muqassim",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Dividing; distributing; dispersing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقشر",
+   "roman": "muqashshar",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Barked; skinned; peeled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقصد",
+   "roman": "maqṣad",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Intention; design; meaning; purpose; purport; object; aim; scope; desire; wish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقصد بر آنا",
+   "roman": "maqṣad bar ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To attain one's object; to gain one's wish; to be successful in one's design.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقصر",
+   "roman": "muqaṣṣar",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Deficient; defective; falling off.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقصود",
+   "roman": "maqṣūd",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Intended; proposed. n.m. intent; design; object; aim; view.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقصورہ",
+   "roman": "maqṣūrah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Abridged; abbreviated; restricted; diminished; closely-guarded. n.m. The place where the Imam stands when leading prayers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقطر",
+   "roman": "muqaṭṭar",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Distilled; exuded in drops.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقطر",
+   "roman": "muqaṭṭir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Distilling; dropping.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقطع",
+   "roman": "maqṭa‘",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The last verse of a poem (generally with nom de plume of the poet); abrupt breaking off; a place of separation; a pause; amputating.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقطع",
+   "roman": "muqaṭṭa‘",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Cut; well-dressed; properly trimmed (as beard); serious; solemn; well-shaped.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقطعات",
+   "roman": "muqaṭṭa‘āt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of مقطعہ) Small forms of verse or small cuts of cloth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقعد",
+   "roman": "maq‘ad",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A place to sit on; the hips; the anus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقفیٰ",
+   "roman": "muqaffā",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Measured; rhythmical.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقفل",
+   "roman": "muqaffal",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Locked; bolted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقلب",
+   "roman": "muqallib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Turning; converting; changing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقلب القلوب",
+   "roman": "muqallib-ul-qulūb",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Changer of intentions or hearts; God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقلب",
+   "roman": "muqallab",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Counterfeited; imitated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقلد",
+   "roman": "muqallid",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A disciple; a follower.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "غیر مقلد",
+   "roman": "ghair muqallid",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Not following anybody; one of liberal and independent views.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقلوب",
+   "roman": "maqlūb",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Turned; inverted; converted; reversed; changed; reciprocal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقلوب مستوی",
+   "roman": "maqlūb-ĕ mustawī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A word or sentence which may be read forward or backward, as درد or دادا in Persian, madam in English; a palindrome, as Adam's first words to Eve “madam, I'm Adam.”",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقناطیس",
+   "roman": "maqnāṭīs",
+   "pron": "",
+   "pos": "n.m. (GA)",
+   "def": "The magnet; a leadstone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقنن",
+   "roman": "muqannin",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A law-maker; a legislator.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقوا، مقویٰ",
+   "roman": "muqawwa",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Card board; paste-board.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقولہ",
+   "roman": "maqūlah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A maxim; a saying; an adage; a quotation; proverb; aphorism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقوی",
+   "roman": "muqawwi",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Strengthening; invigorating.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقوی باہ",
+   "roman": "muqawwi-ĕ bāh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "An aphrodisiac.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقوی دل",
+   "roman": "muqawwi-ĕ dil",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Cardiac; cordial.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقوی دماغ",
+   "roman": "muqawwi-ĕ dimāgh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Cephalic; a cephalic medicine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقوی معدہ",
+   "roman": "muqawwi-ĕ mi‘dah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A stomachic.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقہور",
+   "roman": "maqhūr",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Oppressed; vexed; disturbed; conquered; overcome.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقیاس",
+   "roman": "miqyās",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A meter; a measuring instrument; the style of a dial; the hand of a watch; the nilometer (in Egypt); a gauge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقیاس الحرارت",
+   "roman": "miqyās-ul-ḥarārat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A thermometer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقیاس اللبن",
+   "roman": "miqyās-ul-laban",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A lactometer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقیاس الماء",
+   "roman": "miqyās-ul-mā’",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Water-gauge; a hydrometer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقیاس الموسم",
+   "roman": "miqyās-ul-mausim",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Meteorograph.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقیاس الہوا",
+   "roman": "miqyās-ul-hawā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A barometer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقید",
+   "roman": "muqaiyyad",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Fettered; confined; in chains; imprisoned; bound; shackled; strict; dedicated to; addicted; registered.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقیش",
+   "roman": "muqqaish",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Brocade (gold or silver thread).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقیشی",
+   "roman": "muqqaishī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Brocaded; embroidered.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مقیم",
+   "roman": "muqīm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Residing; stationed; fixed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکا",
+   "roman": "makkā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "See مکئی maka’ī.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکا",
+   "roman": "mukkā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A thump; a blow with the fist; buffet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکا (مکے) باز",
+   "roman": "mukkā (mukke) bāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A boxer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکا بازی",
+   "roman": "mukkā bāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Boxing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکاتب",
+   "roman": "makātib",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of مکتب maktab) Schools; educational institutions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکاتیب",
+   "roman": "makātib",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of مکتوب maktūb) Letters; epistles; written notes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکار",
+   "roman": "makkār",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Cunning; artful; crafty; deceitful, a pretender.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکارم",
+   "roman": "makārim",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of مکرمت makromat). Noble actions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکاری",
+   "roman": "makkari",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Fraud; deceitfulness; cheating; knavery; roguery; imposture; artifice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکاشفہ",
+   "roman": "mukāshafah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Displaying; acting openly; disclosure; revelation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکافات",
+   "roman": "mukāfāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Retribution; requital; recompense; retaliation; reparation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکافات کو پہنچنا",
+   "roman": "mukāfat ko pahúnchnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To receive the deserved punishment; to suffer for one's misdeed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکالمہ",
+   "roman": "mukālamah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Dialogue; colloquy; conversation between two or more persons; discourse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکان",
+   "roman": "makān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A house; a dwelling; a lodging; home; abode; a place; a habitation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکت",
+   "roman": "mukt",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "See مکتی mukti.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکتب",
+   "roman": "maktab",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A school; an academy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکتبہ",
+   "roman": "maktabah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A book depot; a book stall; library.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکتفی",
+   "roman": "muktafi",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Having enough; satisfied; content.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکتوب",
+   "roman": "maktūb",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Written. n.m. A letter; an epistle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکتوب الیہ",
+   "roman": "maktūb ilaih",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Addressee.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکتوم",
+   "roman": "maktūm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Concealed; hidden.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکتی",
+   "roman": "mukti",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Release; salvation; remission; pardon; absolution from sin; deliverance of the soul from body and exemption from further transmigration; liberation; acquittal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکٹ",
+   "roman": "mukaṭ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A crown; a tiara; a crest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکدر",
+   "roman": "mukaddar",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Turbid; muddy; sullen; gloomy; vexed; displeased; disturbed; troubled; afflicted; anxious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکر",
+   "roman": "makr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Cheating; cunning; fraud; wile; artifice; pretence; imposture; disguise; design; plot; device; stratagem; skill in (military) movements; trick; dodge; deceit; evasion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکر کرنا",
+   "roman": "makr karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cheat; to pretend; to plot; to devise; to design; to deceive; to evade; to guard against a plot; to feign.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکر",
+   "roman": "makar",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "The sign Capricorn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکرر",
+   "roman": "mukarrar",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Repeatedly; again; a second time.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکرر آنکہ",
+   "roman": "mukarrar ānkih",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Post scriptum.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکرم",
+   "roman": "mukarram",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Venerable; noble; respected; revered; august; illustrious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکرمت",
+   "roman": "makromat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Honour; glory; nobleness; respectability; generosity; grace; beneficence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکرمی",
+   "roman": "mukarramī",
+   "pron": "",
+   "pos": "(A)",
+   "def": "(My dear sir); a mode of address in letters.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکرنا",
+   "roman": "mukarnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To deny; to belie; to refuse to admit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکروہ",
+   "roman": "makrūh",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Hated; odious; abhorred; abominable; detestable; disgusting; obscene; loathsome; unpleasant; unbecoming.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکروہات",
+   "roman": "makrūhāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of مکروہ makrūh) Abominable things; things to be avoided; unpleasant things.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکری، مکرنی",
+   "roman": "mukrī, mukarnī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A kind of riddle in short verse, so called from مکرنا mukarnā, to deny; (plu. مکرنیاں mukarniān).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکڑ، مکڑا",
+   "roman": "makkaṛ, makṛā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A large spider.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکڑی",
+   "roman": "makṛī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A spider.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکڑی کا جالا",
+   "roman": "makṛī kā jālā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A spider's web; a cob-web; anything very fine and slender.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکسر",
+   "roman": "mukassar",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Cubic; broken.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکسور، مکسورہ",
+   "roman": "maksūr, maksūrah",
+   "pron": "",
+   "pos": "adj. & n.m. (A)",
+   "def": "A letter marked with the vowel زیر zer or کسرہ kasrah (-); a fraction (Arith.). adj. Broken; cut.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکسور اعشاریہ",
+   "roman": "maksūr-ĕ a‘shāriyah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A decimal fraction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکسور عام",
+   "roman": "maksūr-ĕ ‘ām",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Vulgar fraction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکشوف",
+   "roman": "makshūf",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Revealed; disclosed; discovered; open; detected.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکعب",
+   "roman": "muka‘ab",
+   "pron": "",
+   "pos": "adj. & n.m. (A)",
+   "def": "Cubical; cube.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکعب نما",
+   "roman": "muka‘ab numā",
+   "pron": "",
+   "pos": "adj. & n.m.",
+   "def": "Cuboid; of a square or cubic form.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکلاوہ",
+   "roman": "muklāwah",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Departure of the bride for the second time from her parent's home to the home of the bridegroom after marriage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکلف",
+   "roman": "mukallaf",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Done with great pains and care; elaborate; elegant; exquisitely wrought; carefully executed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکلف",
+   "roman": "mukallif",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Putting to inconvenience or trouble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکمل",
+   "roman": "mukammal",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Perfect; complete; accomplished; fitted with every requisite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکنون",
+   "roman": "maknūn",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Hidden; concealed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکو",
+   "roman": "mako",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The Cape gooseberry or Brazil cherry; a medicinal plant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکوڑا",
+   "roman": "makoṛā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A large ant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھ",
+   "roman": "mukh",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The mouth; the face.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھانا",
+   "roman": "makhānā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The dried seed of water-lily.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھڑا",
+   "roman": "mukhṛā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The face; the mouth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھن",
+   "roman": "makhkhan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Butter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھنا",
+   "roman": "makhnā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of elephant having no tusks; a cock without spurs.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھی",
+   "roman": "makhkhi",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A fly; the sight of a gun.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھی اڑانا",
+   "roman": "makhkhi uṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To perform servile offices; to flatter; to have ulcers on the body; to be a good marksman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھی پر مکھی مارنا",
+   "roman": "makhkhi par makhkhi mārna",
+   "pron": "",
+   "pos": "v.",
+   "def": "To produce an exact copy; to copy blindly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھی چوس",
+   "roman": "makhkhi chūs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A miser; a niggard; a skin-flint.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھیاں بھنکنا",
+   "roman": "makhkhiān bhinakna",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be disgusting or dirty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھیاں مارنا",
+   "roman": "makhkhiān mārna",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sit idle; to be unemployed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکھیا",
+   "roman": "mukhyā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A headman of the village.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکئی، مکی",
+   "roman": "maka'i, makki",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Indian corn; maize.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکی",
+   "roman": "mukkī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A blow with the fist; a buffet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکیانا",
+   "roman": "mukyānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To give a blow; to beat a person with fists.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مکین",
+   "roman": "makīn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Master of the house; resident; inhabitant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مگدر",
+   "roman": "mugdar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A mallet; a club to exercise with in the manner of dumb-bells.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مگر",
+   "roman": "magar",
+   "pron": "",
+   "pos": "conj. (P)",
+   "def": "Unless; perhaps; except; if not; only; but; however; moreover.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مگر",
+   "roman": "magar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "An alligator; a crocodile.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مگرا، مگری",
+   "roman": "magra magrī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Proud; haughty; cunning; crafty; insolent; cross; stubborn.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مگرا پن",
+   "roman": "magra pan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Obstinacy; stubbornness; artifice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مگس",
+   "roman": "magas",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A fly; a freckle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مگس ران",
+   "roman": "magas rān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A fly-flap.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مگس رانی",
+   "roman": "magas rānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Driving away flies; idleness; inactivity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مگن",
+   "roman": "magan",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Immersed; delighted; pleased; glad; happy; cheerful; joyful; overjoyed; plunged; dipped.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مگن ہونا",
+   "roman": "magan honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be transported with joy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مل",
+   "roman": "mul",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Wine; spirituous liquor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مل",
+   "roman": "mall",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A wrestler; a boxer; a hero; a warrior.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملا",
+   "roman": "mulla",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A doctor; a school master; a parish; priest; a judge; a jurist; a decoy bird. adj. Learned (in Persian and Arabic).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاء اعلیٰ",
+   "roman": "mala-ĕ a‘lā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The band of angels or residents of the upper regions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاپ",
+   "roman": "milāp",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Agreement; union; concord; peace; reconciliation; adjustment; meeting; pacification; mixing; combination; unity; interview; harmony.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملا جلا",
+   "roman": "milā julā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "United; in harmony.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاح",
+   "roman": "mallāḥ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A boatman; a sailor; a mariner; a seaman; a manufacturer of salt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاح کا لنگوٹا ہی بھیگتا ہے",
+   "roman": "mallāḥ kā laṅgoṭā hī bhīgtā hai",
+   "pron": "",
+   "pos": "prov.",
+   "def": "A boatman wets nothing but his loin cloth; a poor man loses comparatively little.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاحت",
+   "roman": "malāḥat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Saltiness; goodness; elegance; beauty; excellence; fineness; delicacy; a rich brown complexion; piquant look or appearance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاحد، ملاحدہ",
+   "roman": "malāḥid, malāḥadah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of ملحد mulḥid) Infidels; atheists; heretics.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاحظہ",
+   "roman": "mulāḥazah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Looking into; contemplating; consideration; view; notice; regard; inspection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاحظہ کرنا",
+   "roman": "mulāḥazah karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To inspect; to examine; to regard with favour; to look closely or attentively; to view; to heed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاحی",
+   "roman": "mallāḥī",
+   "pron": "",
+   "pos": "n.f. (A&P)",
+   "def": "Seamanship; navigation; boat fare; passage money; the profession of a boatman; rebuke; abuse; curse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاحی سنانا",
+   "roman": "mallāḥī sunānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To curse; to abuse; to chide; to rebuke; to admonish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملار",
+   "roman": "malār",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A musical mode (sung during the rains).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملار گانا",
+   "roman": "malār gānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be merry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملازم",
+   "roman": "mulāzim",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A servant; an attendant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملازمت",
+   "roman": "mulāzamat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Assiduity; diligence; service; duty; attendance; waiting on a superior; paying respects to a superior; employment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملازمت اختیار کرنا",
+   "roman": "mulāzamat ikhtiyār karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take service with; to enter the service of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملازمت پیشہ",
+   "roman": "mulāzamat peshah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A servant by occupation or profession.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاطفت، ملاطفہ",
+   "roman": "mulāṭafat, mulāṭafah",
+   "pron": "",
+   "pos": "n.f./m. (A)",
+   "def": "Courtesy; politeness; favour; kindness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاعین، ملاعنہ",
+   "roman": "malā‘īn, malā‘inah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of ملعون mal‘ūn) Cursed persons; excommunicated; detestable persons.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاقات",
+   "roman": "mulāqāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Interview; meeting; visit; conversation; encountering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاقات بازدید",
+   "roman": "mulāqāt-ĕ bāz dīd",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Return visit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاقات رکھنا",
+   "roman": "mulāqāt rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be on visiting terms (with); to be friend (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاقات کرنا",
+   "roman": "mulāqāt karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pay a visit; to meet; to have an interview.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاقاتی",
+   "roman": "mulāqātī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A visitor; an acquaintance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاقی",
+   "roman": "mulāqī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Meeting; visiting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاقی ہونا",
+   "roman": "mulāqī honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To meet; to have interview with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاگیر",
+   "roman": "malāgīr",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The best sandal-wood; a mountain or mountain range from which the best sandal-wood is brought.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاگیری",
+   "roman": "malāgīrī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Of the colour of sandal-wood.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملال",
+   "roman": "malāl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Sadness; grief; anguish; langour; vexation; dejection of mind; melancholy; fatigue; weariness; displeasure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملال آنا",
+   "roman": "malāl ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be seized with sadness; to be dejected; to be afflicted; to be grieved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملا لینا",
+   "roman": "milā lenā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To draw over; to win over; to annex.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملامت",
+   "roman": "malāmat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Reproach; rebuke; reproof; blame; accusation; reviling; reprehension.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملامت کرنا",
+   "roman": "malāmat karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To rebuke; to reprove.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملامتی",
+   "roman": "malāmati",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Reproached; reprehensible; blamable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملانا",
+   "roman": "milānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To mix; to blend; to bring together; to join; to unite; to harmonise; to adjust; to compare; to reconcile; to assimilate; to make partisans of; to act as a pimp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملاوٹ",
+   "roman": "milāwaṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Agreement; concord; harmony; adulteration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملائک، ملائکہ",
+   "roman": "malā'ik, malā'ikah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of ملک malak) Angels.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملائم",
+   "roman": "mulā'im",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Soft; tender; gentle; mild; affable; placid; moderate; calm.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملائمت",
+   "roman": "mulā'amat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Softness; tenderness; gentleness; mildness; meekness; moderation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملائی",
+   "roman": "malā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Cream; rubbing down a horse; price paid for rubbing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملبا",
+   "roman": "malbā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Rubbish; dirt; debris.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مل بانٹ کے",
+   "roman": "mil bāṇṭ ke",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Conjointly; by mutual agreement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملبوس",
+   "roman": "malbūs",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Clothed; in ordinary wear. n.m. Clothes; garment; suit; wearing apparel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مل بیٹھنا",
+   "roman": "mil baiṭhnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To live together in harmony.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملت",
+   "roman": "millat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Religion; belief; faith; nation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملت",
+   "roman": "millat",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Society; friendship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملت کا آدمی",
+   "roman": "millat kā ādamī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Familiar; friendly; sociable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملتانی",
+   "roman": "multānī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Name of a راگنی rāgnī or musical mode. adj. Of Multan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملتانی مٹی",
+   "roman": "multānī maṭṭī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Armenian bole.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملتجی",
+   "roman": "multajī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Fleeing (to); taking refuge with; having recourse (to). n.m. Supplicant; a petitioner.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملتزم",
+   "roman": "multazim",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Compelled; convicted; constrained; necessarily following. n.m. A toll gatherer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملتفت",
+   "roman": "multafit",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Paying regard to; showing respect to; turning the head to look at; inclined towards; having regard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملتمس",
+   "roman": "multamis",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Beseeching; requesting. n.m. A petitioner; an applicant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملتوی",
+   "roman": "multawī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Postponed; adjourned; delayed; pending; bent; crooked; spinning out; protracted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملتوی رکھنا، کرنا",
+   "roman": "multawī rakhnā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To put off; to postpone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملٹھی",
+   "roman": "mulaṭhī",
+   "pron": "",
+   "pos": "",
+   "def": "See ملیٹھی muleṭhī.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملجا",
+   "roman": "maljā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An asylum; a retreat; place of refuge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مل جانا",
+   "roman": "mil jānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To come together; to unite; to mix up; to be obtained or found.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مل جل کر",
+   "roman": "mil jul kar",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Unitedly; jointly; mutually.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملح",
+   "roman": "milḥ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Salt; saltpetre; beauty; agreeableness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملحد",
+   "roman": "mulḥid",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A heretic; an infidel; an unbeliever; a free thinker; an apostate; atheist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملحق، ملحقہ",
+   "roman": "mulḥaq, mulḥaqah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Joined; added; annexed; adhering; adjunct.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملحق ہونا",
+   "roman": "mulḥaq honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be annexed; to be contiguous; to be adjoining (to).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملحوظ",
+   "roman": "malḥūẓ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Contemplated; considered; regarded; viewed with affection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملخ",
+   "roman": "malakh",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Locust; propeller.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملخص",
+   "roman": "mulakhkhaṣ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Abstract; epitome.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملذذ",
+   "roman": "mulazzaz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Delicious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملزم",
+   "roman": "mulzam",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Convicted; confuted; blamable. n.m. An accused; a convict.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملزوم",
+   "roman": "malzūm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Inseparable; belonging to; affixed; necessitated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملعون",
+   "roman": "mal‘ūn",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Cursed; accused; execrated; excommunicated; driven out of society.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملغوبا",
+   "roman": "malghūbā",
+   "pron": "",
+   "pos": "n.m. (T)",
+   "def": "Emitting saliva; entrails; rubbish; a heap of broken things; filth; purulent matter; a thick infusion; foulness; contamination.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملفوظ",
+   "roman": "malfūẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Saying of a spiritual guide; that which is spoken or expressed (by); annals; (plu. ملفوظات malfūẓāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملفوف",
+   "roman": "malfūf",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Wrapped up; enveloped; enclosed; collected; gathered; involved; folded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملقب",
+   "roman": "mulaqqab",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Entitled; surnamed; nicknamed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملک",
+   "roman": "malak",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An angel; a divine messenger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملک الموت",
+   "roman": "malak-ul-maut",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The angel of death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملک",
+   "roman": "malik",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A king; a sovereign; a monarch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملک التجار",
+   "roman": "malik-ut-tujjār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A great merchant; a merchant prince.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملک الشعرا",
+   "roman": "malik-ush-shu‘arā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A prince among poets; a poet-laureate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملک",
+   "roman": "mulk",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A country; a realm; region; territory; dominion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملک بدر",
+   "roman": "mulk badar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Banished; exiled; turned out of one's country.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملک گیری",
+   "roman": "mulk gīrī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Conquest; annexation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملک",
+   "roman": "milk",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Property; possession; dominion; right; landed property; rent free land.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکات",
+   "roman": "malakāt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of ملک malakah) Qualities; endowments.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکات ردیہ",
+   "roman": "malakāt-ĕ raddiyyah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Pernicious qualities which are: ضد zid, persistence; بغض bughz, malice; بخل bukhl, niggardliness; بے حیائی be hayā'ī, shamelessness; حرص ḥirṣ, greed; غضب ghazab, wrath; کذب kizb, lying; کبر kibr, arrogance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکات فاضلہ",
+   "roman": "malakāt-ĕ fāzilah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Good qualities which are حکمت ḥikmat, wisdom; شجاعت shujā‘at, valour; عفت ‘iffat, chastity; عدالت ‘adālat, justice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکوت",
+   "roman": "malakūt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The world of angels; empire; dominion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکوتی",
+   "roman": "malakūtī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Angelic; spiritual.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکہ",
+   "roman": "malikah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A queen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکہ",
+   "roman": "malakah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Quickness of perception; strength of intellect; power; genius; proficiency.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکہ ہونا",
+   "roman": "malakah honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be efficient; to be quick to perceive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکی",
+   "roman": "mulkī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "National; political; civil; imperial; royal; belonging to one's country; indigenous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکی",
+   "roman": "milkī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A farmer; a landlord. adj. Proprietary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملکیّت",
+   "roman": "milkiyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "See ملک milk.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملگجا، ملگجی",
+   "roman": "malgajā, malgajī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Black and blue; brackish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملل",
+   "roman": "milal",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of ملت millat) Nations; religions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملمع",
+   "roman": "mulamma‘",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Plated; covered with gold or silver; bright; gilt; electroplated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملمع ساز، گر",
+   "roman": "mulamma‘ sāz, gar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A gilder; a plater, a dissembler; a hypocrite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملمع سازی",
+   "roman": "mulamma‘ sāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Gilding; coating; plating; speciousness; imposition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ململ",
+   "roman": "malmal",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Muslin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملن",
+   "roman": "milan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Meeting; relationship; association.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملن سار",
+   "roman": "milan sār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Civil; affable; sociable; friendly; familiar; convivial.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملن ساری",
+   "roman": "milan sārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Affability; sociableness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملنا",
+   "roman": "milnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be mixed, mingled or amalgamated; to be joined; to be blended; to meet; to embrace; to associate with; to have an interview with; to be reconciled to; to tally; to suit; to coincide; to resemble; to come to hand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملنا جلنا",
+   "roman": "milnā julnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To meet cordially; to have unrestricted intercourse with. n.m. Intimacy; association.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملنا",
+   "roman": "malnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To tread on; to trample on; to rub.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملنگ",
+   "roman": "malang",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of Muslim dervish, who keeps long hair and leaves them uncombed; a dervish in ecstasy; a careless and inconsiderate person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملنی",
+   "roman": "milnī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Meeting; reception; reception of the marriage procession at the bride's house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملوانا",
+   "roman": "milwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to be joined or united; to cause to be reconciled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملوانا",
+   "roman": "malwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to rub.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملوث",
+   "roman": "mulawwaṣ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Polluted; contaminated; befouled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملوک",
+   "roman": "mulūk",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of ملک malik) Kings.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملول",
+   "roman": "malūl",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Sad; dejected; melancholy; tired; weary; languid; vexed; bored; depressed; grieved; fatigued; affected.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملہار",
+   "roman": "malhār",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "See ملار malār.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملہم",
+   "roman": "mulhim",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Inspiring; inspirer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملہم",
+   "roman": "mulham",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Inspired.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملّی",
+   "roman": "millī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "National.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملی بھگت",
+   "roman": "mili bhagat",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Plot; conspiracy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملیٹھی",
+   "roman": "maleṭṭhi",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A medical root; liquorice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملیچھ",
+   "roman": "malichh",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "An unclean person or race; an infidel; a miscreant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملیح",
+   "roman": "malīḥ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Salty; nut brown; of dark brown colour; agreeable; sweet; charming; beautiful; graceful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملیدہ",
+   "roman": "malīdah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Pounded meal cakes mixed with butter and sugar; a kind of fine woollen cloth made of Kashmir lamb's wool.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ملیّن",
+   "roman": "mulayyin",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Softening; emollient; laxative; lenitive; aperient; mollifier.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممات",
+   "roman": "mamāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مماثل",
+   "roman": "mumāṣil",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Similar; alike.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مماثلت",
+   "roman": "mumāṣalat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Similarity; resemblance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممارست",
+   "roman": "mumārasat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Practice; experience.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مماس",
+   "roman": "mamās",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Place of contact; tangent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مماست",
+   "roman": "mumāsat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Touch; contact.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممالک",
+   "roman": "mamālik",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of مملکت mamlukat) Countries; states; provinces; dominions; kingdoms.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممالک غیر",
+   "roman": "mamālik-ĕ ghair",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Foreign countries.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممالک محروسہ",
+   "roman": "mamālik-ĕ maḥrūsah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Protected states.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممالک مفوضہ",
+   "roman": "mamālik-ĕ mufawwazah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ceded provinces.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممالک",
+   "roman": "mamālik",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of مملوک mamlūk) Possessions; slaves.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممانعت",
+   "roman": "mumāna‘at",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Prohibition; hindrance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممانعت کرنا",
+   "roman": "mumāna‘at karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To prohibit; to forbid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممّانی",
+   "roman": "mumānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Maternal aunt; wife of the mother's brother.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممتا",
+   "roman": "mamtā",
+   "pron": "",
+   "pos": "n.f. (S)",
+   "def": "Affection; egotism; pride; arrogance; avarice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممتاز",
+   "roman": "mumtāz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Exalted; distinguished; illustrious; eminent; chosen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممتحن",
+   "roman": "mumtaḥin",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An examiner; a tester.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممتد",
+   "roman": "mumtadd",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Extended; prolonged; continued.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممتنع",
+   "roman": "mumtana‘",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Prohibited; forbidden; impossible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممثل",
+   "roman": "mumaṣṣil",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Actor; a stage player.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممثلہ",
+   "roman": "mumaṣṣilah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Actress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممد",
+   "roman": "mumidd",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Helper; protector.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممدوح، ممدوحہ",
+   "roman": "mamdūḥ, mamdūḥah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Praised; lauded; celebrated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممدود، ممدودہ",
+   "roman": "mamdūd, mamdūdah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Extended; prolonged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممزوج",
+   "roman": "mamzūj",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Mixed; tampered.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممسک",
+   "roman": "mumsik",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Miser; niggard; retentive; stingy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممکن",
+   "roman": "mumkin",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Possible; practicable; feasible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممکن الحصول",
+   "roman": "mumkin-ul-ḥuṣūl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Procurable; obtainable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممکن الدخول",
+   "roman": "mumkin-ud-dukhūl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Accessible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممکن الوجود",
+   "roman": "mumkin-ul-wujūd",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Liable to exist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممکن الوقوع",
+   "roman": "mumkin-ul-wuqū‘",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Liable to happen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممکنات",
+   "roman": "mumkināt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of ممکن mumkin) Possibilities.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مملکت",
+   "roman": "mamlakat, mamlukat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Sovereignty; dominion; country; region; kingdom; grandeur; empire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مملو",
+   "roman": "mamlū",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Filled; full.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مملوک",
+   "roman": "mamlūk",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Possessed; in one's power. n.m. A purchased slave or captive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مملوکہ",
+   "roman": "mamlūkah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Possessed; purchased.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مملوکہ و مقبوضہ",
+   "roman": "mamlūkah-ŏ maqbūẓah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Owned and possessed (by).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممنوع، ممنوعہ",
+   "roman": "mamnū‘, mamnū‘ah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Forbidden; prohibited; illicit, contraband; out of bounds.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممنون",
+   "roman": "mamnūn",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Obliged; favoured; thankful; grateful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممولا",
+   "roman": "mamolā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A wagtail.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممیا ساس",
+   "roman": "mamiyā sās",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Husband or wife's maternal aunt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممیا سسر",
+   "roman": "mamiyā susar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Husband or wife's maternal uncle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممیانا",
+   "roman": "mimiyānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bleat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممیرا، ممیری",
+   "roman": "mamerā, mamerī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Relating to the maternal uncle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممیرا",
+   "roman": "mamirā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "(corr. of مامیراں māmirāṅ) A medicine useful for eyesight.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ممیز، ممیزہ",
+   "roman": "mumaiyiz, mumaiyizah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Distinguishing; discriminating; separating.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من",
+   "roman": "man",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Mind; heart; soul; inclination; spirit; conscience; attention; intellect; understanding; will; purpose; character; disposition; temper; a maund; forty seers; a gem; a precious stone (said to be found in the head of a snake).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من اٹکنا",
+   "roman": "man aṭaknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fall in love with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من اٹھنا",
+   "roman": "man uṭhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be estranged; to be tired (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من اکتانا، اکتا جانا",
+   "roman": "man uktānā, uktā jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be tired or sick of; to be fed up (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من بھاتا",
+   "roman": "man bhātā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Liked; agreeable to the mind; pleasing to the mind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من بھاتا کھاجا",
+   "roman": "man bhātā khājā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Desired food; cherished food.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من بھاری کرنا، برا کرنا",
+   "roman": "man bhārī karnā, burā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To grieve over, to be displeased.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من بھر",
+   "roman": "man bhar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "To one's satisfaction; as much as one desires; about one maund.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من بھر جانا",
+   "roman": "man bhar jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be satisfied; to be sated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من بہلانا",
+   "roman": "man bahlānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To amuse oneself with; to divert the mind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من چلا، من چلی",
+   "roman": "man chalā, man chali",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Assiduous; intent, eager; zealous; bold; brave; courageous; generous; liberal; distracted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من سمجھوتی",
+   "roman": "man samjhauti",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Comforting or consoling oneself; submission; resignation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من کا کپٹی، کھوٹا، میلا",
+   "roman": "man kā kapṭī, khoṭā, mailā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of bad or evil mind; deceitful; crafty; cunning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من کچا کرنا",
+   "roman": "man kachchā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose heart; to droop; to break the heart (of another).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من کرنا",
+   "roman": "man karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To desire; to wish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من کھٹا ہونا",
+   "roman": "man khaṭṭā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be offended; to be displeased.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من کے لڈو پھوڑنا",
+   "roman": "man ke laḍḍū phoṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To build castles in the air.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من کی من میں رہنا",
+   "roman": "man kī man meṅ rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Remaining of desire unsatisfied.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من لگنا",
+   "roman": "man lagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have the heart set upon; to take delight in.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من للچانا",
+   "roman": "man lalchānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To long for; to hanker after.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من مار کے بیٹھ رہنا، مار رہنا",
+   "roman": "man mār ke baiṭh rahnā, mār rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To suppress one's desire and remain quiet, to suffer grief with patience; to suffer grief or loss with patience.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من مارنا",
+   "roman": "man mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To repress desire; to restrain oneself, to abstain; to be grieved or troubled in mind; to resist one's own inclination; to suffer patiently.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من مانی",
+   "roman": "man mānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Heart's desire; according to one's wish; self-will; wilfulness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من مانی کرنا",
+   "roman": "man mānī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To do as one likes; to be head-strong; to act according to one's wishes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من ملنا",
+   "roman": "man milnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be at one (with); to be of the same mind as another; to be in full agreement (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من موجی",
+   "roman": "man maujī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Conceited; full of conceit; fanciful; capricious; whimsical; merry; jovial.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من موہ لینا",
+   "roman": "man moh lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To captivate; to fascinate; to charm.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من موہن",
+   "roman": "man mohan",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fascinating; captivating; charming; delighting. n.m. Sweetheart; beloved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من میں",
+   "roman": "man meṅ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In or into the mind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من میں آنا",
+   "roman": "man meṅ ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To enter the mind; to occur; to commend itself to; to find a place in the heart.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من ہی من میں",
+   "roman": "man hī man meṅ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In one's heart of hearts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من",
+   "roman": "mann",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Manna; favour; kindness; good offices; beneficence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من و سلویٰ",
+   "roman": "mann-ŏ salvā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Manna and quails (with which the Israelites were fed in the wilderness).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من",
+   "roman": "man",
+   "pron": "",
+   "pos": "pron. (P)",
+   "def": "I; me; mine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من",
+   "roman": "min",
+   "pron": "",
+   "pos": "prep. (A)",
+   "def": "From; of; out of; on.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من بعد",
+   "roman": "min ba‘d",
+   "pron": "",
+   "pos": "adv.",
+   "def": "After; hereafter; afterwards.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من اولہ الی آخرہ",
+   "roman": "min awwalihī ila ākhirihī",
+   "pron": "",
+   "pos": "adv.",
+   "def": "From beginning to end.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من جانب",
+   "roman": "min jānib",
+   "pron": "",
+   "pos": "adv.",
+   "def": "From (the side of); by.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من جانب اللہ",
+   "roman": "min jānib illah",
+   "pron": "",
+   "pos": "adv.",
+   "def": "From God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "من و عن",
+   "roman": "min-ŏ ‘an",
+   "pron": "",
+   "pos": "adv.",
+   "def": "As it was; to the very letter; circumstantially.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منا",
+   "roman": "munnā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Darling; dear; pet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منابر",
+   "roman": "manābir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of منبر mimbar) Pulpits.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناجات",
+   "roman": "munājāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Prayer; supplication; hymns.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناجات پڑھنا",
+   "roman": "munājāt paṛhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sing hymns; to implore God; to supplicate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منادی",
+   "roman": "munādi",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A proclaimer; herald; crier.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منادی",
+   "roman": "manādi",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A proclamation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منادی کرنا",
+   "roman": "manādi karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To proclaim; to promulgate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منار، منارہ",
+   "roman": "manār, manārah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A minaret; a turret; a watch-tower; a light-house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منازعت",
+   "roman": "munāz‘at",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Contest; controversy; litigation; altercation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منازل",
+   "roman": "manāzil",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of منزل manzil) Stages; resting places; rest houses.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منازل قمر",
+   "roman": "manāzil-ĕ qamar",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Mansions of the moon; phases of the moon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناسب",
+   "roman": "munāsib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Proper; suitable; becoming; fit; convenient; meet; expedient; pertinent; congruous; correspondent; apposite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناسبت",
+   "roman": "munāsabat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Suitability; fitness; expediency; consistency; relevancy; analogy; comparison; proportion; connection; relation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناسک",
+   "roman": "manāsik",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of منسک mansak) Rites or ceremonies performed by pilgrims at Mecca; the places where the pilgrims perform their duties.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناصب",
+   "roman": "manāṣib",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of منصب manṣab) Posts; ranks; offices.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناظر",
+   "roman": "munāẓir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A critic; an arguer; a disputant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناظر",
+   "roman": "manāẓir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of منظر manẓar) Views; scenes; phenomena.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناظر قدرت",
+   "roman": "manāẓir-ĕ qudrat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Natural sceneries; natural phenomena.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناظرہ",
+   "roman": "munāẓarah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Disputation; dispute; contest; discussion; argumentation; argument; debate; inspection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منافرت",
+   "roman": "munāfarat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Disgust; detestation; hatred; contempt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منافع",
+   "roman": "manāfi‘",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of منفعت manfa‘at) Profits; advantages; gains.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منافق",
+   "roman": "munāfiq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An infidel; a hypocrite; an atheist; an enemy at heart; a dissembler.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منافقت",
+   "roman": "munāfaqat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Hypocrisy; false profession; pretence; dissimulation; show; affectation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منافی",
+   "roman": "munāfī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Contrary; negative; prohibitory; against; opposite of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناقب",
+   "roman": "manāqib",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of منقبت manqabat) Virtues; abilities; praises.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناقبت",
+   "roman": "munāqabat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Virtue; ability; praise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناقشہ",
+   "roman": "munāqashah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Contention; dispute; wrangling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناکحت",
+   "roman": "munākaḥat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Marriage contract.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منال",
+   "roman": "manāl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Profit; manner; way; disposition; gain; ways or means of gain; place of gain; mode; substance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منان",
+   "roman": "mannān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A great benefactor; God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منانا",
+   "roman": "manānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To persuade; to conciliate; to propitiate; to coax; to assuage; to bring round; to appease; to prevail upon; to celebrate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناہج",
+   "roman": "manāhij",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of منہج manhaj) Highways; roads; routes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مناہی",
+   "roman": "manāhī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of منہی manhī) Prohibited things; prohibitions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منبت",
+   "roman": "munabbat",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Inlaid; embossed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منبت کاری",
+   "roman": "munabbat kāri",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Inlaying; embossing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منبر",
+   "roman": "mimbar",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A pulpit; a rostrum; a high chair; a reading desk.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منبع",
+   "roman": "mamba‘",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Source; fountain; spring; origin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منت",
+   "roman": "minnat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Humble and earnest supplication; entreaty; obligation; kindness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منت اٹھانا",
+   "roman": "minnat uṭhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be under obligation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منت پذیر",
+   "roman": "minnat pazīr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Acknowledging or confessing kindness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منت کرنا",
+   "roman": "minnat karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To beg; to make earnest supplication.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منت کش",
+   "roman": "minnat kash",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Under obligation; obliged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منت",
+   "roman": "mannat",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Acknowledgment; a vow; a promise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منت چڑھانا",
+   "roman": "mannat chaṛhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fulfil a vow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منت ماننا",
+   "roman": "mannat mānnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a vow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتج",
+   "roman": "muntaj",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Deduced; inferred; concluded. n.m. Consequence; result; inference; conclusion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتخب",
+   "roman": "muntakhab",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Chosen; selected.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتخب کرنا",
+   "roman": "muntakhab karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To choose; to select; to elect.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتخب ہونا",
+   "roman": "muntakhab honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be chosen; to be selected or elected.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتر",
+   "roman": "mantar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A spell; a charm; an incantation; a mystical or magical formula; spiritual instruction; a holy text; an advice; a passage of the Vedas.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتر پڑھنا",
+   "roman": "mantar paṛhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To recite a passage of the Vedas; to enchant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتر پھونکنا",
+   "roman": "mantar phūṅknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cast a spell.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتر جنتر",
+   "roman": "mantar jantar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Incantation; exorcism; sorcery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتری",
+   "roman": "mantari",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "An adviser; a counsellor; a minister of state; an enchanter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتشر",
+   "roman": "muntashir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Published; disorderly; divulged; dispersed; diffused; distracted; propagated; issued.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتظر",
+   "roman": "muntaẓir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Looking out for; waiting for; expecting with impatience; waiting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتظر",
+   "roman": "muntaẓar",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Awaited; expected.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتظم",
+   "roman": "muntaẓim",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A manager; a superintendent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتفع",
+   "roman": "muntafi‘",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Profiting; enjoying; gaining.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتقل",
+   "roman": "muntaqal",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Transported; carried; transferred.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتقل کرنا",
+   "roman": "muntaqal karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To transfer; to alienate; to negotiate (a bill after acceptance).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتقم",
+   "roman": "muntaqim",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Taking revenge; avenging; avenger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتقم حقیقی",
+   "roman": "muntaqim-ĕ ḥaqīqī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The real avenger; God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتقم مجازی",
+   "roman": "muntaqim-ĕ majāzī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Punishing authority; officer; king.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتہیٰ",
+   "roman": "muntahā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The end; conclusion; extremity; boundary; climax.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منتہی",
+   "roman": "muntahī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Learned; accomplished; proficient; finished.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منثور",
+   "roman": "manṣūr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An unbored pearl; prose. adj. Scattered.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منجذب",
+   "roman": "munjaẕib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "What can be absorbed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منجلاب",
+   "roman": "manjalāb",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A sewer; a sink; a cesspool.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منجم",
+   "roman": "munajjim",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An astronomer; an astrologer; an almanac-maker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منجمد",
+   "roman": "munjamid",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Congealed; frozen; concreted; solid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منجن",
+   "roman": "manjan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Tooth-powder; dentifrice; cleaning the person (by wiping, bathing or rubbing it with oil or fragrant unguents).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منجنا، منجھنا",
+   "roman": "maṅjnā, maṅjhnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be polished; to be cleaned; to be trained.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منجنیق",
+   "roman": "maṅjanīq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A battering-ram; a catapult; a sling; a large crane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منجھ",
+   "roman": "maṅjh",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Middle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منجھ دھار",
+   "roman": "maṅjh dhār",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Mid-stream.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منجھلا، منجھلی",
+   "roman": "maṅjhlā, maṅjhli",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Intermediate; middle; between the eldest and the youngest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منحرف",
+   "roman": "munḥarif",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Changed; turned; disaffected; crooked; inverted; declining or turning from.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منحرف ہونا",
+   "roman": "munḥarif honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To revolt; to be disaffected; to rebel (against).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منحصر",
+   "roman": "munḥaṣir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Surrounded; besieged; restricted; dependent on; resting on.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منحنی",
+   "roman": "munḥani",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Lean; thin; flexible; crooked; bent; curved; decrepit; hump-backed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منحوس",
+   "roman": "manḥūs",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Ill-omened; unlucky; unfortunate; abominable; bad; dismal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مند",
+   "roman": "maṅd",
+   "pron": "",
+   "pos": "(A)",
+   "def": "A suffix signifying full of, as دولت مند ‘daulat maṅd, wealthy; عقل مند ‘aql maṅd, wise; سودمند sūd maṅd, profitable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندا",
+   "roman": "maṅdā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Abated; dull; mild; gentle; little, alloyed; low tone; cheap; slow; affable; tardy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندا ہونا",
+   "roman": "maṅdā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be cheap; to fall down in price; to be dull (market); to be slow; to go down.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندر",
+   "roman": "maṅdar, maṅdir",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A house; a temple; a pagoda.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندرا",
+   "roman": "mundrā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A ring; a collar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندرج، مندرجہ",
+   "roman": "muṅdarij, muṅdarijah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Contained; inserted; comprised; included; comprehending; containing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندرجہ ذیل",
+   "roman": "muṅdarijah ẕail",
+   "pron": "",
+   "pos": "adv.",
+   "def": "As under; as stated below; as follows.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندری",
+   "roman": "mundrī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A ring; a finger-ring.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندنا",
+   "roman": "muṅdnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be shut; to be closed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندمل",
+   "roman": "muṅdamil",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Healing up.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندوب",
+   "roman": "maṅdūb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A delegate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مندیل",
+   "roman": "mindil",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A napkin; a towel; a turban woven with silk and gold thread; a table cloth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈ",
+   "roman": "muṅḍ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The head; a chief; a headman. adj. Blunt; dull; leafless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈا",
+   "roman": "muṅḍḍā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of shoe; a branchless and leafless tree. adj. Shaven; bald; uncovered; harmless; not pointed (shoe).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈاسا",
+   "roman": "muṅḍāsā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A kind of small turban.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈانا",
+   "roman": "muṅḍānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To get oneself shaven.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈائی",
+   "roman": "muṅḍā’ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Wages for shaving.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈپ",
+   "roman": "maṅḍap",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "A temporary building or shed; a temple.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈل",
+   "roman": "maṅḍal",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A circle; circumference; sphere; orb; disc (of the sun or moon); halo; a round tent or house; the sky; an officer employed in village; excise-man; the headman of a village.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈلانا",
+   "roman": "manḍlānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To make a circuit; to hover (as birds or clouds); to move about near.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈلی",
+   "roman": "manḍalī, maṅḍlī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "An assembly; a company; a congregation, a flock; a church; a sect; corporation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈن",
+   "roman": "munḍan",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Shaving the head; the first shaving ceremony of a child.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈنا",
+   "roman": "munḍnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be shaved; to be swindled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈوا",
+   "roman": "maṅḍwā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A bower; a shed; an arbour; a house of entertainment; a theatre; a kind of small grain.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈوانا",
+   "roman": "muṅḍwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to be shaved; to get oneself shaven; to cause to be swindled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈھا",
+   "roman": "manḍhā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A temporary building or shed; an open shed or hall adorned with flowers; a shed erected on festive occasions; a nuptial bower.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈھنا",
+   "roman": "manḍhnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cover with parchment; to coat over; to encase; to impose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈی",
+   "roman": "manḍi",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A market; a mart; an emporium; a particular market for any one thing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈی",
+   "roman": "munḍḍī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Name of a medicinal plant; head; extremity; adj. Shaven.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منڈیر، منڈیری",
+   "roman": "muṅḍer, muṅḍerī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The coping of a wall; the ridge of a wall.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل",
+   "roman": "manzil",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A day's journey; a stage; destination; a storey of a house; lodging; house; a hotel; a sarai.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل بہ منزل",
+   "roman": "manzil bah manzil",
+   "pron": "",
+   "pos": "adv.",
+   "def": "From stage to stage; by stages.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل پر پہنچانا",
+   "roman": "manzil par pahuṅchānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take to destination; to convey one to his last resting place; to perform the obsequies of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل طے کرنا، منزل کاٹنا",
+   "roman": "manzil ṭai karnā, manzil kāṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To complete journey; to reach the journey's end; to get over a stage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل کٹنا",
+   "roman": "manzil kaṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To complete journey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل کرنا",
+   "roman": "manzil karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To halt; to go one stage in a journey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل کو پہنچنا",
+   "roman": "manzil ko pahūṅchnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To gain one's object, to reach one's destination.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل کھوٹی ہونا",
+   "roman": "manzil khoṭī honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be getting late for one's destination.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل مارنا",
+   "roman": "manzil mārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take journey; to solve a difficulty; to finish a difficult task.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل مقصود",
+   "roman": "manzil-ĕ maqṣūd",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Destination; the goal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل",
+   "roman": "munzal",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Sent down; caused to descend, discharged (sexual intercourse).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزل",
+   "roman": "munazzal",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Sent down.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزلت",
+   "roman": "manzilat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Dignity; rank; station; step; post of honour; condition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزلہ",
+   "roman": "manzilah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Dignity; station; a storey of a house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بمنزلہ",
+   "roman": "ba manzilah",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In the degree or position (of); in the place of; instead (of); as.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منزہ",
+   "roman": "munazzah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Kept apart from all impurities; pure; blameless; holy; exempted from; free.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منسلک، منسلکہ",
+   "roman": "munsalīk, munsalikah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Threaded; strung together; attached; annexed; appended; joined; connected.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منسوب، منسوبہ",
+   "roman": "mansūb, mansūbah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Related; allied; betrothed; attributed; surnamed; referred to; belonging to.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منسوخ",
+   "roman": "mansūkh",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Cancelled; obliterated; abolished; annulled; erased; broken; repealed; abrogated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منسوخی",
+   "roman": "mansūkhī",
+   "pron": "",
+   "pos": "n.f. (A&P)",
+   "def": "Abolition; cancellation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منش",
+   "roman": "manush",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منش",
+   "roman": "manish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Mind; soul; heart; greatness of soul; magnanimity; gravity; temperament; cheerfulness; arrogance; pride.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منشاء",
+   "roman": "manshā'",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Allusion; origin; principle source; beginning; intention; design; tenor; object; meaning; motive; purport.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منشور",
+   "roman": "manshūr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A royal mandate; a diploma; a charter; patent; prism. adj. Divulged; published.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منشور مثلثی",
+   "roman": "manshūr-ĕ muṣallaṣī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Triangular prism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منشی",
+   "roman": "munshī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A writer; a scrivener; a Persian teacher; a title of respect; a secretary; a clerk; amanuensis; a tutor; a language master.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منشی خانہ",
+   "roman": "munshi khanah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Vernacular office.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منشی فلک",
+   "roman": "munshi-ĕ falak",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The planet Mercury.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منشی گری",
+   "roman": "munshi gari",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Clerkship; teachership; secretaryship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منشیانہ",
+   "roman": "munshiyānah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Clerk-like; clerical. n.m. Fee of a clerk.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصب",
+   "roman": "manṣab",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Dignity; office; post; station.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصب دار",
+   "roman": "manṣab dār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An officer or official of rank; a functionary; a magistrate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصب سرکاری",
+   "roman": "manṣab-ĕ sarkārī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A government post; an official position.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصرف",
+   "roman": "munṣarif",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Turned back; converted; deviating; rebellious; (in Gram.) inflected; declined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصرم",
+   "roman": "munṣarim",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A manager; an administrator; a head clerk of a settlement or other important court.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصف",
+   "roman": "munṣif",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A judge; a subordinate judge; an arbitrator. adj. Equitable; just; fair.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصف مزاج",
+   "roman": "munṣif mizāj",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Just; fair; upright; discreet, just minded; just in temperament.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصفانہ",
+   "roman": "munṣifānah",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Equitably; justly; fairly; candidly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصفی",
+   "roman": "munṣifī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Justice; equity; a munṣif's court or office; arbitration; judgment; decision.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصوب",
+   "roman": "manṣūb",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Appointed; nominated; constituted; erected; fixed; established; marked with the vowel point نصب naṣb; set up; determined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصوبہ",
+   "roman": "manṣūbah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Contrivance; project; scheme; plan; design; determination; intention; will; desire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصوبہ باز",
+   "roman": "manṣūbah baz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Foreseeing; prudent; designing; conspiring; planning; plotting; aspiring; scheming.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصوبہ باندھنا",
+   "roman": "manṣūbah baṅdhna",
+   "pron": "",
+   "pos": "v.",
+   "def": "To resolve; to contrive; to conspire; to determine; to plan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصوبہ بندی",
+   "roman": "manṣūbah baṅdī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Planning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصور",
+   "roman": "manṣur",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Aided; protected; defended; victorious; conquering; triumphant; succoured.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصہ",
+   "roman": "manaṣṣah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The tent or chamber of the bride; place of exhibition; a bedstead with curtains.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منصہ شہود",
+   "roman": "manaṣṣah-ĕ shuhūd",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Place of exhibition of evidences.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منطبق",
+   "roman": "munṭabiq",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Coinciding (with); conforming (to); fitting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منطق",
+   "roman": "manṭiq, manṭaq",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Logic; oration; reasoning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منطق چھانٹنا، بگھارنا",
+   "roman": "manṭiq chhāṅṭna, baghāṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To chop logic.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منطقہ",
+   "roman": "minṭaqah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A zone; a belt; a girdle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منطقۃ البروج",
+   "roman": "minṭaqa-tul-burūj",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The zodiac.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منطقہ باردہ",
+   "roman": "minṭaqah-ĕ bāridah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The frigid zone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منطقہ حارہ",
+   "roman": "minṭaqah-ĕ ḥārrah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The torrid zone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منطقہ معتدلہ",
+   "roman": "minṭaqah-ĕ mu‘tadilah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The temperate zone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منطقی",
+   "roman": "manṭiqī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Logical; dialectic. n.m. A logician.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منظر",
+   "roman": "manzar",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Countenance; face; visage, aspect; a sight; spectacle; theatre; a landscape; a scene.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منظر عام",
+   "roman": "manẓar-ĕ ‘ām",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A conspicuous place or object.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منظم",
+   "roman": "munaẓẓam",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Regular; annexed; added; strung; fixed; arranged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منظور",
+   "roman": "manẓūr",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Admired; chosen; approved of; admitted; accepted; sanctioned; granted; agreeable; designed; intended; seen; looked at; visible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منظور خاطر",
+   "roman": "manẓūr-ĕ khāṭir",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Desired; accepted; chosen; admitted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منظور نظر",
+   "roman": "manẓur-ĕ naẓar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Agreeable to the sight of; chosen; approved; a favourite; an object of regard or affection; a beloved object; a sweetheart; a mistress.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منظوری",
+   "roman": "manẓūrī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Sanction; approval; consent; permission; choice; admissibility.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منظوری دینا",
+   "roman": "manẓūrī denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To accord sanction (to).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منظوم",
+   "roman": "manẓūm",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Versified; in verse; metrical; poetic; joined; threaded; arranged in order.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منع",
+   "roman": "mana‘",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Prohibition; refusal; hindrance; prevention; forbidding; dissuasion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منع کرنا",
+   "roman": "mana‘ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To prohibit; to forbid; to hinder; to dissuade.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منع ہونا",
+   "roman": "mana‘ honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be forbidden; to be prohibited.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منعدم",
+   "roman": "muna‘dim",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Destroyed; annihilated; extinct.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منعطف",
+   "roman": "muna‘ṭif",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Returning; paying attention (to); attending to.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منعقد",
+   "roman": "muna‘qid",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Held; celebrated; bound (by contract); tied; covenanted; established; taking place.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منعقد ہونا",
+   "roman": "muna‘qid honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be held; to be celebrated; to take place.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منعکس",
+   "roman": "muna‘kis",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Inverse; inverted; reversed; turned downward; topsy-turvy; reflected (as a figure in a mirror or water).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منعم",
+   "roman": "mun‘im",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Liberal; generous; beneficent. n.m. A benefactor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منعم حقیقی",
+   "roman": "mun‘im-ĕ ḥaqiqi",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The true benefactor; God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منغض",
+   "roman": "munaghaẓ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Disturbed (in mind); miserable; sad; melancholy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منفذ",
+   "roman": "manfaẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A passage; an orifice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منفرجہ",
+   "roman": "munfarijah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Open; wide; extended.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منفرد",
+   "roman": "munfarid",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Solitary; isolated; unique.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منفصل، منفصلہ",
+   "roman": "munfaṣil, munfaṣilah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Separated; divided; disjointed; decided; agreed upon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منفعت",
+   "roman": "manfa‘at",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Emolument; profit; gain; advantage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منفعت اٹھانا",
+   "roman": "manfa‘at uṭhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To derive a benefit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منفعل",
+   "roman": "munfa‘il",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Abashed; ashamed; afflicted; put to shame; disturbed; affected; bashful; performed; done; made.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منفی",
+   "roman": "manfi",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Negative; minus; repulsed; rejected; separated; subtracted; deducted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقاد",
+   "roman": "munqād",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Obedient; docile; submissive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقار",
+   "roman": "minqar",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A bird's bill; a beak.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقبت",
+   "roman": "manqabat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Praise; virtue; glory; praise of the Prophet and his companion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقسم",
+   "roman": "munqasim",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Divided; distributed; classified.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقش",
+   "roman": "munaqqash",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Painted; coloured; printed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقضی",
+   "roman": "munqaẓī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Elapsed; past; expired; terminated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقطع",
+   "roman": "munqati‘",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Broken or cut off; terminated; finished; exterminated; disjointed; conclusive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقلب",
+   "roman": "munqalib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Inverted; turned upside down.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقوش",
+   "roman": "manqush",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Painted; carved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقوط، منقوطہ",
+   "roman": "manqūṭ, manqūṭah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Dotted; spotted; a species of composition in which all letters used have dots.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقول",
+   "roman": "manqūl",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Copied; translated; transferred; transcribed; narrated; related; recounted; adapted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقولات",
+   "roman": "manqūlāt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Things related or recounted; traditions; personal property; things transferable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقولہ",
+   "roman": "manqūlah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Transferable; movable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منقیٰ",
+   "roman": "munaqqā",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Clarified; pure; cleaned; purged; purified. n.m. A Species of raisins.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منکا",
+   "roman": "mankā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A rosary; a bead; the vertebrae of the neck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منکا ڈھلکنا",
+   "roman": "mankā ḍhalaknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be dying; to be at the point of death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منکر",
+   "roman": "munkir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Rejecting. n.m. One who denies; an atheist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منکر نکیر",
+   "roman": "munkar nakir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The names of two angels who, according to Muslims, examine the souls of the departed in the grave.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منکسر",
+   "roman": "munkasir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Broken; poor; miserable; humble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منکسر المزاج",
+   "roman": "munkasir-ul-mizāj",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Humble; spiritless; despondent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منکشف",
+   "roman": "munkashif",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Disclosed; discovered; displayed; revealed; published; illustrated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منکوحہ",
+   "roman": "mankūḥah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A lawful wife; a married woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منگانا",
+   "roman": "maṅgānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "See منگوانا maṅgwānā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منگتا",
+   "roman": "maṅgtā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A beggar; a mendicant; a borrower.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منگتی",
+   "roman": "maṅgtī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A beggar woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منگسر",
+   "roman": "maṅgsar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The name of the eighth Hindu month.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منگل",
+   "roman": "mangal",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Lucky; fortunate; prosperous; auspicious; propitious; pleasing; good; beautiful. n.m. Pleasure; happiness; prosperity; welfare; good luck; a happy or auspicious event; festivity; revelry; burnt offering; a good omen; blessing; benediction; the planet Mars; Tuesday.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منگل چار",
+   "roman": "maṅgal chār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Benediction; prayer for the success of something; pronouncing a blessing; wishing joy; a marriage song; festivity; rejoicing; preface.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منگل گانا",
+   "roman": "maṅgal gānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sing a song of joy or congratulation; to sing in praise or honour (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منگنی",
+   "roman": "maṅgni",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Betrothing; asking in marriage; betrothal; a thing borrowed; a loan; a thing obtained for the asking or for nothing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منگوانا",
+   "roman": "maṅgwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to bring; to cause to be asked for.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منگیتر",
+   "roman": "mangetar",
+   "pron": "",
+   "pos": "n.m./f. (H)",
+   "def": "One to whom a man or woman is betrothed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منمن",
+   "roman": "minmin",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Murmuring; speaking indistinctly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منمن کرنا",
+   "roman": "minmin karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be very slow; to be awfully considerate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منمنانا",
+   "roman": "minminānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To murmur; to speak through the nose; to eat slowly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "مننا",
+   "roman": "mannā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be soothed; to be propitiated; to be pacified; to agree (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منوا",
+   "roman": "manūā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Mind; soul; life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منوانا",
+   "roman": "manwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to mind; to cause to agree to; to cause to trust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منوتی",
+   "roman": "manauti",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Satisfaction; acceptance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منور",
+   "roman": "munawwar",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Brilliant; illuminated; enlightened; splendid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منوہر",
+   "roman": "manohar",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Heart ravishing; beautiful; pleasing; lovely.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ",
+   "roman": "muṅh",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Mouth; face; countenance; presence; aspect; power; fitness; pretence; ability; strength.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ آنا",
+   "roman": "muṅh ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be or become salivated; to have the thrush; to taunt; to be insolent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ اپنا سا لے کر رہ جانا",
+   "roman": "muṅh apnā sā lekar rah jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be disappointed; to feel ashamed; to be dejected; to lose hope.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ اترنا",
+   "roman": "muṅh utarnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have the face thinned by weakness; to become thin; to be reduced.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ اٹھانا",
+   "roman": "muṅh uṭhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To prepare for journey; to undertake a journey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ اٹھائے چلے جانا",
+   "roman": "muṅh uṭhā'e chale jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To proceed without fear; to go forward bravely.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ اجلا ہو جانا",
+   "roman": "muṅh ujlā ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To come off with flying colours; to be saved from disgrace.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ اندھیرے",
+   "roman": "muṅh aṅdhere",
+   "pron": "",
+   "pos": "adv.",
+   "def": "At dawn; early in the morning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ اوندھا کر لینا",
+   "roman": "muṅh auṅdhā kar lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lie down with face downward (out of grief or sorrow or anger).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ باندھ کے بیٹھنا",
+   "roman": "muṅh bāṅdh ke baiṭhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sit silent; to keep tongue tied; to hold one's tongue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ برا بنانا",
+   "roman": "muṅh burā banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To express displeasure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بسورنا",
+   "roman": "muṅh basūrnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To pull or wear a long face; to be distressed; to sob.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بگاڑنا",
+   "roman": "muṅh bigāṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make a wry face; to make faces; to frown; to scowl; to look sulky.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بنا لینا",
+   "roman": "muṅh banā lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To look angry; to sulk.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بنانا",
+   "roman": "muṅh banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make mouths or faces; to mock; to fashion the face; to pull a face.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بند کر دینا",
+   "roman": "muṅh baṅd kar denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cork; to seal; to make silent; to put a stop; to fill the gap; to close the mouth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بند کلی",
+   "roman": "muṅh bāṅd kali",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A bud; a virgin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بنوانا",
+   "roman": "muṅh banwānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To show one's suitability for a thing; to fit oneself with the requisite qualifications for doing a thing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بولا، منہ بولی",
+   "roman": "muṅh bolā, muṅh boli",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Nominal; by word of mouth only; adopted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بولتی",
+   "roman": "muṅh boltī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Life-like; living.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بولتی تصویر",
+   "roman": "muṅh boltī taṣwir",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A life-like picture.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بھر آنا",
+   "roman": "muṅh bhār ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To feel nausea.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بھرائی",
+   "roman": "muṅh bharā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A bribe; a sop.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ بھر کے کوسنا",
+   "roman": "muṅh bhar ke kosnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To heap curses (on).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر",
+   "roman": "muṅh par",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In the face; before the face; in the presence of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر بات لانا",
+   "roman": "muṅh par bāt lānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To disclose a secret.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر تھوک دینا",
+   "roman": "muṅh par thūk denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To disgrace; to spit on the face (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر ٹھیکری رکھ لینا",
+   "roman": "muṅh pār ṭhikrī rakh lenā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To throw modesty aside; to be shame proof.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر جانا",
+   "roman": "muṅh par jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To regard; to observe; to attend; to pay respect; to side with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر چڑھنا",
+   "roman": "muṅh par chaṛhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To face; to confront; to oppose; to be ready to quarrel; to be impudent; to become a favourite.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر خاک اڑنا",
+   "roman": "muṅh par khāk uṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To look blank.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر شفق پھولنا",
+   "roman": "muṅh par shafaq phūlnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be flushed with joy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر قفل لگ جانا",
+   "roman": "muṅh par qufl lag jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be dumb-founded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر کہنا",
+   "roman": "muṅh pār kahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To say in the presence of; to speak face to face.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "منہ پر لانا",
+   "roman": "muṅh par lānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To tell; to relate; to say.",
    "ur": "",
    "ex": []
   }
