@@ -1,5 +1,5 @@
 {
- "version": 378,
+ "version": 379,
  "sections": [
   {
    "id": "asbaq",
@@ -933011,6 +933011,6639 @@
    "pron": "",
    "pos": "n.m. (A)",
    "def": "(plu. of نقطہ, nuqtah) Dots; points; drops; spots.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقطہ",
+   "roman": "nuqtah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A point; a dot; a spot; a stain; a vowel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقطہ آغاز",
+   "roman": "nuqtah-ĕ āghāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A geometrical point; starting point.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقطہ موہوم",
+   "roman": "nuqtah-ĕ mauhūm",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Imaginary point; the mouth of a beloved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقطہ نظر",
+   "roman": "nuqtah-ĕ nazar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "View point.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقل",
+   "roman": "nuql",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "That which is eaten with wine or tea (as fruits or sweetmeats); a dessert; a sort of sweetmeat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقل",
+   "roman": "naql",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "History; narrative; tale; story; fable; anecdote; copying; mimicking; acting; aping; transporting from one place to another; removing; changing; translating.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقل اڑانا",
+   "roman": "naql uṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To copy by unfair means.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقل در نقل",
+   "roman": "naql dar naql",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A copy of a copy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقل کرنا",
+   "roman": "naql karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To relate; to narrate; to copy; to act; to play; to perform or represent a character; to imitate; to mimic; to move.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقل مطابق اصل",
+   "roman": "naql mutābiq aṣl",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A true copy; an exact counterpart of the original.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقل مکان",
+   "roman": "naql-ĕ makān",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Moving from a place; migration; transmigration; emigration; removal; dying; the first stage of journey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقل نویس",
+   "roman": "naql nawīs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Copyist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقل وطن",
+   "roman": "naql-ĕ waṭan",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Migration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقلی",
+   "roman": "naqlī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Artificial; fictitious; spurious; counterfeit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقوش",
+   "roman": "nuqūsh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of نقش naqsh) Paintings; engravings; writings; marks.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقول",
+   "roman": "nuqūl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of نقل naql) Copies.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقی",
+   "roman": "naqī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Pure; clean; excellent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقیب",
+   "roman": "naqīb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A herald; a chief; a leader; an intelligent person; an adjutant or aide-de-camp; a proclaimer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقیض",
+   "roman": "naqīz",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Adverse; contrary; opposite. n.f. An enemy; opposition; contrariety.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نقیہ",
+   "roman": "naqīh",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Faint; feeble; weak.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نک",
+   "roman": "nak",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "(contraction of ناک nāk) Nose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نک بال",
+   "roman": "nak bāl",
+   "pron": "",
+   "pos": "adj. & n.m.",
+   "def": "Favourite; respected; one who exercises influence over another.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نک چڑھا، نک چڑھی",
+   "roman": "nak chaṛhā, nak chaṛhī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Ill-tempered; ill-natured; fastidious; proud; angry; fretful; passionate; having the nose turned up.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نک چھکنی",
+   "roman": "nak chhiknī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A kind of medicine which is used as a sternutatory (causing to sneeze); sneeze-wort.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نک سک سے ٹھیک یا درست",
+   "roman": "nak sak se ṭhīk yā drust",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Beautiful from head to foot; without any defect or deformity; tip top.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نک کٹی",
+   "roman": "nak kaṭī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Defamation; dishonour; disgrace; infamy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نک گھسنی",
+   "roman": "nak ghisnī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Rubbing the nose on the ground by way of humiliation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکا",
+   "roman": "nikkā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Small; short; delicate; incomplete; small-sized; pigmy; dwarf; little.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکا",
+   "roman": "nukkā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The pointed part of anything.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکات",
+   "roman": "nikāt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of نکتہ nuktah) Nice points; phrases; witticism; epigrams.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکاح",
+   "roman": "nikāh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Matrimony; marriage; nuptials.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکاس",
+   "roman": "nikās",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Outlet; issue; discharge; vent; sale; source; spring; origin; transit duties; skirts; the outer boundaries of a town or village; suburbs; adjustment of accounts; accomplishment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکاسی",
+   "roman": "nikāsī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Taxes collected on goods; passing out of town; duties; produce; income; profit; assets.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکالا",
+   "roman": "nikālā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Banishment; extradition; withdrawal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکالا ملنا",
+   "roman": "nikālā milnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be banished; to be turned out.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکال دینا",
+   "roman": "nikāl denā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bring out; to expel; to drive out; to take out; to deduct; to banish; to eject; to discard; to exclude.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکال لانا",
+   "roman": "nikāl lānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bring off; to elope with; to run away with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکالنا",
+   "roman": "nikālnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To pull out; to draw out; to take out; to turn out; to extract; to distill; to pick out; to select; to deduct; to expel; to issue; to publish; to work out; to solve (as a problem); to accomplish; to discover; to strike a balance; to break in or train (as a horse); to let out; to invent; to hatch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکائی",
+   "roman": "nikā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The act of weeding; the cost of weeding out a field.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکبت",
+   "roman": "nakbat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Adversity; calamity; misfortune.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتہ",
+   "roman": "nuktah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A point; a subtle or quaint conceit; point of wit; wise or pithy saying; a mystical significance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتہ بین",
+   "roman": "nuktah bīn",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Critical; hypercritical.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتہ پرداز",
+   "roman": "nuktah pardāz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Acute; subtle; ingenious; sagacious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتہ چین",
+   "roman": "nuktah chīn",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Captious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتہ چینی",
+   "roman": "nuktah chīnī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Captiousness; cavilling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتہ دان",
+   "roman": "nuktah dān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Sagacious; understanding; subtle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتہ دانی",
+   "roman": "nuktah dānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sagacity; discernment; wisdom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتہ رس، شناس",
+   "roman": "nuktah ras, shinā...",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Sagacious; discerning; of penetrating intellect.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتہ گیر",
+   "roman": "nuktah gīr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Critical; captious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتی",
+   "roman": "nuktī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A kind of sweetmeat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکتا",
+   "roman": "naktā",
+   "pron": "",
+   "pos": "adj. & n.m. (H)",
+   "def": "Having a cut nose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکٹی",
+   "roman": "nakṭī",
+   "pron": "",
+   "pos": "",
+   "def": "The feminine form of نکتا.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکرہ",
+   "roman": "nakirah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An indefinite noun; a common noun.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکڑ",
+   "roman": "nukkaṛ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A corner; end; turning; projection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکسیر",
+   "roman": "naksīr",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A vein of nose; bleeding at the nose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکسیر پھوٹنا",
+   "roman": "naksīr phūṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bleed at the nose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکل آنا",
+   "roman": "nikal ānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To come out; to come forth; to appear; to rise (as the sun etc.)",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکل بھاگنا",
+   "roman": "nikal bhāgnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To run away; to get off; to be off.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکل پڑنا",
+   "roman": "nikal paṛnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To come out from; to be drawn forth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکل جانا",
+   "roman": "nikal jānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To disappear; to surpass; to escape; to go away.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکلنا",
+   "roman": "nikalnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To issue; to go forth or out; to be extracted or taken out; to come out; to exceed; to be uttered; to appear; to result; to prove; to turn out; to begin; to escape; to slip; to spring; to be pulled or drawn out; to be hatched (as eggs); to germinate; to shoot; to depart; to secede; to proceed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکلوانا",
+   "roman": "nikalwānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to come out or go out; to cause to issue; to cause to turn out or dismiss; to cause to expel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکما، نکمی",
+   "roman": "nikammā, nikammī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Unserviceable; worthless; unprofitable; without work; base; poor; not fertile; good-for-nothing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکو یا نیکُو",
+   "roman": "niko yā nikū",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "(contraction of نیکو neko) Good; well-behaved; fair; beautiful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکو کار",
+   "roman": "niko kār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Good; pious; beneficent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکو کاری",
+   "roman": "niko kārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Beneficence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکو نام",
+   "roman": "niko nām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Reputed; well spoken-off; having a good name.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکو نامی",
+   "roman": "niko nāmī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Reputation; good name; credit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکو",
+   "roman": "nakkū",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Big nosed; disgraced; infamous; low; vile; degraded; base.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکو بنانا، نکو کرنا",
+   "roman": "nakkū banānā, nakkū karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To disgrace; to make one a laughing stock.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکوا",
+   "roman": "nakwā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The nose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکو سنا",
+   "roman": "nakosnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To grin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکوهش",
+   "roman": "nikohish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Spurning; rebuke; threat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکوئی",
+   "roman": "niko'ī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Goodness; kindness; benevolence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکھار",
+   "roman": "nikhār",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Cleanliness; neatness; elegance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکھارنا",
+   "roman": "nikhārnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To strain; to bleach; to clear; to wash; to clean.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکھرنا",
+   "roman": "nikharnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be clean; to be bleached; to be settled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکہت",
+   "roman": "nakhat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Perfume; odour; scent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکھٹو",
+   "roman": "nikhaṭṭū",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Idle; unlearning; without work; good for nothing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکھد",
+   "roman": "nikhadd",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Worthless; worst; ominous; pernicious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکیر",
+   "roman": "nakīr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Name of an angel (see منکر نکیر munkar nakīr).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکیل",
+   "roman": "nakel",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A camel's bridle or halter; nose-string.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکیل ہاتھ میں ہونا",
+   "roman": "nakel hāth meṅ honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lead by the nose-string; to get hold of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نکیلا، نکیلی",
+   "roman": "nukīlā, nukīlī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Sharp-pointed; pointed; conical; showy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگ",
+   "roman": "nag",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "(contraction of نگین یا نگینہ nagīn yā nagīnah) The stone of a ring; a jewel; a gem; a precious stone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگ جڑنا",
+   "roman": "nag jaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To set a gem.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگار",
+   "roman": "nigār",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Painting; picture; portrait; effigy; idol; a beloved; a sweetheart.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگار آلودہ",
+   "roman": "nigār ālūdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Painted; beautiful as a painting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگار خانہ یا نگارستان",
+   "roman": "nigār khānah yā nigāristān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A picture or portrait gallery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگارش",
+   "roman": "nigārish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Writing; description.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاری",
+   "roman": "nigārī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "(in comps.) Painting; writing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگارین",
+   "roman": "nigārīn",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Beautiful; lovely; beautified.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ",
+   "roman": "nigāh",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A look; glance; sight; view; the aspect; observation; watching; consideration; attention; custody; care.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ اٹھا کر نہ دیکھنا",
+   "roman": "nigāh uṭhā kar nah dekhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Not to care to look at; to be very proud.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ بان",
+   "roman": "nigāh bān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Watchman; guard; keeper; protector.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ بانی",
+   "roman": "nigāh bānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Watching; guarding; custody; care.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ بد",
+   "roman": "nigāh-ĕ bad",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Bad or evil eye.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ بدلنا، پھیرنا",
+   "roman": "nigāh badalnā, phernā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give a cold shoulder to; to become unfavourable (to).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ چرانا",
+   "roman": "nigāh churānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Not to confront; not to be able to look one in the face.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ دار",
+   "roman": "nigāh dār",
+   "pron": "",
+   "pos": "adj. n.m.",
+   "def": "Guardian; a keeper; a watcher.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ داشت",
+   "roman": "nigāh dāsht",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Care; watch; enlistment; enlisting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ رکھنا",
+   "roman": "nigāh rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take care; to lay by; to guard; to look after; to watch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ کرنا",
+   "roman": "nigāh karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To observe; to look at; to view; to inspect; to see.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ ملانا",
+   "roman": "nigāh milānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To look a person full in the face; to confront.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ میں رکھنا",
+   "roman": "nigāh meṅ rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To keep an eye on; to watch; to keep in view.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ ناز",
+   "roman": "nigāh-ĕ nāz",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Blandishments.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگاہ نہ ٹھہرنا",
+   "roman": "nigāh nah ṭhahrnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be very brilliant; to dazzle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگر",
+   "roman": "nagar",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A city; a town.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگر",
+   "roman": "niggar",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Heavy; solid; weighty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگر",
+   "roman": "nigar",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "(in comp.) Beholding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگران",
+   "roman": "nigarān",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Watching; beholding; guarding. n.m. A guard; a supervisor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگران حال رہنا",
+   "roman": "nigrān-ĕ ḥāl rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To keep a watch (over); to be watchful (of).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگرانی",
+   "roman": "nigarānī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Watch; care; custody; supervision.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگرانی کرنا",
+   "roman": "nigarānī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To look after; to see a thing done; to supervise.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگری",
+   "roman": "nagrī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A town; a village.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگلنا",
+   "roman": "nigalnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To swallow; to gulp down.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگندہ",
+   "roman": "nigaṅdah",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A long ornamental sewing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگندے ڈالنا",
+   "roman": "nigaṅde ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To quilt; to sew with long stitches.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگندنا",
+   "roman": "nigaṅdnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To sew with long stitches.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگوڑا، نگوڑی",
+   "roman": "nigorā, nigorī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Wretched; ruffian; devil; without feet; a helpless and unfortunate person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگوں",
+   "roman": "nigūṅ",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Hanging down; adverse (used in compos.)",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگہ",
+   "roman": "nigah",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "(Contraction of نگاہ nigāh) Sight; glance; look.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگین، نگینہ",
+   "roman": "nagīn, nagīnah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "The stone of a ring; a gem; a jewel; what fits or sits well.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگینہ جڑنا",
+   "roman": "nagīnah jaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To set a stone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نگینہ ساز",
+   "roman": "nagīnah sāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A polisher of precious stones; a lapidary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نل",
+   "roman": "nal",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A species of reed; a joint of a bamboo; tube; pipe; a conduit; cylindrical case; pump; tap.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نلا",
+   "roman": "nalā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A large pipe or tube; a bone; the urinary ducts; the radius of the arms; a kind of firework.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نلانا",
+   "roman": "nalānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To weed out.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نلائی",
+   "roman": "nalā'ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Act of weeding; wages for weeding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نلی",
+   "roman": "nalī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A hollow reed; a small pipe; a tube; the wind-pipe; barrel; marrow bone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نم",
+   "roman": "nam",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Moisture; dampness; humidity. adj. Moist; damp; wet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نم خوردہ، دیدہ، رسیدہ",
+   "roman": "nam khūrdah, dīdah, rasīdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Destroyed by moisture; moist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نم روک",
+   "roman": "nam rok",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Damp proof.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نم گیرہ",
+   "roman": "nam gīrah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A canopy; an awning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نم ناک",
+   "roman": "nam nāk",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Moist; damp.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نما",
+   "roman": "numā",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Showing; exhibiting; like; resembling; pointing out; appearing (in comps. as جزیرہ نما jazīrah numā, like an island; a peninsula).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نماز",
+   "roman": "namāz",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Prayer; (especially as prescribed by the Muslim Law); adoration; divine service.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمازی",
+   "roman": "namāzī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "One who says his prayers regularly; devout; clean; pure. n.m. A person who prays.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمائش",
+   "roman": "numā'ish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Show; display; form; figure; face; vision; sight; spectacle; exhibition; affectation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمائش گاہ",
+   "roman": "numā'ish gāh",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Exhibition hall.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمائشی",
+   "roman": "namā'ishī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Spectacular; apparent; for display or show; ostensible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمائندگی",
+   "roman": "numā'indagī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Representation; deputation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمائندہ",
+   "roman": "numā'indah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A representative; a deputy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمائی",
+   "roman": "numā'ī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "(in compos.) Display; show; exhibiting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمایاں",
+   "roman": "numāyāṅ",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Appearing; apparent; evident; conspicuous; bold (a picture); prominent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمٹانا",
+   "roman": "nimṭānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "See نبٹانا nibṭānā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمٹ جانا، نمٹنا",
+   "roman": "nimaṭ jānā, nimaṭnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "See نبٹنا nibaṭnā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمد، نمدہ",
+   "roman": "namad, namdah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Felt cloth; woollen cloth formed without weaving; a felt carpet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمد پوش",
+   "roman": "namad posh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Clothed in felt cloth. n.m. A poor fellow; a beggar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمسکار",
+   "roman": "namaskār",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "Salutation; adoration; reverential address; obeisance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک",
+   "roman": "namak",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Salt; savour; flavour; grace; beauty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک پاشی",
+   "roman": "namak pāshī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Pouring salt on.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک پروردہ",
+   "roman": "namak parwardah",
+   "pron": "",
+   "pos": "adj. & n.m.",
+   "def": "A domestic servant; a favourite; a confidential servant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک چشی",
+   "roman": "namak chashī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The first feeding of a child.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک چکھنا",
+   "roman": "namak chakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To taste (food).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک حرام",
+   "roman": "namak ḥarām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Disloyal; disobedient; wicked; evil; perfidious; ungrateful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک حرامی",
+   "roman": "namak ḥarāmī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Disloyalty; perfidy; treason; treachery; ingratitude.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک حلال",
+   "roman": "namak ḥalāl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Grateful; loyal; true; submissive; obedient; dutiful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک حلالی",
+   "roman": "namak ḥalālī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Gratitude; fidelity; loyalty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک خوار",
+   "roman": "namak khwār",
+   "pron": "",
+   "pos": "adj. & n.m.",
+   "def": "A dependent; servant; slave.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک دان",
+   "roman": "namak dān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A saltcellar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک کا تیزاب",
+   "roman": "namak kā tezāb",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Muriatic acid; hydrochloric acid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک کا حق ادا کرنا",
+   "roman": "namak kā ḥaqq adā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To discharge one's obligation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک کی کان",
+   "roman": "namak kī kān",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A salt mine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک لگانا",
+   "roman": "namak lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To salt; to pickle with salt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمک مرچ لگانا",
+   "roman": "namak mirch lagānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give a relish; to impart a flavour; to season; to colour highly; to excite; to exaggerate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمکین",
+   "roman": "namkīn",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Saltish; saline; brackish; witty; sarcastic; animated; poignant; handsome; beautiful; of a nut-brown colour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمکینی",
+   "roman": "namkīnī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Saltiness; saltishness; agreeableness; a brown complexion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمو",
+   "roman": "numū",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Vegetation; growth; increase.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمود",
+   "roman": "namūd",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Conspicuousness; show; display; celebrity; appearance; sight; look; sign; boasting; vanity; pomp and show; fame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمود بے بود",
+   "roman": "namūd-ĕ be būd",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Outward show or display.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمودار",
+   "roman": "namūdār",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Apparent; visible; conspicuous; noted; famed; showy; manifest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمودی",
+   "roman": "namūdī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Famous; notorious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمودیہ",
+   "roman": "namūdiyā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One given to display; a boaster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمونہ",
+   "roman": "namūnah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Sample; specimen; pattern; model; example; type; form.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمونہ دان",
+   "roman": "namūnah dān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A show case.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نمی",
+   "roman": "namī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Moistness; dampness; humidity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننا",
+   "roman": "nannā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Small; diminutive; tiny; little; young; petty; low. n.m. A mere child; a wee thing; a darling; a pet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننا کاٹنا",
+   "roman": "nannā kāṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To spin very fine; to be frugal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننا منا",
+   "roman": "nannā munnā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Very small.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننانوے",
+   "roman": "ninānawe",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Ninety-nine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننانوے کے پھیر میں پڑنا",
+   "roman": "ninānawe ke pher meṅ paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be involved in difficulties; to be wholly absorbed in the acquisition of wealth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نند",
+   "roman": "naṅd, nanad",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A sister-in-law; husband's sister.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نندا",
+   "roman": "nindā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Censure; reproach; scorn; defamation; reproof; abuse; insult; blasphemy; blame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نندوئی",
+   "roman": "naṅdo'ī",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Husband of the husband's sister; a brother-in-law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننگ",
+   "roman": "naṅg",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Honour; esteem; reputation; shame; disgrace; infamy; ignominy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننگِ خاندان",
+   "roman": "naṅg-ĕ khāndān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A disgrace to one's family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننگِ خلائق",
+   "roman": "naṅg-ĕ khalā'iq",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A disgrace to mankind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننگ و نام، ننگ و ناموس",
+   "roman": "naṅg-ŏ nām, naṅg-ŏ nāmūs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Honour; esteem; shame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننگ",
+   "roman": "naṅg",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Nakedness. adj. Naked; penniless; destitute.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننگ دھڑنگ",
+   "roman": "naṅg dhaṛaṅg",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Stark naked.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننگا، ننگی",
+   "roman": "naṅgā, naṅgī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Naked; shameless; unarmed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننگا کرنا",
+   "roman": "naṅgā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make naked; to strip off clothes; to uncover; to lay bare; to disclose; to expose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننگی تلوار",
+   "roman": "naṅgī talwār",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A naked sword; a drawn sword; a fearless person; an outspoken person; one who speaks his mind freely and without reserve.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننگے پاؤں ننگے سر",
+   "roman": "naṅge pāoṅ, naṅge sir",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Bare-footed and bare-headed; perplexed; distracted; confused; harassed; rendered crazy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننھا",
+   "roman": "nannhā",
+   "pron": "",
+   "pos": "(H)",
+   "def": "See ننا nannā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننھی، ننی",
+   "roman": "nannhī, nannī",
+   "pron": "",
+   "pos": "adj. & n.f. (H)",
+   "def": "The feminine form of ننھا یا ننا nannhā or nannā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ننھیال",
+   "roman": "nanhiyāl",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Maternal grandfather's house or family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو",
+   "roman": "nau",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "New; young; fresh; raw; newly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو آباد",
+   "roman": "nau ābād",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Newly settled, peopled, colonized or cultivated; newly arrived.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو آبادی",
+   "roman": "nau ābādī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Colony; settlement; colonisation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو آبادیات",
+   "roman": "nau ābādiyāt",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Colonies.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو آموز",
+   "roman": "nau āmoz",
+   "pron": "",
+   "pos": "adj. & n.m.",
+   "def": "A novice; an inexperienced person; a beginner; an apprentice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو بنو",
+   "roman": "nau banau",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Quite new or fresh; up-to-date. adv. Again and again.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو بہار",
+   "roman": "nau bahār",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The dawn of spring; early spring in full bloom or splendour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو جوان",
+   "roman": "nau jawān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "In the bloom of youth; in the prime of life; fresh and young. n.m. A lad; a youth; a young man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو جوانی",
+   "roman": "nau jawānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Youth; prime of life; bloom or flower of youth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو چندی",
+   "roman": "nau chandī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Relating to the new moon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو خاستہ، نو خیز",
+   "roman": "nau khāstah, nau khez",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Newly risen; adolescent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو خیزی",
+   "roman": "nau khezī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Raising up; springing up; shooting forth; youth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو دولت",
+   "roman": "nau daulat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "New to wealth; one who has suddenly become rich; mean; base minded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو رس",
+   "roman": "nau ras",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Young; fresh; tender; recent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو رستہ",
+   "roman": "nau rustah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Newly grown; recently sprung up.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو روز",
+   "roman": "nau roz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The new year's day (Persian Calendar).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو شہ",
+   "roman": "nau shah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Bridegroom, a young monarch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو عمر",
+   "roman": "nau 'umr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Young; inexperienced; beginner; minor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو گرفتار",
+   "roman": "nau giriftār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Newly captured; newly caught.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو مسلم",
+   "roman": "nau muslim",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A new convert to Islam.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو مشق",
+   "roman": "nau mashq",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Inexperienced; a novice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو نہال",
+   "roman": "nau nihāl",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A young plant; a sapling; shoot; a young man.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو وارد",
+   "roman": "nau wārid",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A new comer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو",
+   "roman": "nau",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Nine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو رتن",
+   "roman": "nau ratan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A bracelet consisting of nine jewels; nine great men at the court of Akbar and Vikramaditya.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو سو چوہے کھا کے بلی حج کو چلی",
+   "roman": "nau sau chūhe khā ke billī ḥaj ko chalī",
+   "pron": "",
+   "pos": "prov.",
+   "def": "Sinning six days in the week and going to church on the seventh.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو لکھا",
+   "roman": "nau lakkhā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of the value of nine lakhs of rupees.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو میں نہ تیرہ میں",
+   "roman": "nau meṅ nah terah meṅ",
+   "pron": "",
+   "pos": "",
+   "def": "Having no value or respect.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نو نقد نہ تیرہ ادھار",
+   "roman": "nau naqd nah terah udhār",
+   "pron": "",
+   "pos": "prov.",
+   "def": "A bird in hand is better than two in the bush.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوا",
+   "roman": "nawā",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Voice; sound; modulation; song; air (music); opulence; wealth; subsistence; goodness or splendour of circumstances.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نواب",
+   "roman": "nawwāb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A nabob; a ruler of a territory; a governor of a district or town.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نواب",
+   "roman": "nuwwāb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of نائب nā'ib) Vicegerants; deputies; lieutenants; governors.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوابی",
+   "roman": "nawwābī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The office of a nabob; misrule. adj. Relating to a nabob.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نواح، نواحی",
+   "roman": "nawāḥ, nawāḥī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of ناحیہ nāḥiyah) Environs; district; tract; coast; shore.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوادر",
+   "roman": "nawādir",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of نادر nādir) Rarities; things rare and singular; miracles; curiosities.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوادرِ روزگار",
+   "roman": "nawādir-ĕ rūzgār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Wonders of the world; curiosities of the world.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوار، نواڑ",
+   "roman": "niwār, niwāṛ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Tape (of the coarse kind).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نواز",
+   "roman": "nawāz",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Cherishing; caressing; soothing; playing on music; performer; (used in compos. as بندہ نواز baṅdah nawāz, cherisher of servants, ستار نواز sitār nawāz, a player on guitar).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوازش",
+   "roman": "nawāzish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Caress; kindness; politeness; favour; patronage; courtesy; (plu. نوازشات nawāzishāt).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوازش نامہ",
+   "roman": "nawāzish nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A polite letter; complimentary letter; a letter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوازنا",
+   "roman": "nawāznā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To caress; to favour; to patronise; to cherish; to comfort.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نواس",
+   "roman": "nivās",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "Dwelling; residence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نواسہ",
+   "roman": "nawāsah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A daughter's son.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نواسی",
+   "roman": "nawāsī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A daughter's daughter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نواسی",
+   "roman": "nawāsī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Eighty-nine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوافل",
+   "roman": "nawāfil",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of نفل nafl) Acts of devotion not prescribed by law; supplementary prayers; supererogation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوال",
+   "roman": "nawāl",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A gift; present; benefit; kindness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوالہ",
+   "roman": "niwālah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A morsel; a mouthful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نواہی",
+   "roman": "nawāhī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of ناہیہ nāhiyah) Prohibitions; interdicts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوائب",
+   "roman": "nawā'ib",
+   "pron": "",
+   "pos": "n.m./f. (A)",
+   "def": "(plu. of نائبہ nā'ibah) Accidents; vicissitudes; unfortunate occurrences.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوبت",
+   "roman": "naubat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Period; time; turn; intermission; opportunity; occasion; stage; degree; pitch; accident; misfortune; calamity; sounding of kettle-drum at the residence of a great man at certain intervals; kettle-drums.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوبت خانہ",
+   "roman": "naubat khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A house where kettle-drums are beaten; a guard house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوبت کو پہنچنا",
+   "roman": "naubat ko pahuṅchnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To reach a (certain) stage; to come to (such) a pass.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوبتی",
+   "roman": "naubatī",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "One who beats the kettle-drum. adj. Periodical; intermittent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوج",
+   "roman": "nauj",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "An expression of repulsion (among women). intj. God forbid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوچا نوچی",
+   "roman": "nochā nāchī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Mutual scratching and tearing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوچ کھسوٹ",
+   "roman": "noch khasoṭ",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Plundering; taking by force.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوچنا",
+   "roman": "nochnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To pinch; to scratch; to claw.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوچی",
+   "roman": "nochī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A young girl kept by a bawd; a harlot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوح",
+   "roman": "nūḥ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Lamenting; weeping. n.m. The name of a prophet (Noah), known in history for the deluge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوحہ",
+   "roman": "nauḥah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Lamentation; moaning; mourning over the dead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوحہ گر",
+   "roman": "nauḥah gar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A mourner; a lamenter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوحہ گری",
+   "roman": "nauḥah garī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Lamentation; mourning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نور",
+   "roman": "nūr",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Light; splendour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نور افزا",
+   "roman": "nūr afzā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Light increasing; illuminating.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نور افشاں",
+   "roman": "nūr afshāṅ",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Light diffusing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نور باف",
+   "roman": "nūr bāf",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A weaver.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نور بافی",
+   "roman": "nūr bāfī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Weaving.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نورِ چشم، نورِ دیدہ",
+   "roman": "nūr-ĕ chashm, nūr-ĕ dīdah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Light of the eye; a son.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نورانی",
+   "roman": "nūrānī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Of or relating to light; composed of light; luminous; resplendent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نورد",
+   "roman": "noward",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Travelling over (used in comps. as صحرا نورد ṣaḥrā noward, travelling over a desert).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوری",
+   "roman": "nūrī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of light; splendid; luminous; resplendent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوش",
+   "roman": "nosh",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Water of life; a draught. adj. Drinking (in comps. as بادہ نوش bādah nosh, wine drinker).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوش جان فرمانا، کرنا",
+   "roman": "nosh jān farmānā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To eat; to drink; to sup; to swallow; to devour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوش دارو",
+   "roman": "nosh-dārū",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Antidote; wine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوشابہ",
+   "roman": "nūshābah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Water of life; elixir.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوشادر",
+   "roman": "nūshādar, naushādar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Sal-ammoniac.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوشت",
+   "roman": "nawisht",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Writing; a document; a letter; an epistle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوشت و خواند",
+   "roman": "nawisht-ŏ khwānd",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Writing and reading; a written engagement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوشتہ",
+   "roman": "nawishtah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Written. n.m. A letter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوشتۂ تقدیر",
+   "roman": "nawishtah-ĕ taqdīr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Destined; ordained.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوشتنی",
+   "roman": "nawishtanī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Worth writing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوشیں",
+   "roman": "noshīṅ",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Sweet; pleasant; agreeable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوع",
+   "roman": "nau'",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Kind; species; sort; manner; mode.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوعِ انسان",
+   "roman": "nau'-ĕ insān",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Mankind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بہر نوع",
+   "roman": "bahar nau",
+   "pron": "",
+   "pos": "adv.",
+   "def": "At any rate; anyhow; at all events.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوعیت",
+   "roman": "nau'iyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Specific difference; special character; speciality.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوک",
+   "roman": "nok",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A bill; beak; nib; point; tip; angle; end.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوک جھوک (جھونک)",
+   "roman": "nok jhok, (jhoṅk)",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Tugging and putting; exchange of stinging allusions and sarcastic observation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوک دار",
+   "roman": "nok dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Pointed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوک دم بھاگنا",
+   "roman": "nok dum bhāgnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To decamp; to show a clean pair of heels.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوکِ زبان",
+   "roman": "nok-ĕ zabān",
+   "pron": "",
+   "pos": "adv.",
+   "def": "By heart; on the tip of the tongue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوکر",
+   "roman": "naukar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A servant; a dependant; a retainer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوکر چاکر",
+   "roman": "naukar chākar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Domestics in general; servants.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوکرانی",
+   "roman": "naukarānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A maid-servant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوکری",
+   "roman": "naukari",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Service; employment; pay; reward; post.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوکری پیشہ",
+   "roman": "naukari peshah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A servant by profession; one whose means of livelihood are employment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوم",
+   "roman": "naum",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Sleep.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نومی",
+   "roman": "naumī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The ninth day of a lunar fortnight.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نومید",
+   "roman": "naumīd",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Hopeless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نومیدی",
+   "roman": "naumīdī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Hopelessness; despair; disappointment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نون، نوں",
+   "roman": "non, nūṅ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Salt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نون تیل",
+   "roman": "non tel",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Salt and oil; small necessaries of life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نونا",
+   "roman": "nūnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bend down; to bow; to incline downwards; to submit; to be obedient; to stoop.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوے",
+   "roman": "nawwe",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Ninety.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نوید",
+   "roman": "navīd",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Good news; glad tidings; invitation to a wedding (to kinsfolk and brethren).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نویس",
+   "roman": "nawīs",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Writing; (used in comps. as in عرضی نویس 'arzī nawīs, a petition writer).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نویسندہ",
+   "roman": "nawīsandah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A writer; a clerk; an accountant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نویسی",
+   "roman": "nawīsī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Writing. (In compos.)",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نویلا، نویلی",
+   "roman": "nawelā, nawelī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "New; young; rare; singular; beautiful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہ",
+   "roman": "nah",
+   "pron": "",
+   "pos": "adv. (P)",
+   "def": "Not; neither; nor; no; nay.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہ",
+   "roman": "nuh",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Nine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہاد",
+   "roman": "nihād",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Nature; disposition; essence; quality; mind; heart; family.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہار",
+   "roman": "nahār",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Day; diffusion of light.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہار",
+   "roman": "nahār",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Without food since morning; hungry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہار منہ",
+   "roman": "nahar muṅh",
+   "pron": "",
+   "pos": "adv.",
+   "def": "On an empty stomach.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہاری",
+   "roman": "nahārī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Breakfast; a kind of bit or bridle; a kind of soup taken with leavened bread; raw sugar mixed with spices given to horses.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہال",
+   "roman": "nihāl",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A young plant; shoot; sucker; sapling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہال",
+   "roman": "nihāl",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Exalted; pleased; happy; prosperous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہالچہ",
+   "roman": "nihālchah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A quilt; wrapper; coverlet; mattress; cushion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہالی",
+   "roman": "nihālī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A young plant; a quilt; a small carpet; a cushion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہاں",
+   "roman": "nihāṅ",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Latent; hidden; concealed; clandestine; secret.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہاں خانہ",
+   "roman": "nihāṅ khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A private room; an underground store-room.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہان",
+   "roman": "nahān",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Bathing; ablution.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہانا",
+   "roman": "nahānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bathe; to wash; to perform ablution.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہانا دھونا",
+   "roman": "nahānā dhonā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To wash; to bathe; to perform ablutions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہانا",
+   "roman": "nihānā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "To tie the legs of a cow when milking.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہانی",
+   "roman": "nihānī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Concealment. adj. Secret; private; privy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہایت",
+   "roman": "nihāyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Extreme; extremity; end; goal; limit; boundary; excess. adj. Very much; extreme; excessive; remarkable. adv. At the utmost; extremely; exceeding; very.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہٹا، نہٹی",
+   "roman": "nihattā, nihattī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Unarmed; empty-handed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہج",
+   "roman": "nahj",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Road; path; way; manner; mode.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہر",
+   "roman": "nahr",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A stream; riverlet; brook; a canal (of running water).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہرنا",
+   "roman": "naharnā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A nail paring instrument.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہرنی",
+   "roman": "naharnī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A chisel; a nail parer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہضت",
+   "roman": "nuhzat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Marching; departure; rising up; movement.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہفتہ",
+   "roman": "nihuftah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Concealed; hidden; private.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہلا",
+   "roman": "nahlā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The nine at cards.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہلانا",
+   "roman": "nahlānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bathe; to cause to bathe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہلوانا",
+   "roman": "nahlvānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to be bathed or washed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہم",
+   "roman": "nahum",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Ninth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہنگ",
+   "roman": "nahang",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A crocodile; alligator; shark; a water dragon or other similar monster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہنگ",
+   "roman": "nihang",
+   "pron": "",
+   "pos": "adj. (S)",
+   "def": "Naked; free from care; unconcerned.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہوڑانا",
+   "roman": "nahūṛānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To bend downward; to bow down.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہی",
+   "roman": "nahī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Prohibition; an interdict.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہیں",
+   "roman": "nahīṅ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "No; not; nay.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نہیں تو",
+   "roman": "nahīṅ to",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Otherwise; else.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نے",
+   "roman": "nai",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A reed; a tube; a pipe; a flute; a cane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نے ستان (نیستان)",
+   "roman": "nai sitāṅ, (naistān)",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A sugar plantation; field of sugar-cane; a bed of seeds; a place where canes or reeds grow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نے شکر",
+   "roman": "nai shakar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Sugar-cane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نے نواز",
+   "roman": "nai nawāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "One who plays on a flute; a piper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نے، نی",
+   "roman": "nai, ne",
+   "pron": "",
+   "pos": "adv. (P)",
+   "def": "No; not; neither; nor; nay.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نے",
+   "roman": "ne",
+   "pron": "",
+   "pos": "(H)",
+   "def": "A particle affixed to the name of the agent with a transitive verb in the past tense.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیا، نئی",
+   "roman": "nayā, na'ī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "New; modern; recent; fresh; strange; novel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیا پرانا ہونا",
+   "roman": "nayā purānā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To become somewhat old.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیا جنم",
+   "roman": "nayā janam",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Regeneration; new birth; complete recovery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیا راگ الاپنا",
+   "roman": "nayā rāg alāpnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sing a new song; to do something novel or extraordinary; to cause fresh trouble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیا رنگ لانا",
+   "roman": "nayā raṅg lānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take a new turn; happening of a new or a strange thing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیا فتنہ اٹھانا، نیا گل کھلانا",
+   "roman": "nayā fitnah uṭhānā, nayā gul khilānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To raise fresh dissensions; to create fresh trouble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیا نوکر ہرن مارتا ہے",
+   "roman": "nayā naukar hiran mārtā hai",
+   "pron": "",
+   "pos": "prov.",
+   "def": "New broom sweeps well.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیا نویلا، نئی نویلی",
+   "roman": "nayā nawelā, na'ī nawelī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Absolutely new; young; beautiful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نئی جوانی",
+   "roman": "na'ī javānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Budding youth; beginning of youth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نئی روشنی",
+   "roman": "na'ī raushanī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "New light; modern civilization.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نئے سرے سے",
+   "roman": "nae sire se",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Anew; afresh; all over again.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نئے نواب آسمان پر دماغ",
+   "roman": "nae nawwāb āsmān par dimāgh",
+   "pron": "",
+   "pos": "prov.",
+   "def": "An upstart is always arrogant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نئے نئے حاکم نئی نئی باتیں",
+   "roman": "nae nae ḥākim na'ī na'ī bātīṅ",
+   "pron": "",
+   "pos": "prov.",
+   "def": "New masters new laws.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیا",
+   "roman": "naiyyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A boat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیابت",
+   "roman": "niyābat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Deputation; representation; vicegerancy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیابتاً",
+   "roman": "niyābatan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "As an agent; by proxy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیار",
+   "roman": "niyār",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Fodder; food for cattle; forage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیارا، نیاری",
+   "roman": "niyārā, niyārī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Apart; aloof; separate; uncommon; distinct; different; extraordinary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیاریا",
+   "roman": "niyārīyā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "One who extracts metals from the scoria. adj. Prudent; cautious; not easily imposed on.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیاز",
+   "roman": "niyāz",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Desire; supplication; poverty; a thing dedicated; an offering. n.m. Acquaintance; meeting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیاز چڑھانا",
+   "roman": "niyāz chaṛhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make an offering; to dedicate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیاز حاصل کرنا",
+   "roman": "niyāz ḥāṣil karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To attain one's desire; to pay one's respects (to).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیاز دلوانا",
+   "roman": "niyāz dilwānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To give alms; to distribute food to the poor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیازِ رسول",
+   "roman": "niyāz-ĕ rasūl",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Alms given in the name of the Holy Prophet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیاز کیش",
+   "roman": "niyāz kesh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Humble; obedient.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیاز مند",
+   "roman": "niyāz mand",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Supplicating; humble; obedient; indigent; needy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیاز مندی",
+   "roman": "niyāz mandī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Supplication; humble; prayer; request; humility; want; indigence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیام",
+   "roman": "niyām",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Sheath; a scabbard; a case.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بے نیام",
+   "roman": "be niyām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unsheathed; uncovered (a sword).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیاؤ",
+   "roman": "niyāw",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "Justice; equity; right; just decision.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیایک",
+   "roman": "niyāyak",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "A judge; a logician; a sophist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیبو",
+   "roman": "nībū",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The lime; the lemon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیت",
+   "roman": "niyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Intention; design; will; purpose; desire; wish; aim.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیت باندھنا، کرنا",
+   "roman": "niyyat bāndhnā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To repeat the prayer formula; to determine; to intend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیت بدل جانا، بد ہونا، پھرنا",
+   "roman": "niyyat badal jānā, bad honā, phirnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To change one's mind; to change intention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیت ثابت رکھنا",
+   "roman": "niyyat ṣābit rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To adhere firmly to one's intention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیت لگی رہنا",
+   "roman": "niyyat lagī rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bear in mind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیت، نیتی",
+   "roman": "nit, nītī",
+   "pron": "",
+   "pos": "n.f. (S)",
+   "def": "Conduct; guiding; morality; manners; ethics; moral philosophy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچ",
+   "roman": "nīch",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Low; base; vile; mean; vulgar; insignificant; short; small. n.f. Descent; declivity; slope; deepness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچ اونچ یا اونچ نیچ",
+   "roman": "nīch ūnch yā ūnch nīch",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Inequality; unevenness; the high and low; the ups and downs of life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچ ذات",
+   "roman": "nīch zāt",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A low caste; a depressed class.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچا، نیچی",
+   "roman": "nīchā, nīchī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Low; sloping; low in position; depressed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچا اونچا",
+   "roman": "nīchā ūnchā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Uneven; rugged; up and down; high and low.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچا دکھانا",
+   "roman": "nīchā dikhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bring one down; to disgrace.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچا کرنا",
+   "roman": "nīchā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To bend; to lower.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچی نظر کرنا",
+   "roman": "nīchī naẓar karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To look downward, out of respect or shame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچی نیچی نظروں سے دیکھنا",
+   "roman": "nīchī nīchī naẓroṅ se dekhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cast downcast looks; to throw side glances; to look askance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچا",
+   "roman": "naichā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A huqqā snake; a huqqā tube.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نلچا بند",
+   "roman": "nalchā band",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "One who prepares and sells huqqā tubes.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچری",
+   "roman": "nechrī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A materialist; atheist.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچے",
+   "roman": "nīche",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Below; under; beneath; down.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیچے سے اوپر تک",
+   "roman": "nīche se ūpar tak",
+   "pron": "",
+   "pos": "adv.",
+   "def": "From head to foot; from top to bottom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیر",
+   "roman": "nīr",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "Water.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیئر",
+   "roman": "naiyyir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Luminary; shedding light. n.m. A bright star.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیئرِ اصغر",
+   "roman": "naiyyir-ĕ aṣghar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The moon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیئرِ اعظم، تاباں",
+   "roman": "naiyyir-ĕ a‘ẓam, tābāṅ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The sun; the greater luminary.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیرنگ",
+   "roman": "nairang",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Fascination; bewitching arts or wiles; deceit; trick; pretence; evasion; magic; sorcery; a miracle; anything new or strange.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیرنگی",
+   "roman": "nairangī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Magic; sorcery; deceitfulness; trickery; fickleness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیرنگیِ زمانہ، عالم",
+   "roman": "nairangī-ĕ-zamānah, ‘ālam",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The vicissitudes of time; fickleness or changefulness of the world.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیرو",
+   "roman": "nerū, nīrū",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Strength; power; force; troops.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیز",
+   "roman": "nīz",
+   "pron": "",
+   "pos": "conj. (P)",
+   "def": "Also; likewise; again; even.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیزہ",
+   "roman": "nezah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A spear; a lance; a javelin; a dart; a pike; reed from which pens are made.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیزہ باز",
+   "roman": "nezah bāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A spearman; a lancer; jouster.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیزہ بازی",
+   "roman": "nezah bāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Spear throwing; tilting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیسان",
+   "roman": "naisān",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Name of the seventh Syrian month corresponding to April—May.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیست",
+   "roman": "nest",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Non-existing; naught.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیست و نابود کرنا",
+   "roman": "nest-ŏ nābūd karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To demolish; to destroy; to ruin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیستی",
+   "roman": "nestī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Non-existence; annihilation; ruin; destruction; poverty; misfortune.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیستی چھانا",
+   "roman": "nestī chhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Overshadowing of ruin and destruction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیستی کا مارا، نیستی کی ماری",
+   "roman": "nestī kā mārā, nestī kī mārī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unfortunate; wretched; abominable; disgusting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیش",
+   "roman": "nesh",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A sting; a puncture; a lancet; a probe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیش دار",
+   "roman": "nesh dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Possessing a sting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیش زنی",
+   "roman": "nesh zanī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Stinging; backbiting; tale-bearing; exciting of quarrels.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیفہ",
+   "roman": "nefah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Part of the trousers through which the string passes; a breeches' belt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک",
+   "roman": "nek",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Good; lucky; virtuous; pious; mannerly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک اختر",
+   "roman": "nek akhtar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Lucky; fortunate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک انجام",
+   "roman": "nek anjām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of happy end; having a good end of life.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک اندیش",
+   "roman": "nek andesh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Well-disposed; benevolent; meaning well.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک اندیشی",
+   "roman": "nek andeshī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Good intention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک بخت",
+   "roman": "nek bakht",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Lucky; well-behaved; well-disposed; true; dutiful; fortunate; of good disposition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک بختی",
+   "roman": "nek bakhtī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Good fortune; happiness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک چلن",
+   "roman": "nek chalan",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of good conduct; virtuous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک چلنی",
+   "roman": "nek chalanī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Good conduct.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک خصال، خصلت، خلق، خو",
+   "roman": "nek khiṣāl, khaṣlat, khulq, khū",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of good dispositions or habits; good-natured.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک خواہ",
+   "roman": "nek khwāh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Well-wisher; affectionate; faithful; grateful; benevolent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک ساعت",
+   "roman": "nek sā‘at",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A fortunate moment; auspicious time.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک سیرت",
+   "roman": "nek sīrat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Well-disposed; well-conducted; well-mannered.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک طینت",
+   "roman": "nek ṭīnat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of good disposition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک فال",
+   "roman": "nek fāl",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Good omen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک فرجام",
+   "roman": "nek farjām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of happy end; having successful end.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک قدم",
+   "roman": "nek qadam",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Welcome.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک کردار",
+   "roman": "nek kirdār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of good habits or disposition; of good character.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک گھڑی",
+   "roman": "nek ghaṛī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "An auspicious moment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک مزاج",
+   "roman": "nek mizāj",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Well-mannered; well-behaved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک نام",
+   "roman": "nek nām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Good repute; renowned; famous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک نامی",
+   "roman": "nek nāmī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Good character; renown; praise; fame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک نہاد",
+   "roman": "nek nihād",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of good disposition; of good nature.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک نیت",
+   "roman": "nek niyyat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Well-meaning; well-intentioned.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک نیتی",
+   "roman": "nek niyyatī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Benevolence; goodness of intention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیک و بد",
+   "roman": "nek-ŏ bad",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Good and evil.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکو",
+   "roman": "neko",
+   "pron": "",
+   "pos": "(P)",
+   "def": "See نیکو nīko.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکی",
+   "roman": "nekī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Goodness; piety; beauty; virtue; probity; good.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکی اور پوچھ پوچھ",
+   "roman": "nekī aur pūchh pūchh",
+   "pron": "",
+   "pos": "prov.",
+   "def": "Do not be weary of doing good.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکی بدی",
+   "roman": "nekī badī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Good and evil; weal or woe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیکی برباد گناہ لازم",
+   "roman": "nekī barbād gunāh lāzim",
+   "pron": "",
+   "pos": "prov.",
+   "def": "A good turn repaid by evil or wickedness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیگ",
+   "roman": "neg",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Established custom; usage; exclusive right; presents made on festive occasions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیل",
+   "roman": "nīl",
+   "pron": "",
+   "pos": "n.m. (S&P)",
+   "def": "Indigo; the gem; the sapphire; blue colour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیل بگڑنا",
+   "roman": "nīl bigaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To tell an unimaginable tale; to tell lies; to suffer a great loss; to turn mad; to be unfortunate; a vat of indigo being spoiled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیل پڑ جانا",
+   "roman": "nīl paṛ jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be beaten black and blue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیل ڈھلنا",
+   "roman": "nīl ḍhalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Dimming of a dying man's eyes; to become shameless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیل کا ٹیکا",
+   "roman": "nīl kā ṭīkā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Blame; disrepute; a brand; stigma; slur.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیل کنٹھ",
+   "roman": "nīl kanṭh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The blue-necked jay; a peacock; a wag-tail; name of a plant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیل کنول",
+   "roman": "nīl kaṅwal",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The blue lotus or water-lily; stain; slur.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیل گاؤ",
+   "roman": "nīl gāo",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A species of deer; the white antelope.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیل گوں",
+   "roman": "nīl gūṅ",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Azure; dark-blue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیل",
+   "roman": "nail",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Acquiring; attaining; taking.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیلِ مرام",
+   "roman": "nail-ĕ-marām",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Obtaining one's object; success.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "بے نیلِ مرام",
+   "roman": "be nail-ĕ-marām",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unsuccessful; defeated; dejected.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیلا، نیلی",
+   "roman": "nīlā, nīlī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Blue; dark-blue; azure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیلا پیلا ہونا",
+   "roman": "nīlā pīlā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To become very angry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیلا پتھر",
+   "roman": "nīlā patthar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The sapphire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیلا تھوتھا",
+   "roman": "nīlā thothā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Blue vitriol; sulphate of copper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیلام",
+   "roman": "nīlām",
+   "pron": "",
+   "pos": "n.m. (corr. from Portg.)",
+   "def": "Auction; public sale.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیلام گھر",
+   "roman": "nīlām ghar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Auction house.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیلاہٹ",
+   "roman": "nīlāhaṭ",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Blueness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیلم",
+   "roman": "nīlam",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A gem of the blue colour; sapphire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیلوفر",
+   "roman": "nīlofar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "The lotus; water-lily; nenuphar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم",
+   "roman": "nīm",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Name of a tree; a margosa tree.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم",
+   "roman": "nīm",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Half; middle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم باز",
+   "roman": "nīm bāz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-open; intoxicated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم برشت",
+   "roman": "nīm barisht",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-boiled; half-fried; half-roasted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم پخت، پز",
+   "roman": "nīm pukht, paz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-cooked; par-boiled; half-baked; soft-boiled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم بسمل",
+   "roman": "nīm bismil",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-slaughtered; half-killed; half-dead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم پختہ",
+   "roman": "nīm pukhtah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-ripe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم جان",
+   "roman": "nīm jān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-dead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم جوش",
+   "roman": "nīm josh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-boiled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم خوابی",
+   "roman": "nīm khwābī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Drowsiness; dozing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم خوابیدہ",
+   "roman": "nīm khwābīdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-asleep.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم خوردہ",
+   "roman": "nīm khūrdah",
+   "pron": "",
+   "pos": "adj. & n.m.",
+   "def": "Half-eaten; the remains of victuals; refuse of food.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم راضی",
+   "roman": "nīm rāzī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-satisfied.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم رسمی",
+   "roman": "nīm rasmī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Demi-official.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم روز",
+   "roman": "nīm roz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Midday.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم شب",
+   "roman": "nīm shab",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Mid-night.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم کش",
+   "roman": "nīm kash",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-drawn; agonizing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم کشتہ",
+   "roman": "nīm kushtah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-killed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم گرم",
+   "roman": "nīm garm",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Lukewarm; half-hearted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم مردہ",
+   "roman": "nīm murdah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-dead.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیم ملا",
+   "roman": "nīm mullā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Half-learned; not well educated. n.m. A quack.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیمچہ",
+   "roman": "nīmchah",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A small sword; a scimiter; a dagger.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیمہ",
+   "roman": "nīmah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Half; middle; side; direction; small trousers; a garment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیمہ آستین",
+   "roman": "nīmah āstīn",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Short undergarment; a half-sleeved jacket.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نین، نینا",
+   "roman": "nain, nainā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The eye.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نین سکھ",
+   "roman": "nain sukh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A kind of white cotton cloth; Indian muslin; a kind of flower.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نین گنوانا",
+   "roman": "nain ganwānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose sight by constant weeping; to weep bitterly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نین متنا",
+   "roman": "nain mutnā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Weeping at the smallest excuse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیند",
+   "roman": "nīnd",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Sleep.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیند آنا",
+   "roman": "nīnd ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To feel sleepy; to sleep.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیند اچٹ جانا، نیند اڑ جانا",
+   "roman": "nīnd uchaṭ jānā, uṛ jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be unable to sleep; to have one's sleep driven off.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیند بھر سونا",
+   "roman": "nīnd bhar sonā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To sleep soundly; to enjoy a full sleep; to be at ease.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیند حرام کرنا",
+   "roman": "nīnd ḥarām karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To disturb one's sleep.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیند کا ماتا، نیند کی ماتی",
+   "roman": "nīnd kā mātā, nīnd kī mātī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Sleepy; drowsy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نینو",
+   "roman": "nainū",
+   "pron": "",
+   "pos": "n.m. adj. (H)",
+   "def": "A kind of embroidered cloth; sprigged muslin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیو",
+   "roman": "neo",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "The foundation (of a building); foundation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیو ڈالنا",
+   "roman": "neo ḍālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lay the foundation (of); to found.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیوتا",
+   "roman": "neyotā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Invitation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیوش",
+   "roman": "niyūsh",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "(used in compos.) Hearing; listening.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیولا",
+   "roman": "newlā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A weasel; a mongoose; a ferret.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "نیہا",
+   "roman": "nehā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Affection; kindness; friendship; love.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "و",
+   "roman": "vao, vaw",
+   "pron": "",
+   "pos": "",
+   "def": "is the twenty-sixth letter of the Arabic, thirtieth of the Persian and thirty-third of the Urdu alphabet. According to abjad it stands for number six. In Arabic and Persian it is generally used as a conjunction in the sense of “and” and “with” (implying society; connection; partnership) and when it connects two words, it sounds as “ŏ,” as in شب و روز shab-ŏ-roz, day and night. In Arabic it is also used in swearing e.g. واللہ wallah, by God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وا",
+   "roman": "wā",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Open. adv. Again; back. prep. With. interj. An expression of pain; ah! oh!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وابستگان",
+   "roman": "wā bastagān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Dependents; relation; adherents; domestics.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وابستگی",
+   "roman": "wā bastagī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Adhesion; dependence; relationship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وابستہ",
+   "roman": "wā bastah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Bound together; related; connected; depending on. n.m. An adherent; a dependent; an attache.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وابستہ ہونا",
+   "roman": "wā bastah honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be attached; to be connected; to adhere to; to be dependent on; to depend upon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واپس",
+   "roman": "wā pas",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Behind; back; returning again; afterwards.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واپسی",
+   "roman": "wā pasī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Withdrawal; return.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واپسین",
+   "roman": "wā pasīn",
+   "pron": "",
+   "pos": "adj.",
+   "def": "The last; latter; hindmost; posterior.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارستگی",
+   "roman": "wā rastagī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Deliverance; freedom; salvation; liberation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارستہ",
+   "roman": "wā rastah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Delivered; saved; escaped; free; carefree.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارفتگی",
+   "roman": "wā raftagī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Relaxation; remissness; distraction; infatuation; madness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارفتہ",
+   "roman": "wā raftah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Wandered; lost; gone astray; distracted; mad.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسخت",
+   "roman": "wā sokht",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Aversion; disgust; an impassioned style in poetry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسختہ",
+   "roman": "wā sokhtah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Inflamed; impassioned.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وا کرنا",
+   "roman": "wā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To open.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واگذار",
+   "roman": "wā guzār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Released.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واگذار کرنا",
+   "roman": "wā guzār karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To release.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واگذاشت",
+   "roman": "wā guzāsht",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Leaving behind; making over, cession; release; giving up; ceding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واماندہ",
+   "roman": "wā māndah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fatigued; remaining behind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واماندگی",
+   "roman": "wā māndagī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The remaining behind; inability.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وا ہونا",
+   "roman": "wā honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To become open; to be opened; to open; to be freed; to be liberated; to become cheerful; to be relieved of sorrow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واثق",
+   "roman": "wāṣiq",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Strong; firm; binding; confident; secure; confiding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب",
+   "roman": "wājib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Necessary; obligatory; binding; proper; worthy; just; right; expedient; fit; meet; reasonable; deserving; due.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب الادا",
+   "roman": "wājib-ul-adā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Payable; necessary to be discharged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب الاذعان",
+   "roman": "wājib-ul-iza‘ān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fit to be complied with; worthy of compliance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب الاظہار",
+   "roman": "wājib-ul-iẓhār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fit to be disclosed; worthy of representation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب التسلیم",
+   "roman": "wājib-ut-taslīm",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Acceptable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب التعزیر",
+   "roman": "wājib-ut-ta‘zīr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Punishable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب التعظیم",
+   "roman": "wājib-ut-ta‘ẓīm",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Worthy of respect; venerable; respectable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب الرحم",
+   "roman": "wājib-ur-raḥm",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Pitiable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب الرعايت",
+   "roman": "wājib-ur-ri'āyat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Pardonable; excusable; remissable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب العرض",
+   "roman": "wājib-ul-a'rz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fit to be represented. n.f. A written representation or petition; an agreement; an administration paper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب العمل",
+   "roman": "wājib-ul-a'mal",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Necessary to be acted upon.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب القتل",
+   "roman": "wājib-ul-qatl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Deserving death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب الوجود",
+   "roman": "wājib-ul-wujūd",
+   "pron": "",
+   "pos": "adj. & n.m.",
+   "def": "Self-existent; God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب الوصول",
+   "roman": "wājib-ul-wuṣūl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Realisable; recoverable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب جاننا",
+   "roman": "wājib jānnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To regard as obligatory.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجب و لازم",
+   "roman": "wājib-ŏ lāzim",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Necessary; unavoidable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجبات",
+   "roman": "wājibāt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of واجب wājib) Duties; essentials; expedients; important things.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجبی",
+   "roman": "wājibī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Necessary; expedient; admissible; allowable; proper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجبی بات",
+   "roman": "wājibī bāt",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Reasonable thing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجبی معلومات",
+   "roman": "wājibī ma'lūmāt",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A workable knowledge.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واجد",
+   "roman": "wājid",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Possessor; creator; finder.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واحد",
+   "roman": "wāḥid",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "One; alone; sole; individual; single; unique.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واحد العین",
+   "roman": "wāḥid-ul-'ain",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One-eyed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واحدِ حقیقی",
+   "roman": "wāḥid-ĕ ḥaqīqī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The only Being; God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واحد شاہد",
+   "roman": "wāḥid shāhid",
+   "pron": "",
+   "pos": "",
+   "def": "(Lit.) God is my witness. adj. Giving; bestowing; knowing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وادی",
+   "roman": "wādī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Valley; vale; a low land; the channel of a river; a river; a desert.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وادی",
+   "roman": "wādī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Habit; obstinacy; perverseness; disobedience.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وادی پر آنا",
+   "roman": "wādī par ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To revert to one's bad habits; to be obstinate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وار",
+   "roman": "wār",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A blow; wound; gash; attack; a knock; a stroke; a cut; turn; leisure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وار خالی جانا",
+   "roman": "wār khālī jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose an opportunity; to miss the aim.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وار کرنا",
+   "roman": "wār karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To assault; to attack.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وار نہ لینے دینا",
+   "roman": "wār nah lene denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To allow no recess or leisure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وار",
+   "roman": "wār",
+   "pron": "",
+   "pos": "(P)",
+   "def": "Like; resembling; endowed with; having; possessing; (used in comp. such as امید وار ummīd wār, hopeful; candidate).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وار",
+   "roman": "wār",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "Any day of the week; time; a moment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارا",
+   "roman": "wārā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Blessing; benefit; wealth; gain; saving; thrift; victim; a sacrifice; an offering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارے نیارے",
+   "roman": "wāre niyāre",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Great benefit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارے نیارے ہونا",
+   "roman": "wāre niyāre honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To prosper; to flourish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارث",
+   "roman": "wāriṣ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An heir; a master; a lord; an owner; a successor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارثِ بعید",
+   "roman": "wāriṣ-ĕ-ba'īd",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A distant successor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارثِ شرطی",
+   "roman": "wāriṣ-ĕ sharṭī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Stipulated successor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارثِ صلبی",
+   "roman": "wāriṣ-ĕ ṣulbī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Heir-apparent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارثِ قانونی",
+   "roman": "wāriṣ-ĕ qānūnī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Heir-at-law.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارثِ قیاسی",
+   "roman": "wāriṣ-ĕ-qiyāsī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Heir presumptive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارث ہونا",
+   "roman": "wāriṣ honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To inherit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارد",
+   "roman": "wārid",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Coming; arriving; approaching; alighting; descending; happening; being present.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارد ہونا",
+   "roman": "wārid honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To come; to arrive; to alight; to befall; to enter; to be imported.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واردات",
+   "roman": "wāridāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of واردہ wāridah) Imports; event; accident; incident; occurrence; affrays; crime; a catastrophe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وارنا",
+   "roman": "wārnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To wave anything round or over another as a votive offering; to offer in sacrifice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واری",
+   "roman": "wārī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Oblate; sacrificed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واڑ، واڑی",
+   "roman": "wāṛ, wāṛī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "An enclosure; an enclosed piece of ground; an enclosed garden (used in comps. such as پھلواڑ phulwāṛ or پھلواڑی phulwāṛī, a flower garden).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واڑا",
+   "roman": "wāṛā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A quarter; a part of a city.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واژگوں، واژوں",
+   "roman": "wāzhgūn, wāzhūn",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Inverted; overturned; reversed; preposterous; contrary; unfortunate; unlucky; backward.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسطہ",
+   "roman": "wāstah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Account; sake; connection; relation; cause; reason; means; medium; motive; a mediator; agent; broker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسطہ پڑنا",
+   "roman": "wāstah paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be concerned with; to come into contact (with).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسطہ پیدا کرنا",
+   "roman": "wāstah paidā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To find out ways and means; to find means of approach.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسطہ دینا",
+   "roman": "wāstah denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cry for justice or help.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسطہ رکھنا",
+   "roman": "wāstah rakhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have relation with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسطہ ہونا",
+   "roman": "wāstah honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have concern; to be related to.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسطی",
+   "roman": "wāstī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Belonging to wāsiṭ, a city in Iraq. n.m. A reed; a pen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسطے",
+   "roman": "wāste",
+   "pron": "",
+   "pos": "prep.",
+   "def": "For; for the sake of; on behalf of; on account of; because of; in order to.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسکٹ",
+   "roman": "wāskat",
+   "pron": "",
+   "pos": "n.f. (corr. of English)",
+   "def": "A waistcoat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واسع",
+   "roman": "wāsi'",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Capacious; wide; ample.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واصل",
+   "roman": "wāṣil",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Joined; connected; coupled; arrived.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واصل باقی",
+   "roman": "wāṣil bāqī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Collection and balances; account of payments.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واصل باقی نویس",
+   "roman": "wāṣil bāqī nawīs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An account keeper for collections and payments.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واصل بحق ہونا",
+   "roman": "wāṣil ba ḥaqq honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To die; to give up the ghost.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واصلات",
+   "roman": "wāṣilāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of واصلہ wāṣilah) The proceeds of an estate; usufruct; account of collected money.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واضح",
+   "roman": "wāẓiḥ",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Evident; manifest; obvious; clear; apparent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واضح رہے",
+   "roman": "wāẓiḥ rahe",
+   "pron": "",
+   "pos": "",
+   "def": "Be it known that; whereas.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واضح کرنا",
+   "roman": "wāẓiḥ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To clarify.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واضع",
+   "roman": "wāẓi'",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Placing; establishing. n.m. Inventor; founder; establisher.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واضع قانون",
+   "roman": "wāẓi' qānūn",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Law-maker; law-giver; legislator.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واعظ",
+   "roman": "wā'iẓ",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A preacher; an adviser; a teacher; a monitor.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وافر",
+   "roman": "wāfir",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Plentiful; abundant; wealthy; large; vast; copious; ample; opulent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وافی",
+   "roman": "wāfī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Complete; just; sufficient; plentiful; entire; adequate; enough.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقع",
+   "roman": "wāqi'",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Happening; appearing; befalling; occurring; arriving.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقع میں",
+   "roman": "wāqi' meṅ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In reality; in fact; actually; really.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقع ہونا",
+   "roman": "wāqi' honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To happen; to occur; to befall.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقعات",
+   "roman": "wāqi'āt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of واقعہ wāqi'ah) Accidents; events; occurrences; intelligence; news; facts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقعہ",
+   "roman": "wāqi'ah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Event; incident; intelligence; accident; news; death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقعہ نویس",
+   "roman": "wāqi'ah nawīs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A news-writer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقعی",
+   "roman": "wāqi'ī",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Really; in reality; actually; certainly; truly; in fact. adj. True; real; due; right; proper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقف",
+   "roman": "wāqif",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Acquainted; aware of; experienced; conversant with; knowing; learned; sensible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقفِ حال",
+   "roman": "wāqif-ĕ ḥāl",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Experienced; expert; intelligent. n.m. A connoisseur.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقفِ کار",
+   "roman": "wāqif-ĕ kār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Experienced; knowing; expert.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقفیت",
+   "roman": "wāqifiyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Experience; knowledge; information; intelligence; acquaintance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واقفیت پیدا کرنا",
+   "roman": "wāqifiyyat paidā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To acquire a knowledge of; to form acquaintance with.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وال، والا، والی",
+   "roman": "wāl, wālā, wālī",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "(used in comp.) Keeper; inhabitant; doer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والا",
+   "roman": "wālā",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Exalted in dignity; sublime; high; eminent; respectable; superior.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والا جاہ، مرتبت",
+   "roman": "wālā jāh, martabat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of exalted rank or station.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والا شان",
+   "roman": "wālā shān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "High in dignity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والا قدر",
+   "roman": "wālā qadr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Highly esteemed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والا نژاد یا نژد",
+   "roman": "wālā nazhād yā nizhad",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of high family; of high origin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والا نگاہ",
+   "roman": "wālā nigāh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of high thoughts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والا ہمت",
+   "roman": "wālā himmat",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Audacious; bold; daring.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والد",
+   "roman": "wālid",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Father.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والدہ",
+   "roman": "wālidah",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Mother.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والدین",
+   "roman": "wālidain",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Parents; father and mother.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واللہ",
+   "roman": "wallah",
+   "pron": "",
+   "pos": "(A)",
+   "def": "By God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واللہ اعلم",
+   "roman": "wallah-ŏ a'lam",
+   "pron": "",
+   "pos": "",
+   "def": "None but God knows.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والہ",
+   "roman": "wālah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Distracted; mad with love; stupefied; confounded; driven to despair.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والہانہ",
+   "roman": "wālihānah",
+   "pron": "",
+   "pos": "adv. (A&P)",
+   "def": "In madness with love.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "والی",
+   "roman": "wālī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A prince; a chief; superior; sovereign; ruler; master.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وام",
+   "roman": "wām",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Debt; credit; lending; borrowing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وام و اجارہ",
+   "roman": "wām-ŏ ijārah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Lend and lease.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واں",
+   "roman": "wāṅ",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "(contraction of وہاں wahāṅ) That place; there.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واں",
+   "roman": "wāṅ",
+   "pron": "",
+   "pos": "(H)",
+   "def": "Possessing; endowed with; (used in comp. as دھن واں dhan wāṅ, possessing wealth).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واویلا",
+   "roman": "wāwailā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Lamentation; bewailing. interj. Alas! ah!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واہ",
+   "roman": "wāh",
+   "pron": "",
+   "pos": "interj. (P)",
+   "def": "Bravo; well done; excellent; alas.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واہ واہ",
+   "roman": "wāh wāh",
+   "pron": "",
+   "pos": "interj.",
+   "def": "Bravo! excellent!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واہب",
+   "roman": "wāhib",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Liberal; generous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واہمہ",
+   "roman": "wāhimah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Fancy; imagination; whim; the faculty of imagination.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واہی",
+   "roman": "wāhī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Crazy; ill-founded; vagrant; a loose character.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واہی تباہی",
+   "roman": "wāhī tabāhī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Absurd; nonsensical; meaningless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واہی تباہی بکنا",
+   "roman": "wāhī tabāhī baknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To talk nonsense; to use foul language.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "واہیات",
+   "roman": "wāhiyyāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "(plu. of واہیہ wāhiyah) Absurdities; nonsense; fiddle faddle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وائے",
+   "roman": "wā'e",
+   "pron": "",
+   "pos": "interj. (A)",
+   "def": "Alas! fy! woe to you.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وبا",
+   "roman": "wabā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Plague; pestilence; epidemic; pest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وبال",
+   "roman": "wabāl",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Burden; anything painful or distressing; plague; epidemic; misfortune; a crime; fault; punishment for a crime; divine vengeance. adj. Unwholesome; burdensome; painful; vexatious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وبائی",
+   "roman": "wabā'ī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Epidemic; epidemical.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وبائی امراض",
+   "roman": "wabā'ī amrāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Epidemic or infectious diseases.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وبائیات",
+   "roman": "wabā'iyāt",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Epidemiology.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وبائیاتی",
+   "roman": "wabā'iyātī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Epidemiological.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وتد",
+   "roman": "watad, watid",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A peg; a pin; a three-lettered word (prosody).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وتر",
+   "roman": "watar",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The hypotenuse of a right-angled triangle; sinew; tendon; diagonal of a quadrilateral; the string of a bow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وتیرہ",
+   "roman": "watīrah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A path; way; manner; habit; custom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وثائق",
+   "roman": "waṣā'iq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of وثیقہ waṣīqah) Bonds; written agreements; pronote.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وثوق",
+   "roman": "wuṣūq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Strength; firmness; obligation; steadfastness; confiding in; trusting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وثیقہ",
+   "roman": "waṣīqah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Firmness; solidity; confidence; faith; bond; obligation; endowment; a written agreement; a pronote; promissory note.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وثیقہِ ضمانت",
+   "roman": "waṣīqah-ĕ ẓamānat",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A bail bond.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وثیقہ نویس",
+   "roman": "waṣīqah nawīs",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A deed writer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجاہت",
+   "roman": "wajāhat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "High position; dignity; comeliness; respect; respectability; appearance; aspect.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجب",
+   "roman": "wajab",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "A span; nine inches.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجد",
+   "roman": "wajd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Ecstasy; rapture; transport; frenzy; excessive love; discovering; procuring.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجد میں آنا",
+   "roman": "wajd meṅ ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To get a religious fit; to be enraptured.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجدان",
+   "roman": "wijdān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Rapture; ecstasy; intuition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجدانی",
+   "roman": "wijdānī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Intuitive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجع",
+   "roman": "waja'",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Disease; pain; application; malady; ailment; complaint; mourning.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجع المفاصل",
+   "roman": "waja'-ul-mafāṣil",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Rheumatism.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجوب",
+   "roman": "wujūb",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Necessity; expediency; obligation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجود",
+   "roman": "wujūd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Existence; essence; being; body; substance; invention; penis.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجوہ",
+   "roman": "wujūh",
+   "pron": "",
+   "pos": "n.m./f. (A)",
+   "def": "(plu. of وجہ wajh) Faces; manners; reasons.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجہ",
+   "roman": "wajh",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Cause; reason; argument; mode; manner; way; means; face; visage; appearance; semblance; shape.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجہِ تسمیہ",
+   "roman": "wajh-ĕ tasmiyah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Reason for giving a particular name; the etymology of words.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجہِ موجہ",
+   "roman": "wajh-ĕ muwajjah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A strong reason.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وجیہ",
+   "roman": "wajīh",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Of a good appearance; handsome; respectable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحدانی",
+   "roman": "waḥdānī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Showing oneness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحدانیت",
+   "roman": "waḥdāniyyat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Unity (of godhead); the belief in the oneness of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحدت",
+   "roman": "waḥdat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Unity; the being one; oneness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحش",
+   "roman": "waḥsh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A wild beast.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحش و طیر",
+   "roman": "waḥsh-ŏ ṭair",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Beasts and birds.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحشت",
+   "roman": "waḥshat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Solitude; dreariness; grief; wildness; barbarism; timidity; terror; horror; fright; fear; dread; sadness; loneliness; savageness; ferocity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحشت انگیز، آلودہ، ناک",
+   "roman": "waḥshat aṅgez, ālūdah, nāk",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Frightful; terrible; shocking; horrible; desolate; dreary; bewildering.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحشت برسنا",
+   "roman": "waḥshat barasnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Prevailing of wilderness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحشت زدہ",
+   "roman": "waḥshat zadah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Terrified; struck with loneliness; aghast; awestruck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحشت ہونا",
+   "roman": "waḥshat honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be frightened; to be terrified; to be aggrieved.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحشی",
+   "roman": "waḥshī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Wild; untamed; shy; ferocious; uncivilised; cruel; barbarous. n.m. A wild beast; a brute; a savage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحوش",
+   "roman": "wuḥūsh",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of وحش waḥsh) Wild beasts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحی",
+   "roman": "waḥī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Divine revelation; inspiration.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحید",
+   "roman": "waḥīd",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Unique; singular; unparalleled; alone.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحید العصر",
+   "roman": "waḥīd-ul-'aṣr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Non-parallel of his age.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وحید الدہر",
+   "roman": "waḥīd-ud-dahr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "The phoenix of his age.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ود، وداد",
+   "roman": "wudd, widād",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Love; friendship; affection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وداع",
+   "roman": "widā'",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Farewell adieu; bidding farewell.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ودود",
+   "roman": "wadūd",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Loving; friendly; an epithet of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ودھوا",
+   "roman": "widhwa",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A widow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ودیا",
+   "roman": "widdyā",
+   "pron": "",
+   "pos": "n.f. (S)",
+   "def": "Knowledge; learning; science; philosophy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ودیعت",
+   "roman": "wadī'at",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Deposit; trust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ور",
+   "roman": "war",
+   "pron": "",
+   "pos": "(P)",
+   "def": "Possessing; having; enjoying (used in comp. as نامور nāmwar, having a name; famous).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورا، ورائے",
+   "roman": "warā, warāī",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Behind; beyond; besides.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وراثت",
+   "roman": "wirāṣat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Heritage; heirship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وراثت نامہ",
+   "roman": "wirāṣat nāmah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Deed of inheritance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وراثتاً",
+   "roman": "wirāṣatan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "By inheritance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورثاء",
+   "roman": "wuraṣā'",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of وارث wāriṣ) Heirs; successors.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورثہ",
+   "roman": "wirṣah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A heritage; a bequest.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورد",
+   "roman": "ward",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A rose; a flower; the leaf of a flower; a rose petal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورد",
+   "roman": "wird",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Access; approach; daily use; practice; talk; a portion of the Quran fixed for reading at a certain time.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وردِ زبان",
+   "roman": "wird-ĕ zabān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Knowing by heart.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وردِ زبان ہونا",
+   "roman": "wird-ĕ zabān honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have by heart.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورد کرنا",
+   "roman": "wird karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To repeat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "وردی",
+   "roman": "wardī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Uniform; livery.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورزش",
+   "roman": "warzish",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Athletic exercise; habit; custom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورزش گاہ، ورزش خانہ",
+   "roman": "warzish gāh, warzish khānah",
+   "pron": "",
+   "pos": "n.f./m.",
+   "def": "Gymnasium; palaestra; a wrestling school; an athletic field.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورزشی",
+   "roman": "warzishī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Athletic. n.m. An athlete.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورطہ",
+   "roman": "warṭah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Labyrinth; a maze; a whirlpool; embarrassment; any danger or difficulty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورع",
+   "roman": "wara'",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Apprehensiveness of doing wrong; fear of God; temperance; continence; chastity; timidity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورغلانا",
+   "roman": "warghalānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To deceive; to decoy; to seduce; to tempt; to actuate; to provoke; to exasperate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورق",
+   "roman": "waraq",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A leaf; a card; a slice; a foil; silver or gold or tin leaf.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورق الخیال",
+   "roman": "waraq-ul-khayāl",
+   "pron": "",
+   "pos": "n.f./m.",
+   "def": "Hemp, from which an intoxicating juice is extracted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورق الٹئیے",
+   "roman": "waraq ulṭiye",
+   "pron": "",
+   "pos": "",
+   "def": "Please turn over.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورق بازی",
+   "roman": "waraq bāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Card-playing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورق تراشنا",
+   "roman": "waraq tarāshnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cut cards.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورق دار",
+   "roman": "waraq dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Laminate; laminose; laminar.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورق ساز",
+   "roman": "waraq sāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A leaf-beater (gold, silver etc.).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورق کوٹنا",
+   "roman": "waraq kūṭnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To beat leaves (of a metal).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ورق گردانی کرنا",
+   "roman": "waraq gardānī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To turn leaves (of a book); to read a book.",
    "ur": "",
    "ex": []
   }
