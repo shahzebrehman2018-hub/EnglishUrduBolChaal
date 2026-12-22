@@ -1,5 +1,5 @@
 {
- "version": 380,
+ "version": 381,
  "sections": [
   {
    "id": "asbaq",
@@ -946205,6 +946205,3777 @@
    "pron": "",
    "pos": "adj. (P)",
    "def": "Imperial; royal.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمت",
+   "roman": "himmat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Spirit; mind; inclination; resolution; bravery; liberality; courage; magnanimity; purpose; design; thought; care; desire; power.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمت باندھنا، کرنا",
+   "roman": "himmat bāṅdhnā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To muster courage; to be bold; to take courage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمت بندھانا",
+   "roman": "himmat baṅdhānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To encourage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمت پڑنا",
+   "roman": "himmat paṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take courage; to dare.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمت مرداں مدد خدا",
+   "roman": "himmat-ĕ-mardāṅ madad-ĕ-khudā",
+   "pron": "",
+   "pos": "prov.",
+   "def": "God helps those who help themselves.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمت والا، والی",
+   "roman": "himmat wālā, wālī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "High-minded; courageous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمت ہارنا",
+   "roman": "himmat hārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose heart or courage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمزہ",
+   "roman": "hamzah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The orthographical mark (ء).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمکنا",
+   "roman": "humaknā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To assault; to stretch forward.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمہ",
+   "roman": "hamah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "All; the whole; every one.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمہ تن",
+   "roman": "hamah tan",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Wholly; entirely.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمہ دان",
+   "roman": "hamah dān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Knowing everything; experienced; wise; all-wise; omniscient.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمہ دانی",
+   "roman": "hamah dānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Omniscience; pantology.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمہ صفت موصوف",
+   "roman": "hamah ṣifat mauṣūf",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Endowed with every good quality.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمہ گیر",
+   "roman": "hamah gīr",
+   "pron": "",
+   "pos": "adj.",
+   "def": "All comprising.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمہ نگار",
+   "roman": "hamah nigār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Pantograph.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمیان، ہمیانی",
+   "roman": "himyān, hamyānī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A purse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمیشگی",
+   "roman": "hameshagī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Eternity; perpetuity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمیشہ",
+   "roman": "hameshah",
+   "pron": "",
+   "pos": "adv. (P)",
+   "def": "Always; ever; continually; perpetually; incessantly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمیں",
+   "roman": "hameṅ",
+   "pron": "",
+   "pos": "pron. (H)",
+   "def": "Us; to us.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمیں",
+   "roman": "hamīṅ",
+   "pron": "",
+   "pos": "pron. (H)",
+   "def": "(corrup. of ہم ہی ham hī) We ourselves.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہمیں",
+   "roman": "hamīṅ",
+   "pron": "",
+   "pos": "adj. & pron. (P)",
+   "def": "Even this; this very.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہن",
+   "roman": "hun",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A gold coin of the Deccan, usually called pagoda.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہن برسنا",
+   "roman": "hun barasnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Showering of the wealth; to have great income.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنجار",
+   "roman": "hanjār",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A straight road; a true method; a mason's rule; a plumb-line; a level; a by-path; a short-cut.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہند",
+   "roman": "hind",
+   "pron": "",
+   "pos": "n.m. (P&S)",
+   "def": "India.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہندبا",
+   "roman": "hindbā",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Name of a white seed; endive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہندسہ",
+   "roman": "hindsah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Geometry; figures; arithmetic.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہندسہ دان",
+   "roman": "hindsah dān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A geometrician; an arithmetician; an accountant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہندنی",
+   "roman": "hindnī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A Hindu woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہندو",
+   "roman": "hindū",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A native of India; a negro; a black Arabian, Indian or Ethiopian; a Gentoo (Hindu); a slave; a thief. adj. Black.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہندوانہ",
+   "roman": "hindwānah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A water-melon. adj. Indian; relating to Hindus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہندوستان",
+   "roman": "hindustān",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "India; the country of Hindus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہندوستانی",
+   "roman": "hindustānī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Belonging to India; Indian.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہندی",
+   "roman": "hindī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Indian; relating to India. n.f. The Hindi language.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہندی کی چندی کرنا",
+   "roman": "hindī kī chindī karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To explain every obvious fact which does not admit of any explanation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنڈ کلھیا",
+   "roman": "haṅḍ kulhiyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A small earthen pot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنڈول",
+   "roman": "hinḍol",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Name of a rāg or musical mode.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنڈولا",
+   "roman": "hinḍolā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A swing; a cradle; the song sung on a swing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنڈی، ہنڈوی",
+   "roman": "huṅḍī, huṅḍwī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A bill of exchange; cheque.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنڈی درشنی",
+   "roman": "huṅḍī darshanī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A bill payable at sight.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنڈی سکارنا",
+   "roman": "huṅḍī sakārnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To honour a bill.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنڈیا",
+   "roman": "haṅḍyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A small earthen cauldron.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنڈیا پکانا",
+   "roman": "haṅḍyā pakānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To cook; to gossip; to conspire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنر",
+   "roman": "hunar",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Excellence in any art; art; skill; accomplishment; cleverness; knowledge; attainment; virtue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنر فروش",
+   "roman": "hunar farosh",
+   "pron": "",
+   "pos": "adj. & n.m.",
+   "def": "Pedantic; a pedant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنر مند، ہنر ور",
+   "roman": "hunar maṅd, hunar war",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Skilful; clever; excellent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنر مندی",
+   "roman": "hunar maṅdī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Skilfulness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنس",
+   "roman": "haṅs",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A duck; a goose; life; soul.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسا",
+   "roman": "hiṅsā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Injury; hurt; malice; robbery; killing.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسانا",
+   "roman": "haṅsānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To cause to laugh; to tickle; to please.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسائی",
+   "roman": "haṅsā’ī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Ridicule; fun.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسلی",
+   "roman": "haṅslī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Collar-bone; clavicle; a collar (of gold or silver) worn round the neck as an ornament.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنس مکھ",
+   "roman": "haṅs mukh",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Cheerful; merry; laughing; facetious; jocular; jolly; jovial; blithesome; blithe.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسنا",
+   "roman": "haṅsnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To laugh; to deride; to laugh at; to smile; to be merry.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسوڑ",
+   "roman": "haṅsoṛ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Jocular; merry; cheerful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسوڑ پن",
+   "roman": "haṅsoṛ pan",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Jocularity; facetiousness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسی",
+   "roman": "haṅsī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Sport; fun; mirth; laughter; laugh; ridicule; jesting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسی اڑانا",
+   "roman": "haṅsī uṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To ridicule.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسی ٹھٹھا",
+   "roman": "haṅsī ṭhaṭhā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Jesting; joking; laughter.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسی خوشی",
+   "roman": "haṅsī khushī",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Gladly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسی سمجھنا",
+   "roman": "haṅsī samajhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take as a joke.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسی کھیل",
+   "roman": "haṅsī khel",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Laugh; jesting; an easy task.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسی میں اڑا دینا",
+   "roman": "haṅsī meṅ uṛā denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To turn off with a joke.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسی ہنسی میں",
+   "roman": "haṅsī haṅsī meṅ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In jest; humorously.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنسیا",
+   "roman": "haṅsiyā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A sickle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنکارا، ہنکاری",
+   "roman": "huṅkārā, huṅkārī",
+   "pron": "",
+   "pos": "n.m., n.f. (H)",
+   "def": "Saying 'yes'; assent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنکارا یا ہنکاری بھرنا",
+   "roman": "huṅkārā yā huṅkārī bharnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To say 'yes'; to assent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنکارنا",
+   "roman": "huṅkārnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To say 'yes'; to assent; to halloo after.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنکالنا، ہنکانا",
+   "roman": "haṅkālnā, haṅkānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To drive away (cattle etc.).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنگام",
+   "roman": "haṅgām",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Season; time; period.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنگامہ",
+   "roman": "haṅgāmah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "An assembly; a crowd; tumult; uproar; riot; sedition; disturbance; disorder; confusion; assault.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنگامہ پرداز",
+   "roman": "haṅgāmah pardāz",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Riotous; tumultuous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنگامہ پردازی",
+   "roman": "haṅgāmah pardāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Tumult or riot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنگامہ خیزی",
+   "roman": "haṅgāmah khezī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Assaulting; causing disorder and confusion; rioting.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنگامی",
+   "roman": "haṅgāmī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Accidental; provisional; temporary; make-shift.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنود",
+   "roman": "hunūd",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of ہندو hindū) Hindus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنوز",
+   "roman": "hanūz",
+   "pron": "",
+   "pos": "adv. (P)",
+   "def": "Yet; hitherto; still; just now; not yet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنوز دلی دور است",
+   "roman": "hanūz Dillī dūr ast",
+   "pron": "",
+   "pos": "prov.",
+   "def": "Delhi is a long way off yet; the end of the matter is still far off.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنومان",
+   "roman": "hanūmān",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "The monkey god of the Hindus; a baboon; a monkey; a miser.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہنہنانا",
+   "roman": "hinhinānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To neigh.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو",
+   "roman": "hū, howā",
+   "pron": "",
+   "pos": "pron. (A)",
+   "def": "He, e.g. God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو حق کرنا",
+   "roman": "hū ḥaqq karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To remember God; to make a noise, to enjoy; to revel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو حق ہو جانا",
+   "roman": "hū ḥaqq ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be ruined; to be annihilated.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو کا عالم",
+   "roman": "hū kā ‘ālam",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A desert (where none except God exists).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو",
+   "roman": "ho",
+   "pron": "",
+   "pos": "(H)",
+   "def": "A vocative particle; ho!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو آنا",
+   "roman": "ho ānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To go and come back; to have gone and returned.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا",
+   "roman": "hawā",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Wind; air; atmosphere; breeze; space; flight; evil spirit; rumour; good name; worthless thing; lust; desire; greed; love; affection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا اڑانا",
+   "roman": "hawā uṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fart; to defame.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا اڑ جانا، اکھڑنا",
+   "roman": "hawā uṛ jānā, ukhaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose credit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا باز",
+   "roman": "hawā bāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Aerostat, a pilot (of an airship); airman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا بازی",
+   "roman": "hawā bāzī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Airmanship; aeronautics.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا بدلنا",
+   "roman": "hawā badalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To undergo a change of condition; to change climate; changing of condition.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا بستہ",
+   "roman": "hawā bastah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Air tight.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا بگڑنا",
+   "roman": "hawā bigaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be adversely affected (reputation); to lose credit; to get a bad name.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا بندھ جانا",
+   "roman": "hawā baṅdh jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To win a name.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا بھر جانا",
+   "roman": "hawā bhar jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be inflated; to be puffed up with pride.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا بھی نہ دینا",
+   "roman": "hawā bhī nah denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Not to disclose a secret; not to expose.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا پر دماغ ہونا",
+   "roman": "hawā par dimāgh honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be vain-glorious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا پر سوار ہونا",
+   "roman": "hawā par sowār honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To hurry; to be in haste.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا پھانکنا",
+   "roman": "hawā phāṅknā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To go without food; to have nothing to eat.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا پھر جانا",
+   "roman": "hawā phir jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Changing of conditions.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا تکیہ",
+   "roman": "hawā takyah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Air-cushion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا توشک",
+   "roman": "hawā toshak",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Air-bed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا چکی",
+   "roman": "hawā chakkī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A wind-mill.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا چلنا",
+   "roman": "hawā chalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To blow (wind).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا چھوڑنا",
+   "roman": "hawā chhoṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fart; to break wind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا خلاف ہونا",
+   "roman": "hawā khilāf honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Blowing of the wind in the opposite direction; changing of conditions against (oneself).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا خواہ",
+   "roman": "hawā khwāh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Well-wisher; lover.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا خواہی",
+   "roman": "hawā khwāhī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Good-will; friendship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا دار",
+   "roman": "hawā dār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Open; airy; ventilated; n.m. A movable throne on which kings took a ride; a lover.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا داری",
+   "roman": "hawā dārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Airiness; love.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا دان",
+   "roman": "hawā dān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Ventilator.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا دینا",
+   "roman": "hawā denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To blow the cool; to excite or foment a quarrel; to aeriate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا سا",
+   "roman": "hawā sā",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Light as air.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا سنج",
+   "roman": "hawā saṅj",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Barometer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا سے اڑ جانا",
+   "roman": "hawā se uṛ jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be very lean; to be very thin; to be so light as to be blown away by the wind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا سے باتیں کرنا",
+   "roman": "hawā se bāteṅ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To rival the wind in speed; to be very fast; to brag; to boast.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا سے بچ کر نکلنا",
+   "roman": "hawā se bach kar nikalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To keep oneself aloof; to shun; to avoid; to hate.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا سے لڑنا",
+   "roman": "hawā se laṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To quarrel with the wind; to be ready to quarrel; to seek occasion for a quarrel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا کا تھپیڑا",
+   "roman": "hawā kā thapeṛā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A blast of wind; a gust of wind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا کا رخ بتانا",
+   "roman": "hawā kā rukh batānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To tell the direction of the wind; to tell how the things move.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا کا رخ دیکھنا",
+   "roman": "hawā kā rukh dekhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To look for one's opportunity; to notice how things are moving.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا کرنا",
+   "roman": "hawā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To fan; to broach; to divulge; to disclose; to publish.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا کھانا",
+   "roman": "hawā khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take an airing; to walk about idly; to go away.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا کے دوش پر",
+   "roman": "hawā ke dosh par",
+   "pron": "",
+   "pos": "adv.",
+   "def": "On the wings of the air; by wireless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا کے گھوڑے پر سوار ہونا",
+   "roman": "hawā ke ghoṛe par sowār honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be in a great hurry; to be very proud.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا لگ جانا",
+   "roman": "hawā lag jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To have rheumatism; to have one's head turned.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا کش",
+   "roman": "hawā kash",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An air pump.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا گزار",
+   "roman": "hawā guzār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Airway.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا مٹھی میں بند کرنا، ہوا میں گرہ دینا",
+   "roman": "hawā muṭṭhī meṅ baṅd karnā, hawā meṅ girah denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To attempt the impossible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا نکلنا",
+   "roman": "hawā nikalnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be punctured; to be perforated; to be exposed; to lose honour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا نہ رہنا",
+   "roman": "hawā nah rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose beauty; to lose splendour; to lose flourishing state.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا نہ لگنے دینا",
+   "roman": "hawā nah lagne denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To keep closed; to keep hidden; to keep off.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا و ہوس",
+   "roman": "hawā-ŏ hawas",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Lust; sensuality; luxury; vanity; ambition; envy; greediness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوا ہو جانا",
+   "roman": "hawā ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To scamper off; to disappear; to vanish; to run away as fast as the wind; to evaporate (as water).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوّا",
+   "roman": "hawwā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A bugbear; a hobgoblin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائی",
+   "roman": "hawā’ī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A sky-rocket; a rumour. adj. Aerial; airy; windy; pneumatic; swift.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائی اڑانا",
+   "roman": "hawā’ī uṛānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To spread rumours.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائی بندوق",
+   "roman": "hawā’ī baṅdūq",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Air-gun; pop-gun.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائی جہاز",
+   "roman": "hawā’ī jahāz",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Aeroplane; airplane; air-craft.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائی جہاز بردار",
+   "roman": "hawā’ī jahāz bardār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Aircraft carrier.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائی حملہ",
+   "roman": "hawā’ī ḥamlah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Air raid.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائی خبر",
+   "roman": "hawā’ī khabar",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Rumour; a gossip.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائی صدری",
+   "roman": "hawā’ī ṣadrī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Air jacket.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائی قلعہ",
+   "roman": "hawā’ī qil‘ah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Castle in the air; cloud castles.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائی قلعے بنانا",
+   "roman": "hawā’ī qil‘e banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To build castles in the air.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوائیاں اڑنا",
+   "roman": "hawā’iyāṅ uṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To lose colour; to become suddenly pale through fear.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو بہ ہو",
+   "roman": "hū ba hū",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Exactly; quite; perfectly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو بہ ہو نقل",
+   "roman": "hū ba hū naql",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A facsimile.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوت",
+   "roman": "hot",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Ability; means; wealth; power. interj. Ho! hallo!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوتا سوتا",
+   "roman": "hotā sotā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Living and dead; relations; helpers.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوتی آئی ہے",
+   "roman": "hoti ā'ī hai",
+   "pron": "",
+   "pos": "(H)",
+   "def": "It is an old custom; it happens like that.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوتے",
+   "roman": "hote",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "In the presence of.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوتے ہوتے",
+   "roman": "hote hote",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Gradually; slowly; by and by.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوتے ہی",
+   "roman": "hote hī",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "As soon as one is born; as it happened.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو جانا",
+   "roman": "ho jānā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To become; to be born; to have happened.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہودج",
+   "roman": "haudaj",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "See ہودہ haudah.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہودہ",
+   "roman": "haudah",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "A litter (used on an elephant or camel, in which the ladies travel); an open seat on an elephant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہودہ",
+   "roman": "hūdah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Correct; proper; just; right.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوس",
+   "roman": "hawas",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Desire; lust; ambition; curiosity; inordinate desire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوس پیشہ",
+   "roman": "hawas peshah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Covetous; greedy; lusty.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوس پرور",
+   "roman": "hawas parwar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Desirous; lustful; wishful; lascivious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوس کرنا",
+   "roman": "hawas karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To desire eagerly; to endeavour to procure.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوس کیش",
+   "roman": "hawas kesh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Desirous; ambitious; lascivious.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوس ناک",
+   "roman": "hawas nāk",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Full of desire; curious; lustful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوس نکالنا",
+   "roman": "hawas nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To satisfy one's desire.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو سکنا",
+   "roman": "ho saknā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To be possible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوش",
+   "roman": "hosh",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Sense; judgment; understanding; discretion; mind; soul.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوش آنا",
+   "roman": "hosh ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To come to oneself; to understand.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوش اڑنا، اڑ جانا، باختہ ہونا، پراگندہ ہونا، جاتے رہنا",
+   "roman": "hosh uṛnā, uṛ jānā, bākhtah honā, parāgandah honā, jāte rahnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be or become confounded; to lose one's senses.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوش پکڑنا، سنبھالنا",
+   "roman": "hosh pakaṛnā, sambhālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To recollect; to bethink of one's self; to arrive at the age of discretion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوش مند",
+   "roman": "hosh mand",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Intelligent; prudent; sensible.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوش مندی",
+   "roman": "hosh mandī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Intelligence; understanding; wisdom.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوش میں آنا",
+   "roman": "hosh meṅ ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To come to one's senses; to recover one's senses; to come to one's self.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوش و حواس",
+   "roman": "hosh-ŏ hawās",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Sense and understanding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوشیار",
+   "roman": "hoshyār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Intelligent; attentive; prudent; discreet; careful; alert; awake; accurate; sensible; clever; learned; wise; cautious; watchful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوشیار باش",
+   "roman": "hoshyār bāsh",
+   "pron": "",
+   "pos": "intj.",
+   "def": "Be cautious! take care!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوشیار کرنا",
+   "roman": "hoshyār karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To warn; to give notice; to caution; to make acquainted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوشیار ہو جانا",
+   "roman": "hoshyār ho jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be alert; to be on the guard; to be careful; to be cautious; to be prudent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوشیاری",
+   "roman": "hoshyārī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Intelligence; cleverness; learning; prudence; wisdom; carefulness; accuracy; sobriety; caution; discretion; watchfulness; alertness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوک",
+   "roman": "hūk",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Pain; ache; shooting pain; stitch; twitch.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوک اٹھنا",
+   "roman": "hūk uṭhnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To feel acute pain; to suffer from shooting pain.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوکا",
+   "roman": "haukā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Greediness; cupidity; covetousness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوکا کرنا",
+   "roman": "haukā karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be greedy; to be covetous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہول",
+   "roman": "haul",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Terror; horror; fright.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہول آنا",
+   "roman": "haul ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be frightened; to be terror-stricken.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہول بیٹھ جانا",
+   "roman": "haul baiṭh jānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be terror-stricken.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہول دل",
+   "roman": "haul-ĕ dil",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Melancholy; depression of spirits.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہول زدہ",
+   "roman": "haul zadah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Terrified; aghast; frightened.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہول کھانا",
+   "roman": "haul khānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be afraid; to be frightened.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہولناک",
+   "roman": "haul nāk",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Frightful; terrible; terrific; dreadful; horrid; dismal; dreary; fearful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہولناکی",
+   "roman": "haul nākī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Frightfulness; terror; direness; dreadfulness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہولا",
+   "roman": "holā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Green gram parched in the pod.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہولنا",
+   "roman": "haulnā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To thrust; to goad; to drive an elephant; to urge forward.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہولی",
+   "roman": "holi",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "A Hindu festival.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہولے",
+   "roman": "haule",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Slowly; gradually; gently.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہولے ہولے",
+   "roman": "haule haule",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Patiently; gently; slowly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوں",
+   "roman": "hūṅ",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Too; also; yes; well; very well; exactly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوں ہاں کرنا",
+   "roman": "hūṅ hāṅ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To say yes; to assent; to dilly-dally.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہوں ہوں کرنا",
+   "roman": "hūṅ hūṅ karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To evade giving a clear answer; to dissuade.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونا",
+   "roman": "honā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To exist; to be; to belong; to become; to serve; to happen; to accrue; to do; to stand; to be born; to come; to be accomplished; to come to pass; to be exhausted.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونٹ",
+   "roman": "honṭ",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "The lip.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونٹ چبانا",
+   "roman": "honṭ chabānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To press or bite the lips; to repent; to be enraged.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونٹ سی دینا",
+   "roman": "honṭ sī denā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To keep silent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونٹھ نکلنا",
+   "roman": "honṭh nikālnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be angry; to be out of temper; to disdain.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونس",
+   "roman": "hauns",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Desire; wish; want; ambition; lust; envy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونق",
+   "roman": "hawannaq",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A fool; a simpleton.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونکنا",
+   "roman": "haunknā",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "To pant; to puff and blow; to breathe hard.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونہار",
+   "roman": "honhār",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "That which must happen; possible; hopeful; promising; budding; intelligent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونہار بروا کے چکنے چکنے پات",
+   "roman": "honhār birwā ke chikne chikne pāt",
+   "pron": "",
+   "pos": "prov.",
+   "def": "A thriving plant has tender leaves; a precocious child shows the man inside him.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہو نہ ہو",
+   "roman": "ho nah ho",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "It may or may not be; right or wrong; undoubtedly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہونی",
+   "roman": "honī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Fate; destiny; what is to happen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہویدا",
+   "roman": "huwaidā",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Clear; manifest; evident; open.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہی",
+   "roman": "hī",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Very; exactly; even; indeed; truly; only.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہے",
+   "roman": "hai",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "Is.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہے",
+   "roman": "hai",
+   "pron": "",
+   "pos": "interj.",
+   "def": "Alas! strange! wonderful.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہے ہے",
+   "roman": "hai hai",
+   "pron": "",
+   "pos": "interj.",
+   "def": "Alas; alack-a-day; pity! wonderful!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیبت",
+   "roman": "haibat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Fright; perturbation; panic; horror; dread; awe; fear; severity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیبت زدہ",
+   "roman": "haibat zadah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Aghast; appalled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیبت ناک",
+   "roman": "haibat nāk",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Dreadful; awful; frightful; terrible; tremendous; appalling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیٹا",
+   "roman": "heṭā",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Indolent; cowardly; low; pusillanimous; inferior.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیٹی",
+   "roman": "heṭī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Disgrace; insult; infamy; contempt.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیجان",
+   "roman": "haijān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Rising of dust or of anger; exciting of anger, tumult or war; excitement; commotion; impulse.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیجڑا",
+   "roman": "hijṛā",
+   "pron": "",
+   "pos": "",
+   "def": "See ہجڑا hijṛā.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیچ",
+   "roman": "hech",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Nothing; a trifle; insignificant; worthless; good for nothing; any; anything.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیچ مدان",
+   "roman": "hech madān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Ignorant; knowing nothing; ignoramus.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیرا",
+   "roman": "hīrā",
+   "pron": "",
+   "pos": "n.m. (H)",
+   "def": "Diamond; adamant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیرا آدمی",
+   "roman": "hīrā ādamī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A sincere and true friend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیرا ہرن",
+   "roman": "hīrā hiran",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A black deer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیرا من",
+   "roman": "hīrā man",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A kind of parakeet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیرا پھیری",
+   "roman": "herā pherī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Coming and going; buying a thing and then returning it; wangling.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیر پھیر",
+   "roman": "her pher",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Changes; turnings; default; tricks; dodging.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیزم",
+   "roman": "hezum",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Firewood; fuel; faggot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیزم فروش",
+   "roman": "hezum farosh",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A wood-merchant.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیزم کش",
+   "roman": "hezum kash",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A wood-cutter; a woodman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیضہ",
+   "roman": "haiẓah",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Cholera; a flux and vomit.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیضہ پھیلنا",
+   "roman": "haiẓah phailnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "Breaking out of cholera.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیضہ کرنا",
+   "roman": "haiẓah karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To suffer from cholera.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیضے کا ٹیکا",
+   "roman": "haize kā ṭīkā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Cholera inoculation.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیکڑ",
+   "roman": "hekaṛ",
+   "pron": "",
+   "pos": "adj. (H)",
+   "def": "Strong; robust; wealthy; blockhead; hector.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیکڑی",
+   "roman": "hekṛī",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Violence; oppression; powerfulness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیکڑی جتانا، کرنا",
+   "roman": "hekṛī jatānā, karnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To show violence; to oppress; to boast; to threaten.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیکل",
+   "roman": "haikal",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Any great building; a palace; a temple; an ornament worn round the neck (of men as well as beasts); a necklace; a figure; face; form; statue or shape of body; appearance; person.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیں",
+   "roman": "haiṅ",
+   "pron": "",
+   "pos": "v. (H)",
+   "def": "Are. intj. What! why!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہینگ",
+   "roman": "hīng",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Assafoetida.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہینگ ہگنا",
+   "roman": "hīng hagnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To void by stools involuntarily; to pine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیولا",
+   "roman": "hayūlā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Matter; mass; chaos; appearance; the first sketch of a picture. adj. Uncivilized; thin; lean; weak; fickle-minded.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیہات",
+   "roman": "haihāt",
+   "pron": "",
+   "pos": "interj. (A)",
+   "def": "Alack-a-day; begone!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیئت",
+   "roman": "hai'at",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Astronomy; the aspect of the heavens; face; outward form; appearance; figure; countenance; aspect; manner; a body of men; a council; a board; a mission.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیئت اصلی",
+   "roman": "hai'at-ĕ aṣlī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Original form.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیئت پکڑنا",
+   "roman": "hai'at pakaṛnā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To take a form.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیئت دان",
+   "roman": "hai'at dān",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An astronomer.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیئت کذائی",
+   "roman": "hai'at-ĕ kaẕā'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The present outward form (not good).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ہیئت مجموعی",
+   "roman": "hai'at-ĕ majmū'ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Collective form or mass.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ی",
+   "roman": "yā, ye",
+   "pron": "",
+   "pos": "",
+   "def": "is the twenty-eighth letter of the Arabic, thirty-second of the Persian and thirty-fifth of the Urdu alphabet. According to ابجد abjad it stands for 10.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یا",
+   "roman": "yā",
+   "pron": "",
+   "pos": "vocative particle. (A)",
+   "def": "O!",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یا",
+   "roman": "yā",
+   "pron": "",
+   "pos": "conj. (P)",
+   "def": "Or; either.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاب",
+   "roman": "yāb",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "(in comps.) Finding; discovering; receiving.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یابس",
+   "roman": "yābis",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Dry; arid; costive.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یابندہ",
+   "roman": "yābindah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A recipient; a finder; payee.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یابو",
+   "roman": "yābū",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A pony; a galloway; a nag.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاترا",
+   "roman": "yātrā",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "Pilgrimage of the Hindus; visit to a holy place; departure; journey.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاجوج ماجوج",
+   "roman": "yājūj mājūj",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Gog and Magog.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاد",
+   "roman": "yād",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Memory; recollection; remembrance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاد آنا",
+   "roman": "yād ānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To come to mind; to recur; to come to recollection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاد اللہ",
+   "roman": "yād allah",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A form of salutation between faqīrs; intimacy; acquaintance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاد آوری",
+   "roman": "yād āwarī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Calling to mind; remembrance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاد دلانا",
+   "roman": "yād dilānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To remind.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاد دہی، یاد دہانی",
+   "roman": "yād dihi, yād dihānī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Putting in mind; reminder; reminding.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یادش بخیر",
+   "roman": "yādish bakhair",
+   "pron": "",
+   "pos": "adv.",
+   "def": "May he be in peace; an expression used when mentioning an absent friend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاد فرمانا",
+   "roman": "yād farmānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To call; to send for.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یادگار",
+   "roman": "yād gār",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A memorial; a monument; a valuable present.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یادگار زمانہ",
+   "roman": "yād gār-ĕ zamānah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unparalleled; matchless; memorable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یادگاری",
+   "roman": "yād gārī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Worthy to be remembered; memorable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاد ہونا",
+   "roman": "yād honā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To be committed to memory; to learn by heart.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار",
+   "roman": "yār",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A friend; a lover; a paramour; a companion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار باز",
+   "roman": "yār bāz",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A prostitute; a whore; a wanton woman.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار باش",
+   "roman": "yār bāsh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Voluptuous; sensual; jolly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار باشی",
+   "roman": "yār bāshī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sensuality; jollity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار بنانا",
+   "roman": "yār banānā",
+   "pron": "",
+   "pos": "v.",
+   "def": "To make friends; to form a friendship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار جانی",
+   "roman": "yār-ĕ jānī",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A bosom friend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار شاطر",
+   "roman": "yār-ĕ shāṭir",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A clever friend; a wise friend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار غار",
+   "roman": "yār-ĕ ghār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A companion in the cave (has a reference to the flight of the Holy Prophet from Mecca with Hazrat Abu Bakr and their hiding in a cave); a sincere friend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار دوست",
+   "roman": "yār dost",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Friends.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار مار",
+   "roman": "yār mār",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One who betrays a friend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یار وہی جو بھیڑ میں کام آئے",
+   "roman": "yār wohī jo bhīṛ meṅ kām āe",
+   "pron": "",
+   "pos": "prov.",
+   "def": "A friend in need is a friend indeed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یارا",
+   "roman": "yārā",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Strength; courage; power.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یارانہ",
+   "roman": "yārānah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Friendship. adv. Friendly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاری",
+   "roman": "yārī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Friendship; love; assistance; intrigue.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یازدہ",
+   "roman": "yāzdah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Eleven.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یازدہم",
+   "roman": "yāzdhum",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Eleventh.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاس",
+   "roman": "yās",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Despair; fear; terror.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاس کلی",
+   "roman": "yās-ĕ kullī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Utter despair.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاسمن، یاسمین",
+   "roman": "yāsaman, yāsamīn",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Jasmine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاغی",
+   "roman": "yāghī",
+   "pron": "",
+   "pos": "n.m. (T)",
+   "def": "Rebel; enemy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یافت",
+   "roman": "yāft",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Income; profit; gain; advantage; earnings; emoluments.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یافتنی",
+   "roman": "yāftanī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "That which is to be received; dues; balance.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یافتہ",
+   "roman": "yāftah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "(in comps.) Found; got; discovered.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاقوت",
+   "roman": "yāqūt",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Ruby; a precious stone; a garnet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاقوت لب",
+   "roman": "yāqūt lab",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Ruby-lipped; red-lipped.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاقوتی",
+   "roman": "yāqūtī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Ruby-coloured. n.m. A medicine of which ruby forms a constituent.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یال",
+   "roman": "yāl",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "A horse's mane.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاں",
+   "roman": "yāṅ",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "(contr. of یہاں yahāṅ) Here (generally used in poetry).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاور",
+   "roman": "yāwar",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Aiding; friendly. n.m. An assistant; coadjutor; companion; friend.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاوری",
+   "roman": "yāwarī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Aid; assistance; friendship; favour.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاوہ",
+   "roman": "yāwah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Absurd; vain; futile; lost; ruined.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاوہ گو",
+   "roman": "yāwah go",
+   "pron": "",
+   "pos": "adj.",
+   "def": "An absurd talker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یاوہ گوئی",
+   "roman": "yāwah goī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Absurdity; talking nonsense; babble.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یبوست",
+   "roman": "yubūsat",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "Dryness; aridity; constipation; costiveness.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یتامیٰ",
+   "roman": "yatāmā",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "(plu. of یتیم yatīm) Orphans.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یتیم",
+   "roman": "yatīm",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "An orphan; fatherless child.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یتیم الطرفین",
+   "roman": "yatīm-uṭ-ṭarafain",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Parentless; orphan.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یتیم خانہ",
+   "roman": "yatīm khānah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Orphanage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یتیمی",
+   "roman": "yatīmī",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The state of an orphan; orphanage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یثرب",
+   "roman": "yaṣrib",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The holy city of Madinah.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یحییٰ",
+   "roman": "yahyā",
+   "pron": "",
+   "pos": "n. prop. (A)",
+   "def": "John, the apostle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یخ",
+   "roman": "yakh",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Ice; frozen water. adj. Very cold.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یخ بستہ",
+   "roman": "yakh bastah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Frozen.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یخنی",
+   "roman": "yakhnī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Gravy; sauce; stew; hash.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یخنی پلاؤ",
+   "roman": "yakhnī pulā’o",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Rice cooked with gravy.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ید",
+   "roman": "yad",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Hand; power; authority; aid; assistance; vigour; benefit; service; a handle; succour; protection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ید اللہ",
+   "roman": "yad ullah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The authority of God.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ید بیضا",
+   "roman": "yad-ĕ baiẓā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A white hand; a miracle given to Moses.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "ید طولیٰ",
+   "roman": "yad-ĕ ṭūlā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Very long hand; approach; dexterity; skill.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یدھ",
+   "roman": "yuḍdh",
+   "pron": "",
+   "pos": "n.f. (H)",
+   "def": "War; battle; fight.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یرغمال",
+   "roman": "yarghamāl",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A hostage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یرقان",
+   "roman": "yarqān",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The yellow jaundice.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یزدان",
+   "roman": "yazdān",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "God; the god of goodness of the Persians.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یزدانی",
+   "roman": "yazdānī",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Divine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یزدی",
+   "roman": "yazdī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "A kind of cloth made at Yazd (a city in Persia).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یسار",
+   "roman": "yasār",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Left; left hand; plenty; opulence; affluence.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یسر",
+   "roman": "yusur",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Prosperity; wealth.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یسیر",
+   "roman": "yasīr",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Little; easy; soft; motherless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یشب",
+   "roman": "yashb",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Agate; jasper.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یعسوب",
+   "roman": "ya‘sūb",
+   "pron": "",
+   "pos": "n.f. (A)",
+   "def": "The queen bee.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یعقوب",
+   "roman": "ya‘qūb",
+   "pron": "",
+   "pos": "n. prop. (A)",
+   "def": "Jacob, the apostle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یعنی",
+   "roman": "ya‘nī",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "That is to say; namely; videlicet.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یغما، یغمان، یغمہ",
+   "roman": "yaghmā, yaghmān, yaghmah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Plunder; booty; spoil; pillage.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یقین",
+   "roman": "yaqīn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Certainty; assurance; truth; confidence; belief; trust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یقیناً",
+   "roman": "yaqīnan",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Certainly; assuredly; verily; indeed; as a matter of fact.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یقینی",
+   "roman": "yaqīnī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "True; indisputable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یقینی ثبوت",
+   "roman": "yaqīnī ṣubūt",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Convincing proof.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک",
+   "roman": "yak",
+   "pron": "",
+   "pos": "adv. (P)",
+   "def": "One; a; an.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک انار و صد بیمار",
+   "roman": "yak anār-ŏ ṣad bīmār",
+   "pron": "",
+   "pos": "prov.",
+   "def": "See ایک انار اور سو بیمار (ek anār aur sau bīmār).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک بارگی، یک بیک",
+   "roman": "yak bārgī, yak bayak",
+   "pron": "",
+   "pos": "adv.",
+   "def": "All of a sudden; at once.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک بام و دو ہوا",
+   "roman": "yak bām-ŏ-do-hawā",
+   "pron": "",
+   "pos": "prov.",
+   "def": "To apply not one but different sets of rules to identical cases.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک تارا",
+   "roman": "yak tārā",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "An instrument like a guitar with one string; a fine muslin.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک جا",
+   "roman": "yak jā",
+   "pron": "",
+   "pos": "adv.",
+   "def": "At one place; in one place; together.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک جان",
+   "roman": "yak jān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One soul; fast friends.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک جان دو قالب",
+   "roman": "yak jān do qālib",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Intimate friends.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک جدی",
+   "roman": "yak jaddī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of the same stock; descended from one common ancestor; collateral.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک جہتی",
+   "roman": "yak jihatī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Unanimity; friendship.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک چشم",
+   "roman": "yak chashm",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Blind of one eye.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک دل",
+   "roman": "yak dil",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Unanimous.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک دلی",
+   "roman": "yak dilī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Unanimity; accord.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک ران",
+   "roman": "yak rān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "A thorough-bred (horse).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک رخی",
+   "roman": "yak rukhī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One-sided. n.f. Partiality; a kind of bow.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک رنگ",
+   "roman": "yak raṅg",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of one colour; sincere; simple; uniform.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک رنگی",
+   "roman": "yak raṅgī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Sincerity; simplicity; uniformity; monotony.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک روزہ",
+   "roman": "yak rozah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of one day; for a day; ephemeral.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک زبان",
+   "roman": "yak zabān",
+   "pron": "",
+   "pos": "adj.",
+   "def": "With one voice or tongue; uniform of opinion or speech.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک ذات",
+   "roman": "yak ẕāt",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of the same tribe or sect or caste; well-mixed.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یکساں",
+   "roman": "yak sāṅ",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Equal; alike; even; in the same manner; the same; ditto; conformable; uniform; plain; level; parallel.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یکسانیت",
+   "roman": "yak sāniyat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Uniformity; identity; sameness; parity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک سر",
+   "roman": "yak sar",
+   "pron": "",
+   "pos": "adj.",
+   "def": "All at once; all together.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک سو",
+   "roman": "yak sū",
+   "pron": "",
+   "pos": "adj.",
+   "def": "On one side; aside; together; fixed; settled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک سوئی",
+   "roman": "yak sū’ī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "One-sidedness; full attention.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک شنبہ",
+   "roman": "yak shambah",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "Sunday.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک صد",
+   "roman": "yak ṣad",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One hundred.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک ضربی",
+   "roman": "yak ẓarbī",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Of one shot (gun or pistol).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک طرف",
+   "roman": "yak ṭaraf",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Aside.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک طرفہ ڈگری",
+   "roman": "yak ṭarafah ḍigrī",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "Ex-parte decree.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک قلم",
+   "roman": "yak qalam",
+   "pron": "",
+   "pos": "adj. & adv.",
+   "def": "Consistent (a writer); all; total; at once; entirely; altogether; all at once.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک گز دو فاختہ",
+   "roman": "yak gaz do fākhtah",
+   "pron": "",
+   "pos": "prov.",
+   "def": "To kill two birds with one shot.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک لخت",
+   "roman": "yak lakht",
+   "pron": "",
+   "pos": "adv.",
+   "def": "All at once; suddenly; altogether; entirely; wholly.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک مشت",
+   "roman": "yak musht",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "A handful; prompt payment. adv. All at once; full payment; in one instalment.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک منزلہ",
+   "roman": "yak manzilāh",
+   "pron": "",
+   "pos": "adj.",
+   "def": "One storeyed; in single-decker.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یک نہ شد دو شد",
+   "roman": "yak nah shud do shud",
+   "pron": "",
+   "pos": "prov.",
+   "def": "One misfortune on the heels of another.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یکا، یکہ",
+   "roman": "yakā, yakkah",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "One; alone; single; solitary; unequalled. adv. All at once; together. n.m. A conveyance drawn by one horse; one horse carriage; the ace at cards.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یکایک",
+   "roman": "yākā yak",
+   "pron": "",
+   "pos": "adv. (P)",
+   "def": "All at once; immediately.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یکتا",
+   "roman": "yaktā",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "Single; unique; singular; incomparable; matchless.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یکتائے زمانہ",
+   "roman": "yaktā-ĕ zamānah",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Singular in one’s time; unparalleled.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یکتائی",
+   "roman": "yaktā’ī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "The being unique, singular or unequalled; matchlessness; unity.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یکم",
+   "roman": "yakum",
+   "pron": "",
+   "pos": "adj. (P)",
+   "def": "The first day of a month; the first.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یگانگت، یگانگی",
+   "roman": "yagānagat, yagānagī",
+   "pron": "",
+   "pos": "n.f. (P)",
+   "def": "Singularity; excellence; unity; concord; unanimity; union; conjunction.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یگانہ",
+   "roman": "yagānah",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Kinsman; kindred; adj. Single; sole; singular; agreed; unanimous; unique; unequalled; incomparable.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یل",
+   "roman": "yal",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "A hero; a brave man; a wrestler. adj. Corpulent; robust.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یلغار",
+   "roman": "yalghār",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "The sudden assault of an army on the enemy; forced march of an army; sudden incursion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یم",
+   "roman": "yamm",
+   "pron": "",
+   "pos": "n.m. (P)",
+   "def": "Sea; ocean; river.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یم",
+   "roman": "yam",
+   "pron": "",
+   "pos": "n.m. (S)",
+   "def": "The regent of the worlds below; the angel of death.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یمان، یمانی، یمنی",
+   "roman": "yamān, yamānī, yamanī",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Belonging to Yaman (a country).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یمن",
+   "roman": "yumn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "Felicity; prosperity; good luck.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یمین",
+   "roman": "yamīn",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "The right hand; an oath.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یمین و یسار",
+   "roman": "yamīn-ŏ yasār",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The right and left wings of the army.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یورش",
+   "roman": "yūrish",
+   "pron": "",
+   "pos": "n.f. (T)",
+   "def": "Assault; storm; invasion.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یوسف",
+   "roman": "yūsuf",
+   "pron": "",
+   "pos": "n. prop. (A)",
+   "def": "The patriarch Joseph.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یوم",
+   "roman": "yaum",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A day.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یوم الحساب، یوم الحشر",
+   "roman": "yaum-ul-ḥisāb, yaum-ul-ḥashr",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "The day of reckoning; the day of judgement; the day of resurrection.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یوماً",
+   "roman": "yauman",
+   "pron": "",
+   "pos": "adv. (A)",
+   "def": "Per day; daily.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یوماً فیوماً",
+   "roman": "yauman fa-yauman",
+   "pron": "",
+   "pos": "adv.",
+   "def": "From day-to-day.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یومیہ",
+   "roman": "yaumiyah",
+   "pron": "",
+   "pos": "adj. (A)",
+   "def": "Daily. n.m. Daily food or allowance or pay or wages.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یوں",
+   "roman": "yūṅ",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Thus; in this manner.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یوں توں",
+   "roman": "yūṅ tūṅ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In various ways; somehow or other.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یوں ہی",
+   "roman": "yūṅ hī",
+   "pron": "",
+   "pos": "adv.",
+   "def": "In this manner; thus; accidentally; by chance; causelessly; easily; cursorily.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یونان",
+   "roman": "yūnān",
+   "pron": "",
+   "pos": "n. prop. (A)",
+   "def": "Ionia; Greece.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یونانی",
+   "roman": "yūnānī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A Grecian; Greek. adj. Belonging to Greece.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یونانی طبابت",
+   "roman": "yūnānī ṭabābat",
+   "pron": "",
+   "pos": "n.f.",
+   "def": "The native practice of medicine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یونانی طبیب",
+   "roman": "yūnānī ṭabīb",
+   "pron": "",
+   "pos": "n.m.",
+   "def": "A native physician, practising Greek science of medicine.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یونس",
+   "roman": "yūnus",
+   "pron": "",
+   "pos": "n. prop. (A)",
+   "def": "Jonah, the apostle.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یہ",
+   "roman": "yih",
+   "pron": "",
+   "pos": "pron. (H)",
+   "def": "This; he; she; it; these.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یہاں",
+   "roman": "yahāṅ",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Here; hither; at the abode; near.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یہاں تک",
+   "roman": "yahāṅ tak",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Up to this; up to this place; to this degree; thus far; hitherto.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یہاں سے",
+   "roman": "yahāṅ se",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Hence; from this place.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یہاں کہیں",
+   "roman": "yahāṅ kahīṅ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Hereabouts.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یہودی",
+   "roman": "yahūdī",
+   "pron": "",
+   "pos": "n.m. (A)",
+   "def": "A Jew; a Hebrew. (plu. یہود yahūd).",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یہی",
+   "roman": "yihī",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "This very; the very same.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یہیں",
+   "roman": "yahīṅ",
+   "pron": "",
+   "pos": "adv. (H)",
+   "def": "Here; in this very place; this very.",
+   "ur": "",
+   "ex": []
+  },
+  {
+   "w": "یہیں کہیں",
+   "roman": "yahīṅ kahīṅ",
+   "pron": "",
+   "pos": "adv.",
+   "def": "Hereabout; in this place; hither and thither.",
    "ur": "",
    "ex": []
   }
