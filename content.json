@@ -1,5 +1,5 @@
 {
- "version": 376,
+ "version": 377,
  "sections": [
   {
    "id": "asbaq",
@@ -677363,6 +677363,1142 @@
    "pos": "adv.",
    "def": "In place of",
    "ur": "بجائے - بدلے میں - بعوض - بمنزلہ - اس کے بدلے - اس کی جگہ -",
+   "ex": []
+  },
+  {
+   "w": "Instep",
+   "pron": "in-step",
+   "pos": "n.",
+   "def": "Upper part of foot, or shoe",
+   "ur": "پشت پا - پیر کے اوپر کا حصہ - جوتے کا وہ حصہ جو پشت پا پر رہتا ہے - آبلا -",
+   "ex": []
+  },
+  {
+   "w": "Instigate",
+   "pron": "in-sti-gāt",
+   "pos": "v.t.",
+   "def": "Incite",
+   "ur": "آمادہ کرنا - اکسانا - تحریک کرنا - ابھارنا - فساد برپا کرنا - محرک ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Instigation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فساد پر آمادہ کرنا - تحریک کرنا - اغوا - ترغیب -",
+   "ex": []
+  },
+  {
+   "w": "Instigator",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بھڑکانے والا - اکسانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Instil(l)",
+   "pron": "in-stil",
+   "pos": "v.t.",
+   "def": "Put in by drops",
+   "ur": "قطرہ قطرہ گرانا - آہستہ ٹپکانا - چوانا - آہستہ آہستہ ذہن نشین کرنا - دل میں بٹھانا -",
+   "ex": []
+  },
+  {
+   "w": "Instinct",
+   "pron": "ins-tingkt",
+   "pos": "n.",
+   "def": "Innate propensity",
+   "ur": "جبلت - تحریک حیوانی - عقل طبعی - فطری فعل - اندرونی تحریک -",
+   "ex": []
+  },
+  {
+   "w": "Instinctive",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فطری - جبلی -",
+   "ex": []
+  },
+  {
+   "w": "Institute",
+   "pron": "in-sti-tūt",
+   "pos": "n.",
+   "def": "Organization",
+   "ur": "علوم و فنون کی مجلس یا جماعت - انجمن - تنظیم - ادارہ - عمارت انجمن علوم و فنون - مبادیات فن -",
+   "ex": []
+  },
+  {
+   "w": "Institute",
+   "pron": "in-sti-tūt",
+   "pos": "v.t.",
+   "def": "Establish",
+   "ur": "قائم کرنا - مقرر کرنا - ادارہ یا مجلس قائم کرنا - بنا ڈالنا - بنیاد رکھنا - آغاز کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Institution",
+   "pron": "in-sti-tū-shən",
+   "pos": "n.",
+   "def": "Establishment",
+   "ur": "تقرر - تعین - تدوین - تعلیم - تربیت - ضابطہ - قاعدہ - دستور - ادارہ - انجمن - رواج - (بول چال) نمایاں حیثیت والا آدمی - ایسا جو اپنی ذات سے ایک انجمن ہو -",
+   "ex": []
+  },
+  {
+   "w": "Instruct",
+   "pron": "in-strukt",
+   "pos": "v.t.",
+   "def": "Teach, inform",
+   "ur": "تعلیم دینا - سکھانا - پڑھانا - آگاہ کرنا - ضروری باتیں بتانا - ہدایت کرنا - حکم دینا -",
+   "ex": []
+  },
+  {
+   "w": "Instruction",
+   "pron": "in-struk-shən",
+   "pos": "n.",
+   "def": "Teaching",
+   "ur": "احکام - ہدایات - فہمائش - پند و نصیحت - اصلاح - تعلیم - تربیت - درس -",
+   "ex": []
+  },
+  {
+   "w": "Instructive",
+   "pron": "in-struk-tiv",
+   "pos": "adj.",
+   "def": "Conveying a lesson",
+   "ur": "پراز معلومات - سبق آموز - عبرت انگیز - نصیحت آمیز -",
+   "ex": []
+  },
+  {
+   "w": "Instrument",
+   "pron": "in-stroo-mənt",
+   "pos": "n. & v.t.",
+   "def": "Tool, implement",
+   "ur": "اوزار - ہتھیار - آلہ - ذریعہ - وثیقہ - تحریر - دستاویز - آلہ کار - وہ شخص جس سے کام لیا جائے - گیت کو ساز پر ترتیب دینا -",
+   "ex": []
+  },
+  {
+   "w": "Instrumental",
+   "pron": "in-stroo-məntal",
+   "pos": "adj.",
+   "def": "Serving as means",
+   "ur": "مددگار - مدد - معاون - آلے کا یا اس کے متعلق - ساز کی (موسیقی)",
+   "ex": []
+  },
+  {
+   "w": "Instrumentalist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کسی ساز کا ماہر - ساز بجانے والا - سازندہ -",
+   "ex": []
+  },
+  {
+   "w": "Instrumentality",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کار پردازی - آلہ کاری - توسط - ذریعہ - وسیلہ -",
+   "ex": []
+  },
+  {
+   "w": "Instrumentation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "امداد - ذریعہ - ساز پر گیت کی ترتیب -",
+   "ex": []
+  },
+  {
+   "w": "Insubordinate",
+   "pron": "in-səb-ord (i) nit",
+   "pos": "adj.",
+   "def": "Disobedient",
+   "ur": "شورہ پشت - نافرمان - باغی - سرکش - نا مددگار -",
+   "ex": []
+  },
+  {
+   "w": "Insubordination",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حکم عدولی - سرکشی - سرتابی - نافرمانی -",
+   "ex": []
+  },
+  {
+   "w": "Insubstantial",
+   "pron": "in-səb-stan-shəl",
+   "pos": "adj.",
+   "def": "Not real",
+   "ur": "غیر حقیقی - غیر یقینی - غیر مضبوط - نا مستحکم -",
+   "ex": []
+  },
+  {
+   "w": "Insufferable",
+   "pron": "in-suf-ər-əbl",
+   "pos": "adj.",
+   "def": "Unbearable",
+   "ur": "جو برداشت نہ ہو سکے - ناقابل تحمل - نا گوار - شدید - سخت -",
+   "ex": []
+  },
+  {
+   "w": "Insufficient",
+   "pron": "in-səf-ish-ənt",
+   "pos": "adj.",
+   "def": "Not sufficient",
+   "ur": "نا کافی - تھوڑا - کم - جو پورا نہ پڑے - نالائق -",
+   "ex": []
+  },
+  {
+   "w": "Insufficiency",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ناقابلیت - ناکافی ہونا - کوتاہی - کمی -",
+   "ex": []
+  },
+  {
+   "w": "Insular",
+   "pron": "in-sul-ar",
+   "pos": "adj.",
+   "def": "Of an island",
+   "ur": "ٹاپو کا - جزیرے کا - جزیرے کے مانند - پانی سے گھرا ہوا - جزیرہ والوں کا سا - تنگ نظر -",
+   "ex": []
+  },
+  {
+   "w": "Insulate",
+   "pron": "in-sul-āt",
+   "pos": "v.t.",
+   "def": "Isolate, detach",
+   "ur": "جدا کرنا - الگ کرنا - کسی شخص کو اس کے ماحول سے الگ کرنا - سب سے الگ کرنا - جزیرہ بنا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Insult",
+   "pron": "in-sult",
+   "pos": "n.",
+   "def": "Insulting speech or action",
+   "ur": "ہتک - بے عزتی - تذلیل - اہانت - سبکی - اہانت آمیز گفتگو -",
+   "ex": []
+  },
+  {
+   "w": "Insult",
+   "pron": "in-sult",
+   "pos": "v.t.",
+   "def": "Treat with scornful abuse",
+   "ur": "برا کہنا - بد زبانی کرنا - ذلیل کرنا - گالی دینا - توہین کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Insuperable",
+   "pron": "in-s(y)oo-pər-əbl",
+   "pos": "adj.",
+   "def": "That cannot be overcome",
+   "ur": "جس پر غلبہ نہ پا سکیں - رکاوٹ - جو دور نہ ہو سکے - ناقابل عبور -",
+   "ex": []
+  },
+  {
+   "w": "Insupportable",
+   "pron": "in-səp-ort əbl",
+   "pos": "adj.",
+   "def": "Unbearable",
+   "ur": "کمر توڑ - بے اندازہ - بے حد - ناقابل برداشت -",
+   "ex": []
+  },
+  {
+   "w": "Insurance",
+   "pron": "in-shoor-əns",
+   "pos": "n.",
+   "def": "Insuring",
+   "ur": "بیمہ - بیمہ کی رقم - قسط - دل جمعی - خاطر جمعی - اطمینان -",
+   "ex": []
+  },
+  {
+   "w": "Insurant",
+   "pron": "in-shoor-ənt",
+   "pos": "n.",
+   "def": "Person to whom policy is issued",
+   "ur": "بیمہ کرانے والا - وہ شخص جس کا بیمہ کیا جائے - بیمہ شدہ شخص -",
+   "ex": []
+  },
+  {
+   "w": "Insure",
+   "pron": "in-shoor",
+   "pos": "v.t.",
+   "def": "Secure payment in case of loss or damage",
+   "ur": "بیمہ کرنا - اپنی جان یا جائیداد کا بیمہ کرانا - خاطر جمعی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Insurable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Fit to be insured",
+   "ur": "بیمہ کرنے کے قابل - بیمہ کرانے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Insurer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بیمہ کرنے والا ادارہ - بیمہ کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Insurgent",
+   "pron": "in-sur-jənt",
+   "pos": "adj. & n.",
+   "def": "Rising in revolt, rebel",
+   "ur": "سرکش - فتنہ انگیز - باغی - مفسد - آگے بڑھتا ہوا - سیلابی -",
+   "ex": []
+  },
+  {
+   "w": "Insurmountable",
+   "pron": "in-sər-mownt-əbl",
+   "pos": "adj.",
+   "def": "Not to be surmounted",
+   "ur": "جو زیر نہ ہو سکے - جس پر غالب نہ آ سکیں - جو سر نہ ہو سکے - حد سے زیادہ دقت طلب -",
+   "ex": []
+  },
+  {
+   "w": "Insurrection",
+   "pron": "in-sər-ek-shən",
+   "pos": "n.",
+   "def": "Rising against established authority",
+   "ur": "بغاوت - سرکشی - حکومت کے خلاف بغاوت - ہنگامہ - فتنہ - فساد -",
+   "ex": []
+  },
+  {
+   "w": "Insusceptible",
+   "pron": "in-səs-epti-bl",
+   "pos": "adj.",
+   "def": "Not susceptible",
+   "ur": "نا قابل اثر پذیری - سخت - اثر قبول نہ کرنے والا - غیر متاثر - غیر اثر پذیر -",
+   "ex": []
+  },
+  {
+   "w": "Intact",
+   "pron": "in-takt",
+   "pos": "adj.",
+   "def": "Entire",
+   "ur": "جس کو ہاتھ نہ لگایا ہو - پورا پورا - سالم - بجنسہ - جوں کا توں - اصلی حالت میں - محفوظ - درست -",
+   "ex": []
+  },
+  {
+   "w": "Intangible",
+   "pron": "in-tan-ji-bl",
+   "pos": "adj.",
+   "def": "That cannot be touched",
+   "ur": "ناقابل دست اندازی - ناقابل فہم - غیر محسوس - جو چھونے سے معلوم نہ ہو - جسے چھو نہ سکیں -",
+   "ex": []
+  },
+  {
+   "w": "Integral",
+   "pron": "in-teg-rəl",
+   "pos": "n. & adj.",
+   "def": "Complete, quantity",
+   "ur": "تمام - کامل - پورا - مسلم مقدار - سالم کا جز - جزو اہم - کل - کل شے - کل عدد -",
+   "ex": []
+  },
+  {
+   "w": "Integrate",
+   "pron": "in-teg-rāt",
+   "pos": "adj. & v.t.",
+   "def": "Made up of parts, whole, complete",
+   "ur": "حصوں کا مجموعہ - اجزا کا مرکب - کل - اجزا کو ملا کر سالم کرنا - اجزا سے مکمل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Integrity",
+   "pron": "in-teg-ri-ti",
+   "pos": "n.",
+   "def": "Wholeness, soundness",
+   "ur": "کلیت - سالمیت - درست حالت - راست بازی - کھرا پن - دیانت - صفائی - ایمانداری -",
+   "ex": []
+  },
+  {
+   "w": "Intellect",
+   "pron": "int-i-lekt",
+   "pos": "n.",
+   "def": "Faculty of reasoning",
+   "ur": "عقل - فہم - فراست - قوت - منفعلہ - دانشمندی - ارباب عقل و دانش -",
+   "ex": []
+  },
+  {
+   "w": "Intellectual",
+   "pron": "int-i-lek-tuəl",
+   "pos": "adj. & n.",
+   "def": "Of intellect",
+   "ur": "خیالی - شعوری - عقلی - ذی فہم - ذی ہوش - سمجھدار - روشن خیال -",
+   "ex": []
+  },
+  {
+   "w": "Intellectualism",
+   "pron": "int-i-lek-tuəl-izm",
+   "pos": "n.",
+   "def": "Doctrine that knowledge is wholly derived from pure reason",
+   "ur": "یہ نظریہ کہ عمل فہم و ادراک ہی سے حاصل ہوتا ہے - نظریہ عقلیت -",
+   "ex": []
+  },
+  {
+   "w": "Intelligence",
+   "pron": "in-tel-i-jens",
+   "pos": "n.",
+   "def": "Understanding",
+   "ur": "علم - واقفیت - آگہی - باخبری - ہوشیاری - اطلاع - خبر -",
+   "ex": []
+  },
+  {
+   "w": "Intelligent",
+   "pron": "in-tel-i-jent",
+   "pos": "adj.",
+   "def": "Quick of mind",
+   "ur": "چتر - سیانا - ہوشیار - خبردار - ذی شعور - عاقل - فہم - دانشمند - تیز فہم -",
+   "ex": []
+  },
+  {
+   "w": "Intelligentzia",
+   "pron": "in-tel-i-jent-sia",
+   "pos": "n.",
+   "def": "The part of a nation that aspires to independent thinking",
+   "ur": "کسی قوم کا روشن خیال طبقہ - وہ جو اہل الرائے اور آزاد خیال ہوں - (بالخصوص روسی)",
+   "ex": []
+  },
+  {
+   "w": "Intelligible",
+   "pron": "in-tel-i-ji-bl",
+   "pos": "adj.",
+   "def": "That can be understood",
+   "ur": "صاف و صریح - جو سمجھ میں آ جائے - قابل فہم - معقول - جس کا ادراک عقل سے ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Intemperate",
+   "pron": "in-tem-pər-āt",
+   "pos": "adj.",
+   "def": "Immoderate",
+   "ur": "بے احتیاط - بد پرہیز - غیر معتدل - زیادہ شدید - بے حد - سخت - فضول - شرابی -",
+   "ex": []
+  },
+  {
+   "w": "Intemperance",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مے نوشی - بد پرہیزی - آزاد روی - بے اعتدالی -",
+   "ex": []
+  },
+  {
+   "w": "Intend",
+   "pron": "in-tend",
+   "pos": "v.t.",
+   "def": "Design",
+   "ur": "ارادہ کرنا - عزم کرنا - نیت کرنا - مد نظر رکھنا - ملحوظ رکھنا - مخصوص کرنا - مطلب ہونا - مدعا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Intended",
+   "pron": "in-tend-ed",
+   "pos": "n.",
+   "def": "Affianced lover",
+   "ur": "منسوب - مطلوب - منگیتر -",
+   "ex": []
+  },
+  {
+   "w": "Intense",
+   "pron": "in-tens",
+   "pos": "adj.",
+   "def": "Existing in a high degree",
+   "ur": "شدید - سخت - کڑا - زیادہ - بہت - نہایت - از بس - گرم - تیز - دلی - قلبی - گہرا احساس رکھنے والا - حساس -",
+   "ex": []
+  },
+  {
+   "w": "Intenseness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گہرائی - سختی - تیزی - شدت -",
+   "ex": []
+  },
+  {
+   "w": "Intensity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شدت - تیزی - زیادتی -",
+   "ex": []
+  },
+  {
+   "w": "Intensify",
+   "pron": "",
+   "pos": "v.t. & i.",
+   "def": "",
+   "ur": "تیز کرنا - شدید کرنا - سخت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Intensification",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تیز کرنا - زور دار بنانا - شدید کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Intensive",
+   "pron": "in-tens-iv",
+   "pos": "adj.",
+   "def": "Producing intensity",
+   "ur": "پھیلا ہوا - کھنچا ہوا - تنے والا - زور دینے والا - عمیق - گہرا - سرگرم - مصروف - مبالغہ آمیز - تاکیدی - پیدائش بڑھانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Intent",
+   "pron": "in-tent",
+   "pos": "adj. & n.",
+   "def": "Purpose, resolved",
+   "ur": "مشتاق - سرگرم - آرزو مند - مشغول - مصروف - نیت - مراد - غرض - مطلب - عزم - مقصد - منشا -",
+   "ex": []
+  },
+  {
+   "w": "Intention",
+   "pron": "in-ten-shən",
+   "pos": "n.",
+   "def": "Ultimate aim",
+   "ur": "قصد - نیت - ارادہ - دھیان - اشتیاق - مقصد - مدعا -",
+   "ex": []
+  },
+  {
+   "w": "Intentional",
+   "pron": "in-ten-shən-əl",
+   "pos": "adj.",
+   "def": "Done on purpose",
+   "ur": "دانستہ - جان بوجھ کر - بالقصد - ارادتاً -",
+   "ex": []
+  },
+  {
+   "w": "Inter",
+   "pron": "in-tər",
+   "pos": "v.t.",
+   "def": "Bury",
+   "ur": "مدفون کرنا - مٹی میں دبانا - گاڑنا - دفن کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Inter",
+   "pron": "in-tər",
+   "pos": "prefix.",
+   "def": "In combination showing mutual or reciprocal relation or action",
+   "ur": "سابقہ - بمعنی درمیان - مابین - مستعمل ہے جیسے",
+   "ex": []
+  },
+  {
+   "w": "Interconnect",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "باہم مربوط کرنا - باہم ملانا -",
+   "ex": []
+  },
+  {
+   "w": "Interflow",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سنگم ہونا - اتصال ہونا -",
+   "ex": []
+  },
+  {
+   "w": "International",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بین الاقوامی -",
+   "ex": []
+  },
+  {
+   "w": "Interact",
+   "pron": "in-ter-akt",
+   "pos": "n. & v.i.",
+   "def": "Interval between two acts",
+   "ur": "ناٹک کے دو حصوں کے درمیان کا وقفہ - ایک دوسرے پر عمل کرنا - ایک دوسرے پر اثر ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Interblend",
+   "pron": "in-tər-blend",
+   "pos": "v.t. & i.",
+   "def": "Mingle",
+   "ur": "ملانا - مخلوط کرنا - امتزاج کرنا - آمیز کرنا - مل کر ایک ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Interbreed",
+   "pron": "in-tər-brēd",
+   "pos": "v.t. & i.",
+   "def": "Cross-breed",
+   "ur": "دو نسلوں کو ملانا - دو نسلی بچے پیدا کرنا - مختلف نوع کے جانوروں کے میل سے نئے جانور پیدا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Intercede",
+   "pron": "in-tər-sēd",
+   "pos": "v.i.",
+   "def": "Plead",
+   "ur": "درمیان میں پڑنا - کسی کے لیے کوشش کرنا - دو شخصوں میں رفع شر کرنا - دخل دینا - سفارش کرنا - شفاعت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Intercept",
+   "pron": "in-tər-sept",
+   "pos": "v.t.",
+   "def": "Seize, catch",
+   "ur": "روک لینا - پکڑ لینا - راہ بند کرنا - سد راہ ہونا - باز رکھنا - مزاحمت کرنا - حائل ہونا - درمیان میں ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Interception",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "راہ میں روکنا - بیچ میں اڑا لینا - مزاحمت - روک - اٹکاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Interceptor",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "روکنے والا - حائل ہونے والا - مزاحم ہونے والا -",
+   "ex": []
+  },
+  {
+   "w": "Intercession",
+   "pron": "in-tər-sesh-ən",
+   "pos": "n.",
+   "def": "Interceding by prayer",
+   "ur": "سفارش - دعا - بیچ بچاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Intercessor",
+   "pron": "in-tər-ses-ər",
+   "pos": "n.",
+   "def": "One who intercedes",
+   "ur": "سفارش کرنے والا - دعا کرنے والا - بیچ بچاؤ کرنے والا - شفاعت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Interchange",
+   "pron": "in-tər-chānj",
+   "pos": "n.",
+   "def": "Exchange of things",
+   "ur": "ادلا بدلا - تبادلہ اشیاء - چیز کے بدلے چیز -",
+   "ex": []
+  },
+  {
+   "w": "Interchange",
+   "pron": "in-tər-chānj",
+   "pos": "v.t.",
+   "def": "Exchange with each other",
+   "ur": "ادلا بدلا کرنا - تبادلہ کرنا - اشیاء کا تبادلہ کرنا - چیزوں کو ایک دوسرے کی جگہ رکھنا - باری باری سے رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Interchangeable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "تبادلہ کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Intercommunicate",
+   "pron": "in-tər-kə-mūni-kāt",
+   "pos": "v.t.",
+   "def": "Have mutual intercourse",
+   "ur": "باہم رسل و رسائل کا سلسلہ رکھنا - باہم ربط رکھنا - ایک دوسرے کو مطلع کرنا - بیچ میں راستہ رکھنا - دروازہ رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Intercommunication",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "رسل و رسائل - سلسلہ ربط و ضبط - باہم تبادلہ پیام - باہم ربط -",
+   "ex": []
+  },
+  {
+   "w": "Intercommunion",
+   "pron": "in-tər-com-ū-niən",
+   "pos": "n.",
+   "def": "Intimate intercourse",
+   "ur": "گہرا میل جول - روحانی اتحاد - باہمی تعلق -",
+   "ex": []
+  },
+  {
+   "w": "Intercourse",
+   "pron": "in-tər-kōrs",
+   "pos": "n.",
+   "def": "Social communication",
+   "ur": "راہ و رسم - میل جول - عزیز داری - میل ملاپ - گفتگو - مراسلت - خط و کتابت - تجارت - مباشرت - جماع -",
+   "ex": []
+  },
+  {
+   "w": "Interdepend",
+   "pron": "in-tər-dep-end",
+   "pos": "v.i.",
+   "def": "Depend on each other",
+   "ur": "ایک دوسرے پر منحصر ہونا - بھروسہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Interdependence",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "باہمی پابندی - باہمی انحصار -",
+   "ex": []
+  },
+  {
+   "w": "Interdict",
+   "pron": "in-tər-dikt",
+   "pos": "n. & v.t.",
+   "def": "Authoritative prohibition, prohibit",
+   "ur": "ممانعت - سرکاری ممانعت - کسی کی مذہبی فرائض کی بجا آوری سے محرومی - منع کرنا - باز رکھنا - ممنوع قرار دینا - حکم امتناعی جاری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Interdiction",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نفرین - امتناع - ممانعت -",
+   "ex": []
+  },
+  {
+   "w": "Interest",
+   "pron": "int(e)rest",
+   "pos": "n.",
+   "def": "Legal concern, title, right",
+   "ur": "علاقہ - تعلق - سروکار - فرض - لگاؤ - شوق - رغبت - چاہت - حصہ - فائدہ - حاصل - حق - نفع - منافع - بیاج - سود - زور - غلبہ - اثر - وسیلہ - مقصد - مفاد - مصلحت - خود غرضی -",
+   "ex": []
+  },
+  {
+   "w": "Interest",
+   "pron": "int(e)rest",
+   "pos": "v.t.",
+   "def": "Excite curiosity or attention",
+   "ur": "راغب کرنا - شوق دلانا - ترغیب دینا - غرض رکھنا - واسطہ رکھنا - توجہ دلانا - دلچسپی پیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Interested",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مطلبی - غرض مند - دلچسپی رکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Interesting",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مرغوب - سہاؤنا - دلپسند - دلچسپ -",
+   "ex": []
+  },
+  {
+   "w": "Interfere",
+   "pron": "in-tər-fēr",
+   "pos": "v.i.",
+   "def": "Meddle with",
+   "ur": "ٹکرانا - مزاحم ہونا - مخل ہونا - مخالفت کرنا - تعرض کرنا - خواہ مخواہ دخل دینا - دست اندازی کرنا - ایک دوسرے کے خلاف عمل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Interfluent",
+   "pron": "in-tər-floo-ənt",
+   "pos": "adj.",
+   "def": "Flowing into each other",
+   "ur": "ایک دوسرے میں بہنے والے - ایک دوسرے میں گرنے والے - ملنے والے -",
+   "ex": []
+  },
+  {
+   "w": "Interfuse",
+   "pron": "in-tər-fūz",
+   "pos": "v.t. & i.",
+   "def": "Blend",
+   "ur": "مخلوط کرنا - ملانا - بیچ میں بکھیرنا - ملنا - مخلوط ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Interfusion",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "میل - آمیزش - امتزاج -",
+   "ex": []
+  },
+  {
+   "w": "Interim",
+   "pron": "in-tər-im",
+   "pos": "adv., n. & adj.",
+   "def": "Intervening time",
+   "ur": "درمیان میں - درمیانی عرصہ میں - درمیانی وقفہ - درمیانی عرصہ - عارضی - غیر مستقل - ہنگامی -",
+   "ex": []
+  },
+  {
+   "w": "Interior",
+   "pron": "in-te-ri-ər",
+   "pos": "adj. & n.",
+   "def": "Inland",
+   "ur": "اندرونی - داخلی - ملک کے بیچ میں - ملک کے داخلی امور - اندر کا حصہ - باطن - روح - نفس -",
+   "ex": []
+  },
+  {
+   "w": "Interject",
+   "pron": "in-tər-jekt",
+   "pos": "v.t.",
+   "def": "Interpose",
+   "ur": "بیچ میں دخل دینا - بول اٹھنا - چلا اٹھنا - جملہ معترضہ کے طور پر کچھ کہنا -",
+   "ex": []
+  },
+  {
+   "w": "Interjection",
+   "pron": "in-tər-jek-shən",
+   "pos": "n.",
+   "def": "Ejaculation",
+   "ur": "جذباتی طور پر بول اٹھنا - فجائیہ اظہار - نعرہ حیرت وغیرہ - کسی جذبہ کا اظہار -",
+   "ex": []
+  },
+  {
+   "w": "Interleaf",
+   "pron": "in-tər-līf",
+   "pos": "n.",
+   "def": "Blank leaf between leaves of book",
+   "ur": "مطبوعہ کتاب کے بیچ بیچ میں سادے ورق -",
+   "ex": []
+  },
+  {
+   "w": "Interleave",
+   "pron": "in-tər-līv",
+   "pos": "v.t.",
+   "def": "Insert blank leaves in book",
+   "ur": "کتاب میں سادے اوراق لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Interlock",
+   "pron": "in-tər-lok",
+   "pos": "v.i. & t.",
+   "def": "Lock within each other",
+   "ur": "ایک دوسرے میں پھنسانا - ایک دوسرے میں اٹکنا - ایک دوسرے کے ساتھ مقفل ہونا - دونوں مل کر قفلی بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Interlocutor",
+   "pron": "in-tər-lok-ū-tər",
+   "pos": "n.",
+   "def": "One who takes part in dialogue",
+   "ur": "مکالمہ میں حصہ لینے والا - مکالمہ کرنے والا - تقریر کرنے والا - سوال جواب کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Interlocution",
+   "pron": "in-tər-lok-ū-shən",
+   "pos": "n.",
+   "def": "",
+   "ur": "گفتگو - بات چیت - سوال جواب - مکالمہ -",
+   "ex": []
+  },
+  {
+   "w": "Interloper",
+   "pron": "in-tər-lop-ər",
+   "pos": "n.",
+   "def": "Intruder",
+   "ur": "بے جا دخل دینے والا - دست اندازی کرنے والا - کام میں مداخلت کرنے والا - بلا اجازت تجارت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Interlude",
+   "pron": "in-tər-l(y)ood",
+   "pos": "n.",
+   "def": "Pause between acts of play",
+   "ur": "ناٹک کے دو حصوں کا درمیانی وقفہ - تیاری کا وقفہ - پر لطف ضمنی کھیل -",
+   "ex": []
+  },
+  {
+   "w": "Intermarriage",
+   "pron": "in-tər-mar-əj",
+   "pos": "n.",
+   "def": "Marriage between different families",
+   "ur": "مختلف خاندانوں میں شادی بیاہ - خاندان سے باہر شادی - آپس میں شادی بیاہ -",
+   "ex": []
+  },
+  {
+   "w": "Intermarry",
+   "pron": "in-tər-mar-i",
+   "pos": "v.i.",
+   "def": "Become connected by marriage",
+   "ur": "مختلف خاندانوں، قبیلوں اور قوموں کا شادی بیاہ کے ذریعے آپس میں مل جانا -",
+   "ex": []
+  },
+  {
+   "w": "Intermediary",
+   "pron": "in-tər-mē-di-əri",
+   "pos": "adj. & n.",
+   "def": "Acting between parties",
+   "ur": "بیچ بچاؤ کرنے والا - مصالحت کرانے والا - ثالث - بیچ میں پڑنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Intermediate",
+   "pron": "in-tər-mē-dyit",
+   "pos": "adj. & n.",
+   "def": "Coming between",
+   "ur": "درمیانی - بیچ کا - متوسط - درمیانی درجہ -",
+   "ex": []
+  },
+  {
+   "w": "Intermediate",
+   "pron": "in-tər-mē-dyit",
+   "pos": "v.i.",
+   "def": "Mediate",
+   "ur": "ثالثی کرنا - دو فریقوں میں ثالث بننا - صلح کرانا -",
+   "ex": []
+  },
+  {
+   "w": "Intermediation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ثالثی - مصالحت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Interment",
+   "pron": "in-tər-mənt",
+   "pos": "n.",
+   "def": "Burial",
+   "ur": "دفن کرنا - مٹی میں دبانا - تکفین و تدفین -",
+   "ex": []
+  },
+  {
+   "w": "Intermigration",
+   "pron": "in-tər-mīg-ra-shən",
+   "pos": "n.",
+   "def": "Reciprocal migration",
+   "ur": "باہم نقل مقام - تبدیلی وطن - دو ملکوں کے باشندوں کا ایک سے دوسرے ملک میں جا کر آباد ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Interminable",
+   "pron": "in-tər-min-əble",
+   "pos": "adj.",
+   "def": "Tediously long",
+   "ur": "بے حد - بے انتہا - طول طویل - کبھی نہ ختم ہونے والا - شیطان کی آنت -",
+   "ex": []
+  },
+  {
+   "w": "Intermingle",
+   "pron": "in-tər-ming-gl",
+   "pos": "v.t. & i.",
+   "def": "Mix together",
+   "ur": "باہم ملانا یا ملنا - خلط ملط ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Intermission",
+   "pron": "in-tər-mish-ən",
+   "pos": "n.",
+   "def": "Pause",
+   "ur": "سکون - وقفہ - مہلت - التوا - ناغہ - فرصت -",
+   "ex": []
+  },
+  {
+   "w": "Intermit",
+   "pron": "in-tər-mit",
+   "pos": "v.t.",
+   "def": "Suspend",
+   "ur": "ٹھہرانا - ملتوی کرنا - روکنا - معطل کرنا - موقوف رکھنا - تھوڑی دیر کے لیے موقوف کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Intermittent",
+   "pron": "",
+   "pos": "adj.",
+   "def": "Stopping for a time",
+   "ur": "باری کا - وقفہ وقفہ کا - رہ رہ کر آنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Intermix",
+   "pron": "in-tər-miks",
+   "pos": "v.t. & i.",
+   "def": "Mix together",
+   "ur": "ملانا - آمیزش کرنا - خلط ملط کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Intermixture",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اختلاط - میل - آمیزش -",
+   "ex": []
+  },
+  {
+   "w": "Intern",
+   "pron": "in-tərn",
+   "pos": "v.t.",
+   "def": "Oblige to reside within certain limits",
+   "ur": "نظر بند کرنا - شہر بند کرنا - زیر نگرانی رکھنا - آمد و رفت پر قیود عائد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Internment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "حبس - قید - نظر بندی -",
+   "ex": []
+  },
+  {
+   "w": "Internal",
+   "pron": "in-tər-nəl",
+   "pos": "adj.",
+   "def": "Situated in the inside of a thing",
+   "ur": "اندرونی - باطنی - داخلی - اصلی - اندرون ملک کا - نفس کا -",
+   "ex": []
+  },
+  {
+   "w": "International",
+   "pron": "in-tər-nash-ə-nəl",
+   "pos": "adj. & n.",
+   "def": "Existing between different nations",
+   "ur": "مختلف قوموں کے درمیان - قوموں کے متعلق - بین الاقوامی - بین الاقوامی مقابلوں میں شریک ہونے والا -",
+   "ex": []
+  },
+  {
+   "w": "Internationalist",
+   "pron": "in-tər-na-shən-əl-ist",
+   "pos": "n.",
+   "def": "Supporter of international association",
+   "ur": "بین الاقوامی اتحاد کا حامی - بین الاقوامی قانون کا ماہر -",
+   "ex": []
+  },
+  {
+   "w": "Internationalism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بین الاقوامی اتحاد - قانون یا حکومت کا حامی - بین الاقوامیت -",
+   "ex": []
+  },
+  {
+   "w": "Internecine",
+   "pron": "in-tər-nē-sin",
+   "pos": "adj.",
+   "def": "Mutually destructive",
+   "ur": "باہمی ہلاکت کا باعث ہونے والا - ہلاکت آمیز - باہمی ہلاکت کا -",
+   "ex": []
+  },
+  {
+   "w": "Interpellate",
+   "pron": "in-tər-pe-lāt",
+   "pos": "v.t.",
+   "def": "Interrupt order of the day by demanding explanation from minister",
+   "ur": "مسئلہ زیر بحث کو روک کر وزیر متعلقہ سے تفصیلات طلب کرنا - کارروائی کو ملتوی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Interpellation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دخل - حرج - التوا - مطالبہ تفصیل -",
+   "ex": []
+  },
+  {
+   "w": "Interpenetrate",
+   "pron": "in-tər-pene-trāt",
+   "pos": "v.i. & t.",
+   "def": "Penetrate thoroughly",
+   "ur": "ایک دوسرے میں گھل مل جانا - نفوذ کرنا - سرایت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Interplay",
+   "pron": "in-tər-plā",
+   "pos": "n.",
+   "def": "Operation of two things upon one another",
+   "ur": "ساتھ کھیلنا - دو چیزوں کا ایک دوسرے پر عمل کرنا - اثر انداز ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Interpolate",
+   "pron": "in-tər-po-lāt",
+   "pos": "v.t.",
+   "def": "Make insertions so as to give false impression",
+   "ur": "کسی تحریر یا کتاب میں ناجائز الحاق کرنا - اضافہ کرنا - مسخ کرنا - بد نیتی سے الحاق کرنا - تحریف کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Interpolation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "الحاق عبارت - تحریف - اضافہ - الحاق -",
+   "ex": []
+  },
+  {
+   "w": "Interpose",
+   "pron": "in-tər-pōz",
+   "pos": "v.t. & i.",
+   "def": "Introduce objections, etc.",
+   "ur": "مداخلت کرنا - اعتراض کرنا - قطع کلام کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Interpret",
+   "pron": "in-tər-prit",
+   "pos": "v.t.",
+   "def": "Explain",
+   "ur": "تشریح کرنا - توضیح کرنا - مطلب سمجھانا - ترجمانی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Interpretation",
+   "pron": "in-tər-pret-ə-shən",
+   "pos": "n.",
+   "def": "Explanation",
+   "ur": "تشریح - توضیح - تعبیر - ترجمہ - تصریح -",
+   "ex": []
+  },
+  {
+   "w": "Interpreter",
+   "pron": "in-tər-pret-ər",
+   "pos": "n.",
+   "def": "One who interprets",
+   "ur": "مترجم - مفسر - شارح - جب چند لوگ مختلف زبانوں میں کہہ رہے ہوں تو ایک شخص ترجمہ کرتا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Interregnum",
+   "pron": "in-tər-reg-nəm",
+   "pos": "n.",
+   "def": "Period during which State has no normal ruler",
+   "ur": "ایسا وقفہ جب ریاست کا کوئی حکمران نہ ہو - وقفہ - درمیانی عرصہ -",
+   "ex": []
+  },
+  {
+   "w": "Interrogate",
+   "pron": "in-tər-ə-gāt",
+   "pos": "v.t.",
+   "def": "Ask questions",
+   "ur": "پوچھنا - سوال کرنا - جرح کرنا - دریافت کرنا - استفسار کرنا - کرید کرید کر پوچھنا -",
    "ex": []
   }
  ],
