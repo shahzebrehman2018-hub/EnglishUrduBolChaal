@@ -1,5 +1,5 @@
 {
- "version": 385,
+ "version": 386,
  "sections": [
   {
    "id": "asbaq",
@@ -682187,6 +682187,5214 @@
    "pos": "v.t.",
    "def": "Ask questions",
    "ur": "پوچھنا - سوال کرنا - جرح کرنا - دریافت کرنا - استفسار کرنا - کرید کرید کر پوچھنا -",
+   "ex": []
+  },
+  {
+   "w": "Interrogative",
+   "pron": "in-tər-ə-gat-iv",
+   "pos": "adj. & n.",
+   "def": "Having the force of a question",
+   "ur": "سوالیہ - استفہامیہ - کلمہ استفہامیہ - استفسار کے طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Interrogatory",
+   "pron": "in-tər-ə-gat-əri",
+   "pos": "adj. & n.",
+   "def": "Of inquiry, set of questions",
+   "ur": "تحقیق کا - تفتیش کے متعلق - سوال بند - سوالوں کی فہرست -",
+   "ex": []
+  },
+  {
+   "w": "Interrupt",
+   "pron": "in-tər-upt",
+   "pos": "v.t.",
+   "def": "Break the continuity of",
+   "ur": "مداخلت کرنا - روک دینا - سلسلہ توڑنا - قطع کلام کرنا - سد راہ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Interruption",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "قطع کلام - اٹکاؤ - حرج - خلل اندازی - مداخلت -",
+   "ex": []
+  },
+  {
+   "w": "Intersect",
+   "pron": "in-tər-sekt",
+   "pos": "v.t.",
+   "def": "Divide, cross, cut",
+   "ur": "بیچ میں سے دو کرنا - قطع کرنا - دو حصے کرنا - بیچ میں سے کاٹتے ہوئے گزرنا -",
+   "ex": []
+  },
+  {
+   "w": "Intersection",
+   "pron": "in-tər-sek-shən",
+   "pos": "n.",
+   "def": "Place where two things cross",
+   "ur": "وہ نقطہ جہاں خطوط ایک دوسرے کو قطع کریں - نقطۂ تقاطع -",
+   "ex": []
+  },
+  {
+   "w": "Intersperse",
+   "pron": "in-tər-spərs",
+   "pos": "v.t.",
+   "def": "Scatter",
+   "ur": "بکھیرنا - پھیلانا - بیچ میں بکھیرنا - رنگ بہ رنگ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Inter-state",
+   "pron": "in-tər-stāt",
+   "pos": "adj.",
+   "def": "Carried on between states",
+   "ur": "ریاستوں کے مابین - ریاستوں کے اندر - ریاستوں میں باہم -",
+   "ex": []
+  },
+  {
+   "w": "Intertwine",
+   "pron": "in-tər-twīn",
+   "pos": "v.t. & i.",
+   "def": "Entwine things one with another",
+   "ur": "بٹنا - لپیٹنا - ایک دوسرے سے ملا دینا - دو کو باٹ کر ایک کرنا - بل دینا -",
+   "ex": []
+  },
+  {
+   "w": "Interval",
+   "pron": "in-tər-vəl",
+   "pos": "n.",
+   "def": "Break, gap",
+   "ur": "درمیان کا وقفہ - فاصلہ - خلا - خالی وقت -",
+   "ex": []
+  },
+  {
+   "w": "Intervene",
+   "pron": "in-tər-ven",
+   "pos": "v.t.",
+   "def": "Come between, interfere",
+   "ur": "بیچ یا درمیان میں آنا - بیچ میں پڑنا - مخل ہونا - آڑے آنا - دو چیزوں کے بیچ میں ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Intervention",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دست انداز ہونا - درمیان میں آنا - مداخلت -",
+   "ex": []
+  },
+  {
+   "w": "Interview",
+   "pron": "in-tər-vu",
+   "pos": "n.",
+   "def": "Meeting of persons face to face",
+   "ur": "ملاقات - باریابی - دو بدو گفتگو کرنا - اخبار کے نمائندے کے سوالات و جوابات -",
+   "ex": []
+  },
+  {
+   "w": "Interweave",
+   "pron": "in-tər-wēv",
+   "pos": "v.t.",
+   "def": "Interlace",
+   "ur": "سلا کر بُننا - گوندھنا - ملانا - جوڑنا - باہم وابستہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Intestate",
+   "pron": "in-tes-tāt",
+   "pos": "adj. & n.",
+   "def": "Of person not having made a will",
+   "ur": "بغیر وصیت کے انتقال کیا ہوا - بے وصیت - بے وصیت موت -",
+   "ex": []
+  },
+  {
+   "w": "Intestine(s)",
+   "pron": "in-tes-tīn",
+   "pos": "n.",
+   "def": "Entrails",
+   "ur": "انتڑیاں - آنتیں -",
+   "ex": []
+  },
+  {
+   "w": "Intestine",
+   "pron": "in-tes-tīn",
+   "pos": "adj.",
+   "def": "Civil, domestic (wars)",
+   "ur": "اندرونی (انتشار) گھریلو (لڑائی) -",
+   "ex": []
+  },
+  {
+   "w": "Intimate",
+   "pron": "in-ti-mit",
+   "pos": "adj. & n.",
+   "def": "Familiar",
+   "ur": "گہرا - دلی - قلبی - بے تکلف - دلی دوست -",
+   "ex": []
+  },
+  {
+   "w": "Intimacy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے تکلفی - گہری دوستی - دوستی - یارانہ -",
+   "ex": []
+  },
+  {
+   "w": "Intimate",
+   "pron": "in-ti-mit",
+   "pos": "v.t.",
+   "def": "Make known",
+   "ur": "واقف کرنا - مطلع کرنا - اطلاع دینا - اشارہ کرنا - جتانا -",
+   "ex": []
+  },
+  {
+   "w": "Intimation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اطلاعی مراسلہ - آگہی - اطلاع -",
+   "ex": []
+  },
+  {
+   "w": "Intimidate",
+   "pron": "in-tim-i-dāt",
+   "pos": "v.t.",
+   "def": "Inspire with fear",
+   "ur": "دھمکانا - ڈرانا - تخویف کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Intimidation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ڈرانا - دہشت پیدا کرنا - دھمکی - تخویف -",
+   "ex": []
+  },
+  {
+   "w": "Intolerable",
+   "pron": "in-tol-ər-əbl",
+   "pos": "adj.",
+   "def": "That cannot be endured",
+   "ur": "ناقابل برداشت - ناقابل تحمل - جو سہہ نہ سکیں - ناجائز - ناروا -",
+   "ex": []
+  },
+  {
+   "w": "Intolerant",
+   "pron": "in-tol-ə-rant",
+   "pos": "adj.",
+   "def": "Not tolerant",
+   "ur": "متعصب - تنگ نظر - ناروا دار - غیر روا دار -",
+   "ex": []
+  },
+  {
+   "w": "Intolerance",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تنگ نظری - تعصب - نا روا داری -",
+   "ex": []
+  },
+  {
+   "w": "Intonation",
+   "pron": "in-ton-a-shən",
+   "pos": "n.",
+   "def": "Reciting in singing voice",
+   "ur": "آواز - لے - سر - لہجہ - گانے کی طرز پر پڑھنا - لحن سے پڑھنا - آواز کا اتار چڑھاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Intone",
+   "pron": "in-tōn",
+   "pos": "v.t.",
+   "def": "Utter in a particular tone",
+   "ur": "لحن سے پڑھنا - خاص لہجہ میں ادا کرنا - گا کر ادا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Intoxicant",
+   "pron": "in-tok-si-kant",
+   "pos": "adj. & n.",
+   "def": "Intoxicating drink",
+   "ur": "نشے دار - مخمور کرنے والی - نشہ آور - شراب -",
+   "ex": []
+  },
+  {
+   "w": "Intoxicate",
+   "pron": "in-tok-si-kāt",
+   "pos": "v.t.",
+   "def": "Make drunk",
+   "ur": "مدہوش کرنا - سرشار کرنا - مست کرنا - بے ہوش کرنا - بے خود بنانا - والہانہ جوش پیدا کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Intoxication",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سرشاری - نشہ - بے خودی - بدمستی -",
+   "ex": []
+  },
+  {
+   "w": "Intractable",
+   "pron": "in-trekt-əbl",
+   "pos": "adj.",
+   "def": "Not easily dealt with",
+   "ur": "بے قابو - بے لگام - سرکش - جو آسانی سے قابو میں نہ آئے - جس کی اصلاح نہ ہو سکے - کند - دقت طلب - دشوار - پیچیدہ -",
+   "ex": []
+  },
+  {
+   "w": "Intransigent",
+   "pron": "in-tran-si-jənt",
+   "pos": "adj. & n.",
+   "def": "Uncompromising in politics",
+   "ur": "سیاست میں کٹر - انتہا پسند - اپنی بات پر اڑا رہنے والا - ضدی - ہٹیلا - سخت رائے رکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Intransitive",
+   "pron": "in-tran-si-tiv",
+   "pos": "adj. & n.",
+   "def": "Verb that does not take a direct object",
+   "ur": "لازم - غیر متعدی - فعل لازم - فعل جس کا مفعول نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Intrepid",
+   "pron": "in-trep-id",
+   "pos": "adj.",
+   "def": "Fearless",
+   "ur": "نڈر - دلیر - بہادر - جری - شیر دل - منچلا -",
+   "ex": []
+  },
+  {
+   "w": "Intrepidity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جوان مردی - بے باکی - شجاعت -",
+   "ex": []
+  },
+  {
+   "w": "Intricate",
+   "pron": "in-tri-kit",
+   "pos": "adj.",
+   "def": "Entangled",
+   "ur": "الجھا ہوا - پیچیدہ - دقیق - مشکل - دشوار - دھندلا - مبہم -",
+   "ex": []
+  },
+  {
+   "w": "Intricacy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اشکال - الجھاؤ - دشواری - پیچیدگی -",
+   "ex": []
+  },
+  {
+   "w": "Intrigue",
+   "pron": "in-tr-eg",
+   "pos": "n. & v.t.",
+   "def": "Underhand plotting",
+   "ur": "سازش - منصوبہ بازی - فریب - دغا - آشنائی - ناجائز جنسی تعلق - سانٹھ گانٹھ سے کام لینا - منصوبہ بنانا - دغا کرنا - پوشیدہ تعلق پیدا کرنا - مسحور کرنا - مشتاق بنا دینا - حیرت زدہ کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Intrinsic",
+   "pron": "in-trin-sik",
+   "pos": "adj.",
+   "def": "Inherent, essential",
+   "ur": "ذاتی - اصلی - حقیقی - لاینفک -",
+   "ex": []
+  },
+  {
+   "w": "Introduce",
+   "pron": "in-trə-dūs",
+   "pos": "v.t.",
+   "def": "Bring in",
+   "ur": "آغاز کرنا - شروع کرنا - اندر لانا - ملانا - ملاقات کرانا - تعارف کرانا - رواج دینا - جاری کرنا - جوان لڑکی کو سماجی جلسوں میں شریک کرنا - مسودۂ قانون پیش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Introductory",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "تعارفی - ابتدائی - بطور عنوان - تمہیدی -",
+   "ex": []
+  },
+  {
+   "w": "Introduction",
+   "pron": "in-trə-duk-shən",
+   "pos": "n.",
+   "def": "Introducing",
+   "ur": "رواج دہی - اجرا - آغاز - ابتدا - مقدمہ - تمہید - تعارف - شناسائی -",
+   "ex": []
+  },
+  {
+   "w": "Introspect",
+   "pron": "in-tre-spekt",
+   "pos": "v.i.",
+   "def": "Examine one's own thoughts and feelings",
+   "ur": "مشاہدۂ نفس کرنا - اپنی نفسی کیفیات کا مطالعہ کرنا - اپنے جذبات کا اندازہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Introspection",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "محاسبۂ نفس - مطالعۂ ذات -",
+   "ex": []
+  },
+  {
+   "w": "Introspectionist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "وہ عقیدہ کہ ہر شخص خود اپنا مصلح بن سکتا ہے - جو مشاہدۂ نفس کا قائل ہو - یہ نظریہ کہ نفسیات کی اصل بنیاد مشاہدہ اور محاسبۂ نفس ہے -",
+   "ex": []
+  },
+  {
+   "w": "Introspective",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مشاہدۂ نفس کے متعلق - خود بینی کا عادی -",
+   "ex": []
+  },
+  {
+   "w": "Intrude",
+   "pron": "in-trood",
+   "pos": "v.t.",
+   "def": "Thrust oneself in",
+   "ur": "زبردستی کرنا - زبردستی گھس جانا - ٹھونسنا - بن بلائے جانا - ناخواندہ مہمان بننا -",
+   "ex": []
+  },
+  {
+   "w": "Intruder",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بن بلائے آنے والا - مخل صحبت - ناخواندہ مہمان - دست انداز - مخل ہونے والا -",
+   "ex": []
+  },
+  {
+   "w": "Intrusion",
+   "pron": "in-troo-zhn",
+   "pos": "n.",
+   "def": "Forcing oneself in",
+   "ur": "مداخلت بیجا - خلل اندازی - زبردستی داخل ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Intrusionist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مداخلت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Intrusive",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مداخلت کناں - خلل انداز -",
+   "ex": []
+  },
+  {
+   "w": "Intrusiveness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مداخلت کرنے کا عمل - مخل ہونے کی عادت -",
+   "ex": []
+  },
+  {
+   "w": "Intuit",
+   "pron": "in-tu-it",
+   "pos": "v.t. & i.",
+   "def": "Receive knowledge by direct perception",
+   "ur": "وجدانی طور پر معلوم کرنا - براہ راست ادراک کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Intuition",
+   "pron": "in-tu-i-shən",
+   "pos": "n.",
+   "def": "Immediate insight",
+   "ur": "وجدان - الہام - ادراک -",
+   "ex": []
+  },
+  {
+   "w": "Intuitional",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حضوری - تحت الشعوری - وجدانی -",
+   "ex": []
+  },
+  {
+   "w": "Intuitionalism",
+   "pron": "in-tu-i-shən-əl-izm",
+   "pos": "n.",
+   "def": "Doctrine that perception of truth is by intuition",
+   "ur": "یہ نظریہ کہ حقیقت کا ادراک خارجی احساس سے نہیں بلکہ وجدانی طور پر ہوتا ہے - وجدانیت -",
+   "ex": []
+  },
+  {
+   "w": "Intuitionism",
+   "pron": "in-tu-i-shən-izm",
+   "pos": "n.",
+   "def": "Doctrine that in perception external objects are known immediately by intuition",
+   "ur": "یہ کلیہ کہ خارجی چیزوں کے ادراک میں وجدان ہی رہنما ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Intuitive",
+   "pron": "in-tu-i-tiv",
+   "pos": "adj.",
+   "def": "",
+   "ur": "صاحب وجدان - وہ جو اندرونی بصیرت سے معلوم کرے - وجدانی -",
+   "ex": []
+  },
+  {
+   "w": "Inundate",
+   "pron": "in-un-dāt",
+   "pos": "v.t.",
+   "def": "Overflow",
+   "ur": "غرقاب کرنا - سیلاب میں غرق کر دینا - طوفان برپا کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Inundation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ریل پیل - کثرت - غرقابی - سیلاب - طغیانی -",
+   "ex": []
+  },
+  {
+   "w": "Inure-en",
+   "pron": "i-nūr",
+   "pos": "v.t. & i.",
+   "def": "Accustom",
+   "ur": "عادی کرنا - خوگر ہونا - عادت ڈالنا - محنت کرنا - کام میں لگنا - کام آنا -",
+   "ex": []
+  },
+  {
+   "w": "Inurement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عمل - استعمال - دستور - ربط - خو - عادت -",
+   "ex": []
+  },
+  {
+   "w": "Invade",
+   "pron": "in-vād",
+   "pos": "v.t.",
+   "def": "Make hostile inroad into",
+   "ur": "چڑھائی کرنا - لشکر کشی کرنا - حملہ کرنا - گھیر لینا - دوسرے ملک میں گھس جانا - مداخلت کرنا - تجاوز کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Invader",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چڑھائی کرنے والا - غنیم - حملہ آور -",
+   "ex": []
+  },
+  {
+   "w": "Invalid",
+   "pron": "in-val-id",
+   "pos": "adj. & n.",
+   "def": "Disabled by illness",
+   "ur": "کمزور - ضعیف - بیمار - مریض - بیماری کا مارا ہوا - معذور الخدمت - بیمار آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Invalid",
+   "pron": "in-val-id",
+   "pos": "v.t. & i.",
+   "def": "Lay up, disable",
+   "ur": "بیمار ہونا - بیمار کر دینا - بیمار بنا دینا - بیماری کی بنا پر ملازمت سے علیحدہ کر دینا - بے کاروں کی فہرست میں داخل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Invalid",
+   "pron": "in-val-id",
+   "pos": "adj.",
+   "def": "Having no legal force",
+   "ur": "باطل - ناجائز - قانوناً بے کار - بے اثر - بے بنیاد - غیر صحیح - غیر مسلمہ - ناقص -",
+   "ex": []
+  },
+  {
+   "w": "Invalidate",
+   "pron": "in-val-id-āt",
+   "pos": "v.t.",
+   "def": "Make invalid",
+   "ur": "باطل کرنا - فسخ کرنا - ناجائز قرار دینا - بے کار کرنا - بے اثر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Invalidity",
+   "pron": "in-val-i-di-ti",
+   "pos": "n.",
+   "def": "Infirmity",
+   "ur": "ضعف - کمزوری - علالت - معذوری - بے اثری - قانوناً غیر مسلمہ ہونا - ناقابل قبول ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Invaluable",
+   "pron": "in-val-u-əbl",
+   "pos": "adj.",
+   "def": "Priceless",
+   "ur": "انمول - بیش بہا - بیش قیمت -",
+   "ex": []
+  },
+  {
+   "w": "Invariable",
+   "pron": "in-var-i-əbl",
+   "pos": "adj.",
+   "def": "Unchangeable",
+   "ur": "ناقابل تبدیلی - ایک حال پر - اٹل - مستقل - سدا ایک حالت پر رہنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Invasion",
+   "pron": "in-va-zhən",
+   "pos": "n.",
+   "def": "Encroachment",
+   "ur": "حملہ - یورش - چڑھائی - دھاوا - تصرف - غلبہ - مداخلت - قبضہ - دست درازی -",
+   "ex": []
+  },
+  {
+   "w": "Invective",
+   "pron": "in-vek-tiv",
+   "pos": "n.",
+   "def": "Abusive oratory",
+   "ur": "دشنام - گالی - لعن طعن - سب و شتم - گالیوں کی بوچھاڑ - ہجویہ تقریر، تحریر یا نظم -",
+   "ex": []
+  },
+  {
+   "w": "Inveigh",
+   "pron": "in-vā",
+   "pos": "v.t.",
+   "def": "Speak violently",
+   "ur": "طعن و تشنیع کرنا - برا بھلا کہنا - مذمت کرنا - اچھی طرح خبر لینا - پھٹکارنا -",
+   "ex": []
+  },
+  {
+   "w": "Inveigle",
+   "pron": "in-ve-gl",
+   "pos": "v.t.",
+   "def": "Entice, seduce",
+   "ur": "بہکانا - پھسلانا - اغوا کرنا - بہکا لے جانا - ورغلانا - پٹی پڑھانا - سبز باغ دکھانا - فریب دینا - دم دینا -",
+   "ex": []
+  },
+  {
+   "w": "Invent",
+   "pron": "in-vent",
+   "pos": "v.t.",
+   "def": "Devise, originate",
+   "ur": "ایجاد کرنا - اختراع کرنا - پیدا کرنا - نئی چیز بنانا - نئی بات نکالنا - دل سے گھڑنا - فرضی بات کہنا -",
+   "ex": []
+  },
+  {
+   "w": "Inventive",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ایجادی - اختراعی -",
+   "ex": []
+  },
+  {
+   "w": "Inventor",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نئی چیز بنانے والا - اختراع کرنے والا - موجد -",
+   "ex": []
+  },
+  {
+   "w": "Invention",
+   "pron": "in-ven-shən",
+   "pos": "n.",
+   "def": "Contrivance",
+   "ur": "ایجاد - اختراع - دریافت - ایجاد کی ہوئی چیز - قوت ایجاد - ترکیب - ساخت -",
+   "ex": []
+  },
+  {
+   "w": "Inventory",
+   "pron": "in-ven-tə-ri",
+   "pos": "n. & v.t.",
+   "def": "Detailed list of goods",
+   "ur": "سامان کی فرد یا فہرست - فرد بنانا - فہرست تیار کرنا - فہرست پر چڑھانا -",
+   "ex": []
+  },
+  {
+   "w": "Inveracity",
+   "pron": "in-ve-rə-si-ti",
+   "pos": "n.",
+   "def": "Untruthfulness",
+   "ur": "کذب - جھوٹ - بے حقیقت بات -",
+   "ex": []
+  },
+  {
+   "w": "Inverse",
+   "pron": "in-vərs",
+   "pos": "adj. & n.",
+   "def": "Inverted",
+   "ur": "الٹا - اوندھا - معکوس - مقلوب -",
+   "ex": []
+  },
+  {
+   "w": "Inversion",
+   "pron": "in-vər-shən",
+   "pos": "n.",
+   "def": "Reversal of normal position",
+   "ur": "الٹ پلٹ - معکوس ہونا - اوندھا یا الٹا ہونا - (قواعد) تقدیم - تاخیر -",
+   "ex": []
+  },
+  {
+   "w": "Inversive",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "الٹا کر دینے والا - معکوس - مقلوب -",
+   "ex": []
+  },
+  {
+   "w": "Invert",
+   "pron": "in-vərt",
+   "pos": "v.t.",
+   "def": "Turn upside down",
+   "ur": "الٹا کرنا - اوندھا کرنا - پلٹانا - (موسیقی) سروں کی ترتیب بدل دینا -",
+   "ex": []
+  },
+  {
+   "w": "Invert",
+   "pron": "in-vərt",
+   "pos": "n.",
+   "def": "Inverted arch",
+   "ur": "معکوس کمان - الٹی محراب -",
+   "ex": []
+  },
+  {
+   "w": "Invertebrate",
+   "pron": "in-vərt-i-brit",
+   "pos": "adj. & n.",
+   "def": "Not having spinal column",
+   "ur": "بے ریڑھ کا - کمزور - بودا - بے ریڑھ کا جانور -",
+   "ex": []
+  },
+  {
+   "w": "Invest",
+   "pron": "in-vest",
+   "pos": "v.t. & i.",
+   "def": "Put money into",
+   "ur": "پوشاک پہننا - خلعت پہنانا - ممتاز کرنا - عطا کرنا - سرفراز کرنا - کسی کاروبار یا خرید حصص میں روپیہ لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Investor",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ممتاز کرنے والا - سرمایہ مشغول کرنے والا - روپیہ لگانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Investigate",
+   "pron": "in-ves-ti-gāt",
+   "pos": "v.t.",
+   "def": "Inquire into",
+   "ur": "تحقیقات کرنا - چھان بین کرنا - تفتیش کرنا - تلاش کرنا - کھوج نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Investigation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تفتیش - تحقیقات -",
+   "ex": []
+  },
+  {
+   "w": "Investigator",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "محقق - تحقیقات کرنے والا - مفتش -",
+   "ex": []
+  },
+  {
+   "w": "Investiture",
+   "pron": "in-ves-ti-tur",
+   "pos": "n.",
+   "def": "Formal investing of person in office",
+   "ur": "جائداد مقبوضہ کا داخلہ دلانا - بھید - لباس - پوشاک - مسند نشینی - باضابطہ جائزہ دلانا -",
+   "ex": []
+  },
+  {
+   "w": "Investment",
+   "pron": "in-vest-mənt",
+   "pos": "n.",
+   "def": "Money invested",
+   "ur": "مسند نشینی - محاصرہ - راس المال - سرمایہ جو کسی تجارت میں لگایا گیا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Inveterate",
+   "pron": "in-vet-ər-it",
+   "pos": "adj.",
+   "def": "Long-established",
+   "ur": "پرانا - قدیم - دیرینہ - مزمن - شدید - سخت -",
+   "ex": []
+  },
+  {
+   "w": "Invidious",
+   "pron": "in-vid-i-əs",
+   "pos": "adj.",
+   "def": "Giving offence",
+   "ur": "حسد انگیز - کینہ انگیز - ناگوار - تکلیف دہ -",
+   "ex": []
+  },
+  {
+   "w": "Invidiousness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے انصافی - ناگواری - حسد انگیزی -",
+   "ex": []
+  },
+  {
+   "w": "Invigilate",
+   "pron": "in-vij-i-lāt",
+   "pos": "v.i.",
+   "def": "Watch over students in examination",
+   "ur": "امتحان میں طلبا کی نگرانی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Invigilation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھ بھال - نگرانی -",
+   "ex": []
+  },
+  {
+   "w": "Invigilator",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ناظر - نگران -",
+   "ex": []
+  },
+  {
+   "w": "Invigorate",
+   "pron": "in-vig-ər-āt",
+   "pos": "v.t.",
+   "def": "Make vigorous",
+   "ur": "توانا کرنا - ٹانٹھا کرنا - قوی کرنا - تقویت پہنچانا - روح پھونکنا - جان ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Invigorative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "طاقت بخش - مقوی -",
+   "ex": []
+  },
+  {
+   "w": "Invincible",
+   "pron": "in-vin-si-bl",
+   "pos": "adj.",
+   "def": "Unconquerable",
+   "ur": "جس پر کوئی فتح نہ پا سکے - ناقابل تسخیر - جرار - اجیت - زبردست -",
+   "ex": []
+  },
+  {
+   "w": "Inviolable",
+   "pron": "in-vi-ə-lə-bl",
+   "pos": "adj.",
+   "def": "To be kept sacred",
+   "ur": "واجب التعظیم - محترم - قابل عزت -",
+   "ex": []
+  },
+  {
+   "w": "Inviolate",
+   "pron": "in-vi-ə-lət",
+   "pos": "adj.",
+   "def": "Unbroken",
+   "ur": "صحیح و سالم - مسلمہ - محفوظ - پاک و صاف -",
+   "ex": []
+  },
+  {
+   "w": "Invisible",
+   "pron": "in-viz-i-bl",
+   "pos": "adj. & n.",
+   "def": "That cannot be seen",
+   "ur": "نہاں - پوشیدہ - مخفی - دکھائی نہ دینے والا - باطنی - غیر محسوس - پوشیدہ ہستی -",
+   "ex": []
+  },
+  {
+   "w": "Invite",
+   "pron": "in-vīt",
+   "pos": "v.t. & n.",
+   "def": "Request courteously",
+   "ur": "بلانا - مدعو کرنا - دعوت دینا - ترغیب دینا - پھسلانا - ورغلانا - باعث ہونا - موجب ہونا - (بول چال) دعوت - بلاوا -",
+   "ex": []
+  },
+  {
+   "w": "Invitation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "التجا - استصواب - بلاوا - دعوت -",
+   "ex": []
+  },
+  {
+   "w": "Invitingly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "دل کشی سے - دل پذیری سے - دل جوئی سے -",
+   "ex": []
+  },
+  {
+   "w": "Invocation",
+   "pron": "in-vō-kā-shən",
+   "pos": "n.",
+   "def": "Calling upon God in prayer",
+   "ur": "دعا - مناجات - حمد و ثنا - طلب نصرت - فریاد - طلب فیضان - اسماء کا ورد کرنا - حاضرات لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Invoice",
+   "pron": "in-vois",
+   "pos": "n. & v.t.",
+   "def": "List of goods with prices",
+   "ur": "فہرست - بیجک - فہرست اشیا مع قیمت - بیجک بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Invoke",
+   "pron": "in-vōk",
+   "pos": "v.t.",
+   "def": "Call on God",
+   "ur": "دعا مانگنا - بلانا - نام لے کر بلانا - خدا کو گواہ کرنا - طلب استعانت کرنا - مناجات کرنا - اسماء کا ورد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Involuntary",
+   "pron": "in-vol-ən-təri",
+   "pos": "adj.",
+   "def": "Unintentional",
+   "ur": "بے ارادہ - بے خواہش - بے اختیارانہ - غیر ارادی - بے قصد -",
+   "ex": []
+  },
+  {
+   "w": "Involution",
+   "pron": "in-vol(y)oo-shən",
+   "pos": "n.",
+   "def": "Entanglement",
+   "ur": "لپیٹ - الجھن - دقت - پیچ - پیچیدگی - چکر میں آجانا -",
+   "ex": []
+  },
+  {
+   "w": "Involve",
+   "pron": "in-vōlv",
+   "pos": "v.t.",
+   "def": "Entangle",
+   "ur": "تہہ کرنا - لپیٹنا - پھانسنا - مبتلا کرنا - الجھانا - شامل کرنا - پھنسانا - پریشان کرنا - شش و پنج میں ڈالنا - درہم برہم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Involvement",
+   "pron": "in-vōlv-mənt",
+   "pos": "n.",
+   "def": "Complicated affair",
+   "ur": "لپیٹ - الجھاؤ - مشکل معاملہ - مالی مشکلات - گتھی -",
+   "ex": []
+  },
+  {
+   "w": "Invulnerable",
+   "pron": "in-vul-nər-əbl",
+   "pos": "adj.",
+   "def": "That cannot be wounded",
+   "ur": "جو زخمی نہ ہو سکے - جسے نقصان نہ پہنچایا جا سکے - جو ضرر سے محفوظ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Inward",
+   "pron": "in-wərd",
+   "pos": "adj. & n.",
+   "def": "Situated within",
+   "ur": "باطنی - اندرونی - اندر کا - دلی - روحانی - ذاتی - اندر کی طرف - (جمع) اوجھڑی -",
+   "ex": []
+  },
+  {
+   "w": "Inwardly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "پوشیدہ - باطنی طور پر - دل میں - اندر سے -",
+   "ex": []
+  },
+  {
+   "w": "Inwardness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "روحانیت - ذات - اصل جوہر - باطن -",
+   "ex": []
+  },
+  {
+   "w": "Inward(s)",
+   "pron": "in-wərd",
+   "pos": "adv.",
+   "def": "Towards inside",
+   "ur": "اندر - اندر کی طرف - قلب میں - باطن میں - نفس یا روح میں -",
+   "ex": []
+  },
+  {
+   "w": "Iodine",
+   "pron": "i-ə-din",
+   "pos": "n.",
+   "def": "Non-metallic medicine",
+   "ur": "آیوڈین - بنفشین -",
+   "ex": []
+  },
+  {
+   "w": "Iota",
+   "pron": "i-ō-tə",
+   "pos": "n.",
+   "def": "Atom, jot",
+   "ur": "دانہ - ذرہ - ریزہ - سالمہ - تل بھر - خفیف سی مقدار -",
+   "ex": []
+  },
+  {
+   "w": "I.O.U",
+   "pron": "i.o.u",
+   "pos": "n.",
+   "def": "Signed document bearing i.o.u",
+   "ur": "رقعۂ قرض - پرونوٹ -",
+   "ex": []
+  },
+  {
+   "w": "Irascible",
+   "pron": "ir-as-i-bl",
+   "pos": "adj.",
+   "def": "Hot-tempered",
+   "ur": "گرم مزاج - تنک مزاج - چڑچڑا - غصیلا - زود رنج -",
+   "ex": []
+  },
+  {
+   "w": "Irascibility",
+   "pron": "ir-as-i-bl-iti",
+   "pos": "n.",
+   "def": "",
+   "ur": "تندی - چڑچڑا پن - تنک مزاجی -",
+   "ex": []
+  },
+  {
+   "w": "Irate",
+   "pron": "ir-at",
+   "pos": "adj.",
+   "def": "Angry",
+   "ur": "برہم - جھلایا ہوا - آگ بگولہ - غضبناک -",
+   "ex": []
+  },
+  {
+   "w": "Ire",
+   "pron": "īr",
+   "pos": "n.",
+   "def": "Anger",
+   "ur": "برہمی - خفگی - ناراضگی - غضب - غصہ -",
+   "ex": []
+  },
+  {
+   "w": "Ireful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "خشمناک - غضب ناک -",
+   "ex": []
+  },
+  {
+   "w": "Irenic",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "امن پسند - صلح پسند - آشتی پسند - صلح جو -",
+   "ex": []
+  },
+  {
+   "w": "Iridaceous",
+   "pron": "īr-i-dā-shəs",
+   "pos": "adj.",
+   "def": "Of the Iris kind",
+   "ur": "سوسن کی قسم کا - سوسن کا - سوسنی -",
+   "ex": []
+  },
+  {
+   "w": "Iridescent",
+   "pron": "īr-i-di-sant",
+   "pos": "adj.",
+   "def": "Like rainbow",
+   "ur": "قوس قزح کے رنگ بتانے والا - رنگ دار - دھنش کے رنگوں والا - ہر پہلو سے ایک نیا رنگ دکھانے والا - قزح رنگ -",
+   "ex": []
+  },
+  {
+   "w": "Iridescence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ہر جگہ سے ایک نیا رنگ - صد رنگی -",
+   "ex": []
+  },
+  {
+   "w": "Iris",
+   "pron": "ī-ris",
+   "pos": "n.",
+   "def": "Kinds of plants and rock crystals",
+   "ur": "قوس قزح - آنکھ کی پتلی کی جھلی - ایک قسم کا پھول - ایسا بلوری پتھر جس میں رنگ نظر آئیں -",
+   "ex": []
+  },
+  {
+   "w": "Irish",
+   "pron": "ī-rish",
+   "pos": "adj. & n.",
+   "def": "Of Ireland",
+   "ur": "آئرستان کا باشندہ یا زبان - آئرس قوم -",
+   "ex": []
+  },
+  {
+   "w": "Irk",
+   "pron": "ə-rk",
+   "pos": "v.t.",
+   "def": "Disgust, bore",
+   "ur": "تھکانا - تکلیف دینا - ناگوار ہونا - اکتا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Irksome",
+   "pron": "ərk-som",
+   "pos": "adj.",
+   "def": "Tiresome",
+   "ur": "اکتا دینے والا - تکلیف دہ - گراں - ناگوار -",
+   "ex": []
+  },
+  {
+   "w": "Irksomeness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ماندگی - اکتاہٹ - ناگواری -",
+   "ex": []
+  },
+  {
+   "w": "Iron",
+   "pron": "ī-rən",
+   "pos": "n. & adj.",
+   "def": "Hard metal used for tools",
+   "ur": "لوہا - آہن - حدید - استری - مضبوط چیز - پکا - فولادی - مقوی دوا - آہنی آلہ یا اوزار - بیڑی - ہتھکڑی - داغ دینے کی سلاخ - مضبوط ارادے کا - سخت - بے درد -",
+   "ex": []
+  },
+  {
+   "w": "Have many irons in the fire",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بہت سی ترکیبیں کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Iron horse",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "موٹر یا بائیسکل وغیرہ - انجن -",
+   "ex": []
+  },
+  {
+   "w": "Strike while the iron is hot",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "موقع سے فائدہ اٹھانا -",
+   "ex": []
+  },
+  {
+   "w": "Iron",
+   "pron": "ī-rən",
+   "pos": "v.t.",
+   "def": "Shackle with irons",
+   "ur": "لوہے سے جکڑنا - پابہ زنجیر کرنا - پابجولاں کرنا - استری کرنا - ہتھکڑی یا بیڑی پہنانا -",
+   "ex": []
+  },
+  {
+   "w": "Ironic(al)",
+   "pron": "i-rən-ik",
+   "pos": "adj.",
+   "def": "Said in irony",
+   "ur": "طعنہ آمیز - طنزیہ - طعن و طنز کا عادی -",
+   "ex": []
+  },
+  {
+   "w": "Ironist",
+   "pron": "ī-rən-ist",
+   "pos": "n.",
+   "def": "One who uses irony",
+   "ur": "طنز نگار - طنزیہ عبارت لکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Ironmonger",
+   "pron": "ī-rən-mung-ər",
+   "pos": "n.",
+   "def": "Dealer in hardware",
+   "ur": "لوہے کی چیزیں بیچنے والا - لوہے کا تاجر -",
+   "ex": []
+  },
+  {
+   "w": "Irony",
+   "pron": "ī-rən-i",
+   "pos": "n.",
+   "def": "Expression of meaning by language of opposite or different tendency",
+   "ur": "طعن - طنز - ستم ظریفی - رمز - کنایہ - ہجو ملیح -",
+   "ex": []
+  },
+  {
+   "w": "Irony",
+   "pron": "ī-rən-i",
+   "pos": "adj.",
+   "def": "Like iron",
+   "ur": "لوہے کا - آہنی - لوہے کا سا - کڑا - سخت -",
+   "ex": []
+  },
+  {
+   "w": "Irradiant",
+   "pron": "i-ra-di-ənt",
+   "pos": "adj.",
+   "def": "Shining brightly",
+   "ur": "منور - درخشاں - روشن - ضیا بار -",
+   "ex": []
+  },
+  {
+   "w": "Irradiance",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شعاع ریزی - تنویر - چمک - تجلی -",
+   "ex": []
+  },
+  {
+   "w": "Irradiate",
+   "pron": "i-ra-di-ət",
+   "pos": "v.t.",
+   "def": "Throw light upon",
+   "ur": "روشن کرنا - منور کرنا - چمکانا - واضح کرنا - خوشی سے چہرہ چمکانا -",
+   "ex": []
+  },
+  {
+   "w": "Irrational",
+   "pron": "ir-ash-ən-əl",
+   "pos": "adj.",
+   "def": "Unreasonable",
+   "ur": "خلاف عقل - غیر منطقی - نامعقول - بے عقل - نا سمجھ - بے شعور -",
+   "ex": []
+  },
+  {
+   "w": "Irrationalize",
+   "pron": "",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "غیر معقول یا غیر منطقی بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Irreclaimable",
+   "pron": "ir-i-klam-əbl",
+   "pos": "adj.",
+   "def": "Not to be reformed",
+   "ur": "نا تربیت پذیر - نا قابل اصلاح - گیا گزرا - جس کی اصلاح کسی طرح نہ ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Irrecognizable",
+   "pron": "ir-ek-əg-niz-əbl",
+   "pos": "adj.",
+   "def": "Unrecognizable",
+   "ur": "جو پہچانا نہ جا سکے - ناقابل شناخت -",
+   "ex": []
+  },
+  {
+   "w": "Irreconcilable",
+   "pron": "ir-ek-ən-sil-əbl",
+   "pos": "adj. & n.",
+   "def": "Implacably hostile",
+   "ur": "ناقابل مصالحت - سخت مخالف - کسی سیاسی اقدام کا کٹر دشمن - سیاسی تحریک سے اختلاف کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Irrecoverable",
+   "pron": "ir-i-ku-vər-əbl",
+   "pos": "adj.",
+   "def": "That cannot be remedied",
+   "ur": "ناقابل وصول - ناقابل تلافی - ڈوبی ہوئی رقم - گیا گزرا - لا علاج -",
+   "ex": []
+  },
+  {
+   "w": "Irredeemable",
+   "pron": "ir-i-dim-əbl",
+   "pos": "adj.",
+   "def": "Hopeless",
+   "ur": "جسے چھڑا نہ سکیں - ناقابل انفکاک - غیر میعادی - ناقابل واگذاشت -",
+   "ex": []
+  },
+  {
+   "w": "Irreducible",
+   "pron": "ir-i-dus-i-bl",
+   "pos": "adj.",
+   "def": "That cannot be reduced",
+   "ur": "جو گھٹایا نہ جا سکے - جس کو سادہ شکل میں نہ لایا جا سکے - جو تحویل نہ ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Irrefutable",
+   "pron": "ir-i-fut-ə-bl",
+   "pos": "adj.",
+   "def": "Not to be refuted",
+   "ur": "جو رد نہ ہو سکے - مسکت - ناقابل تردید -",
+   "ex": []
+  },
+  {
+   "w": "Irregular",
+   "pron": "ir-eg-u-lər",
+   "pos": "adj.",
+   "def": "Contrary to rules",
+   "ur": "بے قاعدہ - بے ترتیب - بے ڈھب - خلاف ضابطہ - خلاف قاعدہ - خلاف معمول - ناہموار - بے قاعدہ فوج -",
+   "ex": []
+  },
+  {
+   "w": "Irregularity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے تکا پن - بے ترتیبی - بے ضابطگی - بے قاعدگی -",
+   "ex": []
+  },
+  {
+   "w": "Irrelative",
+   "pron": "ir-ilə-tiv",
+   "pos": "adj.",
+   "def": "Unconnected",
+   "ur": "بے لگاؤ - بے جوڑ - بے ربط - بے قاعدہ -",
+   "ex": []
+  },
+  {
+   "w": "Irrelevant",
+   "pron": "ir-el-ə-vənt",
+   "pos": "adj.",
+   "def": "Not to the point",
+   "ur": "غیر متعلق - اٹل - بے جوڑ - بے محل - خارج از بحث -",
+   "ex": []
+  },
+  {
+   "w": "Irrelevance-ancy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خارج از بحث ہونا - مغائرت - بے تعلقی -",
+   "ex": []
+  },
+  {
+   "w": "Irreligion",
+   "pron": "ir-i-lij-ən",
+   "pos": "n.",
+   "def": "Disregard of religion",
+   "ur": "بے دینی - الحاد - مذہبی قیود سے آزادی -",
+   "ex": []
+  },
+  {
+   "w": "Irreligious",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دہریہ - لامذہب - بے دین - زندیق -",
+   "ex": []
+  },
+  {
+   "w": "Irremediable",
+   "pron": "ir-i-me-di-əbl",
+   "pos": "adj.",
+   "def": "That cannot be remedied",
+   "ur": "لاعلاج - لا دوا - لا چار - بے چارہ - ناقابل تلافی -",
+   "ex": []
+  },
+  {
+   "w": "Irremissible",
+   "pron": "ir-i-mis-ə-bl",
+   "pos": "adj.",
+   "def": "Unpardonable",
+   "ur": "جو معاف کرنے کے قابل نہ ہو - ناگزیر - اٹل -",
+   "ex": []
+  },
+  {
+   "w": "Irremovable",
+   "pron": "ir-i-moov-əbl",
+   "pos": "adj.",
+   "def": "That cannot be removed",
+   "ur": "جو منتقل نہ کیا جا سکے - جس کو خدمت سے ہٹایا نہ جا سکے -",
+   "ex": []
+  },
+  {
+   "w": "Irremovability",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ناقابل علیحدگی ہونا - ناقابل انتقال ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Irreparable",
+   "pron": "ir-ep-ər-əbl",
+   "pos": "adj.",
+   "def": "That cannot be made good",
+   "ur": "ناقابل علاج - ناقابل مرمت - جو درست نہ ہو سکے - ناکارہ - گیا گزرا -",
+   "ex": []
+  },
+  {
+   "w": "Irreplaceable",
+   "pron": "ir-i-plas-əbl",
+   "pos": "adj.",
+   "def": "Of which the loss cannot be made good",
+   "ur": "جس کا بدل نہ ہو - ناقابل تلافی - بے بدل - جس کی جگہ کوئی دوسرا نہ لے سکے -",
+   "ex": []
+  },
+  {
+   "w": "Irrepressible",
+   "pron": "ir-i-pres-ibl",
+   "pos": "adj. & n.",
+   "def": "Not to be restrained",
+   "ur": "جو رک یا دب نہ سکے - زیر نہ ہونے والا - بے باک آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Irreproachable",
+   "pron": "ir-i-proach-əbl",
+   "pos": "adj.",
+   "def": "Faultless",
+   "ur": "ناقابل ملامت - جس پر حرف نہ آ سکے - بے خطا - بے قصور - بے داغ - پاک و صاف -",
+   "ex": []
+  },
+  {
+   "w": "Irresistible",
+   "pron": "ir-i-zist-i-bl",
+   "pos": "adj.",
+   "def": "Too strong",
+   "ur": "ناقابل مزاحمت - جس کا مقابلہ نہ کیا جا سکے - غیر معمولی قوت والا -",
+   "ex": []
+  },
+  {
+   "w": "Irresolute",
+   "pron": "ir-ez-ə-lōōt",
+   "pos": "adj.",
+   "def": "Undecided",
+   "ur": "غیر مستقل مزاج - متلون - مذبذب - کچے ارادے کا -",
+   "ex": []
+  },
+  {
+   "w": "Irresolution / Irresoluteness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کمزور ارادہ - غیر مستقل مزاجی - تلون - تذبذب -",
+   "ex": []
+  },
+  {
+   "w": "Irresolvable",
+   "pron": "ir-i-zolv-ə-bl",
+   "pos": "adj.",
+   "def": "That cannot be resolved into parts",
+   "ur": "ناقابل تحلیل - ناقابل تقسیم -",
+   "ex": []
+  },
+  {
+   "w": "Irrespective",
+   "pron": "ir-i-spek-tiv",
+   "pos": "adj.",
+   "def": "Without reference to",
+   "ur": "بلا لحاظ - اس سے قطع نظر -",
+   "ex": []
+  },
+  {
+   "w": "Irresponsible",
+   "pron": "ir-i-spons-i-bl",
+   "pos": "adj.",
+   "def": "Not responsible for his conduct",
+   "ur": "غیر ذمہ دارانہ - اپنے اعمال کی ذمہ داری کے احساس سے بری - لا ابالی - جواب دہی سے بری -",
+   "ex": []
+  },
+  {
+   "w": "Irresponsibility",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے پروائی - غیر ذمہ داری - لا ابالی پن -",
+   "ex": []
+  },
+  {
+   "w": "Irresponsive",
+   "pron": "ir-i-spons-iv",
+   "pos": "adj.",
+   "def": "Not responsive",
+   "ur": "جو اثر قبول نہ کرے - جو جواب نہ دے - غیر متاثر - غیر موافق -",
+   "ex": []
+  },
+  {
+   "w": "Irretentive",
+   "pron": "ir-i-ten-tiv",
+   "pos": "adj.",
+   "def": "Not retentive",
+   "ur": "بھول جانے والا - نہ رکھنے والا (پیشاب) - جو روک نہ سکے - کمزور (حافظہ - مثانہ وغیرہ) -",
+   "ex": []
+  },
+  {
+   "w": "Irretrievable",
+   "pron": "ir-i-triv-əbl",
+   "pos": "adj.",
+   "def": "That cannot be retrieved",
+   "ur": "جو ایفاً نہ ہو سکے - غیر ممکن الحصول - ناقابل تلافی -",
+   "ex": []
+  },
+  {
+   "w": "Irretrievability",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ناقابل تلافی ہونا - نا ممکن الحصول ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Irreverent",
+   "pron": "ir-ever-ənt",
+   "pos": "adj.",
+   "def": "Wanting in reverence",
+   "ur": "بے ادب - گستاخ - بد لحاظ -",
+   "ex": []
+  },
+  {
+   "w": "Irreverence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے احترامی - بے ادبی - بد لحاظی -",
+   "ex": []
+  },
+  {
+   "w": "Irreverential",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بے ادبانہ - گستاخانہ -",
+   "ex": []
+  },
+  {
+   "w": "Irreversible",
+   "pron": "ir-i-vərs-i-bl",
+   "pos": "adj.",
+   "def": "Unalterable",
+   "ur": "جو بدلا نہ جا سکے - جس میں تبدیلی نہ ہو سکے - ناقابل تنسیخ - ناقابل تغیر -",
+   "ex": []
+  },
+  {
+   "w": "Irreversibility",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اٹل ہونا - ناقابل تنسیخ ہونا - ناقابل تغیر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Irrevocable",
+   "pron": "ir-ev-ək-əbl",
+   "pos": "adj.",
+   "def": "Unalterable",
+   "ur": "ناقابل تنسیخ - جو واپس نہ ہو سکے - اٹل - نہ لوٹنے والا - ہاتھ سے نکلا ہوا - (تیر - کام وغیرہ) -",
+   "ex": []
+  },
+  {
+   "w": "Irrigate",
+   "pron": "ir-i-gāt",
+   "pos": "v.t.",
+   "def": "Supply (land) with water",
+   "ur": "سینچنا - پانی دینا - آپاشی کرنا - آبیاری کرنا - زخم پر دوا ٹپکاتے رہنا -",
+   "ex": []
+  },
+  {
+   "w": "Irrigable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پانی دینے کے قابل - سیراب کرنے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Irrigation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زمین کو سیراب کرنا - آبیاری - آپاشی -",
+   "ex": []
+  },
+  {
+   "w": "Irritable",
+   "pron": "iri-tə-bl",
+   "pos": "adj.",
+   "def": "Quick to anger",
+   "ur": "تنک مزاج - زود رنج - چڑ چڑا - زود غضب -",
+   "ex": []
+  },
+  {
+   "w": "Irritability",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چڑ چڑا پن - تنک مزاجی -",
+   "ex": []
+  },
+  {
+   "w": "Irritancy",
+   "pron": "iri-tən-si",
+   "pos": "n.",
+   "def": "Annoyance",
+   "ur": "تنک مزاجی - جھلاہٹ - غصہ - کوفت - قانون (کالعدم ہونا یا کرنا) -",
+   "ex": []
+  },
+  {
+   "w": "Irritant",
+   "pron": "iri-tənt",
+   "pos": "adj. & n.",
+   "def": "Causing irritation",
+   "ur": "ہیجانی کیفیت پیدا کرنے والا - مشتعل کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Irritate",
+   "pron": "ir-i-tāt",
+   "pos": "v.t.",
+   "def": "Excite, vex",
+   "ur": "رگڑنا - گھسنا - کھجلانا - بھڑکانا - تیز کرنا - خفا کرنا - کھسیانا کرنا - پریشان کرنا - شورش پیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Irritation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جھلاہٹ - ہیجان - طیش - غصہ - سوزش - جلن -",
+   "ex": []
+  },
+  {
+   "w": "Irritative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بھڑکانے والا - تپک اور جلن پیدا کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Irruption",
+   "pron": "ir-up-shən",
+   "pos": "n.",
+   "def": "Invasion",
+   "ur": "چڑھائی - دھاوا - یورش - تاخت - زور کا حملہ -",
+   "ex": []
+  },
+  {
+   "w": "Ishmael-lite",
+   "pron": "ish-ma-əl",
+   "pos": "n.",
+   "def": "Outcast",
+   "ur": "قوم سے نکلا ہوا - ذات بے - شہر بدر - قوم نے جس کا معاشرتی مقاطعہ کیا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Islam",
+   "pron": "iz-lam",
+   "pos": "n.",
+   "def": "Mohammedanizm, Islamic world",
+   "ur": "اسلام - دنیائے اسلام -",
+   "ex": []
+  },
+  {
+   "w": "Islamic",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "اسلامی -",
+   "ex": []
+  },
+  {
+   "w": "Islamism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اسلامیت -",
+   "ex": []
+  },
+  {
+   "w": "Island",
+   "pron": "ī-land",
+   "pos": "n. & v.t.",
+   "def": "Piece of land surrounded by water",
+   "ur": "جزیرہ - ٹاپو - علیحدہ شے - جزیرہ بنا دینا - الگ تھلگ کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Islander",
+   "pron": "ī-land-ər",
+   "pos": "n.",
+   "def": "Native of an island",
+   "ur": "جزیرے کا باشندہ - جزیرے کا رہنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Isle",
+   "pron": "īl",
+   "pos": "n.",
+   "def": "Island",
+   "ur": "جزیرہ - ٹاپو -",
+   "ex": []
+  },
+  {
+   "w": "Islet",
+   "pron": "ī-lit",
+   "pos": "n.",
+   "def": "Small island",
+   "ur": "چھوٹا جزیرہ - ٹاپو - الگ تھلگ مقام -",
+   "ex": []
+  },
+  {
+   "w": "Isn't",
+   "pron": "is-nt",
+   "pos": "v.",
+   "def": "Be",
+   "ur": "(بول چال) نہیں ہے - دیکھو Be -",
+   "ex": []
+  },
+  {
+   "w": "Isolate",
+   "pron": "ī-so-lāt",
+   "pos": "v.t.",
+   "def": "Place apart or alone",
+   "ur": "علیحدہ کرنا - الگ رکھنا - جدا کرنا - الگ کرنا - ایک کو دوسرے سے دور کرنا - کسی کو سب سے دور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Isolation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "الگ یا جدا کر دینا - تنہائی - علیحدگی -",
+   "ex": []
+  },
+  {
+   "w": "Israel",
+   "pron": "iz-ra-il",
+   "pos": "n.",
+   "def": "The Jewish people",
+   "ur": "بنی اسرائیل - یہود -",
+   "ex": []
+  },
+  {
+   "w": "Israelite",
+   "pron": "iz-ra-i-lit",
+   "pos": "n.",
+   "def": "Inhabitant of the state of Israel",
+   "ur": "اسرائیلی - یہودی -",
+   "ex": []
+  },
+  {
+   "w": "Issue",
+   "pron": "ish(y)oo",
+   "pos": "n.",
+   "def": "Outlet, outgoing",
+   "ur": "نکاس - بہاؤ - گزر - برآمد - اجرا - نفاذ - صدور - آخر - انجام - نتیجہ - اوزار - نشتر - دریا کا دہانہ - اولاد - بچے - متنازعہ فیہ مسئلہ - جاریہ سکہ یا زر کاغذی -",
+   "ex": []
+  },
+  {
+   "w": "At issue",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اصل معاملہ جس پر اختلاف ہو -",
+   "ex": []
+  },
+  {
+   "w": "Join issues",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مخالف کے نقطۂ نظر کو تسلیم کر لینا - اس متنازعہ کی تنقیح کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Issueless",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "لا ولد - بے اولاد - بے فائدہ - بے نتیجہ -",
+   "ex": []
+  },
+  {
+   "w": "Issue",
+   "pron": "ish(y)oo",
+   "pos": "v.i. & t.",
+   "def": "Emerge from a condition",
+   "ur": "نکلنا - جاری ہونا - ایک حال سے باہر آنا - پھوٹنا - نتیجہ ہونا - انجام ہونا - جاری کرنا - اجرا کرنا - شائع کرنا - سپاہیوں کو وردی تقسیم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Issuance",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نوٹ یا سکے کا اجرا - اشاعت -",
+   "ex": []
+  },
+  {
+   "w": "Isthmus",
+   "pron": "is(th)məs",
+   "pos": "n.",
+   "def": "Narrow part of land connecting two large ones",
+   "ur": "خاکنائے - خشکی کا وہ تنگ حصہ جو دو بڑے حصوں کو ملائے -",
+   "ex": []
+  },
+  {
+   "w": "Italian",
+   "pron": "i-tal-yən",
+   "pos": "adj. & n.",
+   "def": "Of Italy",
+   "ur": "اٹلی کا - اٹلی کا باشندہ - اٹلی کی زبان - استر کا ساٹھن کپڑا -",
+   "ex": []
+  },
+  {
+   "w": "Italic",
+   "pron": "i-tal-ik",
+   "pos": "adj. & n.",
+   "def": "Of ancient Italy",
+   "ur": "قدیم اٹلی کا - ترچھا رومن چھاپا - ترچھے حروف کی عبارت جو بطور تاکید لکھی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Italicize",
+   "pron": "i-tal-i-sīz",
+   "pos": "v.t.",
+   "def": "Print words in italics",
+   "ur": "ترچھے تاکیدی حروف میں لکھنا - اٹلی کے چھاپے میں چھاپنا -",
+   "ex": []
+  },
+  {
+   "w": "Itch",
+   "pron": "ich",
+   "pos": "n. & v.t.",
+   "def": "Feel irritation in skin",
+   "ur": "کھجلی - خارش - کھاج - سخت خواہش - چسکا - چاٹ - بواسیر - کھجلی ہونا - سخت خواہش ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Itchy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "کھاج بھرا - خارشی - کھجلی کا -",
+   "ex": []
+  },
+  {
+   "w": "Item",
+   "pron": "ī-təm",
+   "pos": "n. & adv.",
+   "def": "Article, unit",
+   "ur": "رقم - مد - حساب کی مد - اخبار میں درج کرنے کی خبر - نیز - اس طرح - ایضاً -",
+   "ex": []
+  },
+  {
+   "w": "Iterate",
+   "pron": "i-tə-rāt",
+   "pos": "v.t.",
+   "def": "Repeat",
+   "ur": "دہرانا - تکرار کرنا - اعادہ کرنا - مکرر کہنا - بار بار کہنا -",
+   "ex": []
+  },
+  {
+   "w": "Iteration",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تکرار - اعادہ -",
+   "ex": []
+  },
+  {
+   "w": "Iterative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مکرر - بار بار کہا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Itinerant",
+   "pron": "i-tin-ər-ənt",
+   "pos": "adj.",
+   "def": "Travelling from place to place",
+   "ur": "چلتا پھرتا ہوا - خانہ بدوش - سفری - دورہ کرنے والا - دورہ کر کے کام کرنے والے - (اسپتال وغیرہ) -",
+   "ex": []
+  },
+  {
+   "w": "Itineracy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "گردش - گشت - خانہ بدوشی -",
+   "ex": []
+  },
+  {
+   "w": "Itinerary",
+   "pron": "i-tin-ər-əri",
+   "pos": "n. & adj.",
+   "def": "Record of travel, route",
+   "ur": "سفر کی تفصیل - سفر کا راستہ - مقام، قیام وغیرہ - سفر کے متعلق - رستے کا -",
+   "ex": []
+  },
+  {
+   "w": "Itinerate",
+   "pron": "i-tin-ər-āt",
+   "pos": "v.i.",
+   "def": "Travel from place to place",
+   "ur": "سفر کرنا - دورہ کرنا - گشت کرنا - سیاحی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Itineration",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سیر و سیاحت - سفر - دورہ -",
+   "ex": []
+  },
+  {
+   "w": "Its",
+   "pron": "its",
+   "pos": "p. & adj.",
+   "def": "Replaces his",
+   "ur": "اس کا -",
+   "ex": []
+  },
+  {
+   "w": "Itself",
+   "pron": "it-self",
+   "pos": "pron.",
+   "def": "Emphatic and reflexive form",
+   "ur": "خود - فی نفسہٖ - آپ ہی -",
+   "ex": []
+  },
+  {
+   "w": "By itself",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دوسری باتوں سے الگ - تنہا -",
+   "ex": []
+  },
+  {
+   "w": "In itself",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بذاتہٖ بنفسہٖ - بجائے خود -",
+   "ex": []
+  },
+  {
+   "w": "Ivory",
+   "pron": "ī-vəri",
+   "pos": "n. & adj.",
+   "def": "Tusk of elephant",
+   "ur": "ہاتھی دانت - عاج - ہاتھی دانت کا - ہاتھی دانت کا رنگ والا - مثل عاج (بول چال) دانت -",
+   "ex": []
+  },
+  {
+   "w": "Ivy",
+   "pron": "ī-vi",
+   "pos": "n.",
+   "def": "Climbing evergreen",
+   "ur": "عشق پیچاں - بیل -",
+   "ex": []
+  },
+  {
+   "w": "Ivied",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جس پر عشق پیچاں کی بیل چڑھی ہو -",
+   "ex": []
+  },
+  {
+   "w": "Izard",
+   "pron": "iz-ərd",
+   "pos": "n.",
+   "def": "Capriform antelope of Pyrenees",
+   "ur": "کوہ پیرینیز کا بارہ سنگھا -",
+   "ex": []
+  },
+  {
+   "w": "J",
+   "pron": "jā",
+   "pos": "n.",
+   "def": "Tenth letter of the English alphabet",
+   "ur": "انگریزی حروف تہجی کا دسواں حرف -",
+   "ex": []
+  },
+  {
+   "w": "Jab",
+   "pron": "jab",
+   "pos": "v.t. & n.",
+   "def": "Stab",
+   "ur": "بھونک دینا - نوکدار آلے سے زخمی کرنا - سنگین کو دشمن کے جسم سے نکالے بغیر پھر مارنا - گھاؤ - گھونسہ - مکہ -",
+   "ex": []
+  },
+  {
+   "w": "Jabber",
+   "pron": "jab-ər",
+   "pos": "v.i., t. & n.",
+   "def": "Speak volubly",
+   "ur": "بیہودہ بکنا - بک بک کرنا - مہمل بکنا - بڑ بڑانا - بڑ بانکنا - بے معنی باتیں کرنا - بکواس - بک بک - مہمل گفتگو -",
+   "ex": []
+  },
+  {
+   "w": "Jabiru",
+   "pron": "jab-i-rōō",
+   "pos": "n.",
+   "def": "Tropical American bird of stork family",
+   "ur": "امریکہ کا ایک آبی پرند جو لق لق کی قسم کا ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Jacinth",
+   "pron": "jas-inth",
+   "pos": "n.",
+   "def": "Reddish-orange gem",
+   "ur": "سرخی مائل نارنجی رنگ کا ایک قیمتی پتھر -",
+   "ex": []
+  },
+  {
+   "w": "Jack",
+   "pron": "jak",
+   "pos": "n.",
+   "def": "Familiar form of name",
+   "ur": "معمولی انگریزی نام - نتھو - خیرو - معمولی آدمی - تاش کا غلام - بھاری بوجھ اٹھانے کی کل - گاڑی کے پہیوں کو اونچا کرنے کی کل - کپا - فی - علم - نشان - برچھی - مختلف مشینوں کے پرزے - کنٹھل -",
+   "ex": []
+  },
+  {
+   "w": "Before you could say Jack Robinson",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دم بھر میں - چشم زدن میں -",
+   "ex": []
+  },
+  {
+   "w": "Jack ass",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "گدھا - بے وقوف - احمق -",
+   "ex": []
+  },
+  {
+   "w": "Jack in office",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چھوٹے سے عہدے پر غرور کرنے والا - اہلکار -",
+   "ex": []
+  },
+  {
+   "w": "Jack of all trades",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہر فن مولا -",
+   "ex": []
+  },
+  {
+   "w": "Jack",
+   "pron": "jak",
+   "pos": "v.t.",
+   "def": "Hoist with jack",
+   "ur": "گاڑی کے پہیے کو جیک سے اٹھانا - دست بردار ہونا - کوشش ترک کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Jack",
+   "pron": "jak",
+   "pos": "n.",
+   "def": "Ship's flag",
+   "ur": "جہاز کا ملکی جھنڈا - چھوٹا جھنڈا جو ستول پر نصب ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Jackal",
+   "pron": "jak-awl",
+   "pos": "n. & v.t.",
+   "def": "Animal of dog kind",
+   "ur": "گیدڑ - شغال - سیار - جمبو - گرگا بننا - گیدڑ بننا -",
+   "ex": []
+  },
+  {
+   "w": "Jackanapes",
+   "pron": "jak-ə-naps",
+   "pos": "n.",
+   "def": "Monkey, coxcomb",
+   "ur": "ملھو - بندر - مسخرا - بانکا - چھیلا - بننے ٹھننے والا - گستاخ - شریر آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Jacket",
+   "pron": "jak-it",
+   "pos": "n.",
+   "def": "Sleeved outer garment for men or women",
+   "ur": "چھوٹا کوٹ - جاکٹ - آستین دار صدری - خفتان - کسی چیز کا غلاف - جانوروں کی کھالیں - پوستین -",
+   "ex": []
+  },
+  {
+   "w": "Potatoes boiled in their jackets",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چھلکے سمیت ابلے ہوئے آلو -",
+   "ex": []
+  },
+  {
+   "w": "Jacob",
+   "pron": "jak-əb",
+   "pos": "n.",
+   "def": "Father head of Israelites",
+   "ur": "حضرت یعقوب علیہ السلام -",
+   "ex": []
+  },
+  {
+   "w": "Jacob's ladder",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ایک پودا جس کی پتیاں سیڑھی کی طرح ہوتی ہیں - لکڑی کے ڈنڈوں کی رسی کی سیڑھی -",
+   "ex": []
+  },
+  {
+   "w": "Jacobin",
+   "pron": "jak-o-bin",
+   "pos": "n.",
+   "def": "Dominican friar, a kind of pigeon",
+   "ur": "عیسائیوں کے ایک فرقے کا راہب - ایک کبوتر جس کی گردن پر الٹے پر ہوتے ہیں - شدید قسم کا جمہوریت پسند - مفسد - حکومت کا مخالف -",
+   "ex": []
+  },
+  {
+   "w": "Jacobite",
+   "pron": "jak-o-bīt",
+   "pos": "n.",
+   "def": "Adherent of James II after his abdication",
+   "ur": "انگلستان کے بادشاہ جیمس ثانی کا حامی -",
+   "ex": []
+  },
+  {
+   "w": "Jacobus",
+   "pron": "jə-ko-bas",
+   "pos": "n.",
+   "def": "English gold coin of the reign of James I",
+   "ur": "جیمس اول بادشاہ انگلستان کے عہد کا طلائی سکہ -",
+   "ex": []
+  },
+  {
+   "w": "Jactitation",
+   "pron": "jak-ti-ta-shən",
+   "pos": "n.",
+   "def": "Restless tossing of body in illness",
+   "ur": "بے چینی - ہاتھ پیر پٹکنا - علالت کی بے چینی - اعضا شکنی - زوجیت کا جھوٹا ادعا -",
+   "ex": []
+  },
+  {
+   "w": "Jade",
+   "pron": "jād",
+   "pos": "n. & v.t.",
+   "def": "Hard green and blue stone, worn-out horse",
+   "ur": "تھکا ہوا گھوڑا - مریل ناکارہ گھوڑا (مزاحاً) - نیک بخت عورت - تھکا دینا - ایک قسم کا سبز، نیلا قیمتی پتھر - نیلم -",
+   "ex": []
+  },
+  {
+   "w": "Jadish",
+   "pron": "jād-ish",
+   "pos": "adj.",
+   "def": "Ill bred",
+   "ur": "برا - بد - سرکش - شریر - نخرے باز عورت -",
+   "ex": []
+  },
+  {
+   "w": "Jag",
+   "pron": "jag",
+   "pos": "n.",
+   "def": "Sharp projection",
+   "ur": "کڑاڑ - چٹان کی تیز نوک - نوکدار پہاڑی -",
+   "ex": []
+  },
+  {
+   "w": "Jag",
+   "pron": "jag",
+   "pos": "v.t.",
+   "def": "Cut in an uneven manner",
+   "ur": "کسی چیز کو بری طرح کاٹنا - اس طرح کاٹنا کہ اس میں کھڑنچے پڑ جائیں - دندانے دار یا ناہموار بنا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Jah",
+   "pron": "jā",
+   "pos": "n.",
+   "def": "Jehovah, name of God in Torah",
+   "ur": "توریت میں خدا کا ایک نام -",
+   "ex": []
+  },
+  {
+   "w": "Jail",
+   "pron": "jāl",
+   "pos": "n.",
+   "def": "Building for keeping prisoners",
+   "ur": "قید خانہ - جیل خانہ - زندان - حبس - اندھا کنواں -",
+   "ex": []
+  },
+  {
+   "w": "Jain",
+   "pron": "jān",
+   "pos": "n.",
+   "def": "Follower of Jainism",
+   "ur": "جین مت کا پیرو - جین - مہاویر جی کا پیرو -",
+   "ex": []
+  },
+  {
+   "w": "Jalap",
+   "pron": "jal-əp",
+   "pos": "n.",
+   "def": "Purgative drug",
+   "ur": "گل عباسی کی جڑ جو مسہل کا کام دیتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Jam",
+   "pron": "jam",
+   "pos": "v.t., i. & n.",
+   "def": "Squeeze between two surfaces",
+   "ur": "دو چیزوں کے درمیان رکھ کر دبانا - کسی پرزے کا اس طرح جم جانا یا بگڑ جانا کہ وہ حرکت نہ کر سکے - چند چیزوں کو کچل کر ایک کر دینا - (مجمع کا) راستہ روک لینا - کسی چیز میں میخ کی طرح گڑ جانا - لاسلکی نشریہ کو اس طرح خراب کرنا کہ وہ سنائی نہ دے -",
+   "ex": []
+  },
+  {
+   "w": "Jam",
+   "pron": "jam",
+   "pos": "n.",
+   "def": "Conserve of fruit",
+   "ur": "مربہ مرب - جام - شکر میں پکایا ہوا پھل - مزے کی چیز - لطف کا تماشہ -",
+   "ex": []
+  },
+  {
+   "w": "Jamb",
+   "pron": "jam",
+   "pos": "n.",
+   "def": "Side post of doorway",
+   "ur": "دروازے کا چوکھٹا - پاکیا - پٹ -",
+   "ex": []
+  },
+  {
+   "w": "Jamboree",
+   "pron": "jam-bo-ri",
+   "pos": "n.",
+   "def": "Celebration, rally of boy scouts",
+   "ur": "جشن جلسہ - کشافوں کا اجتماع -",
+   "ex": []
+  },
+  {
+   "w": "Jane",
+   "pron": "jan",
+   "pos": "n.",
+   "def": "A kind of coarse cloth",
+   "ur": "جنیوا کا سکہ - ایک موٹا کپڑا - جن -",
+   "ex": []
+  },
+  {
+   "w": "Jangle",
+   "pron": "jang-gl",
+   "pos": "v.t.",
+   "def": "Make harsh noise",
+   "ur": "بے تال اور سر بجانا - بے سری آواز نکالنا - جھنجھنانا - جھنکارنا - جھگڑا کرنا - تکرار کرنا - جنگ زرگری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Janitor",
+   "pron": "jan-e-tər",
+   "pos": "n.",
+   "def": "Doorkeeper",
+   "ur": "دربان - پہریدار - چوکیدار -",
+   "ex": []
+  },
+  {
+   "w": "Janizary-nissary",
+   "pron": "jan-e-zəri",
+   "pos": "n.",
+   "def": "Turkish Sultan's guard",
+   "ur": "جانثار فوج کا سپاہی - ترکی کے سلطان کے محافظ دستے کا سپاہی - آلۂ استبداد - بادشاہ کے ایما پر ظلم کرنے کا خاص ذریعہ -",
+   "ex": []
+  },
+  {
+   "w": "Jansenist",
+   "pron": "jan-sən-ist",
+   "pos": "n.",
+   "def": "Doctrine of inability for good of human will",
+   "ur": "کرنیلس جینس کا پیرو جس کا عقیدہ تھا کہ انسان میں بالطبع نیکی کی صلاحیت نہیں ہے -",
+   "ex": []
+  },
+  {
+   "w": "January",
+   "pron": "jan-u-ə-ri",
+   "pos": "n.",
+   "def": "First month of year",
+   "ur": "سال کا پہلا مہینہ - جنوری -",
+   "ex": []
+  },
+  {
+   "w": "Janus",
+   "pron": "jā-nəs",
+   "pos": "n.",
+   "def": "Ancient Italian god of double face, guardian of doors",
+   "ur": "دومونہا اطالوی دیوتا - دروازوں کا محافظ -",
+   "ex": []
+  },
+  {
+   "w": "Jap",
+   "pron": "jap",
+   "pos": "adj. & n.",
+   "def": "(Col) of Japan, Japanese",
+   "ur": "(بول چال) جاپانی - جاپان کا -",
+   "ex": []
+  },
+  {
+   "w": "Japanese",
+   "pron": "",
+   "pos": "n. & adj.",
+   "def": "",
+   "ur": "جاپان کا باشندہ - جاپان کی زبان - جاپانی -",
+   "ex": []
+  },
+  {
+   "w": "Japan",
+   "pron": "jə-pan",
+   "pos": "n.",
+   "def": "Hard varnish, island group on east of Asia",
+   "ur": "جاپان (جزائر کا مجموعہ) ایک روغن جو اول اول جاپان سے آیا - سیاہ پالش - جاپانی طرز آرائش یا جاپانی طرز کا کام -",
+   "ex": []
+  },
+  {
+   "w": "Japan",
+   "pron": "jə-pan",
+   "pos": "v.t.",
+   "def": "Make black and glossy as with japan",
+   "ur": "جاپان روغن پھیرنا - جاپان سے چمکانا - سیاہ چمک دار جاپان وارنش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Jape",
+   "pron": "jap",
+   "pos": "v.t. & n.",
+   "def": "Jest",
+   "ur": "مذاق - دل لگی - مذاق کرنا - دل لگی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Japonic",
+   "pron": "je-pon-ik",
+   "pos": "adj.",
+   "def": "Japanese",
+   "ur": "جاپانی -",
+   "ex": []
+  },
+  {
+   "w": "Japonica",
+   "pron": "je-pon-ik-a",
+   "pos": "n.",
+   "def": "Kinds of Japanese plants",
+   "ur": "مختلف قسم کے خوبصورت جاپانی پودے -",
+   "ex": []
+  },
+  {
+   "w": "Jar",
+   "pron": "jar",
+   "pos": "n.",
+   "def": "Sound, vibration",
+   "ur": "جھنکار - کرخت آواز - آواز کا ارتعاش - بے آہنگی - جھگڑا - نزاع - تکرار -",
+   "ex": []
+  },
+  {
+   "w": "Jar",
+   "pron": "jar",
+   "pos": "v.i. & t.",
+   "def": "Strike with grating sound",
+   "ur": "کھڑکھڑانا - کرخت آواز نکالنا - کانوں کو ناگوار ہونا - تکرار کرنا - ٹکرا کر گونجنا - جھر جھری پیدا کرنا - اعصاب میں ارتعاش پیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Jarringly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "کھڑکھڑاہٹ سے - کرخت آواز سے - ناگوارى سے -",
+   "ex": []
+  },
+  {
+   "w": "Jar",
+   "pron": "jar",
+   "pos": "n.",
+   "def": "Stone and earthen ware",
+   "ur": "چینی یا پتھر کے برتن - گھڑا - مٹکا - برنی - مرتبان - صراحی -",
+   "ex": []
+  },
+  {
+   "w": "Jar, on the, a, jar",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "(بول چال) نیم وا دروازہ -",
+   "ex": []
+  },
+  {
+   "w": "Jardinier",
+   "pron": "zhar-di-nyer",
+   "pos": "n.",
+   "def": "Ornamental pot for displaying flowers in rooms",
+   "ur": "کمروں کے اندر پھول رکھنے کے نقشی کونڈے - گملے یا گلدان -",
+   "ex": []
+  },
+  {
+   "w": "Jargon",
+   "pron": "jar-gən",
+   "pos": "n.",
+   "def": "Unintelligible words",
+   "ur": "بولی جو سمجھ میں نہ آئے - طرز کلام جس کو کوئی نہ سمجھ سکے - بے ضرورت لفاظی - چڑیوں کی چہچہاہٹ -",
+   "ex": []
+  },
+  {
+   "w": "Jargon",
+   "pron": "jar-gən",
+   "pos": "n.",
+   "def": "Smoky variety of zircon found in Ceylon",
+   "ur": "لنکا کا ایک شفاف دخانی رنگ کا پتھر - زرقان -",
+   "ex": []
+  },
+  {
+   "w": "Jarl",
+   "pron": "yarl",
+   "pos": "n.",
+   "def": "Old Norse or Danish chief",
+   "ur": "ناروے یا ڈنمارک کا سردار -",
+   "ex": []
+  },
+  {
+   "w": "Jarvey",
+   "pron": "jar-vi",
+   "pos": "n.",
+   "def": "Hackney-coachman",
+   "ur": "کرایہ کی گاڑی کا کوچوان - (آئرلینڈ) موٹر ڈرائیور -",
+   "ex": []
+  },
+  {
+   "w": "Jasmin(e)",
+   "pron": "jas-min",
+   "pos": "n.",
+   "def": "Kind of shrubs with white or yellow flowers",
+   "ur": "چنبیلی - یاسمین - جوہی - سوف جوہی -",
+   "ex": []
+  },
+  {
+   "w": "Jasper",
+   "pron": "jas-pər",
+   "pos": "n.",
+   "def": "Opaque variety of quartz",
+   "ur": "زبرجد - سنگ یشب - سرخ اور بادامی رنگ کا پتھر جو دواؤں میں کام آتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Jaundice",
+   "pron": "jawn-dis",
+   "pos": "n. & v.t.",
+   "def": "Morbid state caused by obstruction of bile",
+   "ur": "یرقان - کنول باؤ - کمل بائی - نقص بصارت - یرقان کا اثر پیدا کرنا - کسی شخص کی طبیعت میں رشک و حسد پیدا کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Jaundiced",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "یرقانی - رشک و حسد میں مبتلا -",
+   "ex": []
+  },
+  {
+   "w": "Jaunt",
+   "pron": "jawnt",
+   "pos": "v.i. & n.",
+   "def": "Take excursion",
+   "ur": "سیر کرنا - تفریحی سفر کرنا - مٹر گشت - چھوٹا یا بڑا تفریحی سفر -",
+   "ex": []
+  },
+  {
+   "w": "Jaunty",
+   "pron": "jawnti",
+   "pos": "adj. & n.",
+   "def": "Airy self-satisfaction",
+   "ur": "زندہ دل - ہنس مکھ - جہازی پولیس کا افسر -",
+   "ex": []
+  },
+  {
+   "w": "Jauntily",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "البیلے پن سے - زندہ دلی سے -",
+   "ex": []
+  },
+  {
+   "w": "Jauntiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خوش ادائی - بانکپن - زندہ دلی -",
+   "ex": []
+  },
+  {
+   "w": "Javan-ese",
+   "pron": "ja-van",
+   "pos": "adj. & n.",
+   "def": "Of Java",
+   "ur": "جزیرہ جاوا کا - جاوا کی زبان یا جاوا کا باشندہ -",
+   "ex": []
+  },
+  {
+   "w": "Javelin",
+   "pron": "jav(ə)lin",
+   "pos": "n.",
+   "def": "Light spear, dart",
+   "ur": "برچھی - نیزہ - بان -",
+   "ex": []
+  },
+  {
+   "w": "Jaw",
+   "pron": "jaw",
+   "pos": "n., v.i. & t.",
+   "def": "Framework of mouth",
+   "ur": "جبڑا - کلہ - جبڑے کے دانت - شکنجہ - لمبی چوڑی تقریر کرنا - خبر لینا - گالی دینا -",
+   "ex": []
+  },
+  {
+   "w": "Jay",
+   "pron": "ja",
+   "pos": "n.",
+   "def": "Noisy European bird of brilliant plumage",
+   "ur": "یورپ کا ایک خوبصورت پرند جو بہت چیختا ہے - نیل کنٹھ - دماغ چٹ - باتونی - سادہ لوح - احمق -",
+   "ex": []
+  },
+  {
+   "w": "Jazz",
+   "pron": "jaz",
+   "pos": "n., adj. & v.i.",
+   "def": "Music and dance of U.S. negro origin",
+   "ur": "امریکہ کے حبشیوں کی طرز کا ناچ اور گانا - شور و غل - بھڑک دار - جاز بجانا یا ناچنا -",
+   "ex": []
+  },
+  {
+   "w": "Jealous",
+   "pron": "jel-əs",
+   "pos": "adj.",
+   "def": "Envious",
+   "ur": "بدگمان - حاسد - شکی - پر رشک - حقوق کی غیر معمولی طور پر حفاظت کرنے والا - کسی کو اچھی حالت میں دیکھ کر جلنے والا - اپنے عقیدہ پر سختی سے قائم رہنے والا - غیور - چوکس -",
+   "ex": []
+  },
+  {
+   "w": "Jealousy",
+   "pron": "jel-əsī",
+   "pos": "n.",
+   "def": "State of being jealous",
+   "ur": "رشک - حسد - رقابت - بدگمانی - مسابقت - غیرت - حمیت - غیرت مندی -",
+   "ex": []
+  },
+  {
+   "w": "Jean",
+   "pron": "jān",
+   "pos": "n.",
+   "def": "Twilled cotton cloth",
+   "ur": "زین - ایک قسم کا موٹا کپڑا -",
+   "ex": []
+  },
+  {
+   "w": "Jeer",
+   "pron": "jēr",
+   "pos": "v.i., t. & n.",
+   "def": "Deride",
+   "ur": "طعن و تشنیع - لعن طعن - طنز - چوٹ کرنا - طنز کرنا - ہنسی اڑانا - کشتی کے پردوں کو اونچا کرنے اور گرانے کا انکڑا -",
+   "ex": []
+  },
+  {
+   "w": "Jehad",
+   "pron": "je-had",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Jihad -",
+   "ex": []
+  },
+  {
+   "w": "Jehovah",
+   "pron": "ji-ho-va",
+   "pos": "n.",
+   "def": "Principal name of God",
+   "ur": "یاہو - یا اللہ - اللہ تعالیٰ -",
+   "ex": []
+  },
+  {
+   "w": "Jehu",
+   "pron": "je-hu",
+   "pos": "n.",
+   "def": "Furious driver",
+   "ur": "(مزاح) گاڑیبان - سرپٹ دوڑانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Jejune",
+   "pron": "ji-joon",
+   "pos": "adj.",
+   "def": "Barren, meagre",
+   "ur": "بھوکا - مریل - روکھا سوکھا - بے مزا - ناقابل زراعت - بنجر (زمین) -",
+   "ex": []
+  },
+  {
+   "w": "Jejuneness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے قدر ہونا - حقیر ہونا - بنجر پن -",
+   "ex": []
+  },
+  {
+   "w": "Jekyll and Hyde",
+   "pron": "je-kil, hid",
+   "pos": "n.",
+   "def": "Man of two personalities",
+   "ur": "دو طبیعتوں والا - دو مزاجا - دو شخصیتوں والا - دوہری شخصیت والا - دو رنگی -",
+   "ex": []
+  },
+  {
+   "w": "Jelly",
+   "pron": "jel-i",
+   "pos": "n.",
+   "def": "Soft, stiff transparent food",
+   "ur": "لعاب - لعاب دار چیز - جمی ہوئی چمک دار اور نرم مٹھائی - مربع نما مٹھائی - جیلی - رب -",
+   "ex": []
+  },
+  {
+   "w": "Jemmy",
+   "pron": "jem-i",
+   "pos": "n.",
+   "def": "Burglars' crow bar",
+   "ur": "آلہ نقب زنی - سالم پکی ہوئی بکرے کی سری -",
+   "ex": []
+  },
+  {
+   "w": "Jennet",
+   "pron": "jin-it",
+   "pos": "n.",
+   "def": "Small Spanish horse",
+   "ur": "اسپین کا ٹٹو -",
+   "ex": []
+  },
+  {
+   "w": "Jenny",
+   "pron": "jen-i",
+   "pos": "n.",
+   "def": "Locomotive crane",
+   "ur": "بننے کی مشین - متحرک آلہ - بلیرڈ کی ایک ضرب -",
+   "ex": []
+  },
+  {
+   "w": "Jeopardize",
+   "pron": "jep-ər-diz",
+   "pos": "v.t.",
+   "def": "Endanger",
+   "ur": "خطرے میں ڈالنا - جوکھوں میں ڈالنا - نقصان پہنچانا -",
+   "ex": []
+  },
+  {
+   "w": "Jeopardy",
+   "pron": "jep-ər-di",
+   "pos": "n.",
+   "def": "Danger",
+   "ur": "خطرہ - اندیشہ - جوکھوں - خوف - ہراس -",
+   "ex": []
+  },
+  {
+   "w": "Jeremiad",
+   "pron": "jer-i-mi-ad",
+   "pos": "n.",
+   "def": "Lamentation",
+   "ur": "فریاد - آہ و بکا - نوحہ - گریہ و زاری -",
+   "ex": []
+  },
+  {
+   "w": "Jericho",
+   "pron": "jer-i-ko",
+   "pos": "n.",
+   "def": "Town in Palestine",
+   "ur": "فلسطین کا ایک شہر -",
+   "ex": []
+  },
+  {
+   "w": "Go to Jericho",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "شیطان کے حوالے - جہنم میں جاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Jerk",
+   "pron": "jə-rk",
+   "pos": "n.",
+   "def": "Sharp sudden pull",
+   "ur": "جھٹکا - دھچکا - دھکا - ہچکولا - ناگہانی حرکت - تشنج -",
+   "ex": []
+  },
+  {
+   "w": "Jerky",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جھٹکا دینے والا - دھچکا لگنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Jerk",
+   "pron": "jə-rk",
+   "pos": "v.t. & i.",
+   "def": "Pull, thrust",
+   "ur": "جھٹکا دینا - دھچکا دینا - جھٹکے کے ساتھ کھینچنا - اچانک دھکیل دینا یا پھینک دینا -",
+   "ex": []
+  },
+  {
+   "w": "Jerk",
+   "pron": "jə-rk",
+   "pos": "v.t.",
+   "def": "Cure beef",
+   "ur": "گوشت کے لمبے ٹکڑوں کو نمک لگا کر سکھا لینا -",
+   "ex": []
+  },
+  {
+   "w": "Jeroboam",
+   "pron": "jer-ō-bo-əm",
+   "pos": "n.",
+   "def": "Wine bottle",
+   "ur": "شراب کا قرابہ - شراب کی بہت بڑی بوتل -",
+   "ex": []
+  },
+  {
+   "w": "Jerry",
+   "pron": "jer-i",
+   "pos": "n.",
+   "def": "German soldier",
+   "ur": "جرمن سپاہی - (بول چال) پیشاب کا برتن -",
+   "ex": []
+  },
+  {
+   "w": "Jerry builder",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ناقص مسالے سے بے ڈھنگی عمارت بنانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Jersey",
+   "pron": "jər-zi",
+   "pos": "n.",
+   "def": "Close-fitting woollen tunic",
+   "ur": "جرسی - تنگ بنیان جو کھلاڑی کھیل میں پہنتے ہیں - تنگ صدری جو قمیض کے نیچے پہنی جائے -",
+   "ex": []
+  },
+  {
+   "w": "Jerusalem",
+   "pron": "jer-oos-ə-ləm",
+   "pos": "n.",
+   "def": "City in Israel",
+   "ur": "بیت المقدس - بیت المقدس کا خنجر - ایک قسم کی سورج مکھی -",
+   "ex": []
+  },
+  {
+   "w": "Jess",
+   "pron": "jes",
+   "pos": "n.",
+   "def": "Strap of leather round legs of hawk",
+   "ur": "باز کے پیروں میں باندھنے کا چمڑے کا تسمہ -",
+   "ex": []
+  },
+  {
+   "w": "Jessamine",
+   "pron": "jas-min",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Jasmine -",
+   "ex": []
+  },
+  {
+   "w": "Jest",
+   "pron": "jest",
+   "pos": "n.",
+   "def": "Joke, fun",
+   "ur": "ہنسی مذاق - ٹھٹھا - دل لگی - مذاق کا فقرہ - لطیفہ - مطائبہ - نشانہ - تضحیک - نقل محفل -",
+   "ex": []
+  },
+  {
+   "w": "Jest",
+   "pron": "jest",
+   "pos": "v.i.",
+   "def": "Joke, jeer",
+   "ur": "مذاق کرنا - دل لگی کرنا - فقرہ کسنا - طعن کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Jester",
+   "pron": "jest-ər",
+   "pos": "n.",
+   "def": "One who jests",
+   "ur": "مسخرا - ظریف - ہزل گو - خوش طبع -",
+   "ex": []
+  },
+  {
+   "w": "Jesuit",
+   "pron": "jez-u-it",
+   "pos": "n.",
+   "def": "Member of the society of Jesus",
+   "ur": "ایک عیسائی فرقہ کا رکن - ریا کار شخص - سخن ساز انسان -",
+   "ex": []
+  },
+  {
+   "w": "Jesus Christ",
+   "pron": "je-zes-krist",
+   "pos": "n.",
+   "def": "Apostle of God",
+   "ur": "حضرت عیسیٰ علیہ السلام - یسوع مسیح -",
+   "ex": []
+  },
+  {
+   "w": "Jet",
+   "pron": "jet",
+   "pos": "n. & adj.",
+   "def": "Hard black lignite",
+   "ur": "سنگ موسیٰ - ایک سیاہ چمک دار پتھر - نل - فوارہ - ٹونٹی - سنگ موسیٰ کے رنگ کا -",
+   "ex": []
+  },
+  {
+   "w": "Jet",
+   "pron": "jet",
+   "pos": "n.",
+   "def": "Stream of water",
+   "ur": "پانی کی تیز دھار - نوکدار نلی - فوارہ -",
+   "ex": []
+  },
+  {
+   "w": "Jetsam",
+   "pron": "jet-səm",
+   "pos": "n.",
+   "def": "Goods thrown overboard from ship to lighten it",
+   "ur": "وہ چیزیں جو جہاز کو ہلکا کرنے کے لیے پھینک دی جائیں -",
+   "ex": []
+  },
+  {
+   "w": "Jettison",
+   "pron": "jet-i-sən",
+   "pos": "n. & v.t.",
+   "def": "Throwing of goods",
+   "ur": "جہاز کو ہلکا کرنے کے لیے سامان پھینکنا -",
+   "ex": []
+  },
+  {
+   "w": "Jetty",
+   "pron": "jet-i",
+   "pos": "adj.",
+   "def": "Jet black",
+   "ur": "سیاہ اور چمک دار -",
+   "ex": []
+  },
+  {
+   "w": "Jew",
+   "pron": "joo",
+   "pos": "n. & v.t.",
+   "def": "One of the Jewish people",
+   "ur": "یہودی - عبرانی - اسرائیلی - بنی اسرائیل کا قبیلہ - سود خور - معاملہ کا سخت - ٹھگنا - دھوکا دینا - دھوکا دے کر لوٹنا -",
+   "ex": []
+  },
+  {
+   "w": "Unbelieving Jew",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مشکل سے اعتبار کرنے والا - شکی آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Tell that to the Jews",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "یہ فقرہ کسی اور کو سناؤ -",
+   "ex": []
+  },
+  {
+   "w": "Jewel",
+   "pron": "joo-əl",
+   "pos": "n. & v.t.",
+   "def": "Ornament containing precious stones",
+   "ur": "لعل جواہر - قیمتی نگینے - ہیرا - جڑاؤ زیور - قابل قدر شخص - ہیرے جواہرات جڑنا - جواہرات سے آراستہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Jeweller",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سنار - جڑیا - جواہرات کا بیوپاری - جوہری -",
+   "ex": []
+  },
+  {
+   "w": "Jewellery",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جڑاؤ زیور - زیورات - جواہرات -",
+   "ex": []
+  },
+  {
+   "w": "Jewess",
+   "pron": "jōo-es",
+   "pos": "n.",
+   "def": "Jew woman",
+   "ur": "یہودن -",
+   "ex": []
+  },
+  {
+   "w": "Jewish",
+   "pron": "joo-ish",
+   "pos": "adj.",
+   "def": "Of a Jew",
+   "ur": "یہودی - عبرانی - یہودی نسل کا -",
+   "ex": []
+  },
+  {
+   "w": "Jewry",
+   "pron": "joo-ri",
+   "pos": "n.",
+   "def": "The Jews, Jew quarters in city",
+   "ur": "یہودیوں کا محلہ - یہودی ٹولہ - قوم یہود -",
+   "ex": []
+  },
+  {
+   "w": "Jezebel",
+   "pron": "jiz-i-bəl",
+   "pos": "n.",
+   "def": "Abandoned woman",
+   "ur": "وہ عورت جو چہرے پر غازہ ملتی ہو - بد چلن عورت - غازہ مل کر حسین بننے والی عورت -",
+   "ex": []
+  },
+  {
+   "w": "Jib",
+   "pron": "jib",
+   "pos": "n.",
+   "def": "Triangular stay-sail",
+   "ur": "جہاز میں سب سے آگے کا بادبان - بوجھ اٹھانے کی کل کا آگے کو نکلا ہوا حصہ -",
+   "ex": []
+  },
+  {
+   "w": "Out of his jib",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اس کی شکل و صورت - اس کی وضع قطع -",
+   "ex": []
+  },
+  {
+   "w": "Jib",
+   "pron": "jib",
+   "pos": "v.t. & i.",
+   "def": "Pull sail from one side to another",
+   "ur": "جہاز کی ایک طرف سے دوسری طرف بادبان کو لانا -",
+   "ex": []
+  },
+  {
+   "w": "Jib",
+   "pron": "jib",
+   "pos": "v.i.",
+   "def": "Stop to move forward",
+   "ur": "گھوڑے کا اڑ جانا - گھوڑے کا پیچھے کی طرف ہٹنا - کسی کام میں آگے بڑھنے سے انکار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Jibber",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اڑیل گھوڑا -",
+   "ex": []
+  },
+  {
+   "w": "Jib-door",
+   "pron": "jib-dor",
+   "pos": "n.",
+   "def": "Door flush with wall",
+   "ur": "چور دروازہ - وہ دروازہ جو دیوار سے پیوست ہو اور معلوم نہ ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Jibe",
+   "pron": "jib",
+   "pos": "v.i., t. & n.",
+   "def": "Jest",
+   "ur": "طعنہ زنی کرنا - آوازے کسنا - مذاق اڑانا - طعنہ - پھبتی -",
+   "ex": []
+  },
+  {
+   "w": "Jiff(y)",
+   "pron": "jif",
+   "pos": "n.",
+   "def": "Very short time",
+   "ur": "پل - لمحہ - دقیقہ - آن -",
+   "ex": []
+  },
+  {
+   "w": "In a jiff",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چٹکی بجاتے - چشم زدن میں -",
+   "ex": []
+  },
+  {
+   "w": "Jig",
+   "pron": "jig",
+   "pos": "n.",
+   "def": "Lively dance",
+   "ur": "مستانہ ناچ - ایسا ناچ جس میں رقاص توڑے لیتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Jig",
+   "pron": "jig",
+   "pos": "v.i. & t.",
+   "def": "Dance a jig",
+   "ur": "تیزی کے ساتھ اعضا کو حرکت دینا - والہانہ ناچ ناچنا - معدنی ذرات کو پانی میں نیارنا -",
+   "ex": []
+  },
+  {
+   "w": "Jig-saw puzzle",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "معمہ جس میں کٹے ہوئے ٹکڑوں کو جوڑنا پڑتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Jigger",
+   "pron": "jig-ər",
+   "pos": "n.",
+   "def": "Small sail, tackle",
+   "ur": "چھوٹی چرخی جو رسی سے پھرتی ہے - چھوٹی کشتی -",
+   "ex": []
+  },
+  {
+   "w": "Jiggle",
+   "pron": "jig-l",
+   "pos": "v.t.",
+   "def": "Rock or jerk lightly",
+   "ur": "ہلکے ہلکے جھٹکے دینا - ڈولنا -",
+   "ex": []
+  },
+  {
+   "w": "Jihad",
+   "pron": "ji-had",
+   "pos": "n.",
+   "def": "Religious war of Muslims against unbelievers",
+   "ur": "جہاد - کافروں کے خلاف جنگ - ہر جنگ جو مسلمان دینی اصولوں کے تحفظ کے لیے لڑتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Jill",
+   "pron": "jil",
+   "pos": "n.",
+   "def": "Woman",
+   "ur": "لڑکی - محبوبہ - عورت - لگائی - استری -",
+   "ex": []
+  },
+  {
+   "w": "Jilt",
+   "pron": "jilt",
+   "pos": "n. & v.t.",
+   "def": "Woman who casts off her lover for another",
+   "ur": "بے وفا عورت - ہرجائی - اقرار محبت کر کے پھر جانا -",
+   "ex": []
+  },
+  {
+   "w": "Jim-crow",
+   "pron": "jim-kro",
+   "pos": "n.",
+   "def": "Negro",
+   "ur": "(امریکہ) حبشی -",
+   "ex": []
+  },
+  {
+   "w": "Jimp",
+   "pron": "jimp",
+   "pos": "adj.",
+   "def": "Slender",
+   "ur": "صاف - ستھرا - خوش نما - پاکیزہ - خوش ادا - چھریرا -",
+   "ex": []
+  },
+  {
+   "w": "Jingle",
+   "pron": "jing-gl",
+   "pos": "n., v.t. & i.",
+   "def": "Noise like that of small bells",
+   "ur": "جھنکار - جھنجھناہٹ - یکساں آواز کے الفاظ - دو پہیوں کی ٹپ دار گاڑی - جھنکارنا - جھنجھنانا - جھن جھن کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Jingo",
+   "pron": "jing-go",
+   "pos": "int. & n.",
+   "def": "Blustering patriot",
+   "ur": "وطن کے لیے جنگ جوئی کا حامی - شیخی باز وطن پرست - اکڑ فوں - جنگ کا نعرہ لگانے والا - جنگ -",
+   "ex": []
+  },
+  {
+   "w": "Jingoism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جنگ جویانہ وطن پرستی - جنگ جوئی -",
+   "ex": []
+  },
+  {
+   "w": "Jinks",
+   "pron": "jinks",
+   "pos": "n.",
+   "def": "High jinks",
+   "ur": "ہڑبونگ - خر مستیاں - رنگ رلیاں -",
+   "ex": []
+  },
+  {
+   "w": "Jinnee",
+   "pron": "jin-e",
+   "pos": "n.",
+   "def": "Spirit lower than angels",
+   "ur": "آتشی مخلوق - جن -",
+   "ex": []
+  },
+  {
+   "w": "Jinrickshaw",
+   "pron": "jin-rik-shaw",
+   "pos": "n.",
+   "def": "Two-wheeled vehicle drawn by man",
+   "ur": "رکشا - دو پہیوں کی ہلکی گاڑی جسے آدمی کھینچتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Jiu-jitsu",
+   "pron": "joo-jit-soo",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Ju-jutsu -",
+   "ex": []
+  },
+  {
+   "w": "Job",
+   "pron": "job",
+   "pos": "n.",
+   "def": "Piece of work",
+   "ur": "چھوٹا کام - چلہر کام - مزدوری - کوئی ایسا معاملہ جس میں ذاتی منافع کو فرض پر ترجیح دی جائے - فرض منصبی -",
+   "ex": []
+  },
+  {
+   "w": "Bad job",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وہ کام جس میں محنت رائگاں جائے - سعی ناکام -",
+   "ex": []
+  },
+  {
+   "w": "Job work",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فوری اجرت کے کام - متفرق کام -",
+   "ex": []
+  },
+  {
+   "w": "Job",
+   "pron": "job",
+   "pos": "v.t., i. & n.",
+   "def": "Stab slightly",
+   "ur": "نوک دار چیز سے کچوکا دینا - کونچنا - گھونپنا - گھوڑے کی لگام کو جھٹکے دینا - کونچا -",
+   "ex": []
+  },
+  {
+   "w": "Jobbery",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دلالی - آڑھت -",
+   "ex": []
+  },
+  {
+   "w": "Jobber",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "متفرق کام کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Job",
+   "pron": "job",
+   "pos": "n.",
+   "def": "Name of a prophet",
+   "ur": "حضرت ایوب جو صبر و شکر کے لیے مشہور ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Job's comforter",
+   "pron": "job-s-kəm-fər-tər",
+   "pos": "n.",
+   "def": "One who harms in the garb of a friend",
+   "ur": "غم خواری کے پردے میں دشمنی کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Jobation",
+   "pron": "job-a-shən",
+   "pos": "n.",
+   "def": "A lengthy reprimand",
+   "ur": "تنبیہ - سرزنش - بڑی لعن طعن -",
+   "ex": []
+  },
+  {
+   "w": "Jobbernowl",
+   "pron": "job-ər-nol",
+   "pos": "n.",
+   "def": "Stupid person",
+   "ur": "بیوقوف - گاؤدی - احمق - کندہ نا تراش -",
+   "ex": []
+  },
+  {
+   "w": "Jock",
+   "pron": "jok",
+   "pos": "n.",
+   "def": "Highland soldier",
+   "ur": "سکاٹ لینڈ کا سپاہی -",
+   "ex": []
+  },
+  {
+   "w": "Jockey",
+   "pron": "jok-i",
+   "pos": "n.",
+   "def": "Professional rider in horse races",
+   "ur": "جاکی - گھڑ دوڑ کا سوار - چابک سوار - گھوڑوں کا سوداگر - ٹھگ - دغا باز -",
+   "ex": []
+  },
+  {
+   "w": "Jockeydom",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جاکیوں کا گروہ - سواروں کی جماعت -",
+   "ex": []
+  },
+  {
+   "w": "Jockey",
+   "pron": "jok-i",
+   "pos": "v.t. & i.",
+   "def": "Outwit, cheat",
+   "ur": "دغا کرنا - فریب دینا - ٹھگنا - دھوکا دے کر کوئی کام کرانا -",
+   "ex": []
+  },
+  {
+   "w": "Jocko",
+   "pron": "jok-o",
+   "pos": "n.",
+   "def": "Chimpanzee",
+   "ur": "چمپینزی - افریقہ کا ایک بندر جو انسان سے مشابہ ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Jocose",
+   "pron": "jo-kos",
+   "pos": "adj.",
+   "def": "Playful",
+   "ur": "خوش طبع - ٹھٹھول - ہنسوڑ - ظریف - پر مذاق - خوش مزاج -",
+   "ex": []
+  },
+  {
+   "w": "Jocoseness, jocosity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ٹھٹھے بازی - خوش طبعی - ظرافت -",
+   "ex": []
+  },
+  {
+   "w": "Jocular",
+   "pron": "jok-u-lər",
+   "pos": "adj.",
+   "def": "Mirthful, humorous",
+   "ur": "خوش طبع - دل لگی باز - مسخرا - مسخرے پن کا - ہنسی کا - ظریفانہ -",
+   "ex": []
+  },
+  {
+   "w": "Jocularity",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ظرافت - خوش طبعی -",
+   "ex": []
+  },
+  {
+   "w": "Jocund",
+   "pron": "jok-und",
+   "pos": "adj.",
+   "def": "Merry",
+   "ur": "رنگیلا - زندہ دل - خوش مزاج - ظریف طبع -",
+   "ex": []
+  },
+  {
+   "w": "Jocundity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خوش طبعی - خوش مزاجی - زندہ دلی -",
+   "ex": []
+  },
+  {
+   "w": "Joe Miller",
+   "pron": "jo-mil-ər",
+   "pos": "n.",
+   "def": "Stale joke",
+   "ur": "بار بار کا سنا ہوا لطیفہ - فرسودہ مذاق -",
+   "ex": []
+  },
+  {
+   "w": "Joey",
+   "pron": "jo-ī",
+   "pos": "n.",
+   "def": "Young kangaroo",
+   "ur": "کینگرو کا بچہ - کسی جانور کا بچہ -",
+   "ex": []
+  },
+  {
+   "w": "Jog",
+   "pron": "jog",
+   "pos": "v.t., i. & n.",
+   "def": "Shake with push or jerk",
+   "ur": "دھکا دینا - ہلا دینا - ٹھیلنا - جھنجھوڑنا - یاد تازہ کرنا - حافظہ پر زور ڈالنا - رک رک کر چلنا - جھوم کر چلنا - چل دینا - راہ لینا - کسی نہ کسی طرح وقت گزارنا - جھٹکا - دھکا - سست رفتاری -",
+   "ex": []
+  },
+  {
+   "w": "Joggle",
+   "pron": "jōg-l",
+   "pos": "v.t., i. & n.",
+   "def": "Move by repeated jerks",
+   "ur": "دھکا دینا - جھٹکے دینا - ہلانا - ہچکولے کھانا - جھٹکا - ہچکولا -",
+   "ex": []
+  },
+  {
+   "w": "Joggle",
+   "pron": "jōg-l",
+   "pos": "n. & v.t.",
+   "def": "Joint of two pieces of stone or timber",
+   "ur": "دو پتھروں یا لکڑی کے ٹکڑوں کا جوڑ - داسوں کو جوڑنا - ملانا -",
+   "ex": []
+  },
+  {
+   "w": "Johannisberger",
+   "pron": "jo-ha-nis-bər-gər",
+   "pos": "n.",
+   "def": "Fine white wine of Germany",
+   "ur": "جرمنی کی اعلیٰ قسم کی سفید شراب -",
+   "ex": []
+  },
+  {
+   "w": "John",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انگریزی کا اسم معرفہ مذکر -",
+   "ex": []
+  },
+  {
+   "w": "John Bull",
+   "pron": "jan-bul",
+   "pos": "n.",
+   "def": "English nation",
+   "ur": "انگریز - انگریز قوم -",
+   "ex": []
+  },
+  {
+   "w": "John Bullism",
+   "pron": "jon-bul-izm",
+   "pos": "n.",
+   "def": "Characteristics of English nation",
+   "ur": "انگریز قوم کی خصوصیات -",
+   "ex": []
+  },
+  {
+   "w": "Johnian",
+   "pron": "jon-i-ən",
+   "pos": "adj. & n.",
+   "def": "Member of St. John's College, Cambridge",
+   "ur": "سینٹ جانس کالج کیمبرج کا - اس کالج کا رکن -",
+   "ex": []
+  },
+  {
+   "w": "Johnny",
+   "pron": "jon-i",
+   "pos": "n.",
+   "def": "Fellow, fashionable idler",
+   "ur": "شخص - آدمی - یار جانی - لا پروا آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Johnsonian",
+   "pron": "jon-so-ni-ən",
+   "pos": "adj.",
+   "def": "Of, like, Samuel Johnson",
+   "ur": "ڈاکٹر جانسن کے طرز کی عبارت - جس میں لاطینی الفاظ کی بھر مار ہو -",
+   "ex": []
+  },
+  {
+   "w": "Johnsonese",
+   "pron": "john-so-nis",
+   "pos": "n.",
+   "def": "Writing full of Latin",
+   "ur": "ڈاکٹر جانسن کے طرز کی عبارت -",
+   "ex": []
+  },
+  {
+   "w": "Join",
+   "pron": "join",
+   "pos": "v.t., i. & n.",
+   "def": "Put together",
+   "ur": "جوڑنا - گانٹھنا - ملانا - اکٹھا کرنا - مربوط کرنا - کسی کے ساتھ آ ملنا - کلب وغیرہ کا رکن بننا - شریک ہونا - شامل ہونا - داخل ہونا (فوج) - نوکری پر حاضر ہونا - ایک ندی کا دوسری ندی میں گرنا - نقطۂ اتصال - سنگم - ملنے کی جگہ -",
+   "ex": []
+  },
+  {
+   "w": "Join battle",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جنگ شروع کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Joinder",
+   "pron": "joīn-dər",
+   "pos": "n.",
+   "def": "Union",
+   "ur": "اتصال - جوڑ - ضمیمہ - مقدمہ میں شمولیت بحیثیت مدعی یا مدعا علیہ -",
+   "ex": []
+  },
+  {
+   "w": "Joiner",
+   "pron": "join-ər",
+   "pos": "n.",
+   "def": "One who makes furniture",
+   "ur": "ملانے والا - جوڑنے والا - لکڑی کا متفرق کام کرنے والا - فرنیچر ساز -",
+   "ex": []
+  },
+  {
+   "w": "Joint",
+   "pron": "join-t",
+   "pos": "n.",
+   "def": "Place at which two things are joined",
+   "ur": "جوڑ - بند - پیوند - گرہ - گانٹھ - چول - قفلی - جسم کے جوڑ - انگلی کے پور - خلاف قانون شراب خانہ - چانڈو خانہ وغیرہ -",
+   "ex": []
+  },
+  {
+   "w": "Joint",
+   "pron": "join-t",
+   "pos": "adj.",
+   "def": "Done by two or more persons",
+   "ur": "مشترکہ - متحدہ - شریک - شامل - ملا جلا - بالاشتراک -",
+   "ex": []
+  },
+  {
+   "w": "Joint",
+   "pron": "join-t",
+   "pos": "v.t.",
+   "def": "Connect by joints",
+   "ur": "ملانا - جوڑنا - ٹکڑے جوڑنا - عمارت کے جوڑوں کو گارے سے بھرنا - جوڑ پر سے کاٹنا -",
+   "ex": []
+  },
+  {
+   "w": "Jointer",
+   "pron": "join-tər",
+   "pos": "n.",
+   "def": "Plane for jointing",
+   "ur": "جوڑوں کا خاکہ یا منصوبہ - جوڑ ملانے والا - جوڑنے والا - راج کی کرنی - بجلی کے تار جوڑنے والا کاریگر -",
+   "ex": []
+  },
+  {
+   "w": "Jointeress",
+   "pron": "join-tər-es",
+   "pos": "n.",
+   "def": "Widow who holds a jointure",
+   "ur": "بیوہ صاحب جائیداد - وہ بیوہ عورت جس کے نام شوہر نے جائیداد لکھ دی ہو - گزارا یاب عورت - وثیقہ یاب -",
+   "ex": []
+  },
+  {
+   "w": "Jointure",
+   "pron": "join-tur",
+   "pos": "n.",
+   "def": "Estate settled on wife by husband",
+   "ur": "حق زوجیت - مہر - جائیداد برائے نان نفقہ - وہ جائیداد جو شوہر نے اپنی بیوی کے نام لکھ دی ہو -",
+   "ex": []
+  },
+  {
+   "w": "Joist",
+   "pron": "joist",
+   "pos": "n.",
+   "def": "Parallel timbers placed on wall for ceiling",
+   "ur": "ناٹ - شہتیر - کڑی - چھت کی کڑی - فرش کی کڑی -",
+   "ex": []
+  },
+  {
+   "w": "Joke",
+   "pron": "jok",
+   "pos": "n.",
+   "def": "Witticism",
+   "ur": "پر لطف بات - ہنسی - مذاق - لطیفہ - دل لگی -",
+   "ex": []
+  },
+  {
+   "w": "It is no joke",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "یہ اہم معاملہ ہے -",
+   "ex": []
+  },
+  {
+   "w": "Joke",
+   "pron": "jok",
+   "pos": "v.i. & t.",
+   "def": "Banter",
+   "ur": "مذاق کرنا - دل لگی کرنا - چھیڑنا - ہنسی اڑانا -",
+   "ex": []
+  },
+  {
+   "w": "Joky",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جگت باز - فقرہ باز - ظریف - دل لگی باز -",
+   "ex": []
+  },
+  {
+   "w": "Joker",
+   "pron": "jok-ər",
+   "pos": "n.",
+   "def": "One who jokes",
+   "ur": "مذاق کرنے والا آدمی - دل لگی باز - تاش کے کھیل میں ایک پتہ جس کو ہر پتہ بنا سکتے ہیں (بول چال) شخص - آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Jollify",
+   "pron": "jol-i-fi",
+   "pos": "v.i. & t.",
+   "def": "Make merry",
+   "ur": "رنگ رلیاں منانا - پینا پلانا - مست کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Jollification",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "رنگ رلیاں - سرور - مستی - تفریح - ہنسی - دل لگی -",
+   "ex": []
+  },
+  {
+   "w": "Jollity",
+   "pron": "jol-i-ti",
+   "pos": "n.",
+   "def": "Festivity",
+   "ur": "زندہ دلی - خوش طبعی - چہچہے - قہقہے -",
+   "ex": []
+  },
+  {
+   "w": "Jolly",
+   "pron": "jol-i",
+   "pos": "adj., adv. & n.",
+   "def": "Joyful, festive",
+   "ur": "خوش - شادمان - مسرور - خوش و خرم - کسی قدر نشے میں چور - سرور میں - مزے میں - رنگین مزاج - مزے کا آدمی - شہری بھری فوج کا جوان -",
+   "ex": []
+  },
+  {
+   "w": "Jolly-boat",
+   "pron": "jol-i-bot",
+   "pos": "n.",
+   "def": "Ship's boat",
+   "ur": "جہاز کے ساتھ کی چھوٹی کشتی -",
+   "ex": []
+  },
+  {
+   "w": "Jolt",
+   "pron": "jol-t",
+   "pos": "v.t., i. & n.",
+   "def": "Shake with jerk from seat",
+   "ur": "ہچکولے دینا - جھنجھوڑنا - گاڑی کا ہچکولے کھاتے ہوئے چلنا - ہچکولا - دھچکا -",
+   "ex": []
+  },
+  {
+   "w": "Jolty",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دھچکے دینے والا - ہچکولے کھانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Jolter-head",
+   "pron": "jolt-ər-hed",
+   "pos": "n.",
+   "def": "Stupid person",
+   "ur": "بیوقوف - گاؤدی - احمق - اوندھی کھوپڑی کا آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Jonah",
+   "pron": "jon-a",
+   "pos": "n.",
+   "def": "Person who brings ill-luck",
+   "ur": "منحوس آدمی - وہ جس کو منحوس سمجھ کر دیوتاؤں پر قربان کر دیا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Jonathan",
+   "pron": "jon-a-thən",
+   "pos": "n.",
+   "def": "Typical citizen of United States",
+   "ur": "شہر نیویارک کا باشندہ جو امریکہ کی مخصوص صفات سے متصف ہو -",
+   "ex": []
+  },
+  {
+   "w": "Jordan-den",
+   "pron": "jor-dən",
+   "pos": "n.",
+   "def": "Chamber pot",
+   "ur": "پیشاب اور پاخانے کا برتن - پاٹ -",
+   "ex": []
+  },
+  {
+   "w": "Jorum",
+   "pron": "jor-əm",
+   "pos": "n.",
+   "def": "Large drinking bowl",
+   "ur": "جام - قدح - پیالہ - بادہ - شراب پینے کا بڑا پیالہ -",
+   "ex": []
+  },
+  {
+   "w": "Joseph",
+   "pron": "jo-zif",
+   "pos": "n.",
+   "def": "Chaste man",
+   "ur": "پاکباز آدمی - لمبا لبادہ جو یورپ کی عورتیں گھوڑے کی سواری کے وقت پہنتی تھیں -",
+   "ex": []
+  },
+  {
+   "w": "Joskin",
+   "pron": "jos-kin",
+   "pos": "n.",
+   "def": "Country bumpkin",
+   "ur": "دہقانی عورت - بے تمیز دیہاتن - بے تمیز آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Joss",
+   "pron": "jos",
+   "pos": "n.",
+   "def": "Chinese idol",
+   "ur": "چینی بت - لعبت چین - چین کا بت -",
+   "ex": []
+  },
+  {
+   "w": "Joss-house",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "صنم خانہ - بت کدہ - صنم کدہ چین -",
+   "ex": []
+  },
+  {
+   "w": "Josser",
+   "pron": "jos-ər",
+   "pos": "n.",
+   "def": "Fool",
+   "ur": "بیوقوف آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Jostle",
+   "pron": "jos-l",
+   "pos": "v.t., i. & n.",
+   "def": "Knock, push",
+   "ur": "دھکا دینا - دھکیلنا - ٹکرانا - کہنی مارنا - کہنی مار کر ہٹانا - دھکے دے کر راستہ بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Jot",
+   "pron": "jot",
+   "pos": "n.",
+   "def": "A very small amount",
+   "ur": "ذرہ - ریزہ - تل - خفیف مقدار -",
+   "ex": []
+  },
+  {
+   "w": "Jot",
+   "pron": "jot",
+   "pos": "v.t.",
+   "def": "Write hastily",
+   "ur": "تیزی سے لکھنا - اشارے لکھنا - جلدی جلدی لکھ لینا - ٹانک لینا -",
+   "ex": []
+  },
+  {
+   "w": "Jounce",
+   "pron": "jow-ns",
+   "pos": "v.t. & i.",
+   "def": "Bump, bounce",
+   "ur": "دھکا دینا - دھکا کھانا - ٹکرانا - دھچکا یا ہچکولا لگنا -",
+   "ex": []
+  },
+  {
+   "w": "Journal",
+   "pron": "jər-nəl",
+   "pos": "n.",
+   "def": "Daily record of events",
+   "ur": "روزنامہ - روزانہ اخبار - روز نامچہ - یومیہ تختہ - روزانہ واقعات کا رجسٹر -",
+   "ex": []
+  },
+  {
+   "w": "Journalist",
+   "pron": "jər-nəl-ist",
+   "pos": "n.",
+   "def": "One who edits a journal",
+   "ur": "مدیر - صحافی - روز نامچہ نویس - واقعہ نگار - اخبار نویس -",
+   "ex": []
+  },
+  {
+   "w": "Journalese",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اخباری زبان -",
+   "ex": []
+  },
+  {
+   "w": "Journalism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اخبار نویسی - صحافت -",
+   "ex": []
+  },
+  {
+   "w": "Journalistic",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "صحافت کے متعلق - اخباری - صحافتی -",
+   "ex": []
+  },
+  {
+   "w": "Journalize",
+   "pron": "jər-nəl-iz",
+   "pos": "v.t. & i.",
+   "def": "Enter in a journal",
+   "ur": "اخبار میں لکھنا - روز نامچہ میں درج کرنا - کھاتے میں لکھنا - کھتیانا -",
+   "ex": []
+  },
+  {
+   "w": "Journey",
+   "pron": "jər-ni",
+   "pos": "n. & v.i.",
+   "def": "Distance travelled",
+   "ur": "سفر - خشکی کا سفر - راہ پیمائی - سیاحت - طے شدہ فاصلہ - سفر کرنا - راستہ طے کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Joust",
+   "pron": "jow-st",
+   "pos": "v.i. & n.",
+   "def": "Combat between two knights",
+   "ur": "دو جانبازوں کی جنگ - نیزہ بازی کا مقابلہ - دو سواروں کا نیزوں یا تلواروں سے لڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Jove",
+   "pron": "jov",
+   "pos": "n.",
+   "def": "Jupiter",
+   "ur": "مشتری - رومیوں کا بڑا دیوتا -",
+   "ex": []
+  },
+  {
+   "w": "Jovial",
+   "pron": "jovi-əl",
+   "pos": "adj.",
+   "def": "Merry",
+   "ur": "خوش مزاج - زندہ دل - رنگین مزاج - عیش پرست -",
+   "ex": []
+  },
+  {
+   "w": "Joviality",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "رنگین مزاجی - خوش مزاجی - زندہ دلی -",
+   "ex": []
+  },
+  {
+   "w": "Jowl",
+   "pron": "jowl",
+   "pos": "n.",
+   "def": "Jaw bone, jaw, cheek",
+   "ur": "گال - رخسار - جبڑا - جبڑے کی ہڈی - پرندوں کا پوٹا - بیلوں کی گردن سے لٹکنے والا گوشت -",
+   "ex": []
+  },
+  {
+   "w": "Joy",
+   "pron": "joi",
+   "pos": "n.",
+   "def": "Gladness",
+   "ur": "فرحت - خوشی - مسرت - شادمانی - طرب - سرور - انبساط - باعث مسرت - مایۂ شادمانی -",
+   "ex": []
+  },
+  {
+   "w": "Joyful",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مسرت بخش - محظوظ - خوش و خرم -",
+   "ex": []
+  },
+  {
+   "w": "Joyous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پر انبساط - پر مسرت -",
+   "ex": []
+  },
+  {
+   "w": "Joyousness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "لطف و مسرت - خرمی - شادمانی -",
+   "ex": []
+  },
+  {
+   "w": "Joy",
+   "pron": "joi",
+   "pos": "v.i. & t.",
+   "def": "Rejoice",
+   "ur": "خوش ہونا - باغ باغ ہونا - مسرور ہونا - مسرور کرنا - شاد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Jubilate",
+   "pron": "joo-bi-lat",
+   "pos": "v.i.",
+   "def": "Make demonstration of joy",
+   "ur": "مسرت کا اظہار کرنا - خوشی منانا - شادیانے بجانا -",
+   "ex": []
+  },
+  {
+   "w": "Jubilation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خوشی منانا - شادمانی - اظہار مسرت -",
+   "ex": []
+  },
+  {
+   "w": "Jubilant",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مسرت کا اظہار کرنے والا - خوش و خرم - شادمان -",
+   "ex": []
+  },
+  {
+   "w": "Jubilee",
+   "pron": "joo-bi-li",
+   "pos": "n.",
+   "def": "Year of emancipation",
+   "ur": "یہودیوں کا جشن آزادی - پچاسویں سال کا جشن - پچاسویں سالگرہ - مسرت اور جشن کا سال -",
+   "ex": []
+  },
+  {
+   "w": "Silver jubilee",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پچیسویں سالگرہ -",
+   "ex": []
+  },
+  {
+   "w": "Diamond jubilee",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ساٹھویں سالگرہ -",
+   "ex": []
+  },
+  {
+   "w": "Judaic",
+   "pron": "joo-da-ik",
+   "pos": "adj.",
+   "def": "Jewish",
+   "ur": "یہودیوں سے متعلق - یہودیوں کا -",
+   "ex": []
+  },
+  {
+   "w": "Judaize",
+   "pron": "joo-dəz",
+   "pos": "v.i. & t.",
+   "def": "Follow Jewish customs",
+   "ur": "یہودی رسم و رواج کی پیروی کرنا - یہودی بنانا - یہودیت کے رنگ میں رنگنا -",
+   "ex": []
+  },
+  {
+   "w": "Judas",
+   "pron": "joo-des",
+   "pos": "n.",
+   "def": "Disciple who betrayed Christ",
+   "ur": "جوڈا - وہ حواری جس نے دشمنوں سے حضرت عیسیٰ علیہ السلام کی نشان دہی کی - غدار حواری - پیرو بن کر دغا دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Judge",
+   "pron": "juj",
+   "pos": "n.",
+   "def": "Officer of the court of justice",
+   "ur": "منصف - قاضی - مفتی - ناظم عدالت - ناظم فوجداری یا دیوانی - انصاف کرنے والا - ماہر - شناخت کنندہ - مبصر - داور حقیقی اللہ تعالیٰ - بنی اسرائیل کا حاکم (جمع) توریت کی ایک کتاب -",
+   "ex": []
+  },
+  {
+   "w": "Judgeship",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جج کی میعاد ملازمت - عہدہ عدالت - جج کا عہدہ -",
+   "ex": []
+  },
+  {
+   "w": "Judge",
+   "pron": "juj",
+   "pos": "v.t. & i.",
+   "def": "Try and pronounce sentence",
+   "ur": "فیصلہ صادر کرنا - انصاف کرنا - رائے قائم کرنا - تحقیقات کرنا - سزا تجویز کرنا - سزا کا حکم سنانا - تمیز کرنا - نیک و بد کا جاننا - فرق معلوم کرنا - سوچ بچار کرنا - جاننا - معلوم کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Judgement",
+   "pron": "juj-mənt",
+   "pos": "n.",
+   "def": "Sentence of the court",
+   "ur": "فیصلۂ عدالت - حکم عدالت - عقل - رائے - خیال - فہم - بصیرت - قوت فیصلہ - عقل سلیم -",
+   "ex": []
+  },
+  {
+   "w": "Judicature",
+   "pron": "joo-di-kət-yər",
+   "pos": "n.",
+   "def": "Administration of justice",
+   "ur": "عدل گستری - عدالت - نظام عدلیہ - حکام عدالت - دارالقضاة -",
+   "ex": []
+  },
+  {
+   "w": "Judicial",
+   "pron": "joo-dish-əl",
+   "pos": "adj.",
+   "def": "Of a court of law",
+   "ur": "متعلق بہ عدلیہ - عدالت کا - عدل گسترانہ - شرع کے مطابق - جج کے شایان شان - بلا رو و رعایت -",
+   "ex": []
+  },
+  {
+   "w": "Judiciary",
+   "pron": "joo-dish-ə-ri",
+   "pos": "n.",
+   "def": "The judges of a state",
+   "ur": "حکام عدالت - نظام عدل - جج - منصف -",
+   "ex": []
+  },
+  {
+   "w": "Judicious",
+   "pron": "joo-di-shəs",
+   "pos": "adj.",
+   "def": "Sensible",
+   "ur": "عقلمندانہ - دانشمندانہ - عادلانہ - معاملہ فہم - مدبرانہ -",
+   "ex": []
+  },
+  {
+   "w": "Jug",
+   "pron": "jūg",
+   "pos": "n.",
+   "def": "Deep vessel for holding liquids",
+   "ur": "صراحی - گھڑا - قرابہ (بول چال) قید خانہ -",
+   "ex": []
+  },
+  {
+   "w": "Jug",
+   "pron": "jug",
+   "pos": "v.t.",
+   "def": "Boil in a jug",
+   "ur": "پکانا - ابالنا - خرگوش کا گوشت پکانا - دم پخت کرنا (بول چال) قید کرنا - جیل بھیجنا -",
+   "ex": []
+  },
+  {
+   "w": "Jug",
+   "pron": "jug",
+   "pos": "v.i.",
+   "def": "Utter sound of birds",
+   "ur": "پرندوں کی بولی بولنا - جگ جگ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Juggernaut",
+   "pron": "jūg-ər-nawt",
+   "pos": "n.",
+   "def": "Krishna's idol at Puri.",
+   "ur": "جگناتھ - کرشن کا بت - کرشن کا مندر - کرشن کی مورتی جس کا جلوس ہر سال نکالا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Juggernaut car",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کوئی عقیدہ جس کے لیے لوگ جانیں قربان کر دیں - کرشن مورتی کا رتھ -",
+   "ex": []
+  },
+  {
+   "w": "Juggins",
+   "pron": "jūg-inz",
+   "pos": "n.",
+   "def": "Simpleton",
+   "ur": "احمق - سادہ لوح - بیوقوف آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Juggle",
+   "pron": "jūg-l",
+   "pos": "v.i., t. & n.",
+   "def": "Play conjuring tricks",
+   "ur": "نظر بندی کرنا - شعبدہ بازی کرنا - دھوکا دے کر کسی چیز کو غائب کر دینا - چالاکی سے کسی چیز کو بدل دینا - شعبدہ - فریب - دھوکا -",
+   "ex": []
+  },
+  {
+   "w": "Juggler",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فریبی - مداری - بازی گر - شعبدہ باز -",
+   "ex": []
+  },
+  {
+   "w": "Jugglery",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عیاری - چابک دستی - نظر بندی - شعبدہ بازی -",
+   "ex": []
+  },
+  {
+   "w": "Jugular",
+   "pron": "jōo-gu-lar",
+   "pos": "adj. & n.",
+   "def": "Of the neck",
+   "ur": "گلے کا - گردن کا - حلق کا - رگ گردن -",
+   "ex": []
+  },
+  {
+   "w": "Jugulate",
+   "pron": "jōo-gu-lət",
+   "pos": "v.t.",
+   "def": "Arrest course of disease",
+   "ur": "کسی تیز اثر دوا سے مرض کو روک دینا - مارنا - ہلاک کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Juice",
+   "pron": "jōos",
+   "pos": "n.",
+   "def": "Liquid part of fruits or vegetables",
+   "ur": "ترکاری اور پھلوں کا عرق - رس - شیرہ - نچوڑ - بدنی رطوبت - (بول چال) انجن کا تیل - پیٹرول -",
+   "ex": []
+  },
+  {
+   "w": "Juicy",
+   "pron": "jōos-i",
+   "pos": "adj.",
+   "def": "Full of juice",
+   "ur": "رسیلا - رس دار - رس بھرا - شیرے دار - بہ کثرت بارش کا (موسم) (بول چال) دلچسپ - لطیف - پر مغز - شوخ رنگوں کا -",
+   "ex": []
+  },
+  {
+   "w": "Juiciness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "برسات کی شدت - پر معنی ہونا - رس دار ہونا - رسیلا پن -",
+   "ex": []
+  },
+  {
+   "w": "Juju",
+   "pron": "jōo-joo",
+   "pos": "n.",
+   "def": "Magic, charm",
+   "ur": "(افریقہ) جادو - ٹونا - منتر - بے جان چیز کی پرستش -",
+   "ex": []
+  },
+  {
+   "w": "Ju-jutsu",
+   "pron": "jōo-jut-soo",
+   "pos": "n.",
+   "def": "Japanese art of wrestling",
+   "ur": "جاپان کا فن کشتی -",
+   "ex": []
+  },
+  {
+   "w": "Julep",
+   "pron": "jōo-lep",
+   "pos": "n.",
+   "def": "Medicated drink",
+   "ur": "شربت - مفرح شربت - شربت گلاب - جلاب - مسالے دار یا برف میں لگایا ہوا شراب اور پانی کا مرکب -",
+   "ex": []
+  },
+  {
+   "w": "July",
+   "pron": "jōo-li",
+   "pos": "n.",
+   "def": "Seventh month of the year",
+   "ur": "انگریزی سال کا ساتواں مہینہ - جولائی -",
+   "ex": []
+  },
+  {
+   "w": "Jumble",
+   "pron": "jūm-bl",
+   "pos": "v.i. & t.",
+   "def": "Move about in disorder",
+   "ur": "گڑ بڑ سے چلنا پھرنا - خلط ملط کرنا - مخلوط کرنا - تہ و بالا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Jumble",
+   "pron": "jūm-bl",
+   "pos": "n.",
+   "def": "Confused assemblage",
+   "ur": "بے ترتیبی - انبار - گڈ مڈ - بے قاعدہ جمع -",
+   "ex": []
+  },
+  {
+   "w": "Jumble shop",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ایسی جگہ جہاں کوئی چیز قاعدے سے نہ رکھی ہو - کباڑی کی دوکان - کباڑ خانہ -",
+   "ex": []
+  },
+  {
+   "w": "Jumbo",
+   "pron": "jūm-bo",
+   "pos": "n.",
+   "def": "Big clumsy person, animal or thing",
+   "ur": "موٹا ، بھدا اور بے ڈول آدمی یا جانور - لندن کے جانور خانے کا مشہور ہاتھی - قسمت کا دھنی - کامیاب انسان -",
+   "ex": []
+  },
+  {
+   "w": "Jump",
+   "pron": "jūmp",
+   "pos": "v.i., t. & n.",
+   "def": "Spring from ground",
+   "ur": "اچھلنا - کودنا - جست لگانا - چھلانگ لگانا - اچھل پڑنا - چونک اٹھنا - تقدیر کا دفعتاً چمک جانا - جلد بازی سے کوئی نتیجہ اخذ کرنا - ریل کا پٹری سے اتر جانا - بچے کو کودانا - جھپٹنا - جھپٹ کر لے لینا - سرسری نظر ڈال کر چھوڑ دینا - قیمت کا دفعتاً چڑھ جانا - جست - چھلانگ - پھلانگ - گریز -",
+   "ex": []
+  },
+  {
+   "w": "Jump down person's throat",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کسی کو دندان شکن جواب دینا -",
+   "ex": []
+  },
+  {
+   "w": "Jump out one's skin",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حیرت سے چونک پڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Jumper",
+   "pron": "jūmp-ər",
+   "pos": "n.",
+   "def": "One who jumps",
+   "ur": "کودنے والا - ویلز کے میتھوڈسٹ فرقے کے لوگ جو عبادت میں اچھلتے کودتے ہیں - ایسے کیڑے جو کود کر چلتے ہیں - ایک بڑا برما -",
+   "ex": []
+  },
+  {
+   "w": "Jumper",
+   "pron": "jūmp-ər",
+   "pos": "n.",
+   "def": "Sailor's loose jacket of canvas",
+   "ur": "کرمچ کی ڈھیلی ڈھالی صدری جو ملاح پہنتے ہیں - عورتوں کی جاکٹ -",
+   "ex": []
+  },
+  {
+   "w": "Junction",
+   "pron": "jūngk-shən",
+   "pos": "n.",
+   "def": "Meeting place",
+   "ur": "جوڑ - اتصال - ملنے کا مقام - سنگم -",
+   "ex": []
+  },
+  {
+   "w": "Juncture",
+   "pron": "jūngk-tyər",
+   "pos": "n.",
+   "def": "Place where things meet",
+   "ur": "وقت - نقطہ یا مقام جہاں چیزوں کا اتصال ہو - ملنے کی جگہ - ملنے کا وقت -",
+   "ex": []
+  },
+  {
+   "w": "June",
+   "pron": "jōon",
+   "pos": "n.",
+   "def": "Sixth month of the year",
+   "ur": "سال کا چھٹا مہینہ - جون -",
+   "ex": []
+  },
+  {
+   "w": "Jungle",
+   "pron": "jun-gl",
+   "pos": "n.",
+   "def": "Land overgrown with shrubs and trees",
+   "ur": "جنگل - بن - جھاڑ جھنکار - بے ترتیب انبار (افریقہ) تجارتی حصص کا بازار -",
+   "ex": []
+  },
+  {
+   "w": "Junior",
+   "pron": "jōon-yer",
+   "pos": "adj. & n.",
+   "def": "Younger",
+   "ur": "چھوٹا - عمر میں چھوٹا - مدت ملازمت اور یافت میں چھوٹا - کم عمر - کم رتبہ شخص -",
+   "ex": []
+  },
+  {
+   "w": "Juniority",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چھوٹا ہونا - کم ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Juniper",
+   "pron": "jōo-ni-per",
+   "pos": "n.",
+   "def": "Kind of evergreen shrub yielding oil",
+   "ur": "ایک قسم کی صنوبری جھاڑی جس سے تیل نکلتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Junk",
+   "pron": "jūngk",
+   "pos": "n. & v.t.",
+   "def": "Discarded material",
+   "ur": "جہاز کا پرانا رسہ - پرانا سامان - ناکارہ سامان - نمک لگایا ہوا گوشت - وہیل کا بھیجا - بڑے بڑے ٹکڑے کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Junker",
+   "pron": "jungk-er",
+   "pos": "n.",
+   "def": "Young German noble",
+   "ur": "جرمنی کا امیر زادہ - جماعت امرا کا رکن -",
+   "ex": []
+  },
+  {
+   "w": "Junket",
+   "pron": "jungk-it",
+   "pos": "n. & v.i.",
+   "def": "Dish of sweetened curds and whey",
+   "ur": "دہی اور انڈے کی زردی کا میٹھا حلوہ - دعوت - ضیافت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Juno",
+   "pron": "jōo-no",
+   "pos": "n.",
+   "def": "Wife of Jupiter",
+   "ur": "جوپیٹر دیوتا کی بیوی - باوقار حسینہ -",
+   "ex": []
+  },
+  {
+   "w": "Junta",
+   "pron": "jūn-ta",
+   "pos": "n.",
+   "def": "Administrative Council of Spain",
+   "ur": "ہسپانیہ کی مجلس انتظامیہ - اٹلی یا اسپین کی شاہی مجلس مشاورت -",
+   "ex": []
+  },
+  {
+   "w": "Junto",
+   "pron": "jun-to",
+   "pos": "n.",
+   "def": "Political faction",
+   "ur": "سیاسی جماعت - سازشی جتھا - مجلس خاص - سیاسی مقاصد رکھنے والی جماعت -",
+   "ex": []
+  },
+  {
+   "w": "Jupiter",
+   "pron": "jōo-pi-tər",
+   "pos": "n.",
+   "def": "King of gods",
+   "ur": "دیوتاؤں کا بادشاہ - سیارہ مشتری -",
+   "ex": []
+  },
+  {
+   "w": "Jural",
+   "pron": "jōo-rəl",
+   "pos": "adj.",
+   "def": "Of law",
+   "ur": "قانون کے متعلق - اخلاقی حقوق و فرائض کے بابت -",
+   "ex": []
+  },
+  {
+   "w": "Jurat",
+   "pron": "joo-rat",
+   "pos": "n.",
+   "def": "Municipal officer",
+   "ur": "مہتمم بلدیہ - مجسٹریٹ - میونسپل کمشنر - وہ شخص جس کو تمام عمر کے لیے فوجداری اختیارات دیے گئے ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Juridical",
+   "pron": "jōo-rid-ik-əl",
+   "pos": "adj.",
+   "def": "Legal",
+   "ur": "قانونی - عدل گسترانہ - عدلیہ کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Jurisconsult",
+   "pron": "jōo-ris-kon-sult",
+   "pos": "n.",
+   "def": "One learned in law",
+   "ur": "مقنن - ماہر قانون - قانون کا عالم -",
+   "ex": []
+  },
+  {
+   "w": "Jurisdiction",
+   "pron": "jōo-ris-dik-shən",
+   "pos": "n.",
+   "def": "Extent of legal authority",
+   "ur": "اختیار - عدالتی اختیار - عدالتی اختیار کا حلقہ - دائرہ اختیار - حلقہ عدلیہ -",
+   "ex": []
+  },
+  {
+   "w": "Jurisprudence",
+   "pron": "joo-ris-prud-əns",
+   "pos": "n.",
+   "def": "Philosophy of human law",
+   "ur": "فلسفہ قانون - علم قانون - علم فقہ - علم المسائل - قانون دانی -",
+   "ex": []
+  },
+  {
+   "w": "Jurist",
+   "pron": "joo-rist",
+   "pos": "n.",
+   "def": "Legal writer",
+   "ur": "ماہر قانون - قانونی کتب کا مصنف -",
+   "ex": []
+  },
+  {
+   "w": "Juror",
+   "pron": "joor-ər",
+   "pos": "n.",
+   "def": "Member of jury",
+   "ur": "جیوری کا رکن - وہ رکن جو دوسروں سے حلف لیتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Jury",
+   "pron": "joor-i",
+   "pos": "n.",
+   "def": "Body of persons sworn to give verdict",
+   "ur": "اہل جیوری جو صحیح رائے دینے کا حلف لیتے ہیں - جماعت منصفین -",
+   "ex": []
+  },
+  {
+   "w": "Jussive",
+   "pron": "jūs-iv",
+   "pos": "adj.",
+   "def": "Expressing a command",
+   "ur": "حاکمانہ - صیغہ امر -",
+   "ex": []
+  },
+  {
+   "w": "Just",
+   "pron": "just",
+   "pos": "adj.",
+   "def": "Fair",
+   "ur": "سچ - صحیح - عادلانہ - منصفانہ - منصف - عادل - مبنی بر عدل -",
+   "ex": []
+  },
+  {
+   "w": "Justly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "انصاف سے - واجبی طور پر - بجا طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Justness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عدلیت - مبنی بر انصاف ہونا - واجبیت - انصاف -",
+   "ex": []
+  },
+  {
+   "w": "Just",
+   "pron": "just",
+   "pos": "adv.",
+   "def": "Exactly as",
+   "ur": "ٹھیک ٹھیک - بالکل اسی طرح - واجباً - ابھی ابھی - جیسے ہی کہ (بول چال) قطعی طور پر - حتمی طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Justice",
+   "pron": "jūs-tis",
+   "pos": "n.",
+   "def": "Just conduct",
+   "ur": "عدل - انصاف - دیانت داری - راست بازی - انصاف کا برتاؤ - عدالتی کاروائی - مجسٹریٹ - جج -",
+   "ex": []
+  },
+  {
+   "w": "Justiciable",
+   "pron": "jūs-ti-si-əbl",
+   "pos": "adj.",
+   "def": "Subject to jurisdiction",
+   "ur": "قابل داد رسی - اختیار سماعت کے اندر - حلقہ عدلیہ کے اندر - حلقہ اختیار عدلیہ میں -",
+   "ex": []
+  },
+  {
+   "w": "Justify",
+   "pron": "jūs-ti-fi",
+   "pos": "v.t.",
+   "def": "Show the justice or rightness",
+   "ur": "واجب ٹھہرانا - روا رکھنا - حجت یا دلیل سے ثابت کرنا - تائیدی دلائل پیش کرنا - حق بجانب فریق ثابت کرنے کی کوشش کرنا - نجات دینا - بخشنا - (چھاپہ) سطریں ٹھیک بٹھانا -",
+   "ex": []
+  },
+  {
+   "w": "Justifiable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "معقول - عذر پذیر - جو صحیح ثابت کیا جا سکے - قابل منظوری -",
+   "ex": []
+  },
+  {
+   "w": "Justification",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "صحیح یا حق بجانب ہونا - معقولیت - واجبیت -",
+   "ex": []
+  },
+  {
+   "w": "Justificatory",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "صحیح ثابت کرنے والا - معقولی - تائیدی -",
+   "ex": []
+  },
+  {
+   "w": "Justifiably",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "اس طرح کہ صحیح یا حق بجانب ثابت ہو سکے -",
+   "ex": []
+  },
+  {
+   "w": "Jut",
+   "pron": "jut",
+   "pos": "n. & v.i.",
+   "def": "Projection",
+   "ur": "آگے کو ابھرنا یا نکلنا - ابھرا ہوا ہونا - ابھار -",
+   "ex": []
+  },
+  {
+   "w": "Jute",
+   "pron": "joot",
+   "pos": "n.",
+   "def": "Fibre from certain plants",
+   "ur": "سن - پٹ سن - پٹوے کا ریشہ -",
+   "ex": []
+  },
+  {
+   "w": "Jute",
+   "pron": "joot",
+   "pos": "n.",
+   "def": "One of Low German tribe who invaded Britain in 5th and 6th century",
+   "ur": "جرمن قوم کے باشندے جنہوں نے جزائر برطانیہ پر پانچویں اور چھٹی صدی میں حملہ کیا -",
+   "ex": []
+  },
+  {
+   "w": "Juvenescence",
+   "pron": "joo-ven-es-əns",
+   "pos": "n.",
+   "def": "Adolescence",
+   "ur": "طفلی سے جوانی میں قدم رکھنا - عنفوان شباب -",
+   "ex": []
+  },
+  {
+   "w": "Juvenescent",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "طفلی سے نوجوانی میں آنے والا - عنفوان شباب میں داخل ہونے والا -",
+   "ex": []
+  },
+  {
+   "w": "Juvenile",
+   "pron": "joo-və-nil",
+   "pos": "adj. & n.",
+   "def": "Youthful",
+   "ur": "جوانی کا - شباب کا - نوخیز - نوجوان - کمسنی کا - طفلانہ - نوجوانی کا -",
+   "ex": []
+  },
+  {
+   "w": "Juvenility",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نوعمری - عنفوان شباب - نوجوانی -",
+   "ex": []
+  },
+  {
+   "w": "Juxtapose",
+   "pron": "juks-tə-pəs",
+   "pos": "v.t.",
+   "def": "Place side by side",
+   "ur": "برابر برابر رکھنا - پاس پاس رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Juxtaposition",
+   "pron": "juks-tə-pəs-i-shən",
+   "pos": "n.",
+   "def": "Placing, being placed side by side",
+   "ur": "قربت - نزدیکی - تقابل - آمنے سامنے - پہلو بہ پہلو رکھنا یا رکھا جانا -",
+   "ex": []
+  },
+  {
+   "w": "K",
+   "pron": "ka",
+   "pos": "l.",
+   "def": "Eleventh letter of the English alphabet",
+   "ur": "انگریزی حروف تہجی کا گیارہواں حرف -",
+   "ex": []
+  },
+  {
+   "w": "Kaama",
+   "pron": "ka-ma",
+   "pos": "n.",
+   "def": "Hartebeest",
+   "ur": "جنوبی افریقہ کا بارہ سنگھا -",
+   "ex": []
+  },
+  {
+   "w": "Kabbalah",
+   "pron": "ka-ba-la",
+   "pos": "n.",
+   "def": "Jewish traditions",
+   "ur": "یہودیوں کی قدیم روایات - اسرائیلیات -",
+   "ex": []
+  },
+  {
+   "w": "Kaddish",
+   "pron": "kad-ish",
+   "pos": "n.",
+   "def": "Jewish mourner's prayer",
+   "ur": "یہودیوں کی ماتمی دعا -",
+   "ex": []
+  },
+  {
+   "w": "Kadi",
+   "pron": "ka-di",
+   "pos": "n.",
+   "def": "Civil Judge of Muslim State",
+   "ur": "قاضی -",
+   "ex": []
+  },
+  {
+   "w": "Kaffir",
+   "pron": "kaf-ər",
+   "pos": "n.",
+   "def": "Member of a South African tribe of Bantu family",
+   "ur": "افریقی قبیلہ بنٹو کا فرد - کافر - کافرستان کا باشندہ -",
+   "ex": []
+  },
+  {
+   "w": "Kail",
+   "pron": "kal",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Kale -",
+   "ex": []
+  },
+  {
+   "w": "Kaiser",
+   "pron": "ki-zer",
+   "pos": "n.",
+   "def": "Emperor",
+   "ur": "قیصر - شہنشاہ جرمنی - رومن سلطنت کا فرمانروا -",
+   "ex": []
+  },
+  {
+   "w": "Kale",
+   "pron": "kal",
+   "pos": "n.",
+   "def": "Kinds of cole or cabbage",
+   "ur": "ایک قسم کی بند گوبھی -",
+   "ex": []
+  },
+  {
+   "w": "Kaleidoscope",
+   "pron": "kə-li-də-skop",
+   "pos": "n.",
+   "def": "Tube through which symmetrical figures are seen",
+   "ur": "ایک کھلونا جس میں شیشے کے ٹکڑوں کے ذریعے سے رنگین شکلیں نظر آتی ہیں - عکس بین - عکس نما - بار بار متغیر ہونے والا منظر - منظر بدل آلہ -",
+   "ex": []
+  },
+  {
+   "w": "Kaleidoscopical",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "متواتر متغیر ہونے والا - عکس بین کے مانند -",
+   "ex": []
+  },
+  {
+   "w": "Kalends",
+   "pron": "kə-lends",
+   "pos": "n.",
+   "def": "First date of Roman month",
+   "ur": "یکم - غرہ -",
+   "ex": []
+  },
+  {
+   "w": "Kali",
+   "pron": "kali",
+   "pos": "n.",
+   "def": "Prickly saltwort",
+   "ur": "تلی - سجی - ایک پودا جس سے سجی نکلتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kalong",
+   "pron": "ka-long",
+   "pos": "n.",
+   "def": "Malay fox-bat",
+   "ur": "سب سے بڑی چمگادڑ - ملایا کی چمگادڑ -",
+   "ex": []
+  },
+  {
+   "w": "Kama",
+   "pron": "ka-ma",
+   "pos": "n.",
+   "def": "God of love, Cupid",
+   "ur": "کام دیو - محبت کا دیوتا - تیر چلانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Kangaroo",
+   "pron": "kang-gə-roo",
+   "pos": "n.",
+   "def": "Marsupial mammal",
+   "ur": "کینگرو - آسٹریلیا کا ایک چرندہ جس کے پیٹ میں ایک تھیلا ہوتا ہے جس میں اس کا بچہ رہتا ہے اس کے پچھلے پیر بہت مضبوط ہوتے ہیں اور بہت لمبی جست کرتا ہے - (بول چال) مغربی آسٹریلیا کی کان کن کمپنیوں کے حصے -",
+   "ex": []
+  },
+  {
+   "w": "Kangaroo closure",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کسی کمپنی کے صدر کا اپنی مرضی سے ترمیمات کی اجازت دینا - من مانی بحث اور رائے شماری -",
+   "ex": []
+  },
+  {
+   "w": "Kangaroo rat",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آسٹریلیا کا ایک چھوٹا تھیلے دار جانور -",
+   "ex": []
+  },
+  {
+   "w": "Kantian",
+   "pron": "kanti-ən",
+   "pos": "adj.",
+   "def": "Of Kant",
+   "ur": "جرمن فلسفی کانٹ کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Kantism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جرمن فلسفی کانٹ کے نظریات جو ادائے فرض پر زور دیتا تھا - کانٹیت -",
+   "ex": []
+  },
+  {
+   "w": "Kapok",
+   "pron": "kap-ok",
+   "pos": "n.",
+   "def": "Fine cotton wool",
+   "ur": "ایک عمدہ قسم کی روئی جو ایک درخت کے بیج سے لپٹی ہوئی ہوتی ہے اور تکیوں اور گدوں میں بھری جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Karaite",
+   "pron": "kara-it",
+   "pos": "n.",
+   "def": "A member of Jewish sect which interprets Scriptures literally",
+   "ur": "یہودیوں کا ایک فرقہ جو روایت اور تاویل کا قائل نہیں بلکہ توریت کے لفظی معنوں پر زور دیتا ہے - فرقہ محکم -",
+   "ex": []
+  },
+  {
+   "w": "Karma",
+   "pron": "kar-ma",
+   "pos": "n.",
+   "def": "A person's actions in one age decide his state of existence in his next",
+   "ur": "بدھ مت کا عقیدہ کہ ایک جنم کے کرم اور اعمال سے دوسرے جنم کا تعین ہوتا ہے - کرم کا پھل - تناسخ -",
+   "ex": []
+  },
+  {
+   "w": "Kaross",
+   "pron": "ka-ros",
+   "pos": "n.",
+   "def": "Mantle of animal's skin with the hair on",
+   "ur": "جانور کی کھال کی پوشاک جس پر پورے بال ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Kartel",
+   "pron": "kar-tel",
+   "pos": "n.",
+   "def": "Wooden bed in ox-wagon",
+   "ur": "بیل گاڑی میں لیٹنے اور سونے کا تختہ -",
+   "ex": []
+  },
+  {
+   "w": "Katabolism",
+   "pron": "kat-ab-ə-lizm",
+   "pos": "n.",
+   "def": "Breaking down of animal tissues",
+   "ur": "جاندار مادے کا چھوٹے عناصر میں تبدیل ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Kauri",
+   "pron": "kow-ri",
+   "pos": "n.",
+   "def": "Coniferous tree of New Zealand",
+   "ur": "نیوزی لینڈ کا ایک درخت جس سے اعلیٰ قسم کی عمارتی لکڑی ملتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kaw",
+   "pron": "ka",
+   "pos": "v.i.",
+   "def": "Crow",
+   "ur": "کائیں کائیں کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Keck",
+   "pron": "kek",
+   "pos": "v.i.",
+   "def": "Make vomiting sound",
+   "ur": "قے کرنے کی آواز پیدا کرنا - قے کرنا - الٹی ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Keck at",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کھانے سے جی متلانا - کسی چیز سے ابکائی آنا -",
+   "ex": []
+  },
+  {
+   "w": "Kedge",
+   "pron": "kej",
+   "pos": "v.i., t. & n.",
+   "def": "Warp ship by means of hawser",
+   "ur": "جہاز کا رخ بدلنا - رسوں کو لپیٹ کر جہاز کو موڑنا - چھوٹے لنگر کے رسے لپیٹنا - جہاز کا رخ بدلنے والا چھوٹا لنگر -",
+   "ex": []
+  },
+  {
+   "w": "Kedgeree",
+   "pron": "kej-ə-ri",
+   "pos": "n.",
+   "def": "A dish of rice and pulse",
+   "ur": "کھچڑی - ایک انگریزی کھانا جو دال ، چاول اور انڈوں سے تیار کیا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Keel",
+   "pron": "kel",
+   "pos": "n. & v.t.",
+   "def": "Lowest timber of vessel",
+   "ur": "جہاز کا تلا - جہازی تلے کا شہتیر - جہاز کا پیندا - کشتی یا جہاز چلانا - جہازرانی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Keelless",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بے پیندے کا جہاز یا کشتی -",
+   "ex": []
+  },
+  {
+   "w": "Keen",
+   "pron": "ken",
+   "pos": "n.",
+   "def": "Irish funeral song",
+   "ur": "آئرلینڈ کا ماتمی نغمہ جو جنازے کے ساتھ گاتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Keen",
+   "pron": "ken",
+   "pos": "v.t. & i.",
+   "def": "Utter the keen",
+   "ur": "ماتمی نغمہ گانا - نوحہ پڑھنا - مرثیہ خوانی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Keen",
+   "pron": "ken",
+   "pos": "adj.",
+   "def": "Having sharp edge or point",
+   "ur": "تیز دھار کا - نوک دار - شوقین - آرزو مند - شائق - مستعد - تیار - بران - تیز - تند - کڑا - سخت - زبردست - پرزور - تلخ - کڑوا - ذہین - زود فہم - چتر - طباع - حساس -",
+   "ex": []
+  },
+  {
+   "w": "Keen as mustard",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تیز - پرجوش - جوشیلا -",
+   "ex": []
+  },
+  {
+   "w": "Keen set",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ضرورت سے زائد حاجت مند - بھوکا -",
+   "ex": []
+  },
+  {
+   "w": "Keenness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شدت - شوق - ذہانت - سرگرمی - تیزی -",
+   "ex": []
+  },
+  {
+   "w": "Keep",
+   "pron": "kep",
+   "pos": "v.t. & i.",
+   "def": "Observe, pay due regard",
+   "ur": "لحاظ کرنا - نظر کرنا - رکھنا - اپنے پاس رکھنا - ہاتھ سے نہ دینا - کفایت کرنا - پالنا - پرورش کرنا - دیکھ بھال کرنا - انتظام کرنا - باقاعدہ حساب رکھنا - جشن منانا - رسم ادا کرنا - نگرانی کرنا - عورت کو بطور داشتہ گھر میں رکھنا - روکنا - مزاحمت کرنا - حوالات میں رکھنا - پوشیدہ رکھنا - باوجود مخالفت اپنی جگہ جمے رہنا - کرتے رہنا - چلتے رہنا -",
+   "ex": []
+  },
+  {
+   "w": "Keep",
+   "pron": "kep",
+   "pos": "n.",
+   "def": "Tower, stronghold",
+   "ur": "حالت - کٹ - محافظت - نگہبانی - برج - گڑھ - کوٹ - قلعہ - پرورش - کفالت - مایحتاج - خوراک -",
+   "ex": []
+  },
+  {
+   "w": "You do not earn your keep",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تم اپنی روزی نہیں کماتے -",
+   "ex": []
+  },
+  {
+   "w": "Keeper",
+   "pron": "kep-ər",
+   "pos": "n.",
+   "def": "Custodian",
+   "ur": "دربان - پاسبان - منتظم - نگران کار - مہتمم - انگوٹھی - شادی کی انگوٹھی کے ساتھ کا چھلا -",
+   "ex": []
+  },
+  {
+   "w": "Keeping",
+   "pron": "kep-ing",
+   "pos": "n.",
+   "def": "Custody, charge",
+   "ur": "داشت - قبضہ - نگرانی - حفاظت - خبرداری - مناسبت - میل - ہم آہنگی - دیر تک رہنے والی چیز - نہ بگڑنے والی چیز -",
+   "ex": []
+  },
+  {
+   "w": "Keeping apples",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خراب نہ ہونے والے سیب - دیر تک رہنے والے سیب -",
+   "ex": []
+  },
+  {
+   "w": "Keepsake",
+   "pron": "kep-sak",
+   "pos": "n.",
+   "def": "Thing kept for some one's sake",
+   "ur": "نشانی - یادگار - دیکھنے میں خوشنما مگر بے لطف -",
+   "ex": []
+  },
+  {
+   "w": "Keg",
+   "pron": "keg",
+   "pos": "n.",
+   "def": "Small barrel",
+   "ur": "پیپا جس میں دس گیلن شراب کی گنجائش ہو -",
+   "ex": []
+  },
+  {
+   "w": "Kelpie",
+   "pron": "kel-pi",
+   "pos": "n.",
+   "def": "Water spirit in form of horse",
+   "ur": "دریائی بھتنا جو گھوڑے کی شکل میں ظاہر ہوتا اور مسافروں کو غرق کر دیتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kemp",
+   "pron": "kemp",
+   "pos": "n.",
+   "def": "Coarse wool",
+   "ur": "بالوں والی اون - موٹی اون -",
+   "ex": []
+  },
+  {
+   "w": "Ken",
+   "pron": "ken",
+   "pos": "n.",
+   "def": "Range of sight or knowledge",
+   "ur": "حد نظر - حد علم -",
+   "ex": []
+  },
+  {
+   "w": "In one's ken",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حد نظر یا علم کے اندر -",
+   "ex": []
+  },
+  {
+   "w": "Out of, beyond, one's ken",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نظر اور ادراک سے پرے -",
+   "ex": []
+  },
+  {
+   "w": "Ken",
+   "pron": "ken",
+   "pos": "v.t.",
+   "def": "Recognise, know",
+   "ur": "جاننا - پہچاننا - دور سے دیکھنا - صورت آشنا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Kennel",
+   "pron": "ken-l",
+   "pos": "n., v.t. & i.",
+   "def": "House for shelter of dogs or hounds",
+   "ur": "تازی خانہ - گھریلو اور شکاری کتوں کے رہنے کا گھر - گھر میں کتوں کو رکھنا یا کتوں کا رہنا -",
+   "ex": []
+  },
+  {
+   "w": "Kennel",
+   "pron": "ken-l",
+   "pos": "n.",
+   "def": "Gutter",
+   "ur": "نالی - موری - بدرو -",
+   "ex": []
+  },
+  {
+   "w": "Kenosis",
+   "pron": "ken-o-sis",
+   "pos": "n.",
+   "def": "Renunciation of divine nature",
+   "ur": "حضرت عیسیٰ کا جامہ بشریت میں آنے سے یزدانی صفات سے علیحدہ ہو جانا - ترک الوہیت -",
+   "ex": []
+  },
+  {
+   "w": "Kentish",
+   "pron": "kent-ish",
+   "pos": "adj.",
+   "def": "Of Kent",
+   "ur": "کینٹ کے متعلق - کینٹ کا -",
+   "ex": []
+  },
+  {
+   "w": "Kentish fire",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پسندیدگی یا ناپسندیدگی کا طولانی مظاہرہ - تحسین یا ملامت کی بوچھاڑ -",
+   "ex": []
+  },
+  {
+   "w": "Kepi",
+   "pron": "kap-i",
+   "pos": "n.",
+   "def": "French military cap",
+   "ur": "فرانس کی فوجی ٹوپی -",
+   "ex": []
+  },
+  {
+   "w": "Kerb",
+   "pron": "kərb",
+   "pos": "n.",
+   "def": "Stone edging to pavement",
+   "ur": "فرش کی سنگین گوٹ یا منڈیر -",
+   "ex": []
+  },
+  {
+   "w": "Kerchief",
+   "pron": "kər-chif",
+   "pos": "n.",
+   "def": "Cloth used to cover head",
+   "ur": "اوڑھنے کا کپڑا - سر پر ڈالنے کا رومال - دستی رومال -",
+   "ex": []
+  },
+  {
+   "w": "Kerf",
+   "pron": "kərf",
+   "pos": "n.",
+   "def": "Slit made by cutting",
+   "ur": "تراش - چیرا - شگاف - کٹے ہوئے درخت کا سرا -",
+   "ex": []
+  },
+  {
+   "w": "Kermes",
+   "pron": "kər-mez",
+   "pos": "n.",
+   "def": "Pregnant female insect",
+   "ur": "حاملہ مادہ کیڑے -",
+   "ex": []
+  },
+  {
+   "w": "Kermis",
+   "pron": "kər-miz",
+   "pos": "n.",
+   "def": "Periodical fair in Holland",
+   "ur": "ہالینڈ وغیرہ کے موسمی میلے جن میں بڑا شور و غوغا ہوتا ہے - بیساکھی کی قسم کے میلے -",
+   "ex": []
+  },
+  {
+   "w": "Kern",
+   "pron": "kərn",
+   "pos": "n.",
+   "def": "Light-armed Irish foot-soldier",
+   "ur": "آئرلینڈ کا پیدل سپاہی - ہلکے اسلحہ سے لیس سپاہی - دستی چکی - ٹائپ کے حروف کا ابھار -",
+   "ex": []
+  },
+  {
+   "w": "Kernel",
+   "pron": "ker-nl",
+   "pos": "n.",
+   "def": "Soft part within hard shell",
+   "ur": "کودا - مغز - گری - بیج کا حصہ - دل - مرکز - جڑ - اصل - اساس - بنیاد -",
+   "ex": []
+  },
+  {
+   "w": "Kerosene",
+   "pron": "ker-o-sen",
+   "pos": "n.",
+   "def": "Lamp oil",
+   "ur": "مٹی کا تیل - گیس کا تیل - میلا پیٹرول -",
+   "ex": []
+  },
+  {
+   "w": "Kersey",
+   "pron": "kər-zi",
+   "pos": "n.",
+   "def": "Coarse narrow cloth woven from long wool",
+   "ur": "ایک قسم کا موٹا اونی کپڑا جو لمبی اون سے تیار کیا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kerseymere",
+   "pron": "kər-zi-mer",
+   "pos": "n.",
+   "def": "Twilled fine woollen cloth",
+   "ur": "پشمینہ - باریک اون کا کپڑا -",
+   "ex": []
+  },
+  {
+   "w": "Ketch",
+   "pron": "kech",
+   "pos": "n.",
+   "def": "Two-masted vessel",
+   "ur": "دو مستولی ساحلی جہاز -",
+   "ex": []
+  },
+  {
+   "w": "Ketchup",
+   "pron": "kech-ep",
+   "pos": "n.",
+   "def": "Tomato sauce",
+   "ur": "ٹماٹر کی چٹنی -",
+   "ex": []
+  },
+  {
+   "w": "Kettle",
+   "pron": "ket-l",
+   "pos": "n.",
+   "def": "Boiling vessel",
+   "ur": "کیٹلی - پتیلی - دیگچی - بھبکا -",
+   "ex": []
+  },
+  {
+   "w": "Kettle drum",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چائے کی دعوت - نقارہ - تاشہ - دھونسا - ڈھول -",
+   "ex": []
+  },
+  {
+   "w": "Key",
+   "pron": "ke",
+   "pos": "n.",
+   "def": "Iron instrument for moving bolt of lock",
+   "ur": "چابی - کنجی - کلید - مفتاح - دروازہ - ایک باب راہ - حفاظتی چوکی - حل - تفسیر - تشریح - سلسلے کے سر - سروں کے ٹھپے - لکڑی یا دھات کا ٹکڑا جو مضبوطی کے لیے لگا دیا جائے - ٹائپ رائٹر کی کنجی (جمع) پوپ کے مذہبی اختیارات -",
+   "ex": []
+  },
+  {
+   "w": "Key",
+   "pron": "ke",
+   "pos": "v.t.",
+   "def": "Fasten with bolt",
+   "ur": "پھر لگانا - پلی یا سکنی چڑھانا - چٹخنی لگانا - باجوں کے سر ٹھیک کرنا - تاروں کو کسنا -",
+   "ex": []
+  },
+  {
+   "w": "Key up",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ابھارنا - کسی کو کسی بات پر آمادہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Khakan",
+   "pron": "ka-kan",
+   "pos": "n.",
+   "def": "Chief, ruler",
+   "ur": "خاقان - بادشاہ - سلطان -",
+   "ex": []
+  },
+  {
+   "w": "Khaki",
+   "pron": "ka-ki",
+   "pos": "adj. & n.",
+   "def": "Dust-coloured",
+   "ur": "خاکی - خاکی رنگ - خاکی رنگ کا کپڑا -",
+   "ex": []
+  },
+  {
+   "w": "Khamsin",
+   "pron": "kam-sin",
+   "pos": "n.",
+   "def": "Hot winds of Egypt",
+   "ur": "مصر کی گرم ہوائیں - باد سموم -",
+   "ex": []
+  },
+  {
+   "w": "Khan",
+   "pron": "kan",
+   "pos": "n.",
+   "def": "Title of rulers and officers in Central Asia",
+   "ur": "وسط ایشیا کے ممالک میں امرا ، عہدہ داروں اور حکمرانوں کا لقب -",
+   "ex": []
+  },
+  {
+   "w": "Khanate",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خان کی ریاست یا جاگیر - خان کی قلمرو -",
    "ex": []
   }
  ],
