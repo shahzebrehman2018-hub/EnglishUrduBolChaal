@@ -1,5 +1,5 @@
 {
- "version": 389,
+ "version": 390,
  "sections": [
   {
    "id": "asbaq",
@@ -688891,6 +688891,5014 @@
    "pos": "n.",
    "def": "",
    "ur": "خان کی ریاست یا جاگیر - خان کی قلمرو -",
+   "ex": []
+  },
+  {
+   "w": "Kheda-keddah",
+   "pron": "ked-a",
+   "pos": "n.",
+   "def": "Enclosure for catching elephants",
+   "ur": "کھڈا - باڑہ - جنگلی ہاتھیوں کے پکڑنے کا جنگلی احاطہ -",
+   "ex": []
+  },
+  {
+   "w": "Khedive",
+   "pron": "ke-dev",
+   "pos": "n.",
+   "def": "Title of the ruler of Egypt",
+   "ur": "خدیو مصر -",
+   "ex": []
+  },
+  {
+   "w": "Khidmatgar",
+   "pron": "kid-mat-gar",
+   "pos": "n.",
+   "def": "Attendant",
+   "ur": "خدمتگار - بیرا - ذاتی ملازم - نوکر -",
+   "ex": []
+  },
+  {
+   "w": "Khilafat",
+   "pron": "kil-e-fat",
+   "pos": "n.",
+   "def": "Head of Muslim world",
+   "ur": "تحریک خلافت جو انگریزوں کے خلاف 1918ع سے شروع کی گئی - خلافت -",
+   "ex": []
+  },
+  {
+   "w": "Kibble",
+   "pron": "kib-l",
+   "pos": "n.",
+   "def": "Iron hoisting bucket used in mines",
+   "ur": "کچا لوہا کانوں سے اوپر لانے کا ڈول - غلہ وغیرہ کا ڈول یا ٹوکرا -",
+   "ex": []
+  },
+  {
+   "w": "Kibe",
+   "pron": "kib",
+   "pos": "n.",
+   "def": "Ulcerated chilblain",
+   "ur": "سردی وغیرہ سے جلد کا پھٹ جانا - جلد میں درزیں پڑ جانا - ہاتھ پاؤں میں پھٹ کر زخم پڑ جانا -",
+   "ex": []
+  },
+  {
+   "w": "Tread on one's kibes",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کسی شخص کے احساسات کو ٹھیس لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Kibla",
+   "pron": "kib-la",
+   "pos": "n.",
+   "def": "House of God at Mecca",
+   "ur": "کعبۃ اللہ - قبلہ - قبلہ کی سمت -",
+   "ex": []
+  },
+  {
+   "w": "Kibosh",
+   "pron": "ki-bosh",
+   "pos": "n.",
+   "def": "Nonsense, humbug",
+   "ur": "لغویات - مہمل بات - بے معنی بکواس -",
+   "ex": []
+  },
+  {
+   "w": "Kick",
+   "pron": "kik",
+   "pos": "n.",
+   "def": "Sharp stimulant effect",
+   "ur": "لات - ٹھوکر - دولتی - (بول چال) جان - مزاحمت کی قوت - بندوق کا دھکا - (فٹ بال) ٹھوکر - کک -",
+   "ex": []
+  },
+  {
+   "w": "More kicks than half pence",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "باتیں کم لاتیں زیادہ -",
+   "ex": []
+  },
+  {
+   "w": "Kick",
+   "pron": "kik",
+   "pos": "v. i. & t.",
+   "def": "Strike out with the foot",
+   "ur": "لات مارنا - ٹھوکر مارنا - دولتی چلانا - حقارت سے رد کرنا - لات مار کر ہٹانا - کک مار کر گول کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Kick one upstairs",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کسی کو عہدہ دے کر سیاست سے علیحدہ کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Kick up",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دولتیاں جھاڑنا - شور فساد برپا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Kicker",
+   "pron": "kik-ər",
+   "pos": "n.",
+   "def": "Horse given to kicking",
+   "ur": "دولتیاں جھاڑنے والا گھوڑا - لاتیں مارنے والا گھوڑا -",
+   "ex": []
+  },
+  {
+   "w": "Kickshaw",
+   "pron": "kik-shaw",
+   "pos": "n.",
+   "def": "Fancy dish in cookery",
+   "ur": "خیالی کھانا جس سے بھوک رفع نہ ہو - کھلونا - بے حقیقت چیز -",
+   "ex": []
+  },
+  {
+   "w": "Give kickshaw to a hungry person",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بھوکے کو خیالی کھانا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Kid",
+   "pron": "kid",
+   "pos": "n., v.t. & i.",
+   "def": "Young of goat",
+   "ur": "بکری کا بچہ - بوٹلا - بزغالہ - بکری کے بچے کی کھال - بچے جننا - بچے پیدا کرنا - بچے دینا - مذاق کرنا - چھیڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Kid glove",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "(بول چال) نواب - حد سے زیادہ نفاست پسند - روزمرہ کے کاموں سے الگ رہنے والا - عیش پسند -",
+   "ex": []
+  },
+  {
+   "w": "Kiddy",
+   "pron": "kid-i",
+   "pos": "n.",
+   "def": "Young baby",
+   "ur": "(بول چال) شیر خوار - کم عمر بچہ - ننھا -",
+   "ex": []
+  },
+  {
+   "w": "Kid",
+   "pron": "kid",
+   "pos": "v.t.",
+   "def": "Humbug",
+   "ur": "(بول چال) دم - جھانسہ - فریب دینا - جھانسا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Kid",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ٹب - چھوٹا کٹھلا -",
+   "ex": []
+  },
+  {
+   "w": "Kidnap",
+   "pron": "kid-nap",
+   "pos": "v.t.",
+   "def": "Steal or carry off by illegal force",
+   "ur": "بچوں کو چرا لینا - اڑا لے جانا - انسان کو غائب کر دینا - کسی کو جبراً اٹھالے جانا -",
+   "ex": []
+  },
+  {
+   "w": "Kidnapper",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بال چور - لوگوں کو اغوا کرنے والا - بچے چرانے والا -",
+   "ex": []
+  },
+  {
+   "w": "Kidney",
+   "pron": "kid-ni",
+   "pos": "n.",
+   "def": "One of a pair of glandular organs in abdomen",
+   "ur": "گردہ - قسم - بھانت - جنس - مزاج - طبیعت -",
+   "ex": []
+  },
+  {
+   "w": "People of this kidney",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اس قسم کے لوگ -",
+   "ex": []
+  },
+  {
+   "w": "Man of the right kidney",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "صحیح طبیعت کا انسان -",
+   "ex": []
+  },
+  {
+   "w": "Kier",
+   "pron": "kir",
+   "pos": "n.",
+   "def": "Vat in which cloth is boiled for bleaching",
+   "ur": "دھوبی کی دیگ جس میں کپڑے ابالے جاتے ہیں - میل چھڑانے کی بھٹی -",
+   "ex": []
+  },
+  {
+   "w": "Kilderkin",
+   "pron": "kil-dər-kin",
+   "pos": "n.",
+   "def": "Cask of wine",
+   "ur": "شراب کا پیپا جو بطور پیمانہ بھی استعمال ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kill",
+   "pron": "kil",
+   "pos": "v.t. & i.",
+   "def": "Put to death, slay",
+   "ur": "مار ڈالنا - قتل کرنا - خون کرنا - گردن مارنا - حلال کرنا - ختم کر دینا - شکار کرنا - مارنا - ذبح کرنا - بیماری کا ازالہ کرنا - زہر سے ہلاک کرنا - کسی گہرے رنگ کو دوسرا رنگ ملا کر ہلکا کرنا - اتنی خاطر کرنا کہ ناک میں دم آ جائے - (ٹینس) گیند کو اس طرح پھینکنا کہ حریف واپس نہ کر سکے - (وضع قوانین) کسی تحریک کو رائے شماری سے ختم کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Kill joy",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عیش بے مزہ کر دینا - رنگ میں بھنگ ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Kill time",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بے شغلی میں وقت گزارنا - وقت کاٹنا -",
+   "ex": []
+  },
+  {
+   "w": "Kill with kindness",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بے موقع مہربانی سے سخت نقصان پہنچانا -",
+   "ex": []
+  },
+  {
+   "w": "Killing",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مار ڈالنے والی - جان لیوا -",
+   "ex": []
+  },
+  {
+   "w": "Kill",
+   "pron": "kil",
+   "pos": "n.",
+   "def": "Animal killed",
+   "ur": "قتل - شکار - ذبح کیا ہوا جانور - شکار کیا ہوا جانور -",
+   "ex": []
+  },
+  {
+   "w": "Kiln",
+   "pron": "kil",
+   "pos": "n.",
+   "def": "Furnace, oven",
+   "ur": "بھاڑ - بھٹی - تنور - آوا - گلخن -",
+   "ex": []
+  },
+  {
+   "w": "Kilt",
+   "pron": "kilt",
+   "pos": "v.t. & n.",
+   "def": "Tuck up round body",
+   "ur": "سائے کو سمیٹ کر کمر سے لپیٹ لینا - اسکاٹ لینڈ کے مردوں کا لباس جو عورتوں کے سائے سے مشابہ ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kin",
+   "pron": "kīn",
+   "pos": "n. & adj.",
+   "def": "Ancestral stock, family",
+   "ur": "خاندان - گھرانا - رشتے دار - برادری - آبا و اجداد -",
+   "ex": []
+  },
+  {
+   "w": "Comes of good kin",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اچھے گھرانے کا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kinless",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جس کا کوئی عزیز نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Kinchin",
+   "pron": "kin-chin",
+   "pos": "n.",
+   "def": "Child",
+   "ur": "ننھا منا - پیارا بچہ -",
+   "ex": []
+  },
+  {
+   "w": "Kincob",
+   "pron": "king-kob",
+   "pos": "n.",
+   "def": "Rich embroidered cloth",
+   "ur": "بوٹ - تار بانا - کم خواب -",
+   "ex": []
+  },
+  {
+   "w": "Kind",
+   "pron": "kind",
+   "pos": "n.",
+   "def": "Class, sort, variety",
+   "ur": "قسم - قاش - جنس - نوع - نسل - ماہیت - کیفیت -",
+   "ex": []
+  },
+  {
+   "w": "Repay his insolence in kind",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اینٹ کا جواب پتھر - ترکی بہ ترکی جواب دینا -",
+   "ex": []
+  },
+  {
+   "w": "We had a coffee of a kind",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہم نے کافی پی جو برائے نام کافی تھی -",
+   "ex": []
+  },
+  {
+   "w": "Kind",
+   "pron": "kind",
+   "pos": "adj.",
+   "def": "Of gentle nature",
+   "ur": "رحیم - کریم - رحم دل - ہمدرد - مشفق - شفیق - حلیم - با اخلاق - با مروت - لطف و عنایت سے پیش آنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Kindness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "لطف و کرم - عنایت - شفقت - فیاضی - نوازش - مہربانی -",
+   "ex": []
+  },
+  {
+   "w": "Kindergarten",
+   "pron": "kin-der-gar-tn",
+   "pos": "n.",
+   "def": "Children's school where they are given object lessons",
+   "ur": "چھوٹے بچوں کا مدرسہ جہاں کھلونوں اور چیزوں کے ذریعے تعلیم دی جاتی ہے - کنڈر گارٹن اسکول -",
+   "ex": []
+  },
+  {
+   "w": "Kindle",
+   "pron": "kin-dl",
+   "pos": "v.t. & i.",
+   "def": "Set on fire",
+   "ur": "جلنا - سلگنا - آگ جلانا - سلگانا - آگ لگانا - مشتعل کرنا - بھڑکانا - جذبات برانگیختہ کرنا - مشتعل ہونا - چمکنا - دمکانا -",
+   "ex": []
+  },
+  {
+   "w": "Kindling",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جھینا - آگ سلگانا - جھیٹھیاں جن سے آگ سلگائی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kindly",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "صحت بخش - موافق - شفیق - رحم دل - مہربان -",
+   "ex": []
+  },
+  {
+   "w": "Kindred",
+   "pron": "kin-drid",
+   "pos": "n. & adj.",
+   "def": "Blood relationship",
+   "ur": "قرابت - رشتہ داری - ناتہ - بھائی بندی - اپنیت - بھائی بندی کا - برادری کا -",
+   "ex": []
+  },
+  {
+   "w": "Kine",
+   "pron": "kin",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Cow -",
+   "ex": []
+  },
+  {
+   "w": "Kinematograph",
+   "pron": "kin-i-mat-ə-graf",
+   "pos": "n.",
+   "def": "Apparatus for showing pictures",
+   "ur": "سینما - وہ آلہ جس سے تصویریں پردے پر دکھائی جاتی ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Kinetic",
+   "pron": "ki-net-ik",
+   "pos": "adj. & n.",
+   "def": "Of motion, energy",
+   "ur": "حرکت کا - متحرک - علم حرکیات اجسام -",
+   "ex": []
+  },
+  {
+   "w": "King",
+   "pron": "king",
+   "pos": "n.",
+   "def": "Male ruler of an Independent state",
+   "ur": "شاہ - بادشاہ - حکمران - وہ شخص جو کسی تجارت میں غیر معمولی کامیابی حاصل کرے - ملک التجار - پھولوں اور ترکاریوں کی اعلیٰ ترین قسم - (تاش) بادشاہ کا پتہ - (شطرنج) بادشاہ کا مہرہ -",
+   "ex": []
+  },
+  {
+   "w": "King like",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "خسروانہ - شاہانہ -",
+   "ex": []
+  },
+  {
+   "w": "Kingship",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بادشاہی - شاہی -",
+   "ex": []
+  },
+  {
+   "w": "King",
+   "pron": "king",
+   "pos": "v.i. & t.",
+   "def": "Act the king, govern",
+   "ur": "حکومت کرنا - بادشاہی کرنا - شاہانہ سلوک کرنا - کسی کو بادشاہ بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Kingdom",
+   "pron": "king-dəm",
+   "pos": "n.",
+   "def": "Territory subject to king",
+   "ur": "بادشاہی - ریاست - راج - سلطنت - قلمرو - حکومت الٰہیہ - روحانی بادشاہت -",
+   "ex": []
+  },
+  {
+   "w": "Kinglet",
+   "pron": "king-let",
+   "pos": "n.",
+   "def": "Petty king",
+   "ur": "سنہری چوٹی والا ایک پرندہ - معمولی بادشاہ -",
+   "ex": []
+  },
+  {
+   "w": "Kingling",
+   "pron": "king-ling",
+   "pos": "n.",
+   "def": "Ruler of a very small state",
+   "ur": "معمولی ریاست کا حکمران -",
+   "ex": []
+  },
+  {
+   "w": "Kink",
+   "pron": "kingk",
+   "pos": "n., v.i. & t.",
+   "def": "Back twist in wire, chain or rope",
+   "ur": "پیچ - بل - الٹا بل دینا - بل ڈالنا - انوکھا خیال - وہم - خلل دماغ -",
+   "ex": []
+  },
+  {
+   "w": "Kinky",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جس کے دماغ میں خلل ہو - گٹھی دار - بل دار -",
+   "ex": []
+  },
+  {
+   "w": "Kinnikinic",
+   "pron": "kin-i-kin-ik",
+   "pos": "n.",
+   "def": "Bark of willow",
+   "ur": "شجر سماق کے پتے - بید مجنوں کی چھال - یہ چھال تمباکو کی طرح استعمال کی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kinsfolk",
+   "pron": "kinz-fok",
+   "pos": "n.",
+   "def": "Relations by blood",
+   "ur": "بھائی بند - قریبی رشتہ دار - اقربا - اعزا -",
+   "ex": []
+  },
+  {
+   "w": "Kinswoman",
+   "pron": "kinz-wo-mən",
+   "pos": "n.",
+   "def": "Female relation",
+   "ur": "رشتہ دار عورت - عزیز عورت -",
+   "ex": []
+  },
+  {
+   "w": "Kinsman",
+   "pron": "kinz-mən",
+   "pos": "n.",
+   "def": "Male relation",
+   "ur": "عزیز - اقارب - رشتہ دار - عزیز مرد -",
+   "ex": []
+  },
+  {
+   "w": "Kinship",
+   "pron": "kin-ship",
+   "pos": "n.",
+   "def": "Blood relationship",
+   "ur": "خونی رشتہ - برادری - قرابت - روحانی رشتہ -",
+   "ex": []
+  },
+  {
+   "w": "Kip",
+   "pron": "kip",
+   "pos": "n.",
+   "def": "Hide of young beast, common lodging",
+   "ur": "کم عمر جانور کی کھال - عام اقامت گاہ - کرایہ کا کمرہ - بستر - پلنگ -",
+   "ex": []
+  },
+  {
+   "w": "Kipper",
+   "pron": "kip-ər",
+   "pos": "n.",
+   "def": "Male salmon fish",
+   "ur": "نر سامن مچھلی - نمک لگا کر دھویں میں سکھائی ہوئی مچھلی -",
+   "ex": []
+  },
+  {
+   "w": "Kipper",
+   "pron": "kip-ər",
+   "pos": "v.t. & n.",
+   "def": "Cure by splitting",
+   "ur": "مچھلی کو صاف کر کے نمک لگا کر سکھانا - خشک کی ہوئی نمکین مچھلی -",
+   "ex": []
+  },
+  {
+   "w": "Kirghiz",
+   "pron": "kir-giz",
+   "pos": "n.",
+   "def": "Member, language of a Mongolian people",
+   "ur": "کرغز - مغل نسل کی ایک قوم - اس قوم کی زبان کرغزی -",
+   "ex": []
+  },
+  {
+   "w": "Kirk",
+   "pron": "kirk",
+   "pos": "n.",
+   "def": "Church of Scotland",
+   "ur": "گرجا - کلیسا -",
+   "ex": []
+  },
+  {
+   "w": "Kirsch",
+   "pron": "kir-sh",
+   "pos": "n.",
+   "def": "Spirit distilled from wild cherry",
+   "ur": "ایک شراب جو جنگلی چیری سے کشید کی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kirtle",
+   "pron": "kər-tl",
+   "pos": "n.",
+   "def": "Woman's gown",
+   "ur": "عورتوں کا ڈھیلا سایہ - گون - جامہ -",
+   "ex": []
+  },
+  {
+   "w": "Kismet",
+   "pron": "kiz-met",
+   "pos": "n.",
+   "def": "Luck",
+   "ur": "قسمت - تقدیر - نصیب - نوشتۂ ازل -",
+   "ex": []
+  },
+  {
+   "w": "Kiss",
+   "pron": "kis",
+   "pos": "n.",
+   "def": "Caress given with lips",
+   "ur": "بوسہ - پیار - بلیرڈ کے کھیل میں دو گیندوں کا ٹکراؤ - ایک قسم کا آلوچہ -",
+   "ex": []
+  },
+  {
+   "w": "Kiss",
+   "pron": "kis",
+   "pos": "v.t.",
+   "def": "Touch with lips",
+   "ur": "بوسہ لینا - چومنا - پیار کرنا - دو متحرک گیندوں کا ٹکرانا -",
+   "ex": []
+  },
+  {
+   "w": "Kissable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پیار کرنے کے قابل - چومنے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Kissing",
+   "pron": "kis-ing",
+   "pos": "adj. & n.",
+   "def": "Touching with lips",
+   "ur": "چومتے ہوئے - چھوتے ہوئے - پیار - بوسہ -",
+   "ex": []
+  },
+  {
+   "w": "Kit",
+   "pron": "kit",
+   "pos": "n.",
+   "def": "Bag, sack",
+   "ur": "سیاح یا سپاہی کے سامان کا تھیلا - وہ سامان جو تھیلے میں ہو - رخت سفر - ذاتی ضرورت کا سامان - کرکٹ کے کھیل کے سامان کا تھیلا -",
+   "ex": []
+  },
+  {
+   "w": "Kit-bag",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سپاہی یا مسافر کے سامان کا تھیلا -",
+   "ex": []
+  },
+  {
+   "w": "Kit-cat",
+   "pron": "kit-kat",
+   "pos": "n.",
+   "def": "Club of Whig politicians",
+   "ur": "لڑکوں کا ایک کھیل گلی ڈنڈا - حریت پسند سیاست دانوں کا ایک کلب یا اس کا ممبر -",
+   "ex": []
+  },
+  {
+   "w": "Kitchen",
+   "pron": "kich-ən",
+   "pos": "n.",
+   "def": "Part of house where food is cooked",
+   "ur": "باورچی خانہ - مطبخ - کھانا پکانے کا کمرہ -",
+   "ex": []
+  },
+  {
+   "w": "Kitchener",
+   "pron": "kich-ən-ər",
+   "pos": "n.",
+   "def": "Person in charge of monastery kitchen",
+   "ur": "خانقاہ کے باورچی خانہ کا داروغہ - اونچا چولہا جس میں دیگچیوں کے خانے بنے ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Kite",
+   "pron": "kit",
+   "pos": "v.t., i. & n.",
+   "def": "Bird of falcon family",
+   "ur": "چیل - زغن - ظالم - لالچی آدمی - اچکا - عیار - پتنگ - کنکوا - تکل - جہاز کے سب سے اونچے بادبان - ادھار ہنڈی - قرضے کا تمسک - چیل کی طرح اڑنا - ادھار ہنڈی میں تبدیل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Kite-balloon",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "پتنگ - غبارہ - رسی میں بندھا ہوا غبارہ جو فوجی مشاہدے کے لیے اڑایا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Kith",
+   "pron": "kith",
+   "pos": "n.",
+   "def": "Friends and relations",
+   "ur": "عزیز اور دوست - اقربا -",
+   "ex": []
+  },
+  {
+   "w": "Kitten",
+   "pron": "kit-n",
+   "pos": "n.",
+   "def": "Young of cat",
+   "ur": "بلی کا بچہ - شوخ چلبلی لڑکی -",
+   "ex": []
+  },
+  {
+   "w": "Kittenish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "چلبلی - شوخ -",
+   "ex": []
+  },
+  {
+   "w": "Kittiwake",
+   "pron": "kiti-wak",
+   "pos": "n.",
+   "def": "A kind of sea-gull",
+   "ur": "ایک قسم کا آبی پرندہ -",
+   "ex": []
+  },
+  {
+   "w": "Kittle",
+   "pron": "kit-l",
+   "pos": "adj.",
+   "def": "Ticklish, difficult",
+   "ur": "نازک - مشکل - دشوار - تکلیف دہ -",
+   "ex": []
+  },
+  {
+   "w": "Kitty",
+   "pron": "kit-i",
+   "pos": "n.",
+   "def": "Pet name for kitten",
+   "ur": "بلی کے بچے کا پیار کا نام -",
+   "ex": []
+  },
+  {
+   "w": "Kiwi",
+   "pron": "kīwi",
+   "pos": "n.",
+   "def": "Swan-like bird of New Zealand",
+   "ur": "نیوزی لینڈ کا باشندہ - نیوزی لینڈ کا ایک پرندہ جو ہنس کے برابر ہوتا ہے - اس کے بازو ٹھٹھرے ہوئے ہیں اور پر نہیں ہوتے -",
+   "ex": []
+  },
+  {
+   "w": "Kleptomania",
+   "pron": "klep-to-mania",
+   "pos": "n.",
+   "def": "Irresistible tendency to theft",
+   "ur": "جنون سرقہ - ایسی بیماری جس کا مریض بلا ضرورت سرقہ کرتا ہے - مرض سرقہ -",
+   "ex": []
+  },
+  {
+   "w": "Kleptomaniac",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مجنون سرقہ - سرقہ کا مریض -",
+   "ex": []
+  },
+  {
+   "w": "Knack",
+   "pron": "nāk",
+   "pos": "n.",
+   "def": "Ingenious device",
+   "ur": "سلیقہ - ڈھب - طریقہ - کام کا عمدہ ڈھب - باتیں کرنے کا سلیقہ - انوکھا انداز - خاص ادا -",
+   "ex": []
+  },
+  {
+   "w": "Knacky",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "خاص ڈھب سے کام کرنے والا - نئی ترکیبیں سوچنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Knacker",
+   "pron": "nāk-ər",
+   "pos": "n.",
+   "def": "One who buys and slaughters useless horses",
+   "ur": "ایسا شخص جو ناکارہ گھوڑوں کو ذبح کرنے کے لیے خریدتا ہے - پرانے مکانوں کو ملبے کے لیے خریدنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Knap",
+   "pron": "nāp",
+   "pos": "v.t. & n.",
+   "def": "Crest of hill",
+   "ur": "(بول چال) پہاڑی کی چوٹی - سطح مرتفع - سڑک کے لیے پتھر توڑنا - ٹر ٹر کی آواز پیدا کرنا - پتھر پھوڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Knap-sack",
+   "pron": "nāp-sak",
+   "pos": "n.",
+   "def": "Soldier's or traveller's leather or canvas bag",
+   "ur": "سپاہی یا مسافر کا تھیلا جو پیٹھ پر باندھا جاتا ہے - بقچہ - تھیلا - تھیلی -",
+   "ex": []
+  },
+  {
+   "w": "Knave",
+   "pron": "nav",
+   "pos": "n.",
+   "def": "Rogue",
+   "ur": "جھوٹا - دغا باز - غنڈہ - عیار - حیلہ باز - (تاش) غلام کا پتہ -",
+   "ex": []
+  },
+  {
+   "w": "Knavery-Knavishness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شرارت - فریب دہی - حیلہ بازی - دغا بازی -",
+   "ex": []
+  },
+  {
+   "w": "Knavish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "کاذبانہ - مکارانہ -",
+   "ex": []
+  },
+  {
+   "w": "Knead",
+   "pron": "ned",
+   "pos": "v.t.",
+   "def": "Work up flour into dough",
+   "ur": "آٹا گوندھنا - ساننا - آٹا گوندھ کر روٹی پکانا - مٹی سان کر برتن گھڑنا - پٹھوں کی مالش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Kneadable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "گوندھنے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Knee",
+   "pron": "ne",
+   "pos": "n.",
+   "def": "Joint between thigh and lower leg",
+   "ur": "گھٹنا - پوشاک کا وہ حصہ جس سے گھٹنے ڈھکے رہتے ہیں - گھٹنے کی شکل کی کوئی چیز - خمدار ٹکڑا - قبضہ -",
+   "ex": []
+  },
+  {
+   "w": "Knee",
+   "pron": "ne",
+   "pos": "v.t.",
+   "def": "Touch with the knee",
+   "ur": "گھٹنا مارنا - گھٹنے سے مس کرنا - چوکھٹے کو قبضوں سے جکڑنا - پتلون کو گھٹنوں پر ڈھیلا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Kneel",
+   "pron": "nel",
+   "pos": "v.i.",
+   "def": "Fall on the knees",
+   "ur": "گھٹنوں کے بل بیٹھنا - دو زانو ہونا - احتراماً گھٹنوں کے بل کھڑا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Knell",
+   "pron": "nəl",
+   "pos": "n.",
+   "def": "Sound of death bell",
+   "ur": "ماتمی گھنٹے کی آواز - اعلان مرگ - موت کی گھنٹی -",
+   "ex": []
+  },
+  {
+   "w": "Knell",
+   "pron": "nəl",
+   "pos": "v.i. & t.",
+   "def": "Ring the bell at death or funeral",
+   "ur": "ماتمی گھنٹے کا بجنا - ماتمی آواز نکلنا - غم انگیز خبر دینا - ماتمی گھنٹے کے ذریعے اعلان کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Knelt",
+   "pron": "nəlt",
+   "pos": "v.",
+   "def": "",
+   "ur": "دیکھو Kneel -",
+   "ex": []
+  },
+  {
+   "w": "Knew",
+   "pron": "nu",
+   "pos": "v.",
+   "def": "",
+   "ur": "دیکھو Know -",
+   "ex": []
+  },
+  {
+   "w": "Knicker-bocker",
+   "pron": "nīk-ər-bok-ər",
+   "pos": "n.",
+   "def": "New Yorker",
+   "ur": "نیویارک کا باشندہ - ایسی برجس جس میں گھٹنوں پر چنٹ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Knickers",
+   "pron": "nik-ərs",
+   "pos": "n.p.",
+   "def": "Woman's drawers",
+   "ur": "عورتوں کا جانگیا -",
+   "ex": []
+  },
+  {
+   "w": "Knick-knack",
+   "pron": "nīk-nak",
+   "pos": "n.",
+   "def": "Light dainty article",
+   "ur": "ہلکا نازک فرنیچر - ہلکی پوشاک - ہلکا زیور - چھوٹی موٹی آرائشی چیزیں -",
+   "ex": []
+  },
+  {
+   "w": "Knife",
+   "pron": "nif",
+   "pos": "v.t. & n.",
+   "def": "Cutting instrument",
+   "ur": "چاقو - چھری - چھرا - قلم تراش - چاقو مارنا - چاقو سے کاٹنا -",
+   "ex": []
+  },
+  {
+   "w": "Knife edge",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چاقو کی دھار -",
+   "ex": []
+  },
+  {
+   "w": "Knife-grinder",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چاقو چھری تیز کرنے والا - سان پر لگانے والا - سان -",
+   "ex": []
+  },
+  {
+   "w": "Play a good knife and fork",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پیٹ بھر کر کھانا - اچھی طرح کھانا -",
+   "ex": []
+  },
+  {
+   "w": "War to the knife",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مارنے مرنے کی لڑائی - خطرناک لڑائی -",
+   "ex": []
+  },
+  {
+   "w": "Knight",
+   "pron": "nit",
+   "pos": "n.",
+   "def": "A person raised to honourable rank by the king",
+   "ur": "بہادر - پہلوان - سور - ویر - مرد میدان - عورتوں کی عزت کے لیے لڑنے والا - بادشاہ یا سرکار سے خطاب یافتہ - کمزوروں کا محافظ - (شطرنج) گھوڑے کا مہرہ -",
+   "ex": []
+  },
+  {
+   "w": "Knight-errant",
+   "pron": "nīt-er-ənt",
+   "pos": "n.",
+   "def": "Person of chivalrous spirit",
+   "ur": "قرون وسطیٰ کا مہم جو سورما - کمزوروں کا حامی - بلند منصوبوں کا حامل - خدائی فوجدار -",
+   "ex": []
+  },
+  {
+   "w": "Knighthood",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سر کا خطاب - نائٹ کا رتبہ -",
+   "ex": []
+  },
+  {
+   "w": "Knightage",
+   "pron": "nīt-aj",
+   "pos": "n.",
+   "def": "Whole body of knights",
+   "ur": "خطاب یافتہ امرا کی جماعت -",
+   "ex": []
+  },
+  {
+   "w": "Knit",
+   "pron": "nit",
+   "pos": "v.t. & i.",
+   "def": "Contract in wrinkles",
+   "ur": "بھنویں سکڑنا - موزے وغیرہ بننا - جوڑنا - مضبوط کرنا - باہم ملانا - گرہ دینا - باندھنا -",
+   "ex": []
+  },
+  {
+   "w": "Knitting",
+   "pron": "nīt-ing",
+   "pos": "n.",
+   "def": "Thing knitted, process of knitting",
+   "ur": "بننا - وہ چیز جو بنی جا رہی ہو -",
+   "ex": []
+  },
+  {
+   "w": "Knittle",
+   "pron": "nīt-l",
+   "pos": "n.",
+   "def": "Small line made of yarn",
+   "ur": "سوت کی پتلی ڈوری -",
+   "ex": []
+  },
+  {
+   "w": "Knob",
+   "pron": "nob",
+   "pos": "n., v.t. & i.",
+   "def": "Rounded protuberance",
+   "ur": "گول ابھری ہوئی چیز - گانٹھ - گٹا - لٹو - موٹھ - دستہ - موٹھ لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Knobby",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "لٹو دار - گھنٹی دار - گرہ دار -",
+   "ex": []
+  },
+  {
+   "w": "Knobbliness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "لٹو کی طرح ہونا - گرہ دار ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Knobble",
+   "pron": "nob-l",
+   "pos": "n.",
+   "def": "Small knob",
+   "ur": "چھوٹا لٹو - چھوٹی گرہ - مٹھیا -",
+   "ex": []
+  },
+  {
+   "w": "Knock",
+   "pron": "nok",
+   "pos": "v.t. & i.",
+   "def": "Strike with hard blow",
+   "ur": "ضرب لگانا - ٹکر دینا - دستک دینا - کھٹکھٹانا - (بول چال) چھکے چھڑانا - چت کر دینا - ڈھیر کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Knock the bottom out of",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دعویٰ غلط کر دینا - دلیل دے کر باطل کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Knock one's head against",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ناموافق حالات سے دو چار ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Knock",
+   "pron": "nok",
+   "pos": "n.",
+   "def": "Hard blow",
+   "ur": "مکا - گھونسہ - لاٹھی کی ضرب - دستک - کرکٹ کی بلہ بازی -",
+   "ex": []
+  },
+  {
+   "w": "Knocker",
+   "pron": "",
+   "pos": "n.",
+   "def": "Appendage of iron or brass",
+   "ur": "کنڈی - سٹکنی - کھٹکا - کھٹکھٹانے والا - لوہے یا کوئلے کی کان کا سوگل جو کھٹکھٹا کر دھات کی موجودگی کی اطلاع دیتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Knoll",
+   "pron": "nol",
+   "pos": "n., v.t. & i.",
+   "def": "Small hill, ring",
+   "ur": "ٹیلا - چھوٹی پہاڑی - گھنٹی بجانا - گھنٹے بجانا - گھنٹی بجا کر بلانا -",
+   "ex": []
+  },
+  {
+   "w": "Knot",
+   "pron": "not",
+   "pos": "n.",
+   "def": "Intertwining of ropes",
+   "ur": "کانٹھ - گرہ - فیتے کی گرہ جو لباس پر خوشنمائی کے لیے لگائی جاتی ہے - مشکل - دشواری - پیچیدگی - گٹھی - غدود - لوگوں کا چھوٹا سا گروہ -",
+   "ex": []
+  },
+  {
+   "w": "Knot",
+   "pron": "not",
+   "pos": "v.t. & i.",
+   "def": "Tie in knots",
+   "ur": "گرہ باندھنا - کانٹھ لگانا - گرہیں لگا کر جھالر بنانا - بھنویں سکڑنا - تیوری چڑھانا - پیشانی پر بل ڈالنا - الجھانا -",
+   "ex": []
+  },
+  {
+   "w": "Knotty",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "گرہ دار - دشوار - پیچدار - مشکل -",
+   "ex": []
+  },
+  {
+   "w": "Knout",
+   "pron": "noot",
+   "pos": "n. & v.t.",
+   "def": "Flog with scourge",
+   "ur": "درہ - کوڑا - تازیانہ - درے لگانا - کوڑے مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Know",
+   "pron": "no",
+   "pos": "v.t. & i.",
+   "def": "Recognise",
+   "ur": "جاننا - آگاہ ہونا - واقف ہونا - مطلع ہونا - ذاتی تجربہ رکھنا - آشنا ہونا - علم رکھنا - راہ و رسم رکھنا - کسی زبان یا علم میں درک رکھنا - کوئی زبان یا علم جاننا -",
+   "ex": []
+  },
+  {
+   "w": "Know what is what",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حقیقت شناس ہونا - زندگی کا تجربہ رکھنا - سمجھ بوجھ کا آدمی ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Knowable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جو جانا جا سکے - جس کا علم ممکن ہو -",
+   "ex": []
+  },
+  {
+   "w": "In the know",
+   "pron": "no",
+   "pos": "n.",
+   "def": "Knowing the thing in question",
+   "ur": "(بول چال) معاملہ سے واقفیت - حقیقت سے آگاہی - محرم راز -",
+   "ex": []
+  },
+  {
+   "w": "Knowingly",
+   "pron": "no-ing-li",
+   "pos": "adv.",
+   "def": "Intentionally",
+   "ur": "عمداً - جان بوجھ کر - سب کچھ جانتے ہوئے - دیدہ و دانستہ -",
+   "ex": []
+  },
+  {
+   "w": "Knowledge",
+   "pron": "no-lij",
+   "pos": "n.",
+   "def": "Range of experience, knowing",
+   "ur": "علم - دانش - تجربہ - ادراک - خبر - آگاہی - اطلاع - واقفیت - نظری یا عملی مہارت - علم - استعداد -",
+   "ex": []
+  },
+  {
+   "w": "Knowledgeable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "(بول چال) با خبر - ذہین - طباع - جاننے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Knuckle",
+   "pron": "nuk-l",
+   "pos": "n., v.t. & i.",
+   "def": "Bone at finger-joint",
+   "ur": "انگلی کی پشت کی طرف کا جوڑ - پور کا جوڑ - پونگر کی ہڈی - مٹھی بند کر کے ہڈیوں سے مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Knurl",
+   "pron": "nurl",
+   "pos": "n.",
+   "def": "Knot",
+   "ur": "کانٹھ - گرہ - موٹھ - لٹو -",
+   "ex": []
+  },
+  {
+   "w": "Kodak",
+   "pron": "kō-dak",
+   "pos": "n. & v.t.",
+   "def": "Photographic camera",
+   "ur": "کوڈک کے کارخانے کا بنا ہوا کیمرہ - اس کیمرے سے فوٹو لینا - تصویر کھینچنا - کسی واقعہ کی ہو بہو تصویر کھینچنا -",
+   "ex": []
+  },
+  {
+   "w": "Kohinoor",
+   "pron": "ko-i-noor",
+   "pos": "n.",
+   "def": "Famous Indian diamond",
+   "ur": "ہندوستان کا مشہور ہیرا کوہ نور -",
+   "ex": []
+  },
+  {
+   "w": "Koo-doo",
+   "pron": "koo-doo",
+   "pos": "n.",
+   "def": "Large South African antelope",
+   "ur": "افریقہ کا ایک بڑا ہرن -",
+   "ex": []
+  },
+  {
+   "w": "Koolah",
+   "pron": "koo-la",
+   "pos": "n.",
+   "def": "Native bear of Australia",
+   "ur": "آسٹریلیا کا ریچھ - بھالو -",
+   "ex": []
+  },
+  {
+   "w": "Koran",
+   "pron": "Kor-an",
+   "pos": "n.",
+   "def": "Sacred revealed book of Mohammedans",
+   "ur": "قرآن - قرآن مجید - مسلمانوں کی مقدس کتاب جو وحی سے حضرت محمد صلی اللہ علیہ وسلم پر نازل ہوئی -",
+   "ex": []
+  },
+  {
+   "w": "Koshar",
+   "pron": "kō-shər",
+   "pos": "n.",
+   "def": "Shop where food is served according to Jewish law",
+   "ur": "ایسی دوکان جہاں یہودی شرع کے مطابق کھانا تیار ہوتا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Kotow",
+   "pron": "kō-tow",
+   "pos": "n. & v.t.",
+   "def": "Chinese custom of touching ground with forehead",
+   "ur": "چینیوں کی رسم زمین بوسی - زمین بوس ہونا - سجدہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Kourbash",
+   "pron": "kər-bash",
+   "pos": "n.",
+   "def": "Hide whip",
+   "ur": "چمڑے کا سزا دینے کا کوڑا - قور باشی - قرباج -",
+   "ex": []
+  },
+  {
+   "w": "Kremlin",
+   "pron": "krem-lin",
+   "pos": "n.",
+   "def": "Citadel of Moscow",
+   "ur": "ماسکو کا قلعہ جو حکومت روس کا مرکزی ادارہ ہے -",
+   "ex": []
+  },
+  {
+   "w": "Krone",
+   "pron": "kro-n",
+   "pos": "n.",
+   "def": "Silver coin of Denmark",
+   "ur": "ڈنمارک ناروے کا چاندی کا سکہ -",
+   "ex": []
+  },
+  {
+   "w": "Kudos",
+   "pron": "ku-dos",
+   "pos": "n.",
+   "def": "Glory, renown",
+   "ur": "(بول چال) نیک نامی - شہرت - شہرہ -",
+   "ex": []
+  },
+  {
+   "w": "Kukri",
+   "pron": "kook-ri",
+   "pos": "n.",
+   "def": "Curved knife of Gurkhas",
+   "ur": "گورکھوں کا خنجر - ککری -",
+   "ex": []
+  },
+  {
+   "w": "Kultur",
+   "pron": "kool-toor",
+   "pos": "n.",
+   "def": "Conflict between German Government and Pope, civilization",
+   "ur": "جرمنی کا نظریۂ تہذیب و تمدن - حکومت جرمنی اور پوپ میں مدارس کی نگرانی کی کشمکش -",
+   "ex": []
+  },
+  {
+   "w": "Kurd",
+   "pron": "koor-d",
+   "pos": "n.",
+   "def": "Native of Kurdistan",
+   "ur": "کردستان کا باشندہ - کرد -",
+   "ex": []
+  },
+  {
+   "w": "Kylin",
+   "pron": "ki-lin",
+   "pos": "n.",
+   "def": "Fabulous composite animal",
+   "ur": "ایک دو جنسی جانور جس کی تصویر چینی اور جاپانی برتنوں پر بنی ہوتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Kymograph",
+   "pron": "ki-mo-graf",
+   "pos": "n.",
+   "def": "Instrument recording variations in pressure",
+   "ur": "ایک آلہ جو موج، آواز اور رفتار کی پیمائش کرتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "L",
+   "pron": "el",
+   "pos": "l.",
+   "def": "Twelfth letter of the English alphabet",
+   "ur": "انگریزی حروف تہجی کا بارہواں حرف - ایل کی شکل کی کوئی چیز -",
+   "ex": []
+  },
+  {
+   "w": "La",
+   "pron": "la",
+   "pos": "n.",
+   "def": "Sixth note of octave",
+   "ur": "سرگم کا چھٹا سر - دیکھو لو - دیکھو تو -",
+   "ex": []
+  },
+  {
+   "w": "Laager",
+   "pron": "la-gər",
+   "pos": "v.t., i. & n.",
+   "def": "Encampment of wagons",
+   "ur": "پڑاؤ - منزل - چھکڑوں کا گھیرا - پڑاؤ ڈالنا - خیمے لگانا - چھکڑے کھڑے کرنا - پڑاؤ میں ٹھہرنا یا ٹھہرانا -",
+   "ex": []
+  },
+  {
+   "w": "Labarum",
+   "pron": "lab-a-rəm",
+   "pos": "n.",
+   "def": "Symbolic banner",
+   "ur": "قسطنطین اعظم کا جھنڈا جس پر روما کے نشانات کے علاوہ مسیحی نشانات بھی تھے - علم - نشان -",
+   "ex": []
+  },
+  {
+   "w": "Labifaction",
+   "pron": "lab-i-fak-shən",
+   "pos": "n.",
+   "def": "Shaking, downfall",
+   "ur": "ضعیفی - کمزوری - ناتوانی - زوال - انحطاط -",
+   "ex": []
+  },
+  {
+   "w": "Label",
+   "pron": "la-bl",
+   "pos": "n. & v.t.",
+   "def": "Slip of paper, card, linen, etc.",
+   "ur": "پرچہ - چٹھی - سرنامہ - کاغذ - چٹ - لیبل - ٹکٹ - چھوچا - کگر - لیبل لگانا - چٹ لگانا - کسی گروہ یا زمرے میں شامل ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Labial",
+   "pron": "la-bi-əl",
+   "pos": "adj. & n.",
+   "def": "Of the lips",
+   "ur": "جو ہونٹ سے نکلے - ہونٹوں کو بند کر کے نکالی ہوئی آواز - ہونٹوں سے بجانے کے باجے - لبوں کا - ہونٹوں کا -",
+   "ex": []
+  },
+  {
+   "w": "Labialization",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ہونٹوں کو بند کر کے آواز نکالنے کا عمل -",
+   "ex": []
+  },
+  {
+   "w": "Labiate",
+   "pron": "la-bi-ət",
+   "pos": "adj. & n.",
+   "def": "With corolla divided into two parts",
+   "ur": "لب دار - لب دار پودے - لب نما - ہونٹ کے مانند -",
+   "ex": []
+  },
+  {
+   "w": "Laboratory",
+   "pron": "lab-ə-rə-tə-ri",
+   "pos": "n.",
+   "def": "Room or building used for experiments",
+   "ur": "معمل خانہ - ایسی عمارت جہاں علوم جدید کے تجربات کیے جاتے ہیں - دارالتجربہ - تجربہ خانہ -",
+   "ex": []
+  },
+  {
+   "w": "Laborious",
+   "pron": "la-bə-ri-əs",
+   "pos": "adj.",
+   "def": "Hard working",
+   "ur": "محنت طلب - محنتی - محنت کش - پر مشقت - جفاکش - دقیق - پر آورد - زبردستی کا -",
+   "ex": []
+  },
+  {
+   "w": "Laboriousness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مشقت - محنت - بے دلی - دشواری -",
+   "ex": []
+  },
+  {
+   "w": "Labour",
+   "pron": "la-bər",
+   "pos": "n.",
+   "def": "Bodily or mental exertion",
+   "ur": "مشقت - محنت - جانفشانی - جسمانی یا دماغی محنت - مزدور پیشہ جماعت - سہم - مشکل - درد وضع حمل -",
+   "ex": []
+  },
+  {
+   "w": "Labour exchange",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "محکمہ مزدوراں -",
+   "ex": []
+  },
+  {
+   "w": "Labour of Hercules",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بڑی محنت کا کام -",
+   "ex": []
+  },
+  {
+   "w": "Labour of love",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کام جو کسی کی خوشنودی کے لیے کیا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Labour",
+   "pron": "la-bər",
+   "pos": "v.i. & t.",
+   "def": "Work hard, strive",
+   "ur": "کام کرنا - محنت کرنا - جانفشانی کرنا - مزدوری کرنا - جد و جہد کرنا - تکلیف اٹھانا - پریشان ہونا - ڈگمگانا - شدت سے ہلنا - زمین جوتنا - کاشت کرنا - مفصل بحث یا ذکر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Labour under a mistake",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "غلطی میں مبتلا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "I will not labour the point",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "میں اس مسئلہ پر بحث نہیں کرتا -",
+   "ex": []
+  },
+  {
+   "w": "Labourer",
+   "pron": "la-bər-ər",
+   "pos": "n.",
+   "def": "One who labours",
+   "ur": "محنت کرنے والا - تکلیف اٹھانے والا - مزدور -",
+   "ex": []
+  },
+  {
+   "w": "Labourite",
+   "pron": "la-bər-it",
+   "pos": "n.",
+   "def": "Member of Labour party",
+   "ur": "مزدور جماعت کا رکن - مزدور پارٹی کا حمایتی -",
+   "ex": []
+  },
+  {
+   "w": "Labrador",
+   "pron": "lab-ra-dor",
+   "pos": "n.",
+   "def": "Breed of dogs",
+   "ur": "ایک جنس کا کتا - لبراڈر -",
+   "ex": []
+  },
+  {
+   "w": "Laburnum",
+   "pron": "le-bur-nəm",
+   "pos": "n.",
+   "def": "Small tree with racemes of bright yellow flowers",
+   "ur": "ایک درخت جس میں شوخ زرد رنگ کے پھولوں کے گچھے لگتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Labyrinth",
+   "pron": "lab-i-rinth",
+   "pos": "n.",
+   "def": "Complicated structure with many passages",
+   "ur": "بھول بھلیاں - پیچیدہ عمارت جس میں بہت سے راستے ہوں اور جانے والا راستہ بھول جائے - الجھا ہوا معاملہ - گورکھ دھندا - غلام گردش -",
+   "ex": []
+  },
+  {
+   "w": "Lac",
+   "pron": "lak",
+   "pos": "n.",
+   "def": "A resinous substance",
+   "ur": "لاکھ - لاکھ کے روغن والا - لاکھ بھرا برتن -",
+   "ex": []
+  },
+  {
+   "w": "Lac—lakh",
+   "pron": "lak",
+   "pos": "n.",
+   "def": "Hundred thousand",
+   "ur": "سو ہزار - ایک لاکھ -",
+   "ex": []
+  },
+  {
+   "w": "Lace",
+   "pron": "las",
+   "pos": "v.t. & i.",
+   "def": "Fasten with laces",
+   "ur": "ڈوری یا قیطون لگانا - فیتہ یا تسمہ باندھنا - ڈوریاں کھینچ کر کسنا - کمر کسنا - لیس بنانا - لیس ٹانکنا - پھول میں رنگین ڈوریاں ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Lace",
+   "pron": "las",
+   "pos": "n.",
+   "def": "Cord for fastening",
+   "ur": "ڈوری - فیتہ - قیطون - لیس - جھالر - پھول دار فیتہ - گوٹا - کناری - لچھا - مسالہ -",
+   "ex": []
+  },
+  {
+   "w": "Lacing",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فیتے - جھالر - زری وغیرہ کا کام -",
+   "ex": []
+  },
+  {
+   "w": "Lacerate",
+   "pron": "las-ə-rat",
+   "pos": "v.t.",
+   "def": "Mangle, tear",
+   "ur": "پھاڑنا - ٹکڑے ٹکڑے کرنا - پرخچے اڑانا - ٹکا بوٹی کرنا - پاش پاش کرنا - سخت صدمہ پہنچانا - اذیت دینا -",
+   "ex": []
+  },
+  {
+   "w": "Lacerate",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "زخمی - پھٹا ہوا - پارہ پارہ - پاش پاش - مجروح -",
+   "ex": []
+  },
+  {
+   "w": "Lacerative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پھاڑ دینے والا - دل دوز - دل خراش -",
+   "ex": []
+  },
+  {
+   "w": "Laceration",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ایذا رسانی - دل آزاری - چیر پھاڑ -",
+   "ex": []
+  },
+  {
+   "w": "Laches",
+   "pron": "lach-iz",
+   "pos": "n.",
+   "def": "Negligence",
+   "ur": "غفلت - بے خبری - تساہل - عدم تعمیل - عدم پیروی - قانونی حق کے مطالبہ میں غفلت - مجرمانہ تغافل -",
+   "ex": []
+  },
+  {
+   "w": "Lachrymal",
+   "pron": "lak-ri-məl",
+   "pos": "adj. & n.",
+   "def": "Of tears",
+   "ur": "اشک آور - آنسو بہانے والا - آنسوؤں کا - اشک دان - آنسو جمع کرنے کا برتن -",
+   "ex": []
+  },
+  {
+   "w": "Lachrymation",
+   "pron": "lak-ri-mə-shən",
+   "pos": "n.",
+   "def": "Flow of tears",
+   "ur": "اشک فشانی - گریہ و زاری - اشک باری -",
+   "ex": []
+  },
+  {
+   "w": "Lachrymose",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "آنسو بہانے والا - آب دیدہ - بات بات پر رونے والا -",
+   "ex": []
+  },
+  {
+   "w": "Laciniate-ated",
+   "pron": "la-sin-i-at",
+   "pos": "adj.",
+   "def": "Cut into segments",
+   "ur": "دندانے دار - کھردرا - اگڑیکڑ - ناہموار - ڈنٹیلا - جھالر دار -",
+   "ex": []
+  },
+  {
+   "w": "Lack",
+   "pron": "lak",
+   "pos": "n., v.i. & t.",
+   "def": "Deficiency",
+   "ur": "حاجت - قلت - احتیاج - کمی - کم ہونا - نا کافی ہونا - قاصر ہونا - محتاج ہونا - کسی بات میں ناقص ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Lackadaisical",
+   "pron": "lak-ə-da-zi-kl",
+   "pos": "adj.",
+   "def": "Listless",
+   "ur": "فکرمند - سست - ناتواں - مصنوعی نزاکت کا - جذبات کا - ناز و انداز کا -",
+   "ex": []
+  },
+  {
+   "w": "Lackaday",
+   "pron": "lack-ə-da",
+   "pos": "interj.",
+   "def": "Expression of sentiment",
+   "ur": "آہ آہ - افسوس - واویلا - ہائے ہائے -",
+   "ex": []
+  },
+  {
+   "w": "Lackey-lacquey",
+   "pron": "lak-i",
+   "pos": "n. & v.t.",
+   "def": "Man servant",
+   "ur": "وردی پوش خدمت گار - ہرکارہ - خدمت گاری کرنا - چاکری کرنا - جوتے اٹھانا - خوشامد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Laconic",
+   "pron": "lə-ko-nik",
+   "pos": "adj.",
+   "def": "Brief, concise",
+   "ur": "مختصر - کوتاہ - پر مغز - پر معنی - مختصر اور پر مغز - اختصار پسند - ایجاز پسند - بلیغ -",
+   "ex": []
+  },
+  {
+   "w": "Laconically",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "بلیغ انداز میں - ایجاز سے - اختصار سے -",
+   "ex": []
+  },
+  {
+   "w": "Laconicism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بلیغ کلام - مختصر اور سنجیدہ کلام -",
+   "ex": []
+  },
+  {
+   "w": "Laconism",
+   "pron": "lə-ko-ni-zm",
+   "pos": "n.",
+   "def": "Brevity of speech",
+   "ur": "مختصر کلام اور بلیغ تقریر - ایجاز - پر معنی کلام -",
+   "ex": []
+  },
+  {
+   "w": "Lacquer",
+   "pron": "lak-ər",
+   "pos": "v.t. & n.",
+   "def": "Gold-coloured varnish",
+   "ur": "سنہری روغن - لاکھ اور شراب سے بنایا ہوا سنہری روغن جو لکڑی پر پھیرا جاتا ہے - فرنیچر وغیرہ پر سنہری پالش لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Lacrosse",
+   "pron": "la-kros",
+   "pos": "n.",
+   "def": "American game like hockey",
+   "ur": "ہاکی کی طرح کا ایک امریکی کھیل -",
+   "ex": []
+  },
+  {
+   "w": "Lactation",
+   "pron": "lak-ta-shən",
+   "pos": "n.",
+   "def": "Suckling, secretion of milk",
+   "ur": "جسم میں دودھ کی پیدائش - دودھ پلانا - بچوں کو دودھ پلا کر پرورش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lacteal",
+   "pron": "lak-ti-əl",
+   "pos": "adj. & n.",
+   "def": "Of milk",
+   "ur": "بدن میں کیلوسی نالی - عروق انعا - دودھ کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Lactescent",
+   "pron": "lak-ti-sent",
+   "pos": "adj.",
+   "def": "Milky",
+   "ur": "دودھیا - کیلوس دار - شیر نما - شیر دار -",
+   "ex": []
+  },
+  {
+   "w": "Lactescence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کیلوس - شیر عرق -",
+   "ex": []
+  },
+  {
+   "w": "Lactiferous",
+   "pron": "lak-ti-fe-rəs",
+   "pos": "adj.",
+   "def": "Yielding milk",
+   "ur": "دودھ یا دودھ کا عرق پیدا کرنے والا - دودھ دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Lactometer",
+   "pron": "lak-to-meter",
+   "pos": "n.",
+   "def": "Instrument for testing purity of milk",
+   "ur": "دودھ کے خالص ہونے کا امتحان کرنے والا آلہ - شیر پیما - معیار اللبن -",
+   "ex": []
+  },
+  {
+   "w": "Lactose",
+   "pron": "lak-tus",
+   "pos": "n.",
+   "def": "Milk sugar",
+   "ur": "شکر جو دودھ میں ہوتی ہے - دودھ میں شکر کا جز -",
+   "ex": []
+  },
+  {
+   "w": "Lacuna",
+   "pron": "lə-ku-na",
+   "pos": "n.",
+   "def": "Missing portion",
+   "ur": "خلا - رخنہ - کمی - خالی جگہ - جوف - گڑھا -",
+   "ex": []
+  },
+  {
+   "w": "Lad",
+   "pron": "lad",
+   "pos": "n.",
+   "def": "Boy, youth",
+   "ur": "لڑکا - لونڈا - چھوکرا - بوٹا - بچہ - شخص - آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Laddie",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چھوٹے بچوں کا پیار کا نام - صیغۂ تصغیر -",
+   "ex": []
+  },
+  {
+   "w": "Ladder",
+   "pron": "lad-ər",
+   "pos": "v.i. & n.",
+   "def": "Set of rungs between two poles",
+   "ur": "سیڑھی - لکڑی کا زینہ - نردبان - بانس کی سیڑھی - موز کا کھڑا تار نکل جانا - سیڑھی پر چڑھنا - دنیاوی ترقی کرنا - دنیاوی ترقی کا ذریعہ - وسیلۂ ترقی -",
+   "ex": []
+  },
+  {
+   "w": "Kick down the ladder",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جس سیڑھی سے اوپر گئے اس کو لات مارنا - جس کی وجہ سے ترقی کی اسی سے بے رخی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lade",
+   "pron": "lad",
+   "pos": "v.t.",
+   "def": "Put cargo on board the ship",
+   "ur": "لادنا - بار کرنا - جہاز پر مال چڑھانا - اسباب بھرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lading",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مال تجارت - سامان - مال - بار -",
+   "ex": []
+  },
+  {
+   "w": "Laden",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "سامان سے پر - گراں بار - بھاری - لدا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Ladle",
+   "pron": "lad-l",
+   "pos": "v.t. & n.",
+   "def": "Large spoon with handle",
+   "ur": "بڑا چمچہ - ڈوئی - کف گیر - پلی - پلی یا چمچہ سے نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Lady",
+   "pron": "lad-i",
+   "pos": "n.",
+   "def": "Woman of good manners",
+   "ur": "صاحبہ - گھر کی مالکہ - قابل عزت خاتون - محترمہ - رانی - ملکہ - بیگم - بیوی - زوجہ - محبوبہ - معشوقہ -",
+   "ex": []
+  },
+  {
+   "w": "Ladies' man",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عورتوں کی صحبت پسند کرنے والا - زن پسند -",
+   "ex": []
+  },
+  {
+   "w": "Painted lady",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ایک قسم کی تتلی -",
+   "ex": []
+  },
+  {
+   "w": "Ladyhood",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خاتون یا بیگم ہونا - شریف عورتوں کے اطوار و خصائل - شرافت -",
+   "ex": []
+  },
+  {
+   "w": "Ladyfy",
+   "pron": "lad-i-fi",
+   "pos": "v.t.",
+   "def": "Make lady of, call lady",
+   "ur": "بیگم یا خاتون قرار دینا - بیگم کہہ کر پکارنا یا بلانا -",
+   "ex": []
+  },
+  {
+   "w": "Ladylike",
+   "pron": "ladi-lik",
+   "pos": "adj.",
+   "def": "Befitting a lady",
+   "ur": "مہذب اور بااخلاق عورت - خاتون صفت - باعصمت و عفت - شریفانہ اطوار و عادات والی -",
+   "ex": []
+  },
+  {
+   "w": "Ladyship",
+   "pron": "ladi-ship",
+   "pos": "n.",
+   "def": "Being a lady",
+   "ur": "خاتون - بیگم - صاحبہ - عزت مآب - خطاب یافتہ شوہر کی بیوی -",
+   "ex": []
+  },
+  {
+   "w": "Lag",
+   "pron": "lag",
+   "pos": "v.i.",
+   "def": "Go too slow",
+   "ur": "آہستہ آہستہ چلنا - پیچھے رہ جانا - ٹر سر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Laggard",
+   "pron": "",
+   "pos": "n. & adj.",
+   "def": "",
+   "ur": "پیچھے رہ جانے والا - کاہل - سست - پھسڈی -",
+   "ex": []
+  },
+  {
+   "w": "Lagger",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیر رو - سستیا - آہستہ چلنے والا - سست رفتار -",
+   "ex": []
+  },
+  {
+   "w": "Lag",
+   "pron": "lag",
+   "pos": "v.t. & n.",
+   "def": "Arrest",
+   "ur": "(بول چال) گرفتار کرنا - قید کرنا - قید کی سزا دینا - سزا یافتہ - قیدی - مجرم -",
+   "ex": []
+  },
+  {
+   "w": "Lagan",
+   "pron": "lag-ən",
+   "pos": "n.",
+   "def": "Wreckage lying on bed of sea",
+   "ur": "غرق شدہ جہاز - غرق شدہ سامان جو سمندر کی تہہ میں ہو - غرق شدہ مال -",
+   "ex": []
+  },
+  {
+   "w": "Lagoon",
+   "pron": "le-goon",
+   "pos": "n.",
+   "def": "Stretch of sea separated by sand bank",
+   "ur": "سمندر کا چھڑان - ساحلی جھیل - سمندر کا وہ حصہ جسے ریت کے ٹیلوں نے الگ کر دیا ہو - جھیل جو مونگے کے ٹیلوں سے گھری ہوئی ہو -",
+   "ex": []
+  },
+  {
+   "w": "Laic",
+   "pron": "la-ik",
+   "pos": "adj. & n.",
+   "def": "Non-clerical",
+   "ur": "غیر کلیسائی - دنیوی - عام آدمی - غیر مذہبی -",
+   "ex": []
+  },
+  {
+   "w": "Lair",
+   "pron": "lar",
+   "pos": "n., v.t. & i.",
+   "def": "Wild beasts' resting place",
+   "ur": "جنگلی جانوروں کے رہنے کی جگہ - شیر کی گوی - بل - بھٹ - باڑا - مویشیوں کا باڑے میں جانا - آرام کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Laird",
+   "pron": "lard",
+   "pos": "n.",
+   "def": "Landed proprietor of Scotland",
+   "ur": "اسکاٹ لینڈ کا زمیندار -",
+   "ex": []
+  },
+  {
+   "w": "Lais",
+   "pron": "ies",
+   "pos": "n.",
+   "def": "Accomplished and beautiful courtesan",
+   "ur": "شائستہ حسین درباری عورت - باتمیز طوائف -",
+   "ex": []
+  },
+  {
+   "w": "Laity",
+   "pron": "la-ti",
+   "pos": "n.",
+   "def": "Layman",
+   "ur": "غیر کلیسائی - عام لوگ - دنیا دار - غیر ماہرین -",
+   "ex": []
+  },
+  {
+   "w": "Lake",
+   "pron": "lak",
+   "pos": "n.",
+   "def": "Large body of water surrounded by land",
+   "ur": "جھیل - تال - جوہڑ - پانی کا وسیع رقبہ جو خشکی سے گھرا ہو - بڑا تالاب -",
+   "ex": []
+  },
+  {
+   "w": "Lake",
+   "pron": "lak",
+   "pos": "n.",
+   "def": "Pigment",
+   "ur": "قرمزی رنگ - لاکھی رنگ -",
+   "ex": []
+  },
+  {
+   "w": "Lakh",
+   "pron": "lak",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Lac -",
+   "ex": []
+  },
+  {
+   "w": "Lam",
+   "pron": "lam",
+   "pos": "v.t. & i.",
+   "def": "Thrash",
+   "ur": "مارنا پیٹنا - کندی کرنا - مرمت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lama",
+   "pron": "la-ma",
+   "pos": "n.",
+   "def": "Head of Buddhist monks",
+   "ur": "تبت کا صدر پجاری - لاما -",
+   "ex": []
+  },
+  {
+   "w": "Lamasery",
+   "pron": "la-ma-sə-ri",
+   "pos": "n.",
+   "def": "Monastery of lamas",
+   "ur": "لاما یا صدر پجاری کی خانقاہ -",
+   "ex": []
+  },
+  {
+   "w": "Lamb",
+   "pron": "lam",
+   "pos": "n., v.t. & i.",
+   "def": "Young of sheep",
+   "ur": "بھیڑ کا بچہ - برہ - پوٹلا - بھیڑ کے مانند - بے عیب - بوٹلے کا گوشت - حلوان - کلیسائی جماعت کا کمسن رکن - معصوم - بھولا بھالا - بچہ دینا - بیانا - بیانے کے وقت بھیڑ کی نگرانی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "As well be hanged for a sheep as for a lamb",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "گنہگار ہی بننا ہے تو پھر دل کھول کر گناہ کرو -",
+   "ex": []
+  },
+  {
+   "w": "Lamber",
+   "pron": "lam-bər",
+   "pos": "n.",
+   "def": "One who tends ewes",
+   "ur": "گڈریا - وہ شخص جو جننے کے وقت بھیڑ کی خبرداری اور نگرانی کرے -",
+   "ex": []
+  },
+  {
+   "w": "Lambkin",
+   "pron": "lam-kin",
+   "pos": "n.",
+   "def": "Young of sheep",
+   "ur": "چھوٹا برہ - کمسن پوٹلا - نازک اندام بچہ یا شخص -",
+   "ex": []
+  },
+  {
+   "w": "Lamb-like",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "برہ کی طرح کا - معصوم - بھولا بھالا -",
+   "ex": []
+  },
+  {
+   "w": "Lambent",
+   "pron": "lam-bənt",
+   "pos": "adj.",
+   "def": "Flame playing on surface without burning it",
+   "ur": "دھیمی روشنی - نورانی شعلے جو چمکائیں مگر جلائیں نہیں - منور - بامزہ - نمکین -",
+   "ex": []
+  },
+  {
+   "w": "Lambency",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ماہ تابی - سبک تابی -",
+   "ex": []
+  },
+  {
+   "w": "Lame",
+   "pron": "lam",
+   "pos": "adj. & v.t.",
+   "def": "Crippled by defect or injury",
+   "ur": "لنگڑا - لولا - لنجا - اپاہج - مہمل - ناقابل قبول - ناقص - ناتمام - ناقابل اطمینان - بودا - پھسپھسا - لنگڑا کر دینا - لولا کر دینا - نکا کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Lameness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نامعقولیت - لنگ - لنگڑا پن -",
+   "ex": []
+  },
+  {
+   "w": "Lamish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قدرے لنگڑا -",
+   "ex": []
+  },
+  {
+   "w": "Lament",
+   "pron": "lə-ment",
+   "pos": "n., v.t. & i.",
+   "def": "Passionate expression of grief",
+   "ur": "رونا - چلانا - آہ و زاری کرنا - نوحہ کرنا - فریاد کرنا - آہ و فغاں کرنا - غم و افسوس کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lamentable",
+   "pron": "le-ment-ə-bl",
+   "pos": "adj.",
+   "def": "Mournful",
+   "ur": "غمناک - افسوس ناک - قابل افسوس - غم آلود - درد مند -",
+   "ex": []
+  },
+  {
+   "w": "Lamentation",
+   "pron": "lə-ment-ə-shən",
+   "pos": "n.",
+   "def": "Lamenting",
+   "ur": "گریہ و فریاد - آہ و زاری - واویلا - ماتم - فغاں -",
+   "ex": []
+  },
+  {
+   "w": "Lamia",
+   "pron": "la-mi-a",
+   "pos": "n.",
+   "def": "Monster in woman shape",
+   "ur": "ڈائن - چڑیل - بھتنی - خوفی عورت -",
+   "ex": []
+  },
+  {
+   "w": "Lamina",
+   "pron": "la-mi-na",
+   "pos": "n.",
+   "def": "Scale, layer",
+   "ur": "ورق - پرت - چھلکا - تہہ - پتری -",
+   "ex": []
+  },
+  {
+   "w": "Laminar",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چھلکے والا - پرت دار - تہہ دار -",
+   "ex": []
+  },
+  {
+   "w": "Laminate",
+   "pron": "la-min-at",
+   "pos": "v.t.",
+   "def": "Split into thin plates",
+   "ur": "قتلے کرنا - ورق اتارنا - تہیں جمانا -",
+   "ex": []
+  },
+  {
+   "w": "Lamination",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کسی چیز کا ورق ورق یا تہہ بہ تہہ ہونا - ورق سازی -",
+   "ex": []
+  },
+  {
+   "w": "Lammergeyer",
+   "pron": "lam-ər-gi-er",
+   "pos": "n.",
+   "def": "Bearded vulture",
+   "ur": "داڑھی والا کرگس - باریشی عقاب - یورپ کا ایک شکاری پرندہ -",
+   "ex": []
+  },
+  {
+   "w": "Lamp",
+   "pron": "lamp",
+   "pos": "n., v.i. & t.",
+   "def": "Vessel with oil and wick for giving light",
+   "ur": "چراغ - دیپک - کیپ - دیا - قندیل - شمع - لیمپ - سورج - چاند - ستارے - مشعل ہدایت - چراغ راہ - چمکنا - روشن ہونا - منور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lampas",
+   "pron": "lam-pas",
+   "pos": "n.",
+   "def": "Horse disease with swelling of roof of mouth",
+   "ur": "گھوڑے کی ایک بیماری جس میں تالو پر ورم آ جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Lampas",
+   "pron": "lam-pas",
+   "pos": "n.",
+   "def": "Flowered silk cloth originally made in China",
+   "ur": "ایک پھول دار ریشمی کپڑا جو سب سے پہلے چین میں تیار ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Lampoon",
+   "pron": "lam-poon",
+   "pos": "n. & v.t.",
+   "def": "Virulent satire",
+   "ur": "مذمت - ہجو - ہجو قبیح -",
+   "ex": []
+  },
+  {
+   "w": "Lampoonist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "برائیاں بیان کرنے والا - ہجو نویس - ہجو گو -",
+   "ex": []
+  },
+  {
+   "w": "Lance",
+   "pron": "lans",
+   "pos": "n.",
+   "def": "Weapon with long wooden shaft",
+   "ur": "برچھی - نیزہ - بھالا - سنان - نیزہ دار - نیزہ باز -",
+   "ex": []
+  },
+  {
+   "w": "Lance",
+   "pron": "lans",
+   "pos": "v.t.",
+   "def": "Fling lance",
+   "ur": "بھالا چلانا - برچھی مارنا - نیزہ چلانا - چھیدنا - بندھنا - آر پار کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Lanceolate",
+   "pron": "lan-si-o-lat",
+   "pos": "adj.",
+   "def": "Shaped like a spear",
+   "ur": "بھالے کی شکل کا - نیزہ ساں - برچھی نما -",
+   "ex": []
+  },
+  {
+   "w": "Lancer",
+   "pron": "lans-ər",
+   "pos": "n.",
+   "def": "Soldier armed with lance",
+   "ur": "نیزہ باز - نیزہ بردار - رسالے کا سپاہی جو نیزے سے مسلح ہو - ایک قسم کا ناچ اور اس ناچ کا ساز -",
+   "ex": []
+  },
+  {
+   "w": "Lancet",
+   "pron": "lans-et",
+   "pos": "n.",
+   "def": "Instrument of surgery with two edges",
+   "ur": "نشتر - دو دھاری جراحی چاقو - دریچہ اور اس کی نوک دار محراب -",
+   "ex": []
+  },
+  {
+   "w": "Land",
+   "pron": "land",
+   "pos": "n.",
+   "def": "Solid part of earth's surface",
+   "ur": "زمین - ارض - دھرتی - خشکی - گیتی - ملک - سرزمین - اقلیم - ریاست - مملکت - زمینداری - جائیداد - جاگیر - قطعۂ زمین - خشکی کا حصہ - قطعہ - کیاری -",
+   "ex": []
+  },
+  {
+   "w": "Landfall",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بحری سفر میں زمین کا پہلی بار نظر آنا -",
+   "ex": []
+  },
+  {
+   "w": "Land-bank",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وہ زمیندارہ بنک جو زمین کی ضمانت پر قرض دیتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Landless",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بے وطن - بے ملک - بے زمین -",
+   "ex": []
+  },
+  {
+   "w": "Landward",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ساحل کی جانب - خشکی کی طرف -",
+   "ex": []
+  },
+  {
+   "w": "Land",
+   "pron": "land",
+   "pos": "v.t. & i.",
+   "def": "Go ashore",
+   "ur": "ساحل پر پہنچنا - خشکی پر اترنا - جہاز یا گاڑی سے اترنا - مبتلا ہونا - کسی حالت میں پہنچنا - گھونسہ رسید کرنا - مچھلی کو پانی سے کنارے پر لانا - گھڑ دوڑ میں گھوڑے کا شرط جیتنا اور مالک کو شرط کی رقم ملنا - کودنے کے بعد زمین پر پیر جمانا -",
+   "ex": []
+  },
+  {
+   "w": "Landau",
+   "pron": "lan-daw",
+   "pos": "n.",
+   "def": "Four-wheeled carriage with top",
+   "ur": "بگھی - لینڈو گاڑی - چو پہیہ گاڑی جس کا ٹاپ آگے اور پیچھے سے کھولا جا سکتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Landed",
+   "pron": "land-ed",
+   "pos": "adj.",
+   "def": "Consisting of land",
+   "ur": "اراضی پر مشتمل - زمین والا -",
+   "ex": []
+  },
+  {
+   "w": "Landing",
+   "pron": "land-ing",
+   "pos": "n.",
+   "def": "Place for disembarking",
+   "ur": "جہاز پر سے اترنے کا مقام - جہاز پر سے اترنا - اترنے کی جگہ - دو سیڑھیوں کے درمیان کا چبوترہ -",
+   "ex": []
+  },
+  {
+   "w": "Landlordism",
+   "pron": "land-lor-dizm",
+   "pos": "n.",
+   "def": "",
+   "ur": "جاگیری نظام کی حمایت - جاگیری نظام - نظام زمینداری -",
+   "ex": []
+  },
+  {
+   "w": "Landocracy",
+   "pron": "land-o-kre-si",
+   "pos": "n.",
+   "def": "The landed class",
+   "ur": "زمینداروں کی جماعت - جاگیرداروں کا طبقہ -",
+   "ex": []
+  },
+  {
+   "w": "Landocrat",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تعلقہ دار - بڑا زمیندار - جاگیردار -",
+   "ex": []
+  },
+  {
+   "w": "Landscape",
+   "pron": "land-skap",
+   "pos": "n.",
+   "def": "Inland scenery",
+   "ur": "اندرونی منظر - بری منظر - قدرتی منظر کی تصویر - پیش منظر -",
+   "ex": []
+  },
+  {
+   "w": "Landscapist",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بری مناظر کی تصویریں بنانے والا - قدرتی مناظر کا مصور -",
+   "ex": []
+  },
+  {
+   "w": "Lane",
+   "pron": "lan",
+   "pos": "n.",
+   "def": "Narrow road between hedges",
+   "ur": "گلی - کوچہ - تنگ سڑک - لیک - دو باڑھوں کے درمیان کا راستہ - صفوں کے درمیان کا راستہ - جہاز کا مقررہ راستہ -",
+   "ex": []
+  },
+  {
+   "w": "It is a long lane that has no turning",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ایک نہ ایک دن حالت ضرور بدلے گی -",
+   "ex": []
+  },
+  {
+   "w": "Language",
+   "pron": "lang-gwij",
+   "pos": "n.",
+   "def": "A vocabulary and the way of using it prevalent in one or more countries",
+   "ur": "زبان - بولی - بھاشا - طرز سخن - طرز کلام - طرز بیان - عبارت - گفتگو - تحریر - تقریر - کلام - نطق - گویائی - کسی خاص طبقہ کی زبان - اصطلاح - محاورہ - روز مرہ -",
+   "ex": []
+  },
+  {
+   "w": "Languid",
+   "pron": "lang-gwid",
+   "pos": "adj.",
+   "def": "Lacking vigour",
+   "ur": "ضعیف - نقیہ - تھکا ماندہ - ناتواں - کمزور - سست - کاہل - مضمحل - رنجور - بے ہمت - مردہ دل - بے کیف - بے رونق -",
+   "ex": []
+  },
+  {
+   "w": "Languish",
+   "pron": "lang-gwish",
+   "pos": "v.i.",
+   "def": "Lose or lack vitality",
+   "ur": "کمزور ہونا - ناتواں ہونا - کملانا - مرجھانا - مضمحل ہونا - مردہ دل ہونا - کسی آرزو میں گھلنا - حسرت و یاس کا انداز اختیار کرنا - حسرت بھری نگاہ سے دیکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Languishment",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اضمحلال - ضعف - کمزوری - نقاہت -",
+   "ex": []
+  },
+  {
+   "w": "Langour",
+   "pron": "lang-g(w)er",
+   "pos": "n.",
+   "def": "Faintness, fatigue",
+   "ur": "کمزوری - ناتوانی - ڈھیلا پن - غشی - تھکان - حسرت و یاس - بے کیفی - پژ مردگی -",
+   "ex": []
+  },
+  {
+   "w": "Laniary",
+   "pron": "la-ni-ər-ī",
+   "pos": "adj. & n.",
+   "def": "Adapted for tearing, canine",
+   "ur": "نوکیلا دانت - سامنے کے تیز دانت - چیرنے پھاڑنے والے دانت - چیرنے پھاڑنے کے -",
+   "ex": []
+  },
+  {
+   "w": "Laniferous",
+   "pron": "lan-if-ər-əs",
+   "pos": "adj.",
+   "def": "Wool-bearing",
+   "ur": "بال دار - روئیں دار - پشم دار -",
+   "ex": []
+  },
+  {
+   "w": "Lank",
+   "pron": "langk",
+   "pos": "adj.",
+   "def": "Tall and lean",
+   "ur": "دبلا پتلا - لق لق - چھریرا - اکھرے جسم کا - لمبی - نرم (گھاس) - سیدھے نرم (بال) -",
+   "ex": []
+  },
+  {
+   "w": "Lanky",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "اونچا - دبلا پتلا -",
+   "ex": []
+  },
+  {
+   "w": "Lanner",
+   "pron": "lan-ər",
+   "pos": "n.",
+   "def": "Kind of falcon",
+   "ur": "ایک قسم کا باز -",
+   "ex": []
+  },
+  {
+   "w": "Lantern",
+   "pron": "lant-ərn",
+   "pos": "n.",
+   "def": "Transparent case protecting flame of candle",
+   "ur": "فانوس - قندیل - لالٹین - روشنی کے مینار کا کمرہ - کمرے کی چھت یا گنبد کا روشن دان -",
+   "ex": []
+  },
+  {
+   "w": "Lanyard",
+   "pron": "lan-yərd",
+   "pos": "n.",
+   "def": "Short rope or line",
+   "ur": "چھوٹی رسی یا ڈور -",
+   "ex": []
+  },
+  {
+   "w": "Laodicean",
+   "pron": "la-odi-se-ən",
+   "pos": "adj. & n.",
+   "def": "Person lukewarm in religion or politics",
+   "ur": "وہ شخص جو مذہبی یا سیاسی مسائل میں بالکل دلچسپی نہ لے - مذہب یا سیاست سے لا پروا -",
+   "ex": []
+  },
+  {
+   "w": "Lap",
+   "pron": "lap",
+   "pos": "n.",
+   "def": "Hanging part or flap of garment, front part of shirt",
+   "ur": "دامن - آنچل - پلو - جھولی - گود - آغوش - کسی چیز کا لٹکتا ہوا حصہ - کان کی لو - غار - کھوہ - ڈھکنے سے باہر نکلا ہوا حصہ - دوڑ کے میدان کا ایک چکر -",
+   "ex": []
+  },
+  {
+   "w": "Lap",
+   "pron": "lap",
+   "pos": "v.t., i. & n.",
+   "def": "Fold, wrap",
+   "ur": "اوڑھانا - لپیٹنا - اوپر ڈالنا - تہہ کرنا - تہوں میں لپیٹنا - گھیر لینا - محاصرہ کرنا - نرغے میں لینا - آغوش میں لینا - چاٹنا - کتے کی طرح پانی پینا - کسی چیز کو اس طرح ڈھکنا کہ کچھ حصہ باہر رہے - ساحل سے لہروں کے ٹکرانے کی آواز - پینے کی کوئی ہلکی چیز - شراب -",
+   "ex": []
+  },
+  {
+   "w": "Lap",
+   "pron": "lap",
+   "pos": "n. & v.t.",
+   "def": "Rotating disc for polishing gem",
+   "ur": "جوہرات کو جلا دینے کی پھرکی - جوہرات کو جلا دینا -",
+   "ex": []
+  },
+  {
+   "w": "Lapel",
+   "pron": "lap-el",
+   "pos": "n.",
+   "def": "Part of coat folded back",
+   "ur": "کوٹ کے گریبان کی لوٹ -",
+   "ex": []
+  },
+  {
+   "w": "Lapicide",
+   "pron": "lap-is-id",
+   "pos": "n.",
+   "def": "Cutter of stones, inscription",
+   "ur": "سنگ تراش - کندہ کاری -",
+   "ex": []
+  },
+  {
+   "w": "Lapidary",
+   "pron": "lapi-dəri",
+   "pos": "adj. & n.",
+   "def": "Concerned with stones",
+   "ur": "پتھروں کے متعلق - کندہ کیا ہوا - کندہ کرنے کے قابل - جوہری - جوہرات کو تراشنے اور جلا دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Lapidate",
+   "pron": "lapi-dət",
+   "pos": "v.t.",
+   "def": "Stone to death",
+   "ur": "پتھر مارنا - سنگسار کرنا - سنگسار کر کے مار ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Lapidation",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پتھروں کی بوچھاڑ - سنگساری -",
+   "ex": []
+  },
+  {
+   "w": "Lapidify",
+   "pron": "lapi-di-fi",
+   "pos": "v.t.",
+   "def": "Make into stone",
+   "ur": "پتھر بنا دینا - پتھر کا بنانا - پتھر میں بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Lapper",
+   "pron": "lap-ər",
+   "pos": "n.",
+   "def": "One who drinks scooping with tongue",
+   "ur": "زبان سے چاٹ چاٹ کر پینے والا - چاٹنے والا - لپٹنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Lappet",
+   "pron": "lap-it",
+   "pos": "n.",
+   "def": "Flap or fold of garment",
+   "ur": "دامن - شملہ - دنبالہ - عورتوں کی ٹوپی کا فیتہ - لٹکتا ہوا گوشت یا کھال - کوٹ کے گریبان کی لوٹ -",
+   "ex": []
+  },
+  {
+   "w": "Lapse",
+   "pron": "laps",
+   "pos": "n.",
+   "def": "Slip of memory, tongue or pen",
+   "ur": "بھول - چوک - سہو - خطا - غلطی - قصور - عیب - کھوٹ - لغزش - تمادی - زوال - استحقاق - امتداد زمانہ - وقت کا گزر جانا - وقفہ -",
+   "ex": []
+  },
+  {
+   "w": "Lapse",
+   "pron": "laps",
+   "pos": "v.i.",
+   "def": "Fail to maintain position",
+   "ur": "گزرنا - بہنا - چوکنا - خطا کرنا - غلطی کرنا - قصور کرنا - حق کا جاتا رہنا - آہستہ آہستہ بہنا - فرو ہونا - کم ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Lapwing",
+   "pron": "lap-wing",
+   "pos": "n.",
+   "def": "Bird of plover family",
+   "ur": "انگلستان کا ایک سبزی مائل پرند - بریل -",
+   "ex": []
+  },
+  {
+   "w": "Lar",
+   "pron": "lār",
+   "pos": "n.",
+   "def": "Ancient Roman household deity",
+   "ur": "قدیم روم کا گھریلو دیوتا - لنگور - بندر -",
+   "ex": []
+  },
+  {
+   "w": "Larboard",
+   "pron": "lar-bord",
+   "pos": "n.",
+   "def": "Port side",
+   "ur": "جہاز کی بائیں سمت - جہاز کا بائیں طرف کا حصہ -",
+   "ex": []
+  },
+  {
+   "w": "Larceny",
+   "pron": "lar-se-ni",
+   "pos": "n.",
+   "def": "Theft",
+   "ur": "سرقہ - دزدی - چوری -",
+   "ex": []
+  },
+  {
+   "w": "Larcenous",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سرقہ کا - چوری کا - سارقانہ -",
+   "ex": []
+  },
+  {
+   "w": "Larch",
+   "pron": "larch",
+   "pos": "n.",
+   "def": "Coniferous tree yielding tough timber",
+   "ur": "دیودار کے قسم کا درخت جس سے عارق لکڑی اور گندہ بیروزہ ملتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Lard",
+   "pron": "lard",
+   "pos": "n.",
+   "def": "Internal fat of pigs",
+   "ur": "شحم الخنزیر - سور کے پیٹ کی چربی - سور کی چربی -",
+   "ex": []
+  },
+  {
+   "w": "Lard",
+   "pron": "lard",
+   "pos": "v.t.",
+   "def": "Insert strip of bacon before cooking",
+   "ur": "سور کے گوشت کے ٹکڑے پکاتے وقت اندر رکھنا یا ملا دینا - تقریر و تحریر کو غیر ملکی اصطلاحات سے مرصع کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Larder",
+   "pron": "lard-ər",
+   "pos": "n.",
+   "def": "Room or closet for meat",
+   "ur": "گوشت رکھنے کا کمرہ یا ہوا دان - نعمت خانہ -",
+   "ex": []
+  },
+  {
+   "w": "Lardy-dardy",
+   "pron": "lar-di-dar-di",
+   "pos": "adj.",
+   "def": "Affected",
+   "ur": "(بول چال) بنے ٹھنے والا - رنگیلا - نخریلا -",
+   "ex": []
+  },
+  {
+   "w": "Large",
+   "pron": "lar-j",
+   "pos": "adj., n. & adv.",
+   "def": "Liberal, generous, big",
+   "ur": "بڑا - کلاں - عظیم - فراخدل - دریا دل - فیاض - عالی ظرف - بے تعصب - مشرح - زیادہ - کثیر - عموماً - علی العموم - اکثر - بارہا -",
+   "ex": []
+  },
+  {
+   "w": "Gentleman at large",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وہ شخص جس کا کوئی مشغلہ نہ ہو - درباری جس کے ذمے کوئی کام نہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Largeness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عظمت - فیاضی - کشادگی - وسعت - بزرگی -",
+   "ex": []
+  },
+  {
+   "w": "Largish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قدرے بڑا - بڑا سا -",
+   "ex": []
+  },
+  {
+   "w": "Largely",
+   "pron": "larj-li",
+   "pos": "adv.",
+   "def": "To a great extent",
+   "ur": "بڑی حد تک - زیادہ تر - بیشتر - وسعت سے -",
+   "ex": []
+  },
+  {
+   "w": "Largess",
+   "pron": "larj-es",
+   "pos": "n.",
+   "def": "Money or gift freely bestowed",
+   "ur": "انعام و اکرام - بخشش - داد و دہش - عطا -",
+   "ex": []
+  },
+  {
+   "w": "Lariat",
+   "pron": "lar-i-ət",
+   "pos": "n.",
+   "def": "Lasso, rope",
+   "ur": "گھوڑوں کو پکڑنے کا رسی یا چمڑے کا پھندا -",
+   "ex": []
+  },
+  {
+   "w": "Lark",
+   "pron": "lark",
+   "pos": "n.",
+   "def": "Singing bird",
+   "ur": "لوا - چنڈول - چکاوک - گانے والا پرند - قنبرہ -",
+   "ex": []
+  },
+  {
+   "w": "If the sky fall we shall catch larks",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آسمان گر پڑے تو ہم لوے پکڑیں گے -",
+   "ex": []
+  },
+  {
+   "w": "Rise with the lark",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "صبح تڑکے اٹھنا -",
+   "ex": []
+  },
+  {
+   "w": "Lark",
+   "pron": "lark",
+   "pos": "n. & v.t.",
+   "def": "Amusing incident",
+   "ur": "ہنسی - دل لگی - پر لطف صحبت - دلچسپ ماجرا - مزے کی بات - کھیلنا - ہنسی مذاق کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Larky",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ہنسوڑ - زندہ دل - خوش طبع -",
+   "ex": []
+  },
+  {
+   "w": "Larrikin",
+   "pron": "lar-ī-kin",
+   "pos": "n.",
+   "def": "Young hooligan",
+   "ur": "نوجوان لچا - غنڈہ - بدمعاش -",
+   "ex": []
+  },
+  {
+   "w": "Larva",
+   "pron": "lar-va",
+   "pos": "n.",
+   "def": "Insect eggs",
+   "ur": "کیڑے کی انڈے سے جاندار بننے کی حالت - کیڑے کا پہلا روپ -",
+   "ex": []
+  },
+  {
+   "w": "Larynx",
+   "pron": "lar-īngks",
+   "pos": "n.",
+   "def": "Cavity in throat holding vocal cords",
+   "ur": "ٹینٹوا - نرخرہ - حلقوم - حنجرہ - آواز نکلنے کا عضو -",
+   "ex": []
+  },
+  {
+   "w": "Laryngitis",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حنجرہ کا ورم -",
+   "ex": []
+  },
+  {
+   "w": "Lascar",
+   "pron": "las-kər",
+   "pos": "n.",
+   "def": "Indian sailor",
+   "ur": "ہندوستانی ملاح -",
+   "ex": []
+  },
+  {
+   "w": "Lascivious",
+   "pron": "lə-siv-ī-əs",
+   "pos": "adj.",
+   "def": "Lustful",
+   "ur": "شہوت انگیز - نفس پرست - شہوت پرست -",
+   "ex": []
+  },
+  {
+   "w": "Lash",
+   "pron": "lash",
+   "pos": "v.i. & t.",
+   "def": "Make sudden movement, beat",
+   "ur": "کوڑے مارنا - جھٹکنا - زور سے حملہ کرنا - ٹوٹ پڑنا - دولتی جھاڑنا - برس پڑنا - جھڑکنا - سرزنش کرنا - کوڑے مار کر مجبور کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lashing",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ملامت - سرزنش - کوڑوں کی مار -",
+   "ex": []
+  },
+  {
+   "w": "Lash",
+   "pron": "lash",
+   "pos": "n.",
+   "def": "Stroke of thong or whip",
+   "ur": "چابک یا کوڑے کی ضرب - چابک کا تسمہ - اکسانے والی چیز - تازیانہ - پلکیں - مژہ -",
+   "ex": []
+  },
+  {
+   "w": "Lasher",
+   "pron": "lash-ər",
+   "pos": "n.",
+   "def": "Water rushing over weir",
+   "ur": "کوڑے مارنے والا - دریا کا پانی جو بند کے اوپر سے گزرے - بند کا پانی - بند -",
+   "ex": []
+  },
+  {
+   "w": "Lashkar",
+   "pron": "lash-kar",
+   "pos": "n.",
+   "def": "Armed Indian tribesmen",
+   "ur": "ہندوستانی قبیلوں کے مسلح جوان - لشکر - فوج - سپاہ -",
+   "ex": []
+  },
+  {
+   "w": "Lasque",
+   "pron": "las-k",
+   "pos": "n.",
+   "def": "Flat veiny diamond",
+   "ur": "چپٹا رگدار ہیرا -",
+   "ex": []
+  },
+  {
+   "w": "Lass",
+   "pron": "las",
+   "pos": "n.",
+   "def": "Girl, sweet-heart",
+   "ur": "لڑکی - دوشیزہ - نوخیز لڑکی - محبوبہ - معشوقہ -",
+   "ex": []
+  },
+  {
+   "w": "Lassie",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "(بول چال) صیغۂ تصغیر - پیار کا نام - پیاری -",
+   "ex": []
+  },
+  {
+   "w": "Lassitude",
+   "pron": "las-i-tud",
+   "pos": "n.",
+   "def": "Weariness",
+   "ur": "سستی - آلکسی - ضعف - کمزوری - تھکان - بے کیفی -",
+   "ex": []
+  },
+  {
+   "w": "Lasso",
+   "pron": "las-o",
+   "pos": "n. & v.t.",
+   "def": "Noosed rope of hide",
+   "ur": "کچے چمڑے کا پھندا یا کمند - پھندے یا کمند سے جانوروں کو پکڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Last",
+   "pron": "last",
+   "pos": "n.",
+   "def": "Shoe-maker's wooden model",
+   "ur": "قالب - جوتے کا کالبد - قالب جس پر چمڑا چڑھا کر جوتا بنایا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Stick to one's last",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جو نہ جانتا ہو اس میں دخل نہ دے -",
+   "ex": []
+  },
+  {
+   "w": "Last",
+   "pron": "last",
+   "pos": "n.",
+   "def": "Commercial measure of weight",
+   "ur": "پلہ - پاٹلی -",
+   "ex": []
+  },
+  {
+   "w": "Last",
+   "pron": "last",
+   "pos": "adj., n. & adv.",
+   "def": "Coming at the end",
+   "ur": "آخر - آخری - پچھلا - آخرین - واپسین - یوم قیامت - حشر - بعد کا - ناموزوں - بعید از وقوع - آخری بچہ - قطعی - قول فیصل -",
+   "ex": []
+  },
+  {
+   "w": "Last",
+   "pron": "last",
+   "pos": "v.i., t. & n.",
+   "def": "Go on, remain alive",
+   "ur": "قائم رہنا - باقی رہنا - زندہ رہنا - ٹھہرنا - کافی ہونا - حیات -",
+   "ex": []
+  },
+  {
+   "w": "Lasting",
+   "pron": "last-ing",
+   "pos": "adj. & n.",
+   "def": "Permanent",
+   "ur": "پائیدار - دائمی - دیر پا - مضبوط - مستقل چیز -",
+   "ex": []
+  },
+  {
+   "w": "Latch",
+   "pron": "lach",
+   "pos": "n. & v.t.",
+   "def": "Door fastening made of small bar",
+   "ur": "چٹخنی - سٹکنی - بلی - دروازہ بند کرنے کا کھٹکا - چٹخنی لگانا - بند کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Latchet",
+   "pron": "lach-et",
+   "pos": "n.",
+   "def": "Thong for fastening shoe",
+   "ur": "جوتے کسنے کا تسمہ - کفش بند -",
+   "ex": []
+  },
+  {
+   "w": "Late",
+   "pron": "lat",
+   "pos": "adj.",
+   "def": "After usual or due time",
+   "ur": "دیر میں - دیر سے - دیر رسید - دیر سے آنے والا - بعد از وقت آنے والا - دیر میں پھلنے والا - مرحوم - آنجہانی - متوفی - سابق - پچھلا - اب کا - حالیہ - جدید - نیا - چند روز کا -",
+   "ex": []
+  },
+  {
+   "w": "Late",
+   "pron": "lat",
+   "pos": "adv.",
+   "def": "After proper time",
+   "ur": "دیر کر کے - وقت کے بعد - بڑے دنوں میں - بڑا دن چڑھے - بڑی رات گئے - حال میں - تھوڑے عرصے میں - نشو و نما کے آخری دور میں - آخری زمانہ میں - (بول چال) بہت دیر میں - نا وقت -",
+   "ex": []
+  },
+  {
+   "w": "Lately",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "کچھ دن ہوئے - تھوڑا عرصہ گزرا - کچھ دن پہلے -",
+   "ex": []
+  },
+  {
+   "w": "Latent",
+   "pron": "la-tənt",
+   "pos": "adj.",
+   "def": "Hidden, concealed",
+   "ur": "اندرونی - پنہاں - مخفی - چھپا ہوا - فطرت میں - خوابیدہ - سوتا ہوا - دبا ہوا - موجود مگر نا تربیت یافتہ -",
+   "ex": []
+  },
+  {
+   "w": "Latency",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "باطنیت - پوشیدگی -",
+   "ex": []
+  },
+  {
+   "w": "Lateral",
+   "pron": "lat-rəl",
+   "pos": "adj. & n.",
+   "def": "Towards side",
+   "ur": "پہلو کا - بغلی - ایک طرف کا - پہلو کا حصہ - ضمنی شاخ -",
+   "ex": []
+  },
+  {
+   "w": "Lath",
+   "pron": "lath",
+   "pos": "n. & v.t.",
+   "def": "Piece of sawn timber",
+   "ur": "لکڑی کی پٹی - تختے کی پٹی - دیواروں یا چھت پر پٹیاں لگانا - تختہ بندی کرنا - چوکھٹا لگانا -",
+   "ex": []
+  },
+  {
+   "w": "As thin as a lath",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "منحنی - نہایت دبلا پتلا -",
+   "ex": []
+  },
+  {
+   "w": "Lathy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "لمبا - دبلا پتلا - لاغر -",
+   "ex": []
+  },
+  {
+   "w": "Lathe",
+   "pron": "ladh",
+   "pos": "n.",
+   "def": "Machine for turning",
+   "ur": "خراد - مشین جس پر لکڑی، لوہے، ہاتھی دانت کی چیزیں خراد کی جاتی ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Lather",
+   "pron": "la-dhər",
+   "pos": "n., v.t. & i.",
+   "def": "Froth of soap",
+   "ur": "صابون کا جھاگ - پھیس - کف - گھوڑے کو جھاگ اور جھاگ دار پسینہ آنا - پسینہ پسینہ ہونا - مارنا - کندی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lathery",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جھاگ دار -",
+   "ex": []
+  },
+  {
+   "w": "Latin",
+   "pron": "lat-in",
+   "pos": "adj. & n.",
+   "def": "Of Latium or ancient Romans",
+   "ur": "لا طینی - لا طینی زبان - قدیم اہل روما کا - لَیٹیئم کا - لا طینی نسل یا زبان کا - وہ قدیم لا طینی جسے حق رائے دہی حاصل تھا -",
+   "ex": []
+  },
+  {
+   "w": "Latinist",
+   "pron": "lat-in-ist",
+   "pos": "n.",
+   "def": "Latin scholar",
+   "ur": "لا طینی زبان کا محقق -",
+   "ex": []
+  },
+  {
+   "w": "Latinism",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "لا طینیت - لا طینی زبان کا محاورہ جو دوسری زبان میں مستعمل ہو -",
+   "ex": []
+  },
+  {
+   "w": "Latinity",
+   "pron": "lat-in-īti",
+   "pos": "n.",
+   "def": "Way person writes Latin",
+   "ur": "لا طینی میں طرز تحریر - لا طینی صرف و نحو اور نگارش کا خاص رنگ -",
+   "ex": []
+  },
+  {
+   "w": "Latitude",
+   "pron": "lat-ī-tud",
+   "pos": "n.",
+   "def": "Breadth, scope, extent",
+   "ur": "چوڑائی - عرض - وسعت - کشادگی - پھیلاؤ - وسعت خیال - وسعت مشرب - آزاد خیالی - خود مختاری - عرض البلد - خط استوا کے شمال یا جنوب کا فاصلہ - عرض سماوی -",
+   "ex": []
+  },
+  {
+   "w": "Latitudinarian",
+   "pron": "",
+   "pos": "adj. & n.",
+   "def": "",
+   "ur": "آزاد طبع - وسیع المشرب - آزاد خیال -",
+   "ex": []
+  },
+  {
+   "w": "Latrine",
+   "pron": "lə-trin",
+   "pos": "n.",
+   "def": "Place for evacuation",
+   "ur": "جائے ضرور - بیت الخلا - ٹٹی - طہارت خانہ - پیشاب، پاخانہ سے فارغ ہونے کی جگہ -",
+   "ex": []
+  },
+  {
+   "w": "Latten",
+   "pron": "lat-ən",
+   "pos": "n. & adj.",
+   "def": "Alloy of copper and zinc",
+   "ur": "ٹین - پیتل اور تانبے کا پتر - ٹین کی چادر - پتیلی - برنجی - تامیسری -",
+   "ex": []
+  },
+  {
+   "w": "Latter",
+   "pron": "lat-ər",
+   "pos": "adj.",
+   "def": "Recent, second",
+   "ur": "آخری - پچھلا - بعد کا - دوسرا - دنیا کے خاتمے کا - آخر الذکر -",
+   "ex": []
+  },
+  {
+   "w": "Latterly",
+   "pron": "lat-ər-li",
+   "pos": "adv.",
+   "def": "Towards the end of some period, now-a-days",
+   "ur": "تھوڑے دن ہوئے - حال میں - آخر میں - آخری دور میں - مرنے سے پہلے -",
+   "ex": []
+  },
+  {
+   "w": "Lattice",
+   "pron": "lat-is",
+   "pos": "n.",
+   "def": "Structure of cross laths",
+   "ur": "لکڑی یا لوہے کی جالی - عمارت کی جالی - جھلملی - جھنجری -",
+   "ex": []
+  },
+  {
+   "w": "Latticed",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مشبک - جالی دار -",
+   "ex": []
+  },
+  {
+   "w": "Latticing",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جالی کا کام -",
+   "ex": []
+  },
+  {
+   "w": "Laud",
+   "pron": "lawd",
+   "pos": "n. & v.t.",
+   "def": "Praise",
+   "ur": "تعریف - ستائش - حمد - ثنا - رومن کیتھولک کلیسا میں صبح کی مناجات - تحمید - تعریف کرنا - گن گانا - ستائش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Laudation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مناجات - حمد و ثنا -",
+   "ex": []
+  },
+  {
+   "w": "Laudatory",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مدحیہ - ثنائیہ -",
+   "ex": []
+  },
+  {
+   "w": "Laudable",
+   "pron": "lawd-əbl",
+   "pos": "adj.",
+   "def": "Praiseworthy",
+   "ur": "قابل تعریف - مستحسن - مفید - صحت بخش -",
+   "ex": []
+  },
+  {
+   "w": "Laudanum",
+   "pron": "lawd-(ə)nəm",
+   "pos": "n.",
+   "def": "Tincture of opium",
+   "ur": "افیون کا ست - افیون کا آمیزہ - الکحل اور افیون کا محلول -",
+   "ex": []
+  },
+  {
+   "w": "Laugh",
+   "pron": "laf",
+   "pos": "v.i., t. & n.",
+   "def": "Express exultation",
+   "ur": "ہنسنا - کھلکھلانا - قہقہہ لگانا - مسرت کا اظہار کرنا - خوش ہونا - مگن ہونا - مضحکہ اڑانا - طنز کرنا - ہنسی اڑانا - دل لگی کرنا - تضحیک کر کے بری عادت چھڑانا - مسکرانا - تبسم کرنا - ہنسی - قہقہہ - ہنسنے کا طریقہ -",
+   "ex": []
+  },
+  {
+   "w": "Laughable",
+   "pron": "laf-əbl",
+   "pos": "adj.",
+   "def": "Amusing",
+   "ur": "قابل تضحیک - ہنسنے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Laughing",
+   "pron": "laf-ing",
+   "pos": "adj.",
+   "def": "Expressing happiness",
+   "ur": "ہنستا ہوا - خنداں - خوش -",
+   "ex": []
+  },
+  {
+   "w": "Laughing",
+   "pron": "laf-ing",
+   "pos": "n.",
+   "def": "Act of expressing happiness",
+   "ur": "ہنسی - طنز - تضحیک -",
+   "ex": []
+  },
+  {
+   "w": "Laughingly",
+   "pron": "laf-ing-li",
+   "pos": "adv.",
+   "def": "In a happy manner",
+   "ur": "ہنستے ہوئے - ہنسی خوشی سے -",
+   "ex": []
+  },
+  {
+   "w": "No laughing matter",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اہم معاملہ ہے - ہنسی کی بات نہیں ہے -",
+   "ex": []
+  },
+  {
+   "w": "Laughter",
+   "pron": "laf-ter",
+   "pos": "n.",
+   "def": "Laughing",
+   "ur": "ہنسی - قہقہہ - خندہ - زف - کھلکھلاہٹ -",
+   "ex": []
+  },
+  {
+   "w": "Launch",
+   "pron": "lawn(t)sh",
+   "pos": "v.t., i. & n.",
+   "def": "Hurl, send forth",
+   "ur": "کشتی کا چلانا - کشتی دریا میں اتارنا - پھینکنا - ڈالنا - شروع کرنا - مہم کا آغاز کرنا - دھمکی دینا - برس پڑنا - بیان کرنا - تفصیل سے بیان کرنا - دل کھول کر خرچ کرنا - جہاز میں سفر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Launch",
+   "pron": "lawn(t)sh",
+   "pos": "n.",
+   "def": "Ship's largest boat",
+   "ur": "جنگی جہاز کی بڑی کشتی - بڑی مسافر کشتی - سیر و تفریح کی کشتی -",
+   "ex": []
+  },
+  {
+   "w": "Laundress",
+   "pron": "lawn-də-res",
+   "pos": "n.",
+   "def": "Woman who washes linen",
+   "ur": "دھوبن - کپڑے دھونے والی عورت -",
+   "ex": []
+  },
+  {
+   "w": "Laundry",
+   "pron": "lawn-dri",
+   "pos": "n.",
+   "def": "Establishment for washing linen",
+   "ur": "کپڑے دھونے کا کارخانہ - کپڑے دھونے کا مکان - دھوبی خانہ -",
+   "ex": []
+  },
+  {
+   "w": "Laureate",
+   "pron": "law-ri-it",
+   "pos": "adj. & n.",
+   "def": "Consisting of laurel",
+   "ur": "لارل کی پتیوں سے گندھا ہوا - لارل کے ہاروں سے آراستہ - ہار پہنے ہوئے - لارل کے ہار کا مستحق -",
+   "ex": []
+  },
+  {
+   "w": "Laurel",
+   "pron": "lo-rəl",
+   "pos": "n. & v.t.",
+   "def": "Kinds of garden shrub",
+   "ur": "لارل پود جس کی پتیاں چمک دار ہوتی ہیں - لارل کا تاج جو سورماؤں اور بڑے شاعروں کے سر پر رکھا جاتا ہے - لارل کا تاج سر پر رکھنا - سرفراز کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lava",
+   "pron": "la-va",
+   "pos": "n.",
+   "def": "Matter flowing from volcano",
+   "ur": "گندھک کا گرم ملغوبہ جو آتش فشاں دھانے سے بہتا ہے - لاوا - منجمد لاوا -",
+   "ex": []
+  },
+  {
+   "w": "Lavation",
+   "pron": "la-va-shən",
+   "pos": "n.",
+   "def": "Washing",
+   "ur": "ہاتھ منہ دھونا -",
+   "ex": []
+  },
+  {
+   "w": "Lavatory",
+   "pron": "la-va-teri",
+   "pos": "n.",
+   "def": "Vessel or room for washing",
+   "ur": "دھونے کی جگہ - ہاتھ منہ دھونے کی جگہ - غسل خانہ - طہارت خانہ - بیت الخلا -",
+   "ex": []
+  },
+  {
+   "w": "Lave",
+   "pron": "lav",
+   "pos": "v.t.",
+   "def": "Wash, bathe",
+   "ur": "دھونا - نہلانا - غسل کرنا یا دینا - کسی چشمے کا کناروں کو چھونا - چومنا - بوسہ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Lavement",
+   "pron": "lav-ment",
+   "pos": "n.",
+   "def": "Enema",
+   "ur": "حقنہ - پچکاری -",
+   "ex": []
+  },
+  {
+   "w": "Lavender",
+   "pron": "lav-ən-dər",
+   "pos": "n. & v.t.",
+   "def": "Narrow-leaved shrub cultivated for perfume",
+   "ur": "ایک قسم کی خوشبودار جھاڑی - لیونڈر کے پھول اور شاخیں جو خوشبو کے لیے کپڑوں میں رکھے جاتے ہیں - ہلکا ارغوانی رنگ - لیونڈر سے کپڑے بسانا -",
+   "ex": []
+  },
+  {
+   "w": "Laver",
+   "pron": "lav-ər",
+   "pos": "n.",
+   "def": "Large brazen vessel",
+   "ur": "لگن - طشت - لوٹا - کسی چیز کے دھونے کا برتن - وضو یا غسل کا بڑا برتن -",
+   "ex": []
+  },
+  {
+   "w": "Laverock",
+   "pron": "lav-ə-rək",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Lark -",
+   "ex": []
+  },
+  {
+   "w": "Lavish",
+   "pron": "lav-ish",
+   "pos": "adj. & v.t.",
+   "def": "Bestow or spend profusely",
+   "ur": "مسرف - خراج - کثیر - وافر - بے اندازہ - دل کھول کر دینے والا - بے اندازہ خرچ کرنا - پانی کی طرح بہانا -",
+   "ex": []
+  },
+  {
+   "w": "Lavishness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فضول خرچی - اسراف - بھر مار - افراط -",
+   "ex": []
+  },
+  {
+   "w": "Law",
+   "pron": "lāw",
+   "pos": "n.",
+   "def": "Body of enacted or customary rules recognised by a community",
+   "ur": "قانون - آئین - ضابطہ - طریقہ - قاعدہ - رسم - رواج - ضابطۂ قانون - اصول - فلسفۂ قانون - قانون دانی - عدالتی چارہ جوئی - مقدمہ بازی - قانون قدرت - کھیلوں کے قواعد و ضوابط -",
+   "ex": []
+  },
+  {
+   "w": "Be law unto oneself",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "رسم و رواج سے بے نیازی - من مانی کاروائی -",
+   "ex": []
+  },
+  {
+   "w": "Lay down the law",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تحکمانہ انداز میں گفتگو کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Necessity knows no law",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حاجت مند قانون کی پرواہ نہیں کرتا -",
+   "ex": []
+  },
+  {
+   "w": "Lawful",
+   "pron": "law-ful",
+   "pos": "adj.",
+   "def": "Recognised by law",
+   "ur": "قانونی - شرعی - جائز - مباح - قانون کے مطابق - ٹھیک - درست -",
+   "ex": []
+  },
+  {
+   "w": "Lawless",
+   "pron": "law-les",
+   "pos": "adj.",
+   "def": "Uncontrolled by law",
+   "ur": "خلاف قاعدہ - بے ضابطہ - بے قاعدہ - بے آئین - بے لگام - نراجی -",
+   "ex": []
+  },
+  {
+   "w": "Lawlessness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مطلق العنانی - سرکشی - لاقانونیت - بے آئینی - نراج -",
+   "ex": []
+  },
+  {
+   "w": "Lawn",
+   "pron": "lawn",
+   "pos": "n.",
+   "def": "Grass-covered land",
+   "ur": "گھاس کا میدان - سبزہ زار - رسنا -",
+   "ex": []
+  },
+  {
+   "w": "Lawn",
+   "pron": "lawn",
+   "pos": "n.",
+   "def": "Kind of fine linen",
+   "ur": "ایک قسم کا باریک کپڑا - باریک ململ جو پادری آستینوں میں لگاتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Lawyer",
+   "pron": "law-yer",
+   "pos": "n.",
+   "def": "Member of legal profession",
+   "ur": "قانون پیشہ - وکیل - مختار - قانون دان - اٹارنی - فقیہ - ماہر قانون -",
+   "ex": []
+  },
+  {
+   "w": "Lax",
+   "pron": "laks",
+   "pos": "adj.",
+   "def": "Loose",
+   "ur": "ڈھیلا - کھلا - کشادہ - مسام دار - ملائم - نرم - آزاد - بے روک - غافل - بے پروا - غیر واضح - مبہم - دھندلا -",
+   "ex": []
+  },
+  {
+   "w": "Laxity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کشادگی - ڈھیلا پن - بے پروائی - غفلت -",
+   "ex": []
+  },
+  {
+   "w": "Laxative",
+   "pron": "laks-ə-tiv",
+   "pos": "adj. & n.",
+   "def": "Tending to loosen the bowels",
+   "ur": "ملین - دافع قبض - منفج - مجیب - تلیین -",
+   "ex": []
+  },
+  {
+   "w": "Lay",
+   "pron": "la",
+   "pos": "n.",
+   "def": "Short lyric",
+   "ur": "راگ - گیت - مختصر نظم - غزل - پرندوں کا زمزمہ -",
+   "ex": []
+  },
+  {
+   "w": "Lay",
+   "pron": "la",
+   "pos": "adj.",
+   "def": "Non-clerical",
+   "ur": "غیر مذہبی - عامیانہ - دنیا دارانہ - دنیا دار - گرہست - تاش کا معمولی پتہ -",
+   "ex": []
+  },
+  {
+   "w": "Laylord",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نواب جو دارالامرا کا رکن ہو مگر قانونی معاملات میں دخل نہ دے سکتا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Layman",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عام دنیا دار - غیر فنی -",
+   "ex": []
+  },
+  {
+   "w": "Lay",
+   "pron": "la",
+   "pos": "v.t., i. & n.",
+   "def": "Prostrate",
+   "ur": "لیٹ جانا - لٹا دینا - بچھا دینا - سجدہ ریز ہونا - دھرنا - لگانا - جمانا - فرو کرنا - دور کرنا - ہلکا کرنا - دبا دینا - انڈے دینا - داؤ پر لگانا - بدنا - شرط لگانا - کسی شخص یا عضو کو خاص حالت میں رکھنا - ہرجانے وغیرہ کی رقم کا تعین کرنا - سر تھوپنا - حدود قائم کرنا - خول یا غلاف چڑھانا - تہہ جمانا - (بول چال) کاروبار - مشغلہ - پیشہ - رسی کا بل - رخ - مقام - سمت -",
+   "ex": []
+  },
+  {
+   "w": "Lay it on thick or with a towel",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کھلی خوشامد کرنا - ذلت آمیز چاپلوسی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Layer",
+   "pron": "la-yer",
+   "pos": "n., v.t. & i.",
+   "def": "Thickness of matter",
+   "ur": "رکھنے والا - جمانے والا - طبق - پرت - تہہ - ردا - دریا کی تہہ جس میں گھونگھے ہوں - درخت کی شاخ جو مٹی میں دبا دی گئی ہو - قلم دبانا - ردا جانا -",
+   "ex": []
+  },
+  {
+   "w": "Lazar",
+   "pron": "laz-ər",
+   "pos": "n.",
+   "def": "Poor and diseased person",
+   "ur": "غریب بیمار - جذامی - کوڑھی -",
+   "ex": []
+  },
+  {
+   "w": "Lazaret",
+   "pron": "laz-ər-it",
+   "pos": "n.",
+   "def": "Hospital for lepers",
+   "ur": "کوڑھیوں کا شفاخانہ - جذامیوں کا خیراتی دواخانہ - جہاز کے تہہ خانے کا پچھلا حصہ - جہاز کا گودام -",
+   "ex": []
+  },
+  {
+   "w": "Lazarus",
+   "pron": "laz-ər-us",
+   "pos": "n.",
+   "def": "Beggar, poor man",
+   "ur": "نادار - فقیر - گدا گر - بھیک مانگنے والا - محتاج -",
+   "ex": []
+  },
+  {
+   "w": "Laze",
+   "pron": "laz",
+   "pos": "v.i., t. & n.",
+   "def": "Be lazy",
+   "ur": "(بول چال) سستی کرنا - کاہلی کرنا - وقت گزاری کرنا - کاہلی - وقت جو سستی میں گزارا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Lazy",
+   "pron": "laz-i",
+   "pos": "adj., v.i. & t.",
+   "def": "Indolent",
+   "ur": "سست - کاہل - کام چور - سستی کرنے والا - سستی کرنا - بے کاری میں وقت گزارنا -",
+   "ex": []
+  },
+  {
+   "w": "Lazy bones",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سست اور کاہل آدمی - کام چور -",
+   "ex": []
+  },
+  {
+   "w": "Laziness",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سستی - کاہلی -",
+   "ex": []
+  },
+  {
+   "w": "Lea",
+   "pron": "le",
+   "pos": "n.",
+   "def": "Grass land",
+   "ur": "مرغزار - چراگاہ - کھلا میدان - سبزہ زار - سوت کے دھاگے کی ناپ - اٹی -",
+   "ex": []
+  },
+  {
+   "w": "Leach",
+   "pron": "lech",
+   "pos": "v.t.",
+   "def": "Make liquid percolate through some material",
+   "ur": "سیال چیز کو کسی چیز میں ٹپکانا یا جذب کرانا - تقطیر کرنا - کسی چیز سے دودھ یا عرق لینا - چھال وغیرہ میں سیال چوانا - خام دھات -",
+   "ex": []
+  },
+  {
+   "w": "Lead",
+   "pron": "led",
+   "pos": "n. & v.t.",
+   "def": "Base metal of dull pale bluish grey colour",
+   "ur": "سیسہ - رانگا - سرما - رانگے کی چیز - سیسے کی چھت - سیسے کے چوکھٹے - سیسہ چڑھانا - سیسے کا چوکھٹا جڑنا - بندوق کی نال کا کثیف ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Swing the lead",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "(فوجی بول چال) بیمار بن جانا - کام سے جی چرانا -",
+   "ex": []
+  },
+  {
+   "w": "Lead",
+   "pron": "led",
+   "pos": "v.t. & i.",
+   "def": "Direct, conduct",
+   "ur": "لے جانا - لے چلنا - رہنمائی کرنا - راستہ دکھانا - انگلی پکڑ کر لے جانا - آگے چلنا - پیشرو ہونا - ترغیب دلانا - آمادہ کرنا - نتیجہ یا فیصلہ تک پہنچانا - کسی مقام تک پہنچانا - رسی کو چرخی پر چڑھانا - زندگی گزارنا - بسر کرنا - پیش پیش ہونا - دوڑ میں آگے ہونا - (تاش) پتہ پہلے چلنا -",
+   "ex": []
+  },
+  {
+   "w": "Lead by the nose",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "الو بنانا - جو چاہنا کرانا -",
+   "ex": []
+  },
+  {
+   "w": "Lead",
+   "pron": "led",
+   "pos": "n.",
+   "def": "Direction, example",
+   "ur": "رہنمائی - پیشوائی - رہبری - قیادت - پن چکی کی نہر - کتے کے پٹے کی زنجیر یا ڈور - (تاش) پہلے پتہ چلنے کا حق -",
+   "ex": []
+  },
+  {
+   "w": "Take the lead",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "سبقت لے جانا - قیادت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Give one a lead",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اپنی مثال سے ہمت بندھانا -",
+   "ex": []
+  },
+  {
+   "w": "Leaden",
+   "pron": "led-en",
+   "pos": "adj.",
+   "def": "Like lead",
+   "ur": "سیسے کا - سیسے کی طرح - سیسے کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Leader",
+   "pron": "led-ər",
+   "pos": "n.",
+   "def": "Official head of Government",
+   "ur": "رہنما - پیشوا - حکومتی جماعت کا قائد - دارالعوام کا سرکاری رکن جو کاروائی کا آغاز کرتا ہے - سینیئر وکیل - وکیل سرکار - پیرو کار سرکار - اگوا کار - اداریہ -",
+   "ex": []
+  },
+  {
+   "w": "Leaderless",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بے رہبر - ایسی جماعت جس کا کوئی رہنما نہ ہو - بے قائد -",
+   "ex": []
+  },
+  {
+   "w": "Leadership",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سرکردگی - پیشوائی - رہنمائی - قیادت -",
+   "ex": []
+  },
+  {
+   "w": "Leaderette",
+   "pron": "led-ər-et",
+   "pos": "n.",
+   "def": "Short editorial",
+   "ur": "چھوٹا اداریہ - مدیر کا فقرہ - تشریحی نوٹ -",
+   "ex": []
+  },
+  {
+   "w": "Leading",
+   "pron": "led-ing",
+   "pos": "n.",
+   "def": "Act of guiding",
+   "ur": "اگوا کاری - قیادت - رہنمائی -",
+   "ex": []
+  },
+  {
+   "w": "Leading",
+   "pron": "led-ing",
+   "pos": "adj.",
+   "def": "Editorial, serving as example",
+   "ur": "رہنمائی کرنے والا - مدیرانه - خاص - اہم - نمونہ کا - بڑا - بزرگ - اول - اعلیٰ -",
+   "ex": []
+  },
+  {
+   "w": "Leading question",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "رہنمایانہ سوال جو ممنوع ہے - ایسا سوال جو مطلوبہ جواب کی طرف اشارہ کرے -",
+   "ex": []
+  },
+  {
+   "w": "Leaf",
+   "pron": "lef",
+   "pos": "n. & v.t.",
+   "def": "Foliage",
+   "ur": "پتا - پات - برگ - ورق - پتے - پتیاں - تمباکو یا چائے کی پتی - کتاب کا ورق - چاندی، سونے کا ورق - کواڑ کا پٹ - پتے نکلنا - ورق بنانا -",
+   "ex": []
+  },
+  {
+   "w": "In leaf",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "درخت جس پر پتے آ رہے ہوں - نیوق کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Leafless",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بے پتوں کا درخت - بے برگ -",
+   "ex": []
+  },
+  {
+   "w": "Leaflessness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے ورق ہونا - بے برگ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Leafiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "پُر برگ ہونا - درخت کا گھنا پن -",
+   "ex": []
+  },
+  {
+   "w": "Leafy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "گھنا - پتوں سے لدا ہوا - برگ پوش -",
+   "ex": []
+  },
+  {
+   "w": "Leaflet",
+   "pron": "lef-let",
+   "pos": "n.",
+   "def": "Young leaf, sheet of paper",
+   "ur": "پتی - چھوٹا پتا - کونپل - بغیر نتھی کیے ہوئے کاغذ - کھلے کاغذ - دستی اشتہار -",
+   "ex": []
+  },
+  {
+   "w": "League",
+   "pron": "lēg",
+   "pos": "n.",
+   "def": "About three miles",
+   "ur": "تین میل کا فاصلہ - مسافت - فرسنگ -",
+   "ex": []
+  },
+  {
+   "w": "League",
+   "pron": "lēg",
+   "pos": "n.",
+   "def": "Compact for mutual assistance",
+   "ur": "میل - اتحاد - رفاقت - انجمن - متحدہ جماعت - بندش - سازش - متحدہ گروہ -",
+   "ex": []
+  },
+  {
+   "w": "Leaguer",
+   "pron": "lēg-ər",
+   "pos": "n.",
+   "def": "Member of league",
+   "ur": "سازش کرنے والا - جماعت کا رکن - محاصرہ - گھیرا - انجمن اتحاد کا رکن -",
+   "ex": []
+  },
+  {
+   "w": "Leak",
+   "pron": "lēk",
+   "pos": "n., v.i. & t.",
+   "def": "Hole caused by injury",
+   "ur": "چھید - سوراخ - درز - دراڑ - شکاف - سوراخ جس سے پانی وغیرہ ٹپکے - پانی کا رسنا - ٹپکنا - بھید کھل جانا - آہستہ آہستہ راز فاش ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Leakage",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "رقم کا خرد برد ہونا - افشائے راز - دراز ہونا - ٹپکنا - رسنا -",
+   "ex": []
+  },
+  {
+   "w": "Leaky",
+   "pron": "lek-ī",
+   "pos": "adj.",
+   "def": "Having leaks",
+   "ur": "سوراخ والا - درز والا - ٹپکنے والا - پیشاب نہ روک سکنے والا - پیٹ کا ہلکا - راز فاش کر دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Leal",
+   "pron": "lel",
+   "pos": "adj.",
+   "def": "Loyal, honest",
+   "ur": "با وفا - وفا دار - متدین - ایماندار -",
+   "ex": []
+  },
+  {
+   "w": "Lean",
+   "pron": "len",
+   "pos": "adj. & n.",
+   "def": "Thin, meagre",
+   "ur": "دبلا پتلا - لاغر - ہلکا پھلکا - نحیف - کمزور - غذا کا ٹوٹا ہوا - منافع سے خالی - بغیر چربی کا (گوشت) -",
+   "ex": []
+  },
+  {
+   "w": "Lean years",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "قحط کا زمانہ - خشک سالی کا زمانہ -",
+   "ex": []
+  },
+  {
+   "w": "Leanness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دبلا پن - کمزوری - لاغری -",
+   "ex": []
+  },
+  {
+   "w": "Lean",
+   "pron": "len",
+   "pos": "v.i., t. & n.",
+   "def": "Incline one's body against something",
+   "ur": "جھکنا - ترچھا ہونا - کسی چیز کا سہارا لینا - ٹیک لینا - تکیہ لگانا - مائل ہونا - طرفداری کرنا - رجحان رکھنا - اعتماد کرنا - بھروسہ کرنا - جھکاؤ - رجحان - میلان - سہارا - ٹیکا - تکیہ -",
+   "ex": []
+  },
+  {
+   "w": "Leaning",
+   "pron": "len-ing",
+   "pos": "n.",
+   "def": "Bent of mind",
+   "ur": "میلان طبع - رجحان - جھکاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Leap",
+   "pron": "lep",
+   "pos": "v.t. & i.",
+   "def": "Jump",
+   "ur": "اچھلنا - کودنا - چھلانگ لگانا - اچھل کر کود جانا - چڑھ بیٹھنا -",
+   "ex": []
+  },
+  {
+   "w": "Leaper",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "پھلانگنے والا - چھلانگ لگانے والا - کودنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Leap",
+   "pron": "lep",
+   "pos": "n.",
+   "def": "Jump",
+   "ur": "چھلانگ کا فاصلہ - کود - پھلانگ - چھلانگ - جست -",
+   "ex": []
+  },
+  {
+   "w": "Learn",
+   "pron": "lərn",
+   "pos": "v.t. & i.",
+   "def": "Get knowledge of",
+   "ur": "علم حاصل کرنا - سیکھنا - پڑھنا - تعلیم پانا - جاننا - معلوم کرنا - یاد کر لینا - آگاہ ہونا - دریافت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "I have yet to learn",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "میں نے اب تک یہ بات نہیں سنی - میں نہیں جانتا -",
+   "ex": []
+  },
+  {
+   "w": "Learnable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جو سیکھی جا سکے - سیکھنے کے قابل -",
+   "ex": []
+  },
+  {
+   "w": "Learner",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سیکھنے والا - شاگرد - طالب علم -",
+   "ex": []
+  },
+  {
+   "w": "Learned",
+   "pron": "lərn-id",
+   "pos": "adj.",
+   "def": "Deeply read",
+   "ur": "عالم - فاضل - مولوی - پنڈت - حکیم - عالمانہ - فاضلانہ - حکیمانہ - علمی - ادبی -",
+   "ex": []
+  },
+  {
+   "w": "Learning",
+   "pron": "lərn-ing",
+   "pos": "n.",
+   "def": "Knowledge got by study",
+   "ur": "علم - فضیلت - علمیت - ذخیرہ علوم - استعداد علمی - سیکھنا - پڑھنا - علم حاصل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lease",
+   "pron": "les",
+   "pos": "n. & v.t.",
+   "def": "Contract or tenement for a specified time",
+   "ur": "ٹھیکہ - اجارہ - پٹہ - نزول - پٹہ پر دینا - ٹھیکہ پر دینا - کرایہ پر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Lease",
+   "pron": "les",
+   "pos": "n.",
+   "def": "Crossing of warp-threads in loom",
+   "ur": "(کپڑے بننے کا) تانا - کول سوراخ والی -",
+   "ex": []
+  },
+  {
+   "w": "Leash",
+   "pron": "lesh",
+   "pos": "v.t. & n.",
+   "def": "Thongs in which hounds and dogs are held",
+   "ur": "کتوں کو باندھنے کا تسمہ یا ڈور - باز کے پیروں کا تسمہ - تین کتوں کا یا تین خرگوشوں کا جمع ہونا - تسمہ یا ڈوری سے باندھنا -",
+   "ex": []
+  },
+  {
+   "w": "Hold in leash",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "قابو میں رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Least",
+   "pron": "lest",
+   "pos": "adj., n. & adv.",
+   "def": "Smallest, slightest",
+   "ur": "بہت کم - سب سے کم - کم سے کم - سب سے چھوٹا - کمترین - چھوٹا جز -",
+   "ex": []
+  },
+  {
+   "w": "Least said soonest mended",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "زیادہ باتیں زیادہ خرابی - کم زبانی کم خرابی -",
+   "ex": []
+  },
+  {
+   "w": "Leat",
+   "pron": "let",
+   "pos": "n.",
+   "def": "Open water course carrying water to mill",
+   "ur": "پن چکی تک پانی لے جانے والی کھلی نہر یا نالی -",
+   "ex": []
+  },
+  {
+   "w": "Leather",
+   "pron": "ledh-ər",
+   "pos": "n. & v.t.",
+   "def": "Tanned skin",
+   "ur": "کمائی ہوئی کھال - چمڑا - پکا چمڑا - رنگا ہوا چمڑا - چرمی سامان - چمڑے کا تسمہ - (جمع) برجس - چمڑے کے موزے - (بول چال) آدمی کی کھال - جلد - چمڑا چڑھانا - تسمے سے مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Leatherette",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مصنوعی چمڑا - کپڑا یا کاغذ جو چمڑا معلوم ہو -",
+   "ex": []
+  },
+  {
+   "w": "Leathery",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "چمڑے جیسا - چمڑا (گوشت) -",
+   "ex": []
+  },
+  {
+   "w": "Leatheroid",
+   "pron": "le-dhər-oid",
+   "pos": "n.",
+   "def": "Cotton paper",
+   "ur": "چرم نما کاغذ - کاغذ جس کو کیمیائی عمل سے چمڑے جیسا بنا دیتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Leave",
+   "pron": "lev",
+   "pos": "v.t. & n.",
+   "def": "Permission",
+   "ur": "چھوڑنا - رہنے دینا - چھوڑ جانا - ترکے میں چھوڑنا - باقی رکھنا - اٹھا رکھنا - حوالے کرنا - کسی کی مرضی پر چھوڑنا - دخل دینے سے باز رہنا - چلے جانا - رخصت ہونا - تحویل میں دینا - سونپنا - دست بردار ہونا - ساتھ چھوڑنا - اجازت - اذن - رخصت - روانگی - چھٹی -",
+   "ex": []
+  },
+  {
+   "w": "Leave much to be desired",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ناقابل اطمینان ہونا -",
+   "ex": []
+  },
+  {
+   "w": "This leaves me cool",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مجھ پر اس کا اثر نہیں -",
+   "ex": []
+  },
+  {
+   "w": "Leaving",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "پس ماندہ - بچا کھچا سامان - چھوڑی ہوئی چیزیں -",
+   "ex": []
+  },
+  {
+   "w": "Leaven",
+   "pron": "lev-n",
+   "pos": "n. & v.t.",
+   "def": "Substance added to dough to produce fermentation",
+   "ur": "خمیر - کوئی چیز جو دوسرے کو اپنے جیسا کر دے - خمیر اٹھانا - امتزاج کرنا - معتدل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lecher",
+   "pron": "lech-ər",
+   "pos": "n.",
+   "def": "Debauchee",
+   "ur": "اوباش - رنڈی باز - عیاش - بدکار - زانی -",
+   "ex": []
+  },
+  {
+   "w": "Lecherous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "عیاشانہ - زنا کار - بدکار - شہوت پرست - عیاش -",
+   "ex": []
+  },
+  {
+   "w": "Lechery",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شہوت پرستی - زنا - عیاشی - بدکاری -",
+   "ex": []
+  },
+  {
+   "w": "Lectionary",
+   "pron": "lek-shən-a-ri",
+   "pos": "n.",
+   "def": "Book containing portions read at divine service",
+   "ur": "کتاب الصلوات - کتاب جس میں نماز میں پڑھنے کے انجیل کے حصے درج ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Lecture",
+   "pron": "lek-tyer",
+   "pos": "n., v.i. & t.",
+   "def": "Discourse before audience or class",
+   "ur": "لکچر - زبانی بیان - تقریر - خطبہ - تنبیہ - سرزنش - وعظ - نصیحت - تعلیم و تلقین کرنا - زبانی درس دینا - تنبیہ کرنا - سرزنش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lecturer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "وعظ کہنے والا - لکچرر - مقرر - خطیب - زبانی درس دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Lecturership",
+   "pron": "lek-tyer-er-ship",
+   "pos": "n.",
+   "def": "Post of a lecturer",
+   "ur": "لکچرر کی خدمت - لکچرر کا عہدہ -",
+   "ex": []
+  },
+  {
+   "w": "Ledge",
+   "pron": "lej",
+   "pos": "n.",
+   "def": "Ridge of rock",
+   "ur": "پہاڑ کا طاق نما حصہ - دیوار کا باہر کی طرف نکلا ہوا حصہ - چھجا - پانی کے اندر چٹانوں کا سلسلہ - تہہ - پرت - طبق - چٹانوں کی پرت جس میں کوئی دھات ہو -",
+   "ex": []
+  },
+  {
+   "w": "Ledger",
+   "pron": "lej-ər",
+   "pos": "n.",
+   "def": "Book for recording trade transactions",
+   "ur": "پکی بہی - بہی کھاتا - لیکھا - لیجر - قبر کی لوح - قبر کا تعویذ - بنسی جس کا چارہ تہہ میں کانٹے میں لگا ہوا رہتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Lee",
+   "pron": "le",
+   "pos": "n.",
+   "def": "Shelter given by neighbouring object",
+   "ur": "کسی چیز کا سایہ - جائے پناہ - حفاظت کی جگہ - جہاز کا وہ حصہ جو ہوا کے رخ سے الگ ہو - جہاز کی محفوظ سمت -",
+   "ex": []
+  },
+  {
+   "w": "Leech",
+   "pron": "lech",
+   "pos": "v.t. & n.",
+   "def": "Blood-sucking worm",
+   "ur": "جونک - کیڑی - زلو - خون چوسنے والا - جونک لگانا - فاسد خون نکالنا - دوسروں پر سختی کر کے نفع حاصل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Stick like a leech",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جونک کی طرح چمٹ جانا -",
+   "ex": []
+  },
+  {
+   "w": "Leech",
+   "pron": "lech",
+   "pos": "n.",
+   "def": "Physician",
+   "ur": "حکیم - طبیب - معالج - وید - بادبان کا ڈھلوان پہلو -",
+   "ex": []
+  },
+  {
+   "w": "Leek",
+   "pron": "lek",
+   "pos": "n.",
+   "def": "Culinary herb like onion",
+   "ur": "پیاز کا سا پودا - گندنا - ولایتی پیاز کا لمبا گڈا جو ویلز کا قومی نشان ہے -",
+   "ex": []
+  },
+  {
+   "w": "Leer",
+   "pron": "ler",
+   "pos": "v.i. & n.",
+   "def": "Glance with sly expression",
+   "ur": "رشک کی نظر سے دیکھنا - کنکھیوں سے دیکھنا - بری نظر سے دیکھنا - چور نظر - بری نظر -",
+   "ex": []
+  },
+  {
+   "w": "Leeringly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "کنکھیوں سے - بری نظر سے - چور نظر سے -",
+   "ex": []
+  },
+  {
+   "w": "Lees",
+   "pron": "lez",
+   "pos": "n. & p.",
+   "def": "Sediment of wine",
+   "ur": "تلچھٹ - شراب کی تلچھٹ - خراب حصہ - ادنیٰ حصہ - فضلہ -",
+   "ex": []
+  },
+  {
+   "w": "Leeward",
+   "pron": "le-wərd",
+   "pos": "adj., n. & adv.",
+   "def": "On, towards, sheltered side",
+   "ur": "جہاز کی محفوظ سمت میں - جہاز کا ہوا سے محفوظ پہلو یا رخ - محفوظ سمت کا - محفوظ سمت میں -",
+   "ex": []
+  },
+  {
+   "w": "Left",
+   "pron": "left",
+   "pos": "adj., adv. & n.",
+   "def": "Region or direction towards left hand",
+   "ur": "بایاں - چپ - الٹا - بائیں جانب کا - الٹی طرف کا - بائیں طرف کی جماعت - انتہا پسند جماعت - فلسفہ یا مذہب کا جدت پسند طبقہ یا فرقہ -",
+   "ex": []
+  },
+  {
+   "w": "Left-handed",
+   "pron": "left-and-ed",
+   "pos": "adj.",
+   "def": "Having stronger left hand",
+   "ur": "کھبا - بین ہتھا - بائیں ہاتھ کا - دو رخی - منافقانہ - مشتبہ - منحوس - ایسی شادی جس میں اعلیٰ خاندان کا شوہر نیچ عورت سے نکاح کرے - بائیں ہاتھ کی ضرب - بائیں سے استعمال کرنے والا - اناڑی -",
+   "ex": []
+  },
+  {
+   "w": "Left-hander",
+   "pron": "left-and-er",
+   "pos": "n.",
+   "def": "One who uses his left hand more than his right",
+   "ur": "کھبا - بائیں ہاتھ سے زیادہ کام لینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Leg",
+   "pron": "leg",
+   "pos": "n. & v.i.",
+   "def": "Organ of support and movement",
+   "ur": "ٹانگ - ران - پنڈلی - پیر - مصنوعی ٹانگ - پاجامے کا پائنچہ - کسی چیز کا پایہ یا سہارا - دغا باز - دھوکے باز - ایک قدم پیچھے ہٹا کر سلام کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Give me a leg up",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "مجھے سہارا دو -",
+   "ex": []
+  },
+  {
+   "w": "Has not a leg to stand upon",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اس کے پاس کوئی معقول ثبوت نہیں ہے -",
+   "ex": []
+  },
+  {
+   "w": "Leg rest",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پا انداز - پائدان -",
+   "ex": []
+  },
+  {
+   "w": "Pull one's leg",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چھیڑ کرنا - الو بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Set one on his legs",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کسی کی مالی امداد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Legacy",
+   "pron": "le-gə-si",
+   "pos": "n.",
+   "def": "Money or article given by will",
+   "ur": "ہبہ بر بنائے وصیت - مال متروکہ - جو چیز بذریعہ وصیت ملے - ترکہ - میراث -",
+   "ex": []
+  },
+  {
+   "w": "Legal",
+   "pron": "le-gl",
+   "pos": "adj.",
+   "def": "Based on law",
+   "ur": "از روئے قانون - شرعی - قانونی - قانون کے مطابق - قانون مروجہ کے لحاظ سے - جائز - حلال -",
+   "ex": []
+  },
+  {
+   "w": "Legalise",
+   "pron": "",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "قانون کے مطابق قرار دینا - جائز ٹھہرانا - مباح کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Legalization",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کسی چیز کا قانوناً جائز اور مباح ہونا - قانونی جواز -",
+   "ex": []
+  },
+  {
+   "w": "Legalism",
+   "pron": "le-gəl-izm",
+   "pos": "n.",
+   "def": "Preference of the Law to the Gospel",
+   "ur": "یہ عقیدہ کہ نجات کا انحصار اعمال صحیح پر ہے نہ کہ عقیدہ پر - شریعت - ضابطہ پرستی - ضابطہ یا قانون پر حد سے زیادہ انحصار -",
+   "ex": []
+  },
+  {
+   "w": "Legalist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شریعت پرست - ضابطہ پرست -",
+   "ex": []
+  },
+  {
+   "w": "Legality",
+   "pron": "le-gə-li-ti",
+   "pos": "n.",
+   "def": "Lawfulness",
+   "ur": "شریعت پسندی - ضابطہ سے مطابقت - اباحت - جواز -",
+   "ex": []
+  },
+  {
+   "w": "Legate",
+   "pron": "leg-it",
+   "pos": "n.",
+   "def": "Ecclesiastic deputed to represent Pope",
+   "ur": "پوپ کا قانونی نمائندہ - لاٹ پادری کا وکیل - نائب - نمائندہ - سفیر -",
+   "ex": []
+  },
+  {
+   "w": "Legate",
+   "pron": "leg-it",
+   "pos": "v.t.",
+   "def": "Bequeath",
+   "ur": "وصیت میں دینا - ترکہ میں چھوڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Legator",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "وصیت کرنے والا - وصیت کنندہ -",
+   "ex": []
+  },
+  {
+   "w": "Legatee",
+   "pron": "leg-it-e",
+   "pos": "n.",
+   "def": "Recipient of legacy",
+   "ur": "ترکہ پانے والا - جس کے لیے وصیت کی جائے - وصی - جائز وارث -",
+   "ex": []
+  },
+  {
+   "w": "Legation",
+   "pron": "li-ga-shən",
+   "pos": "n.",
+   "def": "Diplomatic minister or deputy",
+   "ur": "ملکی وکالت - ایلچی گری - جماعت وکلا - سفارت خانہ - نیابت خانہ - وکیل تعلقات خارجہ -",
+   "ex": []
+  },
+  {
+   "w": "Legend",
+   "pron": "lej-ənd",
+   "pos": "n.",
+   "def": "Lives of saints and similar stories",
+   "ur": "بزرگان دین کے تذکرے - قومی روایتی افسانے - قصہ - کہانی - داستان -",
+   "ex": []
+  },
+  {
+   "w": "Legendary",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مبنی بر قصص - پر افسانہ -",
+   "ex": []
+  },
+  {
+   "w": "Legendry",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "قصہ گو - داستان گو - کہانیوں کا مجموعہ - قصص و حکایات -",
+   "ex": []
+  },
+  {
+   "w": "Legerdemain",
+   "pron": "lej-ər-də-man",
+   "pos": "n.",
+   "def": "Sleight of hand",
+   "ur": "شعبده بازی - کرتب - بازی گری - ہاتھ کی صفائی - مکاری - فریب -",
+   "ex": []
+  },
+  {
+   "w": "Legging",
+   "pron": "leg-ing",
+   "pos": "n.",
+   "def": "Covering of leather for leg",
+   "ur": "چرمی موزے - چرمی یا بر کا ساق پوش - چرمی جراب -",
+   "ex": []
+  },
+  {
+   "w": "Leggy",
+   "pron": "leg-i",
+   "pos": "adj.",
+   "def": "Lanky-legged",
+   "ur": "پتلی اور لمبی ٹانگوں والا - لم ٹنگا -",
+   "ex": []
+  },
+  {
+   "w": "Leghorn",
+   "pron": "leg-horn",
+   "pos": "n.",
+   "def": "Straw plaiting for hats",
+   "ur": "چٹائی کا استر جو انگریزی ٹوپیوں کے اندر دیا جاتا ہے - مرغیوں کی ایک نسل -",
+   "ex": []
+  },
+  {
+   "w": "Legible",
+   "pron": "lej-i-bl",
+   "pos": "adj.",
+   "def": "Clear handwriting",
+   "ur": "صاف اور روشن خط یا چھاپا جو آسانی سے پڑھا جا سکے -",
+   "ex": []
+  },
+  {
+   "w": "Legibility",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خط کا صاف اور واضح ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Legion",
+   "pron": "le-jen",
+   "pos": "n.",
+   "def": "Division of 3,000 to 6,000 in ancient Roman army",
+   "ur": "تین سے چھ ہزار سپاہیوں کا فوجی دستہ - جم غفیر - بڑا لشکر - انبوہ -",
+   "ex": []
+  },
+  {
+   "w": "Legionary",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "فوج کا - فوجی - لیجن کا سپاہی -",
+   "ex": []
+  },
+  {
+   "w": "Legioned",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بڑی تعداد میں - دل بادل - جوق در جوق - خیل در خیل -",
+   "ex": []
+  },
+  {
+   "w": "Legislation",
+   "pron": "lej-is-la-shən",
+   "pos": "n.",
+   "def": "Enacting of laws",
+   "ur": "مجموعہ قوانین - قانون سازی - وضع قوانین -",
+   "ex": []
+  },
+  {
+   "w": "Legislative",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "واضع آئین - واضعان قانون - قانون ساز -",
+   "ex": []
+  },
+  {
+   "w": "Legislator",
+   "pron": "lej-is-la-tər",
+   "pos": "n.",
+   "def": "Member of legislative body",
+   "ur": "رکن مجلس وضع قوانین - واضع قوانین - قانون ساز -",
+   "ex": []
+  },
+  {
+   "w": "Legislate",
+   "pron": "",
+   "pos": "v.i.",
+   "def": "",
+   "ur": "آئین یا دستور مرتب کرنا - قانون بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Legislature",
+   "pron": "lej-is-la-tur",
+   "pos": "n.",
+   "def": "Law-making body",
+   "ur": "آئین ساز جماعت - قانون ساز مجلس - حکومت کی مجلس مقننہ -",
+   "ex": []
+  },
+  {
+   "w": "Legist",
+   "pron": "lej-ist",
+   "pos": "n.",
+   "def": "Person versed in law",
+   "ur": "ماہر قانون - وضع قوانین کا عالم -",
+   "ex": []
+  },
+  {
+   "w": "Legitimate",
+   "pron": "le-jit-i-mat",
+   "pos": "adj.",
+   "def": "Born in lawful wedlock",
+   "ur": "شرعی - قانونی - باضابطہ - صحیح النسب - جائز عقد سے - حلال - معقول -",
+   "ex": []
+  },
+  {
+   "w": "Legitimacy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "حلال - شرعی - قانونی جواز - قانوناً صحیح جائز ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Legitimatize",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جائز قرار دینا - صحیح النسب قرار دینا - صحیح ٹھہرانا -",
+   "ex": []
+  },
+  {
+   "w": "Legitimate",
+   "pron": "le-jit-i-mat",
+   "pos": "v.t.",
+   "def": "Make legitimate by decree",
+   "ur": "حکم عدالت سے جائز ہونا - درست قرار دینا - قانوناً صحیح قرار دینا - صحیح النسب قرار دینا - معقول وجہ سے تائید کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Legitimation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "صحیح ٹھہرانا - حلالی قرار دینا - جواز قانونی -",
+   "ex": []
+  },
+  {
+   "w": "Legitimism",
+   "pron": "le-jit-i-mi-zm",
+   "pos": "n.",
+   "def": "Adherence to sovereign of direct descent",
+   "ur": "جائز وارث سلطنت کی حمایت - جائز وارث کا حامی -",
+   "ex": []
+  },
+  {
+   "w": "Legitimize",
+   "pron": "le-ji-tim-iz",
+   "pos": "v.t.",
+   "def": "Declare lawful",
+   "ur": "جائز قرار دینا - صحیح النسب ٹھہرانا -",
+   "ex": []
+  },
+  {
+   "w": "Legume",
+   "pron": "leg-um",
+   "pos": "n.",
+   "def": "Edible part of vegetables",
+   "ur": "پھلی - دانہ - تخم - دال - ترکاری -",
+   "ex": []
+  },
+  {
+   "w": "Leguminous",
+   "pron": "leg-um-i-nəs",
+   "pos": "adj.",
+   "def": "Of the family of pulse",
+   "ur": "دالوں کا - دال والا - دانوں والا - پھلی دار - دال کی طرح کا -",
+   "ex": []
+  },
+  {
+   "w": "Leisure",
+   "pron": "le-zh-ər",
+   "pos": "n.",
+   "def": "Free time",
+   "ur": "فرصت - مہلت - آرام - چھٹکارا - فرصت کا وقت -",
+   "ex": []
+  },
+  {
+   "w": "Leisured",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "فرصت نصیب - فرصت والا -",
+   "ex": []
+  },
+  {
+   "w": "Leisureless",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مصروف - عدیم الفرصت -",
+   "ex": []
+  },
+  {
+   "w": "Leisurely",
+   "pron": "le-zhər-li",
+   "pos": "adj. & adv.",
+   "def": "Done at leisure",
+   "ur": "آہستہ - دھیما - آرام سے - فرصت میں - سہج سہج - تامل سے - اطمینان سے - سوچا سمجھا -",
+   "ex": []
+  },
+  {
+   "w": "Leman",
+   "pron": "lem-ən",
+   "pos": "n.",
+   "def": "Lover, sweetheart, unlawful lover",
+   "ur": "عاشق - چاہنے والا - وہ عورت جس سے ناجائز تعلق ہو - معشوقہ - محبوبہ -",
+   "ex": []
+  },
+  {
+   "w": "Lemma",
+   "pron": "lem-a",
+   "pos": "n.",
+   "def": "Assumed proposition used in argument",
+   "ur": "وہ دعویٰ جس پر دوسرے دعووں کا انحصار ہو - ادبی مقالے - ادبی تخلیق - لغت کے حاشیوں کا عنوان جس سے اس کا اصل مضمون ظاہر ہو -",
+   "ex": []
+  },
+  {
+   "w": "Lemon",
+   "pron": "lem-ən",
+   "pos": "n.",
+   "def": "Pale oval acid-juiced fruit",
+   "ur": "لیموں - نیبو - ترنج - خمیری - لیموں کا درخت -",
+   "ex": []
+  },
+  {
+   "w": "Lemonade",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "لیمونیڈ - ترنجاب - لیموں کا شربت -",
+   "ex": []
+  },
+  {
+   "w": "Lemony",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ہلکے زرد رنگ کا - لیموں کا سا - لیموں کا -",
+   "ex": []
+  },
+  {
+   "w": "Lemur",
+   "pron": "le-mər",
+   "pos": "n.",
+   "def": "Nocturnal mammal allied to monkey",
+   "ur": "بندر کی قسم کا ایک دودھ پلانے والا جانور جو رات کو نکلتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Lend",
+   "pron": "lend",
+   "pos": "v.t.",
+   "def": "Let out",
+   "ur": "قرض دینا - ادھار دینا - مستعار دینا - عاریتاً دینا - روپیہ سود پر دینا - سانچے میں ڈھل جانا - اپنے آپ کو حالات کے مطابق بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Lendable",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جو عاریتاً دیا جا سکے - جو قرض دیا جا سکے -",
+   "ex": []
+  },
+  {
+   "w": "Lender",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "قرض خواہ - قرض دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Lending",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عاریتاً دینا - قرض دینا - ادھار دینا -",
+   "ex": []
+  },
+  {
+   "w": "Length",
+   "pron": "length",
+   "pos": "n.",
+   "def": "Distance thing extends",
+   "ur": "لمبائی - طول - درازی - امتداد - کسی چیز کا طول - کسی کام کی حد - تفصیل - وسعت - کپڑے کے تھان کی لمبائی -",
+   "ex": []
+  },
+  {
+   "w": "Lengthwise",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "طولاً - لمبائی کی ناپ سے - لمبائی سے -",
+   "ex": []
+  },
+  {
+   "w": "Lengthen",
+   "pron": "length-en",
+   "pos": "v.t. & i.",
+   "def": "Make or become longer",
+   "ur": "لمبا ہونا یا کرنا - دراز کرنا - طویل ہونا - حرف علت کو کھینچ کر ادا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lengthy",
+   "pron": "length-i",
+   "pos": "adj.",
+   "def": "Of unusual length",
+   "ur": "طول طویل - بہت لمبا - شیطان کی آنت - اکتا دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Lengthiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "غیر معمولی طوالت - حد سے زیادہ لمبائی - طوالت -",
+   "ex": []
+  },
+  {
+   "w": "Lenient",
+   "pron": "le-ni-ənt",
+   "pos": "adj.",
+   "def": "Gentle",
+   "ur": "ملائم - رحم دل - نیک مزاج - روا دار - متحمل - ہلکی سزا - ملین - نرم کرنے والی - رعایت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Lenience, leniency",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "روا داری - تحمل - نرم مزاجی - نرمی -",
+   "ex": []
+  },
+  {
+   "w": "Lenitive",
+   "pron": "len-i-tiv",
+   "pos": "adj. & n.",
+   "def": "Palliative",
+   "ur": "ملائم کرنے والی - مفرح - مسکن -",
+   "ex": []
+  },
+  {
+   "w": "Lenity",
+   "pron": "len-i-ti",
+   "pos": "n.",
+   "def": "Mercifulness",
+   "ur": "ملائمت - نرمی - رقیق القلبی - رحم دلی -",
+   "ex": []
+  },
+  {
+   "w": "Leno",
+   "pron": "le-no",
+   "pos": "n.",
+   "def": "Thin muslin-like fabric",
+   "ur": "نقاب وغیرہ کی جالی - جالی - گاج -",
+   "ex": []
+  },
+  {
+   "w": "Lens",
+   "pron": "lenz",
+   "pos": "n.",
+   "def": "Piece of glass used in photography",
+   "ur": "دوربین یا خوردبین کا شیشہ - عینک کا شیشہ - عدسہ - آنکھ کا پردہ -",
+   "ex": []
+  },
+  {
+   "w": "Lent",
+   "pron": "lent",
+   "pos": "n.",
+   "def": "Period of forty week-days devoted to fasting in commemoration of Christ in the wilderness",
+   "ur": "ایسٹر کے قبل کا چالیس دن کا زمانہ مجاہدہ نفس کا - ایسٹر سے پہلے کا چلہ - لنٹ کے زمانے میں کشتیوں کی دوڑ -",
+   "ex": []
+  },
+  {
+   "w": "Lenticular",
+   "pron": "len-ti-ku-lər",
+   "pos": "adj.",
+   "def": "Shaped like lens",
+   "ur": "عدس نما - آنکھ کے عدسہ کا -",
+   "ex": []
+  },
+  {
+   "w": "Lentil",
+   "pron": "len-til",
+   "pos": "n.",
+   "def": "Leguminous plant grown for food",
+   "ur": "مسور - عدس -",
+   "ex": []
+  },
+  {
+   "w": "Lentisk",
+   "pron": "len-tisk",
+   "pos": "n.",
+   "def": "The mastic tree",
+   "ur": "مصطکی کا درخت -",
+   "ex": []
+  },
+  {
+   "w": "Leo",
+   "pron": "le-o",
+   "pos": "n.",
+   "def": "Fifth sign of zodiac",
+   "ur": "برج اسد - پانچواں برج - سنگھ -",
+   "ex": []
+  },
+  {
+   "w": "Leonid",
+   "pron": "le-ə-nid",
+   "pos": "n.",
+   "def": "One of the meteors that seem to radiate from Leo",
+   "ur": "شہاب ثاقب - ٹوٹنے والا تارا -",
+   "ex": []
+  },
+  {
+   "w": "Leonine",
+   "pron": "le-ə-nin",
+   "pos": "adj.",
+   "def": "Invented by a person called Leo",
+   "ur": "لیو کا - قدیم روم کا -",
+   "ex": []
+  },
+  {
+   "w": "Leopard",
+   "pron": "lep-ərd",
+   "pos": "n.",
+   "def": "Large carnivorous quadruped with spots on skin",
+   "ur": "چیتا - تیندوا - باگھ - چیتے کے سے داغ رکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Can a leopard change his spots",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آدمی کی سرشت کبھی نہیں بدلتی -",
+   "ex": []
+  },
+  {
+   "w": "Leopardess",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تیندوے کی مادہ - چیتے کی مادہ -",
+   "ex": []
+  },
+  {
+   "w": "Leper",
+   "pron": "lep-ər",
+   "pos": "n.",
+   "def": "One suffering from leprosy",
+   "ur": "کوڑھی - جذامی - جذام کا مریض -",
+   "ex": []
+  },
+  {
+   "w": "Leporine",
+   "pron": "lep-ə-rin",
+   "pos": "adj.",
+   "def": "Of the hare kind",
+   "ur": "خرگوش کی قسم کا -",
+   "ex": []
+  },
+  {
+   "w": "Leprosy",
+   "pron": "lep-rə-si",
+   "pos": "n.",
+   "def": "Infectious disease resulting in deformity",
+   "ur": "کوڑھ - جذام - اخلاقی روگ -",
+   "ex": []
+  },
+  {
+   "w": "Leprous",
+   "pron": "lep-rəs",
+   "pos": "adj.",
+   "def": "Having leprosy",
+   "ur": "جذامی - کوڑھی - جذام کا -",
+   "ex": []
+  },
+  {
+   "w": "Lesion",
+   "pron": "le-zhən",
+   "pos": "n.",
+   "def": "Damage, injury",
+   "ur": "صدمہ - نقصان - اعضا کے فعل یا ساخت میں خلل -",
+   "ex": []
+  },
+  {
+   "w": "Less",
+   "pron": "les",
+   "pos": "adj., prep., n. & adv.",
+   "def": "Of smaller quantity",
+   "ur": "کم تر - اندک - کم - تھوڑا - چھوٹا - مقدار میں کم - رتبے میں کم - درجے میں کم - منفی کر کے - منہا کر کے -",
+   "ex": []
+  },
+  {
+   "w": "No less a person than",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ایسا بڑا آدمی -",
+   "ex": []
+  },
+  {
+   "w": "May your shadow never be less",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خدا آپ کو تندرست رکھے -",
+   "ex": []
+  },
+  {
+   "w": "Lessee",
+   "pron": "les-e",
+   "pos": "n.",
+   "def": "Holder of lease",
+   "ur": "پٹہ دار - کرایہ دار - ٹھیکہ دار - اجارہ دار -",
+   "ex": []
+  },
+  {
+   "w": "Lessen",
+   "pron": "les-n",
+   "pos": "v.i. & t.",
+   "def": "Decrease",
+   "ur": "کم کرنا - گھٹانا - ہلکا کرنا - اتارنا - گھٹنا - ہلکا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Lesser",
+   "pron": "les-ər",
+   "pos": "adj.",
+   "def": "Not so great as the other",
+   "ur": "کم تر - اس سے کم - کم - چھوٹا - تھوڑا - خورد تر - دوسرے سے کم - بڑے سے کم -",
    "ex": []
   }
  ],
