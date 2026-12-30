@@ -1,5 +1,5 @@
 {
- "version": 413,
+ "version": 414,
  "sections": [
   {
    "id": "asbaq",
@@ -714331,6 +714331,4814 @@
    "pos": "adj.",
    "def": "Very comfortable",
    "ur": "عیش پرست - عیش و عشرت کا دلدادہ - آرام دہ - پر تکلف - سامان عیش و عشرت سے آراستہ -",
+   "ex": []
+  },
+  {
+   "w": "Luxury",
+   "pron": "luk-shə-ri",
+   "pos": "n.",
+   "def": "Thing that one enjoys",
+   "ur": "نفس پرستی - شہوت پرستی - عیش و عشرت - ناز و نعمت - لذیذ مرغوب شے - عیش پسندی - تعیش -",
+   "ex": []
+  },
+  {
+   "w": "Lycanthropy",
+   "pron": "li-ken-thrə-pi",
+   "pos": "n.",
+   "def": "Form of madness in which patient imagines himself some beast",
+   "ur": "ایک قسم کا مالیخولیا جس میں مریض اپنے آپ کو کوئی جانور سمجھتا اور ویسی ہی حرکتیں کرتا ہے - بھیڑیے کی بولی بولنا - درند خولیا - جادو کے زور سے بھیڑیا بن جانا -",
+   "ex": []
+  },
+  {
+   "w": "Lyddite",
+   "pron": "lid-it",
+   "pos": "n.",
+   "def": "High explosive",
+   "ur": "دھماکے سے پھٹ جانے والا مادہ - بھک سے اڑ جانے والا مادہ -",
+   "ex": []
+  },
+  {
+   "w": "Lye",
+   "pron": "lī",
+   "pos": "n.",
+   "def": "Alkalized water",
+   "ur": "سجی دار پانی -",
+   "ex": []
+  },
+  {
+   "w": "Lying",
+   "pron": "lī-ing",
+   "pos": "n.",
+   "def": "Being in child birth",
+   "ur": "جھوٹ - لیٹنے کی جگہ - زچگی - وضع حمل -",
+   "ex": []
+  },
+  {
+   "w": "Lying",
+   "pron": "li-ing",
+   "pos": "adj.",
+   "def": "False",
+   "ur": "پڑا ہوا - لیٹا ہوا - دروغ گو - جھوٹا - دغا باز -",
+   "ex": []
+  },
+  {
+   "w": "Lymph",
+   "pron": "limf",
+   "pos": "n.",
+   "def": "Pure water, exudation from sore",
+   "ur": "زلال - بے رنگ پانی - زخم سے رستا ہوا پانی - حیوانات کے شریانوں کا عرق جو ٹیکا لگانے کے کام آتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Lyncean",
+   "pron": "lin(t)shi-ən",
+   "pos": "adj.",
+   "def": "Keen-sighted",
+   "ur": "تیز نگاہ - تیز نظر -",
+   "ex": []
+  },
+  {
+   "w": "Lynch",
+   "pron": "lin(t)sh",
+   "pos": "n. & v.t.",
+   "def": "Execute person",
+   "ur": "مار پیٹ - امریکہ کا خلاف قانون رواج جس کی رو سے لوگ خود قتل کی سزا تجویز کرتے اور خاطی کو سنگسار کر دیتے ہیں - سزائے موت دیکر خاطی کو قتل کرنا - سنگسار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Lynx",
+   "pron": "lingks",
+   "pos": "n.",
+   "def": "Wild animal of cat tribe",
+   "ur": "بن بلاؤ - سیاہ گوش -",
+   "ex": []
+  },
+  {
+   "w": "Lyra",
+   "pron": "lira",
+   "pos": "n.",
+   "def": "Northern constellation",
+   "ur": "بربط - ستاروں کا شمالی جھرمٹ -",
+   "ex": []
+  },
+  {
+   "w": "Lyre",
+   "pron": "līr",
+   "pos": "n.",
+   "def": "A kind of harp",
+   "ur": "قدیم زمانے کا بربط - چنگ - ایک برج کا نام -",
+   "ex": []
+  },
+  {
+   "w": "Lyrist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سرود نواز - بین کار - بربط نواز -",
+   "ex": []
+  },
+  {
+   "w": "Lyric",
+   "pron": "lirik",
+   "pos": "adj. & n.",
+   "def": "Of the lyre",
+   "ur": "سرود کا - بربط کا - گانے کے کام کا - سرودی - بربطی - غنائیہ نظم - غزل - مختصر نظم جس میں شاعر اپنے جذبات ظاہر کرتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Lyricism",
+   "pron": "lirik-izm",
+   "pos": "n.",
+   "def": "High-flown sentiments",
+   "ur": "غنائیت - تغزل - غنائی طرز ادا - مبالغہ آمیز جذبات -",
+   "ex": []
+  },
+  {
+   "w": "M",
+   "pron": "em",
+   "pos": "l.",
+   "def": "Thirteenth letter of the English alphabet",
+   "ur": "انگریزی حروف تہجی کا تیرھواں حرف -",
+   "ex": []
+  },
+  {
+   "w": "Ma",
+   "pron": "må",
+   "pos": "n.",
+   "def": "Mother",
+   "ur": "ماں - امی - اماں - امی جان -",
+   "ex": []
+  },
+  {
+   "w": "Maam",
+   "pron": "məm",
+   "pos": "n.",
+   "def": "Madam",
+   "ur": "بیگم - خاتون - خانم - (ذی عزت عورتوں کے لئے) نواب بیگم - حضور - سرکار - علیا حضرت -",
+   "ex": []
+  },
+  {
+   "w": "Mab",
+   "pron": "mab",
+   "pos": "n.",
+   "def": "Name of a female fairy",
+   "ur": "پریوں کی ملکہ - خواب لانے والی -",
+   "ex": []
+  },
+  {
+   "w": "Macabre",
+   "pron": "mə-kā-br",
+   "pos": "adj.",
+   "def": "Grim, gruesome",
+   "ur": "ہیبت ناک - ڈراؤنا - مہیب - بھیانک -",
+   "ex": []
+  },
+  {
+   "w": "Macaco",
+   "pron": "ma-ka-ko",
+   "pos": "n.",
+   "def": "Kinds of lemur",
+   "ur": "ایک قسم کا بندر -",
+   "ex": []
+  },
+  {
+   "w": "Macadam",
+   "pron": "mə-kā-dəm",
+   "pos": "n.",
+   "def": "Road made in the manner of J. H. McAdam",
+   "ur": "کٹی ہوئی کنکر کی سڑک - کنکریٹ کی سڑک - روڑی کوٹ کر بنائی ہوئی سڑک -",
+   "ex": []
+  },
+  {
+   "w": "Macadamize",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "میک آدم کی بنائی ہوئی طرز پر سڑک بنانا - کنکریٹ کی سڑک بنانا - کنکریٹ ڈالنا -",
+   "ex": []
+  },
+  {
+   "w": "Macaroni",
+   "pron": "mak-ə-rō-ni",
+   "pos": "n.",
+   "def": "Wheat paste formed into long tubes",
+   "ur": "آٹے کی سویاں جو اندر سے کھوکھلی ہوتی ہیں اور پکا کر کھائی جاتی ہیں - اٹھارویں صدی کے چھبیلے - چھیلا - البیلا - بانکا -",
+   "ex": []
+  },
+  {
+   "w": "Macaronic",
+   "pron": "mak-ə-rō-nik",
+   "pos": "adj. & n.",
+   "def": "Verse containing Latin with vernacular",
+   "ur": "نظم جس میں کئی زبانیں استعمال کی گئی ہوں - ازل جس میں لاطینی طرز کے گھڑے ہوئے الفاظ کی بھرمار ہو - معجون مرکب - کھچڑی -",
+   "ex": []
+  },
+  {
+   "w": "Macaroon",
+   "pron": "mak-ə-rōōn",
+   "pos": "n.",
+   "def": "Sweet cake of almonds",
+   "ur": "میٹھی بادامی روٹی - بادامی کیک بسکٹ -",
+   "ex": []
+  },
+  {
+   "w": "Macartney",
+   "pron": "mak-ərt-ni",
+   "pos": "n.",
+   "def": "A kind of partridge",
+   "ur": "تیتر کی قسم کا ایک پرندہ -",
+   "ex": []
+  },
+  {
+   "w": "Macassar",
+   "pron": "me-ka-sar",
+   "pos": "n.",
+   "def": "Kind of hair oil",
+   "ur": "سر میں ڈالنے کا خوشبودار تیل -",
+   "ex": []
+  },
+  {
+   "w": "Macaw",
+   "pron": "mə-kaw",
+   "pos": "n.",
+   "def": "Kinds of parrot",
+   "ur": "طوطے کی ایک قسم - مکاؤ کا طوطا -",
+   "ex": []
+  },
+  {
+   "w": "Maccaboy-baw",
+   "pron": "məka-boy-baw",
+   "pos": "n.",
+   "def": "Kind of snuff",
+   "ur": "ایک قسم کی ناس جو عطر گلاب میں بسائی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Mace",
+   "pron": "mas",
+   "pos": "n.",
+   "def": "Heavy metal-headed club",
+   "ur": "عصا - لاٹھی - گرز - ڈنڈا جس پر لوہے کی شام لگی ہو - جریب - انٹا کھیلنے کی چھڑی - عصائے شاہی - عصائے حکومت -",
+   "ex": []
+  },
+  {
+   "w": "Mace",
+   "pron": "mas",
+   "pos": "n.",
+   "def": "Dried outer covering of nut-meg",
+   "ur": "جائفل کا پوست - بسباسہ - جاوتری -",
+   "ex": []
+  },
+  {
+   "w": "Macerate",
+   "pron": "mas-ər-at",
+   "pos": "v.t. & i.",
+   "def": "Soften by soaking",
+   "ur": "بھگو کر نرم کرنا - گھلانا - گھلنا - دبلا کرنا - فاقے کر کے دبلا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Maceration",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "فاقے کر کے دبلا ہونا - نفس کشی - گھلاوٹ - نرمی - گداخت -",
+   "ex": []
+  },
+  {
+   "w": "Machiavelli",
+   "pron": "mak-i-ə-veli",
+   "pos": "n.",
+   "def": "Unscrupulous schemer",
+   "ur": "دو رخا مدبر - عیار - چال باز - زمانہ ساز - سیاست دان -",
+   "ex": []
+  },
+  {
+   "w": "Machiavellian",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دو رخی - عیارانہ - شاطرانہ -",
+   "ex": []
+  },
+  {
+   "w": "Machicolate",
+   "pron": "ma-chik-o-lat",
+   "pos": "v.t.",
+   "def": "Furnish openings for dropping stones on assailants",
+   "ur": "شہر کی فصیل میں سوراخ بنانا تاکہ حملہ آوروں پر پتھر پھینکے جا سکیں - روزن بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Machinate",
+   "pron": "mak-i-nat",
+   "pos": "v.i.",
+   "def": "Lay plots, intrigue",
+   "ur": "تدبیر کرنا - سازش کرنا - ریشہ دوانی کرنا - چالیں چلنا -",
+   "ex": []
+  },
+  {
+   "w": "Machination",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فتنہ پردازی - جوڑ توڑ - سازش -",
+   "ex": []
+  },
+  {
+   "w": "Machinator",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عیار - چال باز - سازش کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Machine",
+   "pron": "mə-shin",
+   "pos": "n., v.t. & i.",
+   "def": "Apparatus for applying mechanical power",
+   "ur": "آلہ جرثقیل - انجن - کل - آلہ - مشین - مشین کی طرح کام کرنے والا - محرک پرزہ یا کل - سیاسی نظام - مشین سے بنانا یا چلانا - مشین سے کام لینا -",
+   "ex": []
+  },
+  {
+   "w": "Machinery",
+   "pron": "mə-shin-ari",
+   "pos": "n.",
+   "def": "Contrivances",
+   "ur": "کل کے آلات یا پرزے - آلات جرثقیل - کلیں - مشینیں - کل کی ساخت - فنی تدبیریں جن سے ایک مصنف کام لے -",
+   "ex": []
+  },
+  {
+   "w": "Machinist",
+   "pron": "mə-shin-ist",
+   "pos": "n.",
+   "def": "One who makes or controls machinery",
+   "ur": "مشین بنانے یا چلانے والا - مشینوں کا ماہر - مشین ساز - فن جرثقیل کے اصولوں کا جاننے والا -",
+   "ex": []
+  },
+  {
+   "w": "Mackerel",
+   "pron": "mak-ər-əl",
+   "pos": "n.",
+   "def": "A sea-fish",
+   "ur": "ایک سمندری مچھلی جس کا گوشت لذیذ ہوتا ہے - سرمئی -",
+   "ex": []
+  },
+  {
+   "w": "Mackerel sky",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہلکے سفید بادلوں سے ڈھکا ہوا آسمان -",
+   "ex": []
+  },
+  {
+   "w": "Mackintosh",
+   "pron": "mak-in-tosh",
+   "pos": "n.",
+   "def": "Water proof material patented by C. Mackintosh",
+   "ur": "برساتی - برساتی جامہ - پن روک برساتی کوٹ - بارانی - موم جامہ کا کوٹ -",
+   "ex": []
+  },
+  {
+   "w": "Maconochie",
+   "pron": "mə-kon-ə-chi",
+   "pos": "n.",
+   "def": "Tinned meat",
+   "ur": "ڈبوں کا دم پخت گوشت -",
+   "ex": []
+  },
+  {
+   "w": "Macrame",
+   "pron": "mə-kra-mi",
+   "pos": "n.",
+   "def": "Trimming of knotted thread",
+   "ur": "بٹے ہوئے دھاگے کی جھالر -",
+   "ex": []
+  },
+  {
+   "w": "Macron",
+   "pron": "mak-rōn",
+   "pos": "n.",
+   "def": "Mark placed over vowel to show that it is long",
+   "ur": "آواز کو کھینچنے کا نشان - بڑا مد - خط -",
+   "ex": []
+  },
+  {
+   "w": "Macula",
+   "pron": "mak-ū-lə",
+   "pos": "n.",
+   "def": "Dark spot in the sun",
+   "ur": "آفتاب کا سیاہ داغ - داغ - دھبہ -",
+   "ex": []
+  },
+  {
+   "w": "Maculation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سیاہ داغ یا دھبے ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Mad",
+   "pron": "mad",
+   "pos": "adj.",
+   "def": "Out of one's mind",
+   "ur": "پاگل - دیوانہ - جنونی - سودائی - باولا - حواس باختہ - پاگلوں جیسا - کسی چیز کے پیچھے دیوانہ - آپے سے باہر - برہم - غضب ناک - تند - آگ بگولہ - جھلایا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Madness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شوریدہ سری - دیوانگی - سودا - خبط - جنون - پاگل پن -",
+   "ex": []
+  },
+  {
+   "w": "Madam",
+   "pron": "mad-əm",
+   "pos": "n.",
+   "def": "Formal address to woman",
+   "ur": "بی بی - بیگم - خاتون - خانم - بانو - میم صاحبہ -",
+   "ex": []
+  },
+  {
+   "w": "Madame",
+   "pron": "mad-əm",
+   "pos": "n.",
+   "def": "French form of madam",
+   "ur": "میڈم کی فرانسیسی شکل -",
+   "ex": []
+  },
+  {
+   "w": "Madden",
+   "pron": "mad-ən",
+   "pos": "v.t. & i.",
+   "def": "Make or become mad",
+   "ur": "پاگل ہونا یا کرنا - دیوانہ بنانا - آپے سے باہر ہونا یا کرنا - طیش دلانا - برافروختہ کرنا - بھڑکانا -",
+   "ex": []
+  },
+  {
+   "w": "Maddeningly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "دیوانگی کے ساتھ - مجنونانہ طور پر -",
+   "ex": []
+  },
+  {
+   "w": "Made",
+   "pron": "mād",
+   "pos": "adj.",
+   "def": "P. P. of make",
+   "ur": "بنایا ہوا - بنا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Madeira",
+   "pron": "mə-dī-rə",
+   "pos": "n.",
+   "def": "White wine of Madeira",
+   "ur": "جزیرہ مدیرا کی سفید انگوری شراب -",
+   "ex": []
+  },
+  {
+   "w": "Mademoiselle",
+   "pron": "mad-mwə-zel",
+   "pos": "n.",
+   "def": "Unmarried French woman",
+   "ur": "ناکتخدا فرانسیسی عورت - کنواری دوشیزہ -",
+   "ex": []
+  },
+  {
+   "w": "Madonna",
+   "pron": "mə-do-nə",
+   "pos": "n.",
+   "def": "Picture of Virgin Mary",
+   "ur": "حضرت مریم کی تصویر یا مجسمہ - بی بی صاحبہ - خانم -",
+   "ex": []
+  },
+  {
+   "w": "Madrepore",
+   "pron": "mad-ri-por",
+   "pos": "n.",
+   "def": "Perforate corals",
+   "ur": "مونگے کے درخت - مرجان کے جراثیم - خانہ دار مرجان -",
+   "ex": []
+  },
+  {
+   "w": "Madrigal",
+   "pron": "mad-ri-gəl",
+   "pos": "n.",
+   "def": "Short amatory poem",
+   "ur": "دہقانی عاشقانہ گیت - مختصر عاشقانہ گیت - غزل -",
+   "ex": []
+  },
+  {
+   "w": "Maecenas",
+   "pron": "me-si-nas",
+   "pos": "n.",
+   "def": "Patron of literature",
+   "ur": "ادب یا آرٹ کا سرپرست - اہل ہنر کا قدر دان -",
+   "ex": []
+  },
+  {
+   "w": "Maelstrom",
+   "pron": "mal-strom",
+   "pos": "n.",
+   "def": "Whirlpool on west coast of Norway",
+   "ur": "گرداب - بھنور - ورطہ عظیم - ناروے کے مغربی ساحل کا بھنور -",
+   "ex": []
+  },
+  {
+   "w": "Maffick",
+   "pron": "maf-ik",
+   "pos": "v.i.",
+   "def": "Exult riotously",
+   "ur": "خوشیاں منانا - رنگ رلیاں رچانا - شادیانے بجانا -",
+   "ex": []
+  },
+  {
+   "w": "Magazine",
+   "pron": "mag-ə-zin",
+   "pos": "n.",
+   "def": "Store for arms",
+   "ur": "گودام - مال گودام - گولہ بارود کا ذخیرہ - اسلحہ خانہ - سامان جنگ و رسد - اخبار - رسالہ - صحیفہ -",
+   "ex": []
+  },
+  {
+   "w": "Maggot",
+   "pron": "mag-ət",
+   "pos": "n.",
+   "def": "Larva",
+   "ur": "کیڑا - کیڑے کا پہلا روپ - خیال - موج - لہر - وہم - خبط -",
+   "ex": []
+  },
+  {
+   "w": "Magi",
+   "pron": "ma-gi",
+   "pos": "n.",
+   "def": "",
+   "ur": "دیکھو Magus -",
+   "ex": []
+  },
+  {
+   "w": "Magian",
+   "pron": "ma-gi-ən",
+   "pos": "adj. & n.",
+   "def": "Of the Magi",
+   "ur": "مجوسی - آتش پرست - مغ -",
+   "ex": []
+  },
+  {
+   "w": "Magic",
+   "pron": "maj-ik",
+   "pos": "adj. & n.",
+   "def": "Witchcraft",
+   "ur": "جادو - سحر - افسوں - جادوئی - طلسمی -",
+   "ex": []
+  },
+  {
+   "w": "Magician",
+   "pron": "maj-i-shən",
+   "pos": "n.",
+   "def": "One skilled in magic",
+   "ur": "جادوگر - ساحر - طلسم ساز - افسوں گر -",
+   "ex": []
+  },
+  {
+   "w": "Magisterial",
+   "pron": "maj-is-te-ri-əl",
+   "pos": "adj.",
+   "def": "Conducted by a magistrate",
+   "ur": "حاکمانہ - عدالتی - حاکم عدالت کا - افسرانہ - تحکمانہ - متکبرانہ -",
+   "ex": []
+  },
+  {
+   "w": "Magistral",
+   "pron": "maj-is-t-rəl",
+   "pos": "adj.",
+   "def": "Of a master",
+   "ur": "آقا کا - مالک کا - طبیب کی بیاض کا -",
+   "ex": []
+  },
+  {
+   "w": "Magistrate",
+   "pron": "maj-is-trat",
+   "pos": "n.",
+   "def": "Civil officer administering law",
+   "ur": "حاکم عدالت - ناظم فوجداری - مجسٹریٹ -",
+   "ex": []
+  },
+  {
+   "w": "Magistracy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نظامت فوجداری - ناظم فوجداری کا عہدہ - ناظم عدالت کا عہدہ -",
+   "ex": []
+  },
+  {
+   "w": "Magna-c(h)arta",
+   "pron": "mag-nə-kar-ta",
+   "pos": "n.",
+   "def": "Great charter of personal liberty obtained from John in 1215 A.D.",
+   "ur": "انسانی حقوق اور آزادی کا منشور جو جان نے 1215ء میں جاری کیا -",
+   "ex": []
+  },
+  {
+   "w": "Magnanimous",
+   "pron": "mag-nə-ni-məs",
+   "pos": "adj.",
+   "def": "High-souled",
+   "ur": "عالی حوصلہ - بلند ہمت - اولوالعزم - عالی ظرف - فراخ حوصلہ - کریم النفس -",
+   "ex": []
+  },
+  {
+   "w": "Magnanimity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عالی ظرفی - فراخ دلی - بلند حوصلگی -",
+   "ex": []
+  },
+  {
+   "w": "Magnate",
+   "pron": "mag-net",
+   "pos": "n.",
+   "def": "Eminent man",
+   "ur": "بہت بڑا آدمی - مشہور آدمی - رئیس - صاحب ثروت - مقتدر یا ممتاز شخص - بہت بڑا تاجر - متمول آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Magnesia",
+   "pron": "mag-nə-z(h)ia",
+   "pos": "n.",
+   "def": "Oxide of magnesium",
+   "ur": "ایک قسم کی سفید مٹی جو دوا میں استعمال کی جاتی ہے - میگنیشیم کا ایک مرکب -",
+   "ex": []
+  },
+  {
+   "w": "Magnesium",
+   "pron": "mag-nə-z(h)i-əm",
+   "pos": "n.",
+   "def": "Metallic element in magnesia",
+   "ur": "ایک معدنی عنصر - ایک سفید قسم کی مٹی -",
+   "ex": []
+  },
+  {
+   "w": "Magnet",
+   "pron": "mag-nit",
+   "pos": "n.",
+   "def": "Piece of iron that can attract iron",
+   "ur": "آہن ربا - مقناطیس - جاذب شے - دلکش چیز - قطب نما سوئی -",
+   "ex": []
+  },
+  {
+   "w": "Magnetic",
+   "pron": "mag-nit-ik",
+   "pos": "adj. & n.",
+   "def": "Having properties of magnet",
+   "ur": "مقناطیسی - جاذب - کھینچنے والا - دل کش - مسمریزم کا - کشش کے علم کا -",
+   "ex": []
+  },
+  {
+   "w": "Magnetics",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "علم مقناطیس - مقناطیسیات -",
+   "ex": []
+  },
+  {
+   "w": "Magnetism",
+   "pron": "mag-nit-izm",
+   "pos": "n.",
+   "def": "Magnetic phenomena",
+   "ur": "قوت کشش - قوت جاذبہ - مقناطیسی قوت - مقناطیسیت -",
+   "ex": []
+  },
+  {
+   "w": "Magnetist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مسمری - مسمریزم دان - عالم مقناطیس -",
+   "ex": []
+  },
+  {
+   "w": "Magnetite",
+   "pron": "mag-nit-it",
+   "pos": "n.",
+   "def": "Magnetic iron oxide",
+   "ur": "مقناطیسی لوہا -",
+   "ex": []
+  },
+  {
+   "w": "Magnetize",
+   "pron": "mag-nit-iz",
+   "pos": "v.t.",
+   "def": "Give magnetic properties to",
+   "ur": "مقنانا - مقناطیسی خاصیت پیدا کرنا - مقناطیسی اثر ڈالنا - مسمریزم کے عمل سے بیہوش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Magnetization",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مقناطیسی خاصیت پیدا کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Magnificent",
+   "pron": "mag-ni-fi-sənt",
+   "pos": "adj.",
+   "def": "Splendid",
+   "ur": "عظیم - عظیم الشان - شاندار - آراستہ پیراستہ - گراں قدر - بیش بہا - (بول چال) بہت عمدہ - بہت خوب -",
+   "ex": []
+  },
+  {
+   "w": "Magnificence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کروفر - شان و شوکت - رونق - عظمت -",
+   "ex": []
+  },
+  {
+   "w": "Magnify",
+   "pron": "mag-ni-fī",
+   "pos": "v.t.",
+   "def": "Increase apparent size",
+   "ur": "چھوٹی چیز کو بڑا دکھانا - بڑھا چڑھا کر بیان کرنا - حد سے زیادہ تعریف کرنا - آسمان پر چڑھانا -",
+   "ex": []
+  },
+  {
+   "w": "Magnification",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بڑھا چڑھا کر دکھانا - مبالغہ - تکبر -",
+   "ex": []
+  },
+  {
+   "w": "Magnifier",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بڑا کر کے دکھانے والا شیشہ - بڑھا چڑھا کر بتانے والا آلہ -",
+   "ex": []
+  },
+  {
+   "w": "Magniloquent",
+   "pron": "mag-nil-ə-kwent",
+   "pos": "adj.",
+   "def": "Lofty in expression",
+   "ur": "لفاظ - شیخی باز - شاندار - بڑے بڑے مغلق الفاظ استعمال کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Magniloquence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "عبارت آرائی - عبارت جس میں بڑے بڑے نمائشی الفاظ ہوں یا تحریر و تقریر کی رنگینی -",
+   "ex": []
+  },
+  {
+   "w": "Magnitude",
+   "pron": "mag-ni-tūd",
+   "pos": "n.",
+   "def": "Largeness",
+   "ur": "قد و قامت - ڈیل ڈول - بزرگی - عظمت - وقعت - اہمیت - قدر - ستاروں کی ظاہری روشنی کا درجہ -",
+   "ex": []
+  },
+  {
+   "w": "Magnolia",
+   "pron": "mag-nō-li-a",
+   "pos": "n.",
+   "def": "A kind of tree cultivated for foliage and flowers",
+   "ur": "ایک خوش رنگ پتوں اور پھولوں والا درخت -",
+   "ex": []
+  },
+  {
+   "w": "Magnum",
+   "pron": "mag-nəm",
+   "pos": "n.",
+   "def": "Bottle containing two quarts of wine",
+   "ur": "شراب کا بڑا شیشہ -",
+   "ex": []
+  },
+  {
+   "w": "Magnum-bonum",
+   "pron": "mag-nəm-bo-nəm",
+   "pos": "n.",
+   "def": "Large yellow cooking plum",
+   "ur": "ایک قسم کا زرد آلو جو پکانے کے کام آتا ہے - ایک قسم کا آلو -",
+   "ex": []
+  },
+  {
+   "w": "Magpie",
+   "pron": "mag-pi",
+   "pos": "n.",
+   "def": "A kind of European bird",
+   "ur": "نیل کنٹھ کی قسم کا ایک یورپی پرندہ جو خوب بولتا ہے - مینا - بکواس کرنے والا - بکی آدمی - چاند ماری کا بیرونی حلقہ -",
+   "ex": []
+  },
+  {
+   "w": "Magus",
+   "pron": "ma-gəs",
+   "pos": "n.",
+   "def": "Member of ancient Persian priestly caste",
+   "ur": "قدیم مجوسی پجاری - آتش پرست - ساحر - جادوگر -",
+   "ex": []
+  },
+  {
+   "w": "Magyar",
+   "pron": "mag-yar",
+   "pos": "n. & adj.",
+   "def": "Member or language of the people of Hungary",
+   "ur": "ہنگری کے تاتاری نسل کے باشندے - میگیار - میگیاری نسل - میگیاری زبان -",
+   "ex": []
+  },
+  {
+   "w": "Mahdi",
+   "pron": "mă-dē",
+   "pos": "n.",
+   "def": "Spiritual leader expected by Mohammedans",
+   "ur": "امام مہدی جن کا انتظار ہے - آخری ہادی جس کا وعدہ کیا گیا ہے - محمد احمد مہدی سوڈانی -",
+   "ex": []
+  },
+  {
+   "w": "Mahogany",
+   "pron": "mə-hog-əni",
+   "pos": "n.",
+   "def": "Wood of a tropical American tree",
+   "ur": "ایک قسم کی سخت اور سرخ لکڑی جو امریکہ میں پائی جاتی ہے - مہوگنی کا درخت - کھانے کا میز -",
+   "ex": []
+  },
+  {
+   "w": "Have one's knees under person's mahogany",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کسی کے پاس دعوت کھانا -",
+   "ex": []
+  },
+  {
+   "w": "Mahout",
+   "pron": "ma-hoot",
+   "pos": "n.",
+   "def": "Elephant-driver",
+   "ur": "مہاوت - فیل بان -",
+   "ex": []
+  },
+  {
+   "w": "Maid",
+   "pron": "mād",
+   "pos": "n.",
+   "def": "Young unmarried woman",
+   "ur": "لڑکی - کنواری لڑکی - کنیا - باکرہ - دوشیزہ - ناکتخدا - چھوکری - لونڈی - کنیز - خادمہ - خواص - در ناسفتہ - کنواری بوڑھی عورت -",
+   "ex": []
+  },
+  {
+   "w": "Maidish",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بیجا شرم و حیا کرنے والی - کنواری لڑکیوں کی سی -",
+   "ex": []
+  },
+  {
+   "w": "Maiden",
+   "pron": "mād-n",
+   "pos": "n. & adj.",
+   "def": "Girl, spinster",
+   "ur": "لڑکی - کنواری دوشیزہ - بن بیاہی عورت - ریشم دھونے کی کل - کرکٹ میں وہ اوور جس میں کوئی رن نہ بنا ہو - گھوڑا جو کبھی جیتا نہ ہو - کسی کھلاڑی کے پہلے سو رن - نا آزمودہ سپاہی - لڑکیوں کا - تازہ - نوشگفتہ -",
+   "ex": []
+  },
+  {
+   "w": "Maidenhood",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دوشیزگی - بکارت - کنوارا پن -",
+   "ex": []
+  },
+  {
+   "w": "Maidenlike",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "کنواریوں جیسا -",
+   "ex": []
+  },
+  {
+   "w": "Maidenly",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "شرم آگین - حیا دار -",
+   "ex": []
+  },
+  {
+   "w": "Mail",
+   "pron": "mal",
+   "pos": "n. & v.t.",
+   "def": "Armour",
+   "ur": "زرہ - زرہ بکتر - جوشن - چار آئینہ - زرہ بکتر پہنانا -",
+   "ex": []
+  },
+  {
+   "w": "Mail",
+   "pron": "māl",
+   "pos": "n. & v.t.",
+   "def": "Bag of letters",
+   "ur": "ڈاک - ڈاک کا تھیلا - ڈاک گاڑی - ڈاک میں خط ڈالنا - ڈاک سے بھیجنا -",
+   "ex": []
+  },
+  {
+   "w": "Maim",
+   "pron": "mām",
+   "pos": "v.t.",
+   "def": "Mutilate",
+   "ur": "قطع کرنا - کاٹنا - ہاتھ پیر کاٹ ڈالنا - نکما کر دینا - بگاڑ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Main",
+   "pron": "mān",
+   "pos": "n.",
+   "def": "Physical force",
+   "ur": "بل - زور - قوت - دم خم - قوت بازو - بحر محیط - بحر ذخار - مجموعہ - بڑا حصہ - براعظم - جوڑ - مرغیوں کی پالی - پانسہ - پانچ سے نو تک کا کوئی عدد جو پانسہ پھینکنے والا پکارتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "With might and main",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "پوری طاقت سے - زور بازو سے -",
+   "ex": []
+  },
+  {
+   "w": "Main",
+   "pron": "mān",
+   "pos": "adj.",
+   "def": "Most important",
+   "ur": "عظیم - فراخ - کشادہ - اہم - ضروری - مقدم - سب سے اہم - مرکزی - حقیقی - اصلی -",
+   "ex": []
+  },
+  {
+   "w": "Mainly",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "زبردستی - بیشتر - زیادہ تر - بالخصوص -",
+   "ex": []
+  },
+  {
+   "w": "Mainstay",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "سب سے اہم شخص - وہ شخص جس پر سارا دار و مدار ہو -",
+   "ex": []
+  },
+  {
+   "w": "Maintain",
+   "pron": "mən-tān",
+   "pos": "v.t.",
+   "def": "Carry on, keep up",
+   "ur": "بر قرار رکھنا - قائم رکھنا - قابو میں رکھنا - پاس رکھنا - کسی کا خرج برداشت کرنا - صرف کرنا - پرورش کرنا - تائید کرنا - حمایت کرنا - وثوق سے کہنا - دعویٰ کرنا - دعوے سے کہنا -",
+   "ex": []
+  },
+  {
+   "w": "Maintainable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "حفاظت کرنے کے قابل - لائق پرورش - قابل حمایت -",
+   "ex": []
+  },
+  {
+   "w": "Maintenance",
+   "pron": "mən-ti-nəns",
+   "pos": "n.",
+   "def": "Enough to support life",
+   "ur": "پرورش - سہارا - گزارا - نان نفقہ - روٹی کپڑا - بلا غرض مقدمہ کی پیروی -",
+   "ex": []
+  },
+  {
+   "w": "Maize",
+   "pron": "māz",
+   "pos": "n.",
+   "def": "Pakistani corn, its grain",
+   "ur": "مکئی - مکئی کا پودا - جوار -",
+   "ex": []
+  },
+  {
+   "w": "Maizena",
+   "pron": "māz-i-nə",
+   "pos": "n.",
+   "def": "Pakistani corn flour",
+   "ur": "جوار کا آٹا - مکئی کا آٹا -",
+   "ex": []
+  },
+  {
+   "w": "Majestic",
+   "pron": "maj-is-tik",
+   "pos": "adj.",
+   "def": "Imposing",
+   "ur": "پر شکوہ - شاندار - با وقار - عظیم الشان -",
+   "ex": []
+  },
+  {
+   "w": "Majesty",
+   "pron": "maj-is-ti",
+   "pos": "n.",
+   "def": "Impressive stateliness, sovereign power",
+   "ur": "شان - جاہ و جلال - کروفر - عظمت - وقار - شاہی منصب - فرمانروا طاقت -",
+   "ex": []
+  },
+  {
+   "w": "Your Majesty",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "حضور پر نور - ملک معظم - جہاں پناہ -",
+   "ex": []
+  },
+  {
+   "w": "Major",
+   "pron": "ma-jər",
+   "pos": "n.",
+   "def": "Officer above captain",
+   "ur": "فوجی عہدہ دار جو کپتان سے بڑا ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Major",
+   "pron": "ma-jər",
+   "pos": "adj. & n.",
+   "def": "Greater of two things, person of full age",
+   "ur": "بڑا - کلان - دوسرے سے بڑا - بزرگ تر - اکبر - بالغ - بالغہ -",
+   "ex": []
+  },
+  {
+   "w": "Majority",
+   "pron": "ma-jər-i-ti",
+   "pos": "n.",
+   "def": "Greater number",
+   "ur": "بڑائی - بزرگی - بلوغت - کثرت تعداد - کثرت رائے - زیادتی - بڑا حصہ - میجر کا عہدہ -",
+   "ex": []
+  },
+  {
+   "w": "Make",
+   "pron": "mak",
+   "pos": "v.t. & i.",
+   "def": "Construct, frame",
+   "ur": "ہستی میں لانا - وجود میں لانا - پیدا کرنا - خلق کرنا - شکل و صورت یا روپ دینا - گھڑنا - مرتب کرنا - تصنیف و تالیف کرنا - نقلی یا جعلی بنانا - وضع کرنا - ایجاد کرنا - عمل کرنا - انجام کو پہنچانا - تعمیل کرنا - حاصل کرنا - کمانا - بنانا - سنوارنا - سر سبز کرنا - بن جانا - ہو جانا - ثابت ہونا - شمار ہونا - کام دینا - جھوٹ موٹ ظاہر کرنا - خیال کرنا - اندازہ کرنا - لڑنا - حرکت کرنا - دریا میں مد یا جزر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Make belief",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جھوٹ موٹ -",
+   "ex": []
+  },
+  {
+   "w": "One swallow does not make a summer",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اکیلا چنا بھاڑ نہیں پھوڑ سکتا -",
+   "ex": []
+  },
+  {
+   "w": "To make a leg",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ایک پیر پیچھے ہٹا کر تعظیم کے لیے جھکنا -",
+   "ex": []
+  },
+  {
+   "w": "Make",
+   "pron": "māk",
+   "pos": "n.",
+   "def": "Style of structure",
+   "ur": "بناوٹ - ساخت - تراش - ترکیب - ساز - ڈھنگ - صورت - شکل - جثہ - فطرت - سرشت - افتاد طبع - سیرت - ذہنی حالت -",
+   "ex": []
+  },
+  {
+   "w": "Maker",
+   "pron": "māk-ər",
+   "pos": "n.",
+   "def": "The Creator",
+   "ur": "بنانے والا - کار ساز - خدائے تعالیٰ - پروردگار - خالق -",
+   "ex": []
+  },
+  {
+   "w": "Making",
+   "pron": "māk-ing",
+   "pos": "n.",
+   "def": "Earning",
+   "ur": "دستکاری - ترکیب - ساخت - آمدنی - منافع - امتیازی خصوصیات -",
+   "ex": []
+  },
+  {
+   "w": "Malacca",
+   "pron": "məl-ak-ə",
+   "pos": "n.",
+   "def": "Town in Malay peninsula",
+   "ur": "شہر ملاکا - ملاکا کی بید - سرخی مائل بید -",
+   "ex": []
+  },
+  {
+   "w": "Malacca cane",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "بید کی چھڑی - ملاکا کی بید -",
+   "ex": []
+  },
+  {
+   "w": "Maladjustment",
+   "pron": "mal-ə-just-mənt",
+   "pos": "n.",
+   "def": "Faulty adjustment",
+   "ur": "بے آہنگی - عدم مطابقت - بے ترتیبی -",
+   "ex": []
+  },
+  {
+   "w": "Maladministration",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "نراج - بری حکومت - بد نظمی - بد انتظامی -",
+   "ex": []
+  },
+  {
+   "w": "Maladroit",
+   "pron": "mal-ə-droit",
+   "pos": "adj.",
+   "def": "Clumsy, bungling",
+   "ur": "اناڑی - پھوہڑ - بھدا - بد سلیقہ -",
+   "ex": []
+  },
+  {
+   "w": "Malady",
+   "pron": "mal-ə-di",
+   "pos": "n.",
+   "def": "Disease",
+   "ur": "نقص طبع - فساد فکر - بیماری - عارضہ - مرض - روگ - علت -",
+   "ex": []
+  },
+  {
+   "w": "Malafide",
+   "pron": "mal-ə-fid",
+   "pos": "adv. & adj.",
+   "def": "In bad faith",
+   "ur": "بے ایمانی سے - بدنیتی سے - ناجائز طور پر - ناجائز -",
+   "ex": []
+  },
+  {
+   "w": "Malapert",
+   "pron": "mal-ə-pərt",
+   "pos": "adj. & n.",
+   "def": "Impudent",
+   "ur": "شوخ - بے ادب - گستاخ - بد تمیز - بے لحاظ -",
+   "ex": []
+  },
+  {
+   "w": "Malaprop",
+   "pron": "mal-ə-prop",
+   "pos": "n.",
+   "def": "Ludicrous misuse of word",
+   "ur": "الفاظ کا غلط اور مضحکہ خیز استعمال - بے تکا پن -",
+   "ex": []
+  },
+  {
+   "w": "Malapropos",
+   "pron": "mal-ə-pro-pos",
+   "pos": "adv., adj. & n.",
+   "def": "Inopportunely said or done",
+   "ur": "بے جا - بے محل - بے موقع - بے تکی بات یا حرکت - بے وقت حادثہ -",
+   "ex": []
+  },
+  {
+   "w": "Malaria",
+   "pron": "məla-rīə",
+   "pos": "n.",
+   "def": "Fever caused by bite of mosquito",
+   "ur": "ملیریا بخار - وہ بخار جو مچھر کے کاٹنے سے پیدا ہوتا ہے - فصلی - موسمی بخار -",
+   "ex": []
+  },
+  {
+   "w": "Malarial",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ملیریائی -",
+   "ex": []
+  },
+  {
+   "w": "Malarious",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ملیریا بخار پیدا کرنے والی - ملیریا بھری -",
+   "ex": []
+  },
+  {
+   "w": "Malcontent",
+   "pron": "mal-kən-tent",
+   "pos": "adj. & n.",
+   "def": "Inclined to rebellion",
+   "ur": "حکومت سے ناراض اور بیزار - ناخوش - غیر مطمئن - شورش پسند - بغاوت پر آمادہ -",
+   "ex": []
+  },
+  {
+   "w": "Male",
+   "pron": "mal",
+   "pos": "adj. & n.",
+   "def": "Of the sex that begets offspring",
+   "ur": "مرد - مذکر - نرینہ - نر - بیج دار - پرزہ جو کسی سوراخ میں داخل ہوتا ہو -",
+   "ex": []
+  },
+  {
+   "w": "Male",
+   "pron": "mal",
+   "pos": "prefix-",
+   "def": "In combination ill",
+   "ur": "سابقہ - برا - بد -",
+   "ex": []
+  },
+  {
+   "w": "Malediction",
+   "pron": "mal-dik-shən",
+   "pos": "n.",
+   "def": "Curse",
+   "ur": "بد دعا - بری خواہش - سراپ -",
+   "ex": []
+  },
+  {
+   "w": "Malefactor",
+   "pron": "mal-i-fak-tər",
+   "pos": "n.",
+   "def": "Criminal",
+   "ur": "گنہگار - مجرم - بد معاش - ایذا دینے والا -",
+   "ex": []
+  },
+  {
+   "w": "Malefaction",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بد معاشی - جرم - ایذا رسانی -",
+   "ex": []
+  },
+  {
+   "w": "Maleficent",
+   "pron": "mal-i-fi-shənt",
+   "pos": "adj.",
+   "def": "Harmful",
+   "ur": "باعث ایذا - موجب تکلیف - مجرمانہ -",
+   "ex": []
+  },
+  {
+   "w": "Malevolent",
+   "pron": "mol-i-və-lənt",
+   "pos": "adj.",
+   "def": "Desirous of evil",
+   "ur": "بد خواہ - بد باطن - بد اندیش - خبیث -",
+   "ex": []
+  },
+  {
+   "w": "Malevolence",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بد اندیشی - بد خواہی - خباثت -",
+   "ex": []
+  },
+  {
+   "w": "Malfeasance",
+   "pron": "mal-fi-zəns",
+   "pos": "n.",
+   "def": "Official misconduct",
+   "ur": "(سرکاری ملازموں کی) بد عنوانی - ناجائز فعل - رشوت ستانی -",
+   "ex": []
+  },
+  {
+   "w": "Malfeasant",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "ناجائز افعال کرنے والا - بد عنوانی کا مرتکب -",
+   "ex": []
+  },
+  {
+   "w": "Malformation",
+   "pron": "mal-for-ma-shən",
+   "pos": "n.",
+   "def": "Faulty formation",
+   "ur": "ناقص ساخت - خلقی نقص - بری بناوٹ - بے ترتیبی -",
+   "ex": []
+  },
+  {
+   "w": "Malice",
+   "pron": "mal-is",
+   "pos": "n.",
+   "def": "Wrongful intention",
+   "ur": "عداوت - کینہ - بغض - عناد - بداندیشی - حسد -",
+   "ex": []
+  },
+  {
+   "w": "Malicious",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کینہ ور - بد باطن - حاسد - بدخواہ -",
+   "ex": []
+  },
+  {
+   "w": "Malign",
+   "pron": "mə-lin",
+   "pos": "adj.",
+   "def": "Injurious",
+   "ur": "مضر - اذیت رساں - مہلک - تکلیف دہ -",
+   "ex": []
+  },
+  {
+   "w": "Malign",
+   "pron": "mə-lin",
+   "pos": "v.t.",
+   "def": "Speak ill of",
+   "ur": "حسد سے دیکھنا - تکلیف پہنچانا - بدنام کرنا - ذلیل کرنا - تہمت لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Malignant",
+   "pron": "mə-lin-ənt",
+   "pos": "adj. & n.",
+   "def": "Very virulent, harmful",
+   "ur": "بدخواہ - بد اندیش - متعدی - شدید - سمی -",
+   "ex": []
+  },
+  {
+   "w": "Malignancy",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "شدت - بدخواہی - دشمنی - کینہ -",
+   "ex": []
+  },
+  {
+   "w": "Malignity",
+   "pron": "mə-lin-iti",
+   "pos": "n.",
+   "def": "Deep-rooted ill-will",
+   "ur": "دشمنی - کینہ توزی - خباثت - شدت - سختی - خصومت -",
+   "ex": []
+  },
+  {
+   "w": "Malinger",
+   "pron": "me-ling-ger",
+   "pos": "v.i.",
+   "def": "Pretend, protract",
+   "ur": "بیماری کا بہانہ کرنا - بیماری کو طول دینا - بیمار بنا رہنا - جان بوجھ کر بیمار بننا - جھوٹ موٹ بیمار بننا -",
+   "ex": []
+  },
+  {
+   "w": "Malingerer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بیمار بننے والا - بیماری کا بہانہ کرنے والا - ڈھونگ کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Malism",
+   "pron": "mal-i-zm",
+   "pos": "n.",
+   "def": "Doctrine that it is a bad world",
+   "ur": "یہ نظریہ کہ یہ دنیا بری ہے - دنیاوی حیات محض شر ہے -",
+   "ex": []
+  },
+  {
+   "w": "Mallard",
+   "pron": "mal-ərd",
+   "pos": "n.",
+   "def": "Wild drake or duck",
+   "ur": "جنگلی بط کا گوشت - جنگلی بطخ -",
+   "ex": []
+  },
+  {
+   "w": "Malleable",
+   "pron": "mal-i-əbl",
+   "pos": "adj.",
+   "def": "That can be hammered",
+   "ur": "کوٹ پیٹ کر بڑھ جانے والی - پھیلنے والی - ورق بنانے کے قابل - ملائم - لوچدار - نرم -",
+   "ex": []
+  },
+  {
+   "w": "Mallet",
+   "pron": "mal-it",
+   "pos": "n.",
+   "def": "Wood hammer",
+   "ur": "موگری - موسل - پولو کھیلنے کی لکڑی یا چوگان - کوبہ - مار تول - ہتھوڑی -",
+   "ex": []
+  },
+  {
+   "w": "Mallow",
+   "pron": "mal-o",
+   "pos": "n.",
+   "def": "Wild plant with hairy stem and leaves",
+   "ur": "جنگلی پودا جس کا تنا اور پتیاں روئیں دار ہوتی ہیں - خطمی - خبازی -",
+   "ex": []
+  },
+  {
+   "w": "Malmaison",
+   "pron": "ma-mə-sin",
+   "pos": "n.",
+   "def": "Kind of carnation",
+   "ur": "ایک سرخ رنگ کا پھول -",
+   "ex": []
+  },
+  {
+   "w": "Malmsey",
+   "pron": "mam-zi",
+   "pos": "n.",
+   "def": "Strong sweet wine",
+   "ur": "میٹھی انگوری شراب - یونان اور اسپین کی تیز انگوری شراب -",
+   "ex": []
+  },
+  {
+   "w": "Malnutrition",
+   "pron": "mal-nu-tri-shən",
+   "pos": "n.",
+   "def": "Insufficient nutrition",
+   "ur": "غذائیت کی کمی - ناکافی غذا پہنچنا - ناقص غذا - ایسی خوراک جس میں غذائیت کم ہو -",
+   "ex": []
+  },
+  {
+   "w": "Malodorous",
+   "pron": "mal-o-də-rəs",
+   "pos": "adj.",
+   "def": "Evil smelling",
+   "ur": "بدبودار - متعفن -",
+   "ex": []
+  },
+  {
+   "w": "Malpractice",
+   "pron": "mal-prak-tis",
+   "pos": "n.",
+   "def": "Wrong doing",
+   "ur": "بدعنوانی - بے ضابطگی - بد چلنی - بدرویگی - علاج میں غفلت - غلط علاج - خیانت - مجرمانہ غفلت -",
+   "ex": []
+  },
+  {
+   "w": "Malt",
+   "pron": "mawlt",
+   "pos": "n.",
+   "def": "Barley or other grain prepared for brewing",
+   "ur": "جو کی شراب - بوزہ - شعیرہ - شراب سازی کے جو -",
+   "ex": []
+  },
+  {
+   "w": "Malt",
+   "pron": "mawlt",
+   "pos": "v.t. & i.",
+   "def": "Convert grain into malt",
+   "ur": "اناج یا جو کا شعیرہ بنانا - مسلسل خشک ہوا کی وجہ سے جو کا خشک ہو جانا اور اکھوے نہ نکلنا -",
+   "ex": []
+  },
+  {
+   "w": "Maltese",
+   "pron": "mawl-tez",
+   "pos": "adj. & n.",
+   "def": "Of Malta",
+   "ur": "مالٹا کی زبان - مالٹا کا باشندہ - مالٹا کا -",
+   "ex": []
+  },
+  {
+   "w": "Malthusian",
+   "pron": "mal-thuz-i-ən",
+   "pos": "adj. & n.",
+   "def": "Follower of Malthus",
+   "ur": "مالتھس کا پیرو جس کا نظریہ تھا کہ اضافہ آبادی کو ضبط نفس کے ذریعے روکنا چاہیے - نظریہ ضبط نفس -",
+   "ex": []
+  },
+  {
+   "w": "Maltreat",
+   "pron": "mal-trēt",
+   "pos": "v.t.",
+   "def": "Treat badly",
+   "ur": "بد سلوکی کرنا - بری طرح پیش آنا - برا برتاؤ کرنا - کج ادائی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Maltreatment",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نازیبا برتاؤ - کج ادائی - بدسلوکی -",
+   "ex": []
+  },
+  {
+   "w": "Malversation",
+   "pron": "mal-vər-sa-shən",
+   "pos": "n.",
+   "def": "Corrupt behaviour in position of trust",
+   "ur": "بدچلنی - بدکرداری - بد عنوانی - خیانت - غبن - بے جا تصرف -",
+   "ex": []
+  },
+  {
+   "w": "Mamelon",
+   "pron": "mam-ə-lən",
+   "pos": "n.",
+   "def": "Rounded eminence",
+   "ur": "گول بلند ٹیکرا - گول پہاڑی -",
+   "ex": []
+  },
+  {
+   "w": "Mameluke",
+   "pron": "mam-ə-look",
+   "pos": "n.",
+   "def": "Member of a military body of Caucasian slaves that seized throne of Egypt in 1254",
+   "ur": "ملوک - کوہ قاف کے غلام جنہوں نے تخت مصر پر 1254ء میں قبضہ کر لیا تھا -",
+   "ex": []
+  },
+  {
+   "w": "Mamilla",
+   "pron": "mam-il-ä",
+   "pos": "n.",
+   "def": "Nipple of female breast",
+   "ur": "پستان کا منہ - پستان کی بھٹنی - پستانی شکل کا عضو - سر پستان -",
+   "ex": []
+  },
+  {
+   "w": "Mam(m)a",
+   "pron": "mam-ah",
+   "pos": "n.",
+   "def": "Mother",
+   "ur": "بچوں کی زبان میں ماں -",
+   "ex": []
+  },
+  {
+   "w": "Mamma",
+   "pron": "mam-ä",
+   "pos": "n.",
+   "def": "Milk-secreting organ of animals",
+   "ur": "تھن -",
+   "ex": []
+  },
+  {
+   "w": "Mammiferous",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "پستان دار - تھن والے -",
+   "ex": []
+  },
+  {
+   "w": "Mammal",
+   "pron": "mam-əl",
+   "pos": "n.",
+   "def": "One of milk-giving class",
+   "ur": "تھن والے جانور - دودھ پلانے والے جانور -",
+   "ex": []
+  },
+  {
+   "w": "Mammaliferous",
+   "pron": "mam-əl-i-fe-rəs",
+   "pos": "adj.",
+   "def": "Containing mammalian remains",
+   "ur": "وہ زمین جس میں تھن والے جانوروں کے ڈھانچے پائے جاتے ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Mammon",
+   "pron": "mam-ən",
+   "pos": "n.",
+   "def": "Wealth regarded as evil influence",
+   "ur": "کوبر - قارون - مال - دھن - دولت کا بت - مایا - دولت کا بھوت -",
+   "ex": []
+  },
+  {
+   "w": "Mammonizm",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دنیا پرستی - زر پرستی -",
+   "ex": []
+  },
+  {
+   "w": "Mammonist",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دنیا پرست - زر پرست -",
+   "ex": []
+  },
+  {
+   "w": "Mammonite",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "زر پرست - دولت کا دیوانہ -",
+   "ex": []
+  },
+  {
+   "w": "Mammoth",
+   "pron": "mam-əth",
+   "pos": "n. & adj.",
+   "def": "Large extinct elephant, huge",
+   "ur": "ایک عظیم الجثہ ہاتھی جس کی نسل اب معدوم ہے - عظیم الجثہ - فیل پیکر - بہت بڑا - زبردست -",
+   "ex": []
+  },
+  {
+   "w": "Mammy",
+   "pron": "mam-i",
+   "pos": "n.",
+   "def": "Child's word for mother",
+   "ur": "ممی - اماں - امی - (امریکہ) دیسی نسل کی انا یا آیا -",
+   "ex": []
+  },
+  {
+   "w": "Man",
+   "pron": "mən",
+   "pos": "n.",
+   "def": "Human being",
+   "ur": "آدمی - آدم زاد - بشر - انسان - بندہ خدا - بھلا آدمی - مرد - فرد - کس - جوان - بالغ - سیانا - بہادر - جوان مرد - شجاع - دلیر - شوہر - میاں - خادم - نوکر - سپاہی - خدمتگار - پیادہ یا سوار - (شطرنج) مہرہ -",
+   "ex": []
+  },
+  {
+   "w": "Be one's own man",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خود مختار ہونا - آزاد ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Man about town",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "لندن کا بے فکرا - بے فکرا شریف -",
+   "ex": []
+  },
+  {
+   "w": "Manhandle",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "برا سلوک کرنا - ہاتھا پائی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Man in the moon",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "چاند کی بڑھیا - فرضی شخص -",
+   "ex": []
+  },
+  {
+   "w": "Man in the street",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عام آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Man",
+   "pron": "man",
+   "pos": "v.t.",
+   "def": "Furnish with men for service",
+   "ur": "قلعہ یا مورچہ کو فوجیوں سے مستحکم کرنا - حفاظت کے لیے آدمیوں کو مقرر کرنا - کسی عہدے پر مقرر کرنا - ہمت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Manacle",
+   "pron": "man-ə-kl",
+   "pos": "n. & v.t.",
+   "def": "Fetter",
+   "ur": "ہتھکڑی - زنجیر - بیڑی - ہتھکڑی ڈالنا - بیڑی ڈالنا - پا بہ زنجیر کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Manage",
+   "pron": "man-ij",
+   "pos": "n.",
+   "def": "Training of horse",
+   "ur": "گھوڑے کو سدھانا - گھوڑے کو سواری کے لیے درست کرنا - گھوڑے کی چال ٹھیک کرنا - سواری سکھانے کا مدرسہ -",
+   "ex": []
+  },
+  {
+   "w": "Manage",
+   "pron": "man-ij",
+   "pos": "v.t. & i.",
+   "def": "Handle, conduct, control",
+   "ur": "انتظام کرنا - اہتمام کرنا - چلانا - سرانجام دینا - بندوبست کرنا - بنانا - آراستہ کرنا - کفایت سے خرچ کرنا - ناکافی وسائل سے کام چلانا - بھگتنا - نمٹنا - خوشامد درآمد سے کام نکالنا -",
+   "ex": []
+  },
+  {
+   "w": "Managing",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "انتظامی - خوشامد درآمد سے کام نکالنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Manageable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قابل انتظام - خوش لگام - فرمان پذیر - مطیع -",
+   "ex": []
+  },
+  {
+   "w": "Manageableness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انتظام پذیر ہونا - قابو میں ہونا - قابل انتظام ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Management",
+   "pron": "man-ij-mənt",
+   "pos": "n.",
+   "def": "Governing body",
+   "ur": "عملہ بندوبست - انتظامیہ - خوش انتظامی - کفایت شعاری - تدبیر - حکمت عملی - جوڑ توڑ - عملہ - جماعت منتظمین - گروہ مدبرین -",
+   "ex": []
+  },
+  {
+   "w": "Manager",
+   "pron": "man-ij-ər",
+   "pos": "n.",
+   "def": "Person conducting business",
+   "ur": "منتظم - ناظم - کارندہ - کارکن - کار پرداز - کرتا دھرتا - پارلیمنٹ کا رکن جو کسی انتظامی کام پر مقرر کیا گیا ہو - سربراہ کار جو عدالت کی طرف سے دیوالیہ کارخانوں پر مقرر کیا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Managerial",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "منتظمانہ - انتظامی -",
+   "ex": []
+  },
+  {
+   "w": "Managership",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "منتظم کا عہدہ - مینجری -",
+   "ex": []
+  },
+  {
+   "w": "Manatee",
+   "pron": "man-ə-tē",
+   "pos": "n.",
+   "def": "Sea-cow",
+   "ur": "ایک سبزی خور بحری جانور - سمندری گائے -",
+   "ex": []
+  },
+  {
+   "w": "Manciple",
+   "pron": "man-si-pl",
+   "pos": "n.",
+   "def": "Officer who buys provisions for college",
+   "ur": "کالج کے مطبخ کا داروغہ - منتظم رسد - کالج کے لیے غلہ وغیرہ خریدنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Mandamus",
+   "pron": "man-da-məs",
+   "pos": "n.",
+   "def": "Judicial writ to inferior court",
+   "ur": "عدالت تحت کو عدالت بالا کا حکم - پروانہ - حکم نامہ -",
+   "ex": []
+  },
+  {
+   "w": "Mandarin",
+   "pron": "man-də-rin",
+   "pos": "n.",
+   "def": "Chinese official",
+   "ur": "ملک چین کا عامل - رہنا جو زمانے سے پیچھے ہو -",
+   "ex": []
+  },
+  {
+   "w": "Mandarin",
+   "pron": "man-də-rin",
+   "pos": "n.",
+   "def": "Small flat deep-coloured orange",
+   "ur": "چھوٹی چپٹی نارنگی - کنو - نارنجی رنگ - ایک قسم کی شراب -",
+   "ex": []
+  },
+  {
+   "w": "Mandatary",
+   "pron": "man-da-tə-ri",
+   "pos": "n.",
+   "def": "One to whom a mandate is given",
+   "ur": "جس شخص کو بذریعہ حکم کوئی اختیار دیا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Mandate",
+   "pron": "man-dat",
+   "pos": "n.",
+   "def": "Judicial or legal command from superior",
+   "ur": "فرمان - حکم - حکم نامہ - منشور - انجمن اقوام متحدہ کی طرف سے کسی ریاست کو کسی علاقہ کے انتظام کا اختیار - ہدایات جو رائے دہندہ اپنے نمائندے کو دیں -",
+   "ex": []
+  },
+  {
+   "w": "Mandate",
+   "pron": "man-dāt",
+   "pos": "v.t.",
+   "def": "Commit to mandatary",
+   "ur": "کسی علاقہ کو کسی ریاست کے زیر انتظام دینا - کسی ریاست کو علاقہ غیر پر حکومت کا اختیار دینا -",
+   "ex": []
+  },
+  {
+   "w": "Mandatory",
+   "pron": "man-də-təri",
+   "pos": "adj. & n.",
+   "def": "Compulsory",
+   "ur": "حکم کے متعلق - لازمی - حکم - حکم نامہ -",
+   "ex": []
+  },
+  {
+   "w": "Mandible",
+   "pron": "man-di-bl",
+   "pos": "n.",
+   "def": "Lower jaw in mammals",
+   "ur": "جانوروں کا جبڑا - دودھ پلانے والے جانوروں کا نیچے کا جبڑا - چونچ کا نیچے یا اوپر کا حصہ -",
+   "ex": []
+  },
+  {
+   "w": "Mandibular",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جبڑے کی طرح کا - جبڑے کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Mandola-ora",
+   "pron": "man-də-la",
+   "pos": "n.",
+   "def": "A kind of lute",
+   "ur": "سارنگی کی قسم کا بڑا باجا - سارنگی باجا -",
+   "ex": []
+  },
+  {
+   "w": "Mandolin",
+   "pron": "man-də-lin",
+   "pos": "n.",
+   "def": "Musical instrument of lute kind played with plectrum",
+   "ur": "سارنگی کی طرح کا باجا جو مضراب سے بجایا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Mandrake",
+   "pron": "man-drāk",
+   "pos": "n.",
+   "def": "Poisonous plant with a root of human form. It shrieks when plucked",
+   "ur": "ایک زہریلا پودا - اس پودے کے متعلق کہا جاتا ہے کہ اس کی جڑ آدم نما ہوتی ہے اور جب پودا اکھاڑا جائے تو چیخنے کی آواز نکلتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Mandrel",
+   "pron": "man-drəl",
+   "pos": "n.",
+   "def": "Axis or rod to which work is fixed",
+   "ur": "خراد کی نوک دار کھونٹی جس پر رکھ کر لکڑی خرادی جاتی ہے - خراد کا محور -",
+   "ex": []
+  },
+  {
+   "w": "Mandrill",
+   "pron": "man-dril",
+   "pos": "n.",
+   "def": "Large, hideous baboon",
+   "ur": "بڑا بد شکل بندر -",
+   "ex": []
+  },
+  {
+   "w": "Manducate",
+   "pron": "man-du-kat",
+   "pos": "v.t.",
+   "def": "Chew, eat",
+   "ur": "کاٹنا - چبانا - کھانا -",
+   "ex": []
+  },
+  {
+   "w": "Mane",
+   "pron": "mān",
+   "pos": "n.",
+   "def": "Long hair on neck of horse",
+   "ur": "ایال - گردن کے بال - گھوڑے کی گردن کے بڑے بال -",
+   "ex": []
+  },
+  {
+   "w": "Manes",
+   "pron": "māns",
+   "pos": "n.",
+   "def": "Souls of departed ancestors",
+   "ur": "مردوں کی روحیں - بزرگوں کی پاک روحیں - قابل پرستش روحیں -",
+   "ex": []
+  },
+  {
+   "w": "Manful",
+   "pron": "man-ful",
+   "pos": "adj.",
+   "def": "Brave, resolute",
+   "ur": "جوان مرد - بہادر - بلند ہمت - جری -",
+   "ex": []
+  },
+  {
+   "w": "Manfully",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "دلیرانہ - بلند ہمتی سے - مردانہ وار -",
+   "ex": []
+  },
+  {
+   "w": "Manganese",
+   "pron": "mang-ge-niz",
+   "pos": "n.",
+   "def": "Black mineral used in glass-making",
+   "ur": "ایک دھات جو شیشہ گری کے کام آتی ہے - ایک سیاہ دھات جس سے آلات حرب بنائے جاتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Mange",
+   "pron": "manj",
+   "pos": "n.",
+   "def": "Skin disease in hairy animals",
+   "ur": "اون دار جانوروں کی جلدی بیماری - خارش - کھجلی -",
+   "ex": []
+  },
+  {
+   "w": "Manger",
+   "pron": "man-jər",
+   "pos": "n.",
+   "def": "Trough",
+   "ur": "جانوروں کے چارہ دانہ کھانے کا کٹھلا - کونڈا -",
+   "ex": []
+  },
+  {
+   "w": "Mangle",
+   "pron": "mang-gl",
+   "pos": "n. & v.t.",
+   "def": "Machine for pressing washed clothes",
+   "ur": "دھوئے ہوئے کپڑوں کو دبانے اور استری کرنے کی کل - کپڑوں پر استری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Mangle",
+   "pron": "mang-gl",
+   "pos": "v.t.",
+   "def": "Lacerate by blows",
+   "ur": "ٹکڑے ٹکڑے کرنا - دھجیاں بکھیرنا - صورت بگاڑ دینا - درگت کرنا - مار مار کر صورت مسخ کر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Mango",
+   "pron": "mang-gō",
+   "pos": "n.",
+   "def": "A delicious Pakistani fruit of multiple varieties",
+   "ur": "آم - انبہ -",
+   "ex": []
+  },
+  {
+   "w": "Mango-trick",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آم کا شعبده - نظر بندی کر کے آم کا درخت اگا کر دکھانا -",
+   "ex": []
+  },
+  {
+   "w": "Mangonel",
+   "pron": "mang-gə-nel",
+   "pos": "n.",
+   "def": "Military engine for casting stones",
+   "ur": "منجنیق - فلاخن کی کل - پتھر پھینکنے کی فوجی کل -",
+   "ex": []
+  },
+  {
+   "w": "Mangrove",
+   "pron": "mang-grov",
+   "pos": "n.",
+   "def": "Tropical tree, bark of which is used in tanning",
+   "ur": "ایک درخت جس کی چھال چمڑا رنگنے اور دوا کے کام آتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Mangy",
+   "pron": "man-ji",
+   "pos": "adj.",
+   "def": "Having the mange",
+   "ur": "خارش والا - کھجلی والا -",
+   "ex": []
+  },
+  {
+   "w": "Manhood",
+   "pron": "man-hood",
+   "pos": "n.",
+   "def": "State of being a man",
+   "ur": "مردی - مردمی - جوان مردی - انسانیت - آدمیت - بلوغ - بہادری - مردانگی -",
+   "ex": []
+  },
+  {
+   "w": "Mania",
+   "pron": "ma-ni-ä",
+   "pos": "n.",
+   "def": "Mental derangement",
+   "ur": "خلل دماغ - خبط - مالیخولیا - جنون - دیوانگی - سودا - کسی کام میں جوش اور انہماک -",
+   "ex": []
+  },
+  {
+   "w": "Maniac",
+   "pron": "ma-ni-ak",
+   "pos": "adj. & n.",
+   "def": "Affected with mania",
+   "ur": "سودائی - دیوانہ - پاگل - خبطی آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Manicure",
+   "pron": "man-i-kūr",
+   "pos": "n. & v.t.",
+   "def": "One who treats fingers and finger-nails",
+   "ur": "ہاتھ اور ناخن کی صفائی اور رنگائی - ہاتھ اور ناخن کی درستی کرنے والا - ہاتھ اور ناخن کی صفائی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Manifest",
+   "pron": "man-i-fest",
+   "pos": "n.",
+   "def": "List of ship's cargo",
+   "ur": "بیچک - جہاز کے مال کی فہرست -",
+   "ex": []
+  },
+  {
+   "w": "Manifest",
+   "pron": "man-i-fest",
+   "pos": "adj.",
+   "def": "Clear, obvious",
+   "ur": "ظاہر - عیاں - نمایاں - صاف - آشکارا -",
+   "ex": []
+  },
+  {
+   "w": "Manifest",
+   "pron": "man-i-fest",
+   "pos": "v.t. & i.",
+   "def": "Show plainly",
+   "ur": "آشکارا کرنا - عیاں کرنا - واضح کرنا - صاف صاف دکھانا - فاش کرنا - ظاہر کرنا - مترشح ہونا - جہاز کا مال فہرست میں درج کرنا - سیاسی پارٹی کا عام جلسے میں اپنے لائحہ عمل کی وضاحت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Manifestation",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اعلان - تجلی - انکشاف - ظہور -",
+   "ex": []
+  },
+  {
+   "w": "Manifesto",
+   "pron": "man-i-fes-tō",
+   "pos": "n.",
+   "def": "Public declaration",
+   "ur": "اعلان - اشتہار - منادی - حکومت یا سیاسی پارٹی کا اعلان - منشور -",
+   "ex": []
+  },
+  {
+   "w": "Manifold",
+   "pron": "man-i-fold",
+   "pos": "adj. & n.",
+   "def": "Having various forms",
+   "ur": "گوناگوں - بو قلموں - طرح طرح کا - بہت سے سوراخوں والی نلکی -",
+   "ex": []
+  },
+  {
+   "w": "Manifold",
+   "pron": "man-i-fold",
+   "pos": "v.t.",
+   "def": "Multiply copies of",
+   "ur": "بہت سی نقلیں اتارنا - کئی کاپیاں اتارنا -",
+   "ex": []
+  },
+  {
+   "w": "Manikin",
+   "pron": "man-i-kin",
+   "pos": "n.",
+   "def": "Little man, dwarf",
+   "ur": "چھوٹا آدمی - بونا - مردک - جسم انسانی کا ڈھانچہ - مجسمے کی ابتدائی شکل - ایک چھوٹا پرندہ جو امریکہ کے گرم حصوں میں پایا جاتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Manilla",
+   "pron": "mə-ni-la",
+   "pos": "n.",
+   "def": "Metal bracelet used by African tribes",
+   "ur": "دھات کا کڑا جو افریقہ کے قبیلے مبادلہ کے طور پر استعمال کرتے ہیں - جزائر فلپائن کا دارالسلطنت - منیلا کے رسے اور چرٹ -",
+   "ex": []
+  },
+  {
+   "w": "Manioc",
+   "pron": "man-i-ok",
+   "pos": "n.",
+   "def": "Cassava",
+   "ur": "ایک پودا جس کے نشاستے کی روٹی پکائی جاتی ہے - روا - سوجی -",
+   "ex": []
+  },
+  {
+   "w": "Maniple",
+   "pron": "man-i-pl",
+   "pos": "n.",
+   "def": "Sub-division of legion",
+   "ur": "سپاہیوں کا فوجی دستہ - کلیسائی لباس کا جز - ایک پٹی جو آستان سے بائیں جانب لٹکتی رہتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Manipulate",
+   "pron": "mə-nip-u-lat",
+   "pos": "v.t.",
+   "def": "Handle with skill",
+   "ur": "سلیقہ سے کام کرنا - خوش اسلوبی سے سرانجام دینا - سلجھانا - نبٹانا - حکمت عملی سے کام کرنا - ترکیب یا ناجائز اثرات سے کام نکالنا - ساز باز کرنا - جوڑ توڑ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Manipulation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دستکاری - سلیقہ مندی - کار پردازی - ساز باز - جوڑ توڑ -",
+   "ex": []
+  },
+  {
+   "w": "Manipulator",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "خوش اسلوبی سے سرانجام دینے والا - جوڑ توڑ کرنے والا - تدبیر سے کام نکالنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Mankind",
+   "pron": "man-kīnd",
+   "pos": "n.",
+   "def": "Human species",
+   "ur": "بنی نوع انسان - بنی آدم - اولاد آدم - انسان - نسل انسانی - مرد - ذکور -",
+   "ex": []
+  },
+  {
+   "w": "Manlike",
+   "pron": "man-līk",
+   "pos": "adj.",
+   "def": "Like a man",
+   "ur": "مردوں کی طرح - مردانہ وار - انسان جیسا - انسانی - جس میں انسانی خوبیاں اور کمزوریاں ہوں - آدمیت کا -",
+   "ex": []
+  },
+  {
+   "w": "Manly",
+   "pron": "man-li",
+   "pos": "adj.",
+   "def": "Befitting a man",
+   "ur": "مردانہ - مردانگی سے - بہادرانہ - دلیرانہ - مرد کے شایان شان - مرد صفت عورت - مرد سیرت -",
+   "ex": []
+  },
+  {
+   "w": "Manliness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جوان مردی - مردمی -",
+   "ex": []
+  },
+  {
+   "w": "Manna",
+   "pron": "man-ä",
+   "pos": "n.",
+   "def": "Substance supplied to Israelites",
+   "ur": "من - ایک شیریں غذا جو خدا نے بنی اسرائیل کو وادی سینا میں عطا کی تھی - روحانی غذا - شیر خشت -",
+   "ex": []
+  },
+  {
+   "w": "Mannequin",
+   "pron": "man-i-kin",
+   "pos": "n.",
+   "def": "Person usually woman to show off costumes",
+   "ur": "کوئی شخص بالخصوص عورت جو لباس پہن کر گاہکوں کو دکھائے -",
+   "ex": []
+  },
+  {
+   "w": "Manner",
+   "pron": "man-ər",
+   "pos": "n.",
+   "def": "Way a thing is done",
+   "ur": "صورت - شکل - نقشہ - ہیئت - وضع - قطع - طرز - ڈھنگ - طریقہ - انداز - چال ڈھال - طرز معاشرت - آداب و رسوم - اسلوب بیان - طرز ادا - انداز فن - بیان یا ادا کرنے کا خاص ڈھب -",
+   "ex": []
+  },
+  {
+   "w": "In a manner",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ایک طرح سے -",
+   "ex": []
+  },
+  {
+   "w": "Mannerism",
+   "pron": "man-ər-izm",
+   "pos": "n.",
+   "def": "Excessive addiction to a distinctive manner",
+   "ur": "راہ و رسم کی پابندی - کسی خاص طرز میں غلو - بیان یا ادا کا خاص طریقہ - یک اطواری - یک اسلوبی -",
+   "ex": []
+  },
+  {
+   "w": "Mannerist",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "خاص وضع اور انداز کا دیوانہ - خاص وضع کا پابند - راہ و رسم کا پابند -",
+   "ex": []
+  },
+  {
+   "w": "Mannerly",
+   "pron": "man-ər-li",
+   "pos": "adj.",
+   "def": "Well-mannered",
+   "ur": "شائستہ - خلیق - مہذب - تمیز دار - خوش خلق -",
+   "ex": []
+  },
+  {
+   "w": "Mannish",
+   "pron": "man-ish",
+   "pos": "adj.",
+   "def": "Masculine",
+   "ur": "مردوں کی سی صفات رکھنے والی - مردانی - مردوں کی طرح کی -",
+   "ex": []
+  },
+  {
+   "w": "Manoeuvre",
+   "pron": "ma-noo-vər",
+   "pos": "n.",
+   "def": "Planned movement",
+   "ur": "داؤں - گھات - چال - جوڑ توڑ - ترکیب - حکمت - چالاکی - عیاری - فوج یا بحری بیڑے کی منصوبہ کے مطابق نقل و حرکت -",
+   "ex": []
+  },
+  {
+   "w": "Manoeuvre",
+   "pron": "ma-noo-vər",
+   "pos": "v.i. & t.",
+   "def": "Employ artifice",
+   "ur": "داؤں کرنا - چالاکی کرنا - ترکیب سے نقل و حرکت کرنا - خوش اسلوبی سے کام کرنا - فوجوں اور بحری بیڑے کا خاص تجویز کے مطابق نقل و حرکت کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Manor",
+   "pron": "man-ər",
+   "pos": "n.",
+   "def": "English territorial unit",
+   "ur": "جاگیر - زمینداری - علاقہ - تعلقہ -",
+   "ex": []
+  },
+  {
+   "w": "Manor house",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کوٹھی - حویلی - محل - علاقہ کا سب سے بڑا مکان - تعلقہ دار کا مکان -",
+   "ex": []
+  },
+  {
+   "w": "Mansard",
+   "pron": "man-sard",
+   "pos": "n.",
+   "def": "Curb roof of two slopes",
+   "ur": "دو رویہ سلامی والی چھت - دو ڈھال والی چھت -",
+   "ex": []
+  },
+  {
+   "w": "Manse",
+   "pron": "mans",
+   "pos": "n.",
+   "def": "Minister's house",
+   "ur": "گرجے کا ملحقہ مکان - چوپال - پادری کا مکان -",
+   "ex": []
+  },
+  {
+   "w": "Mansion",
+   "pron": "man-shən",
+   "pos": "n.",
+   "def": "Large residence",
+   "ur": "محل سرا - حویلی - قصر - محل - بڑا مکان - کسی نواب یا تعلقہ دار کی اقامت گاہ -",
+   "ex": []
+  },
+  {
+   "w": "Mantel",
+   "pron": "man-tl",
+   "pos": "n.",
+   "def": "Structure around fire-place",
+   "ur": "آتش دان کے اوپر کا تختہ یا الماری - لکڑی کا مچان جو آتش دان کے اوپر لگایا جاتا ہے - کارنس -",
+   "ex": []
+  },
+  {
+   "w": "Mantic",
+   "pron": "man-tik",
+   "pos": "adj.",
+   "def": "Of divination",
+   "ur": "پیشین گوئی کے متعلق - غیب دانی کا -",
+   "ex": []
+  },
+  {
+   "w": "Mantle",
+   "pron": "man-tl",
+   "pos": "n.",
+   "def": "Woman's loose sleeveless cloak",
+   "ur": "لبادہ - چغہ - فرغل - پردہ - نقاب - برقعہ - انگیٹھی کے اوپر کی کارنس - گھونگھے کے پیٹ کی جھلی -",
+   "ex": []
+  },
+  {
+   "w": "Mantle",
+   "pron": "man-tl",
+   "pos": "v.t. & i.",
+   "def": "Cover with mantle",
+   "ur": "چغہ پہنانا - فرغل سے ڈھانکنا - چھپا لینا - گھیر لینا - کشادہ ہونا - خوشی منانا - سیال چیزوں پر جھاگ آنا - چہرے پر سرخی دوڑ جانا -",
+   "ex": []
+  },
+  {
+   "w": "Manual",
+   "pron": "man-u-əl",
+   "pos": "adj. & n.",
+   "def": "Done with the hands",
+   "ur": "رسالہ - دستی کتاب - دستور العمل - دستی - ہاتھ کا - ہاتھ سے کیا ہوا - پودوں کا تختہ - کنجیوں کا باجا - ہارمونیم -",
+   "ex": []
+  },
+  {
+   "w": "Manufactory",
+   "pron": "man-u-fak-təri",
+   "pos": "n.",
+   "def": "Workshop",
+   "ur": "فیکٹری - کار گہ - کارخانہ -",
+   "ex": []
+  },
+  {
+   "w": "Manufacture",
+   "pron": "man-u-fak-tyer",
+   "pos": "n.",
+   "def": "Making of articles",
+   "ur": "صنعت - کاریگری - دست کاری - چیزیں بنانا - کارخانہ کی تیار کی ہوئی چیزیں - مشینی پیداوار -",
+   "ex": []
+  },
+  {
+   "w": "Manufacture",
+   "pron": "man-u-fak-tyer",
+   "pos": "v.t.",
+   "def": "Produce",
+   "ur": "بنانا - گھڑنا - دست کاری کرنا - بڑے پیمانے پر اشیاء تیار کرنا - دست کاری میں مصروف رکھنا - کارخانہ چلانا -",
+   "ex": []
+  },
+  {
+   "w": "Manufacturer",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کاریگر - کارخانہ والا - صنعت کار -",
+   "ex": []
+  },
+  {
+   "w": "Manumit",
+   "pron": "man-u-mit",
+   "pos": "v.t.",
+   "def": "Set free",
+   "ur": "غلامی سے آزاد کرنا - غلام آزاد کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Manumission",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "غلاموں کی رہائی - غلاموں کی آزادی -",
+   "ex": []
+  },
+  {
+   "w": "Manure",
+   "pron": "man-ūr",
+   "pos": "n. & v.t.",
+   "def": "Any substance to fertilize the soil",
+   "ur": "کھاد - پانس - گوبر کی کھاد - کیمیاوی کھاد - کھاد ڈالنا - زرخیز کرنا - پانس ڈالنا - قوت نمو بڑھانا -",
+   "ex": []
+  },
+  {
+   "w": "Manuscript",
+   "pron": "man-u-skript",
+   "pos": "adj. & n.",
+   "def": "Book, document, written by hand",
+   "ur": "قلمی - ہاتھ کی لکھی ہوئی قلمی کتاب یا تحریر - مخطوطہ -",
+   "ex": []
+  },
+  {
+   "w": "MSS",
+   "pron": "m-s-s",
+   "pos": "n.",
+   "def": "Handwritten document",
+   "ur": "دستی مسودہ - قلمی نسخہ - دستاویز -",
+   "ex": []
+  },
+  {
+   "w": "Many",
+   "pron": "men-i",
+   "pos": "adj. & n.",
+   "def": "Numerous",
+   "ur": "بہت سے - کثرت سے - بہترے - متعدد - بڑی تعداد میں - بہت آدمی - جمعیت کثیر -",
+   "ex": []
+  },
+  {
+   "w": "Map",
+   "pron": "map",
+   "pos": "n.",
+   "def": "Representation of any surface showing physical and political features",
+   "ur": "نقشہ - ملک کا نقشہ - زمین کا نقشہ - آسمان کا نقشہ -",
+   "ex": []
+  },
+  {
+   "w": "Map",
+   "pron": "map",
+   "pos": "v.t.",
+   "def": "Arrange in detail",
+   "ur": "نقشہ بنانا - نقشہ کھینچنا - نقشہ بھرنا -",
+   "ex": []
+  },
+  {
+   "w": "Maple",
+   "pron": "ma-pl",
+   "pos": "n.",
+   "def": "Kinds of trees grown for shade or sugar",
+   "ur": "ایک درخت جس سے شکر ملتی ہے - اس درخت کی لکڑی - اس درخت کی پتی کناڈا کا قومی نشان ہے -",
+   "ex": []
+  },
+  {
+   "w": "Mar",
+   "pron": "mar",
+   "pos": "v.t.",
+   "def": "Impair fatally",
+   "ur": "ضرر پہنچانا - خراب کرنا - بگاڑنا - برباد کر دینا - ستیا ناس کر دینا - صورت بگاڑ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Marabou",
+   "pron": "mar-ə-boo",
+   "pos": "n.",
+   "def": "Large West African stork",
+   "ur": "مغربی افریقہ کا سارس یا لق لق -",
+   "ex": []
+  },
+  {
+   "w": "Marathon race",
+   "pron": "mar-ə-then",
+   "pos": "n.",
+   "def": "Race of abnormal length",
+   "ur": "بڑی لمبی دوڑ -",
+   "ex": []
+  },
+  {
+   "w": "Maraud",
+   "pron": "mə-rawd",
+   "pos": "v.i. & t.",
+   "def": "Make plundering raids",
+   "ur": "لوٹ مار کرتے پھرنا - غارت گری کرنا - ڈاکہ ڈالنا - تاخت و تاراج کرنا - لوٹنا -",
+   "ex": []
+  },
+  {
+   "w": "Marauder",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "قزاق - غارت گر - رہزن - ڈاکو - لٹیرا -",
+   "ex": []
+  },
+  {
+   "w": "Marble",
+   "pron": "mar-bl",
+   "pos": "n. & v.t.",
+   "def": "Limestone in crystalline",
+   "ur": "سنگ مرمر - سنگ مقام - کھیلنے کی گولی - سنگ مرمر لگانا - لہریا ڈالنا - مارول بنانا - ابری بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Marble-hearted",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کٹھور - سنگدل -",
+   "ex": []
+  },
+  {
+   "w": "Marble paper",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ابری کا کاغذ - ابری -",
+   "ex": []
+  },
+  {
+   "w": "Marc",
+   "pron": "mars",
+   "pos": "n.",
+   "def": "Refuse from pressed fruits",
+   "ur": "پھلوں کا بھوسا - خصوصاً انگور کا رس نکالنے کے بعد جو فضلہ بچ جائے -",
+   "ex": []
+  },
+  {
+   "w": "Marcel",
+   "pron": "mar-sel",
+   "pos": "n.",
+   "def": "M. wave",
+   "ur": "بالوں میں مصنوعی لہر - اس لہر کا نام - خاص قسم کی لہر -",
+   "ex": []
+  },
+  {
+   "w": "March",
+   "pron": "march",
+   "pos": "n.",
+   "def": "Third month",
+   "ur": "انگریزی سال کا تیسرا مہینہ مارچ -",
+   "ex": []
+  },
+  {
+   "w": "March",
+   "pron": "march",
+   "pos": "n.",
+   "def": "Boundary, frontier",
+   "ur": "سرحدی علاقہ - سرحد - اکثر جمع میں آتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "March",
+   "pron": "march",
+   "pos": "v.i.",
+   "def": "Have common frontier with",
+   "ur": "ملے ہونے - سوانے کا ہونا - مشترک سرحد ہونا -",
+   "ex": []
+  },
+  {
+   "w": "March",
+   "pron": "march",
+   "pos": "n.",
+   "def": "Marching of troops, tiresome walk",
+   "ur": "کوچ - روانگی - سفر - تکلیف دہ مسافت - فوجی سفر - فوجی منزل - فوج کی رفتار - چلتے وقت فوج کا گیت -",
+   "ex": []
+  },
+  {
+   "w": "March",
+   "pron": "march",
+   "pos": "v.i. & t.",
+   "def": "Walk steadily, proceed",
+   "ur": "قدم ملا کر چلنا - کوچ کرنا - معین رفتار سے چلنا - فوجی طریقہ پر چلنا - آگے بڑھنا - روانہ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Marchioness",
+   "pron": "mar-shən-es",
+   "pos": "n.",
+   "def": "Widow or wife of Marquis",
+   "ur": "مارکوئیس کی بیوی - وہ عورت جو مارکوئیس کے برابر منصب رکھتی ہو - مارشینس -",
+   "ex": []
+  },
+  {
+   "w": "Marconi",
+   "pron": "mar-ko-ni",
+   "pos": "n. & v.t.",
+   "def": "Send message by Marconi method",
+   "ur": "مارکونی طریقۂ پیام رسانی - مارکونی طریقہ سے پیام رسانی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Marconigram",
+   "pron": "mar-ko-ni-gram",
+   "pos": "n.",
+   "def": "Telegram sent by Marconi system of wireless telegraphy",
+   "ur": "تار جو مارکونی طریقۂ لاسلکی سے بھیجا جائے -",
+   "ex": []
+  },
+  {
+   "w": "Mare",
+   "pron": "mar",
+   "pos": "n.",
+   "def": "Female of horse",
+   "ur": "گھوڑی - مادہ - مادیان -",
+   "ex": []
+  },
+  {
+   "w": "Mare's nest",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نیا انکشاف جسے لوگ غلطی سے اہم سمجھ لیں -",
+   "ex": []
+  },
+  {
+   "w": "Margarine",
+   "pron": "mar-gər-in",
+   "pos": "n.",
+   "def": "Substance made with oil",
+   "ur": "مکھن جیسی چیز - نقلی مکھن -",
+   "ex": []
+  },
+  {
+   "w": "Margay",
+   "pron": "mar-gā",
+   "pos": "n.",
+   "def": "South American tiger cat",
+   "ur": "جنوبی امریکہ کا ایک جانور جو شیر سے مشابہ ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Margin",
+   "pron": "mar-jin",
+   "pos": "n. & v.t.",
+   "def": "Edge, border",
+   "ur": "کنارہ - حاشیہ - گوٹ - کور - آخری حد - ضرورت سے کچھ زائد - حاشیہ لگانا - دلال کے پاس زائد رقم جمع کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Marginal",
+   "pron": "mar-jin-əl",
+   "pos": "adj.",
+   "def": "Written on the margin",
+   "ur": "حاشیہ کا - حاشیہ پر لکھا ہوا - حد کے قریب - آخری حد پر واقع -",
+   "ex": []
+  },
+  {
+   "w": "Marginalia",
+   "pron": "mar-jin-ə-liə",
+   "pos": "n.",
+   "def": "Marginal notes",
+   "ur": "حاشیہ - حاشیہ کی تحریر - حاشیہ کی تشریح -",
+   "ex": []
+  },
+  {
+   "w": "Marguerite",
+   "pron": "mar-gə-rit",
+   "pos": "n.",
+   "def": "Ox-eyed daisy",
+   "ur": "ایک قسم کا ڈیزی کا پھول -",
+   "ex": []
+  },
+  {
+   "w": "Marian",
+   "pron": "mari-ən",
+   "pos": "adj.",
+   "def": "Of the Virgin Mary, of Mary Queen of Scots",
+   "ur": "حضرت مریم کے متعلق - سکاٹ لینڈ کی ملکہ میری کا حامی -",
+   "ex": []
+  },
+  {
+   "w": "Marigold",
+   "pron": "mar-i-gold",
+   "pos": "n.",
+   "def": "Kinds of flowers with golden or yellow flowers",
+   "ur": "گل مریم - صد برگ - گیندا - ہزارا - گیندے کے پھول -",
+   "ex": []
+  },
+  {
+   "w": "Marinade",
+   "pron": "mar-i-nad",
+   "pos": "v.t. & n.",
+   "def": "Pickle of wine, vinegar and spices",
+   "ur": "مسالے - شراب اور سرکے کا اچار - گوشت اور مچھلی کا اچار جو اس میں تیار کیا جائے - اس مرکب کا اچار تیار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Marine",
+   "pron": "mə-rīn",
+   "pos": "adj. & n.",
+   "def": "Found in the sea",
+   "ur": "بحری - دریائی - سمندری - بحری امور کے متعلق - بحریہ کا - بحری فوج - تجارتی یا جنگی بیڑا - جنگی جہاز کا سپاہی -",
+   "ex": []
+  },
+  {
+   "w": "Mariner",
+   "pron": "mə-rīn-ər",
+   "pos": "n.",
+   "def": "Sailor, sea man",
+   "ur": "ملاح - جہازی ملازم - جہازراں -",
+   "ex": []
+  },
+  {
+   "w": "Mariolatry",
+   "pron": "mari-ol-ə-tri",
+   "pos": "n.",
+   "def": "Worship of Virgin Mary",
+   "ur": "مریم پرستی - مریم پوجا -",
+   "ex": []
+  },
+  {
+   "w": "Marionette",
+   "pron": "mari-ə-net",
+   "pos": "n.",
+   "def": "Puppet worked by strings",
+   "ur": "کٹھ پتلی - تار سے چلنے والی پتلی -",
+   "ex": []
+  },
+  {
+   "w": "Marital",
+   "pron": "mar-i-təl",
+   "pos": "adj.",
+   "def": "Of marriage",
+   "ur": "ازدواجی - شوہری - شادی کے متعلق - خاوند کے بارے میں -",
+   "ex": []
+  },
+  {
+   "w": "Maritime",
+   "pron": "mar-i-tīm",
+   "pos": "adj.",
+   "def": "Found near the sea",
+   "ur": "ساحلی - بحری - بحری مسائل کے متعلق - بحری سیاحت کے بارے میں -",
+   "ex": []
+  },
+  {
+   "w": "Mark",
+   "pron": "mark",
+   "pos": "n.",
+   "def": "Target, sign, stain",
+   "ur": "نشان - علامت - آثار - نقش - نشانہ - نشانہ کا حلقہ - ہدف - مدعا - مقصود - کوئی نشان جو ناخواندہ آدمی بنائے - نشان انگشت - خط جو کسی چیز کی حد ظاہر کرے - داغ - دھبہ - علامت -",
+   "ex": []
+  },
+  {
+   "w": "Mark",
+   "pron": "mark",
+   "pos": "v.t.",
+   "def": "Make a mark",
+   "ur": "نشان کرنا - علامت بنانا - داغنا - نشان لگانا - نقش کھودنا - علامت کے طور پر لکھنا - دھوبی کا نشان لگانا - اعراب یا علامات لگانا - کھیلوں کے نمبر درج کرنا - خصوصیت ہونا - دھیان کرنا - لحاظ کرنا - غور کرنا - (فٹ بال) حریف کے قریب رہنا -",
+   "ex": []
+  },
+  {
+   "w": "Mark",
+   "pron": "mark",
+   "pos": "n.",
+   "def": "Denomination of weight for gold and silver",
+   "ur": "چاندی سونے کا معیار - جرمنی کا سکہ - انگلستان کا ایک قدیم سکہ -",
+   "ex": []
+  },
+  {
+   "w": "Marker",
+   "pron": "mark-ər",
+   "pos": "n.",
+   "def": "One who records score in billiards",
+   "ur": "بلیرڈس کے کھیل میں نمبر لکھنے اور اعلان کرنے والا - نشان لگانے والا - شکار کا کھوج لگانے والا - کھوجیا - گننے والا - منیم -",
+   "ex": []
+  },
+  {
+   "w": "Market",
+   "pron": "mar-kit",
+   "pos": "n.",
+   "def": "Gathering of people for purchase or sale",
+   "ur": "لین دین اور خرید و فروخت کے لیے لوگوں کا مجمع - بازار - منڈی - گنج بازار لگنے کا مقام بازار کے بھاؤ -",
+   "ex": []
+  },
+  {
+   "w": "Market",
+   "pron": "mar-kit",
+   "pos": "v.t. & i.",
+   "def": "Buy or sell in market",
+   "ur": "بازار میں خرید و فروخت کرنا - تجارتی مال بازار میں لے جانا - مال بیچنا - لین دین کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Marketable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "بازار میں لے جانے کے قابل - قابل فروخت -",
+   "ex": []
+  },
+  {
+   "w": "Marking",
+   "pron": "marking",
+   "pos": "n.",
+   "def": "Colouring of skin",
+   "ur": "کھالوں کی رنگائی - نشان اندازی -",
+   "ex": []
+  },
+  {
+   "w": "Marksman",
+   "pron": "marks-mən",
+   "pos": "n.",
+   "def": "One skilled in aiming",
+   "ur": "نشانہ باز - قادر انداز - جو اپنا نام نہ لکھ سکے صرف انگوٹھے کا نشان لگائے -",
+   "ex": []
+  },
+  {
+   "w": "Marl",
+   "pron": "marl",
+   "pos": "n.",
+   "def": "Soil consisting carbonate of lime",
+   "ur": "زرخیز مٹی - مٹی جس میں کھاد ملی ہو - اس مٹی کی کھاد -",
+   "ex": []
+  },
+  {
+   "w": "Marmalade",
+   "pron": "mar-mə-lad",
+   "pos": "n.",
+   "def": "Preserve of orange or other fruits",
+   "ur": "نارنگی کا مربہ - بہی یا سیب وغیرہ کا مربہ - کسی پھل کا مربہ -",
+   "ex": []
+  },
+  {
+   "w": "Marmoreal",
+   "pron": "mar-mor-i-əl",
+   "pos": "adj.",
+   "def": "Of marble",
+   "ur": "مرمریں سنگ مرمر کا - مرمر صفت -",
+   "ex": []
+  },
+  {
+   "w": "Marmoset",
+   "pron": "mar-mə-zet",
+   "pos": "n.",
+   "def": "American monkey with bushy tail",
+   "ur": "گھنی دم والا امریکی بندر -",
+   "ex": []
+  },
+  {
+   "w": "Marmot",
+   "pron": "mar-mət",
+   "pos": "n.",
+   "def": "Rodent of squirrel family",
+   "ur": "گلہری کی قسم کا ایک جانور -",
+   "ex": []
+  },
+  {
+   "w": "Marocain",
+   "pron": "mar-i-kən",
+   "pos": "n.",
+   "def": "A dress fabric",
+   "ur": "ایک قسم کا ریشمی کپڑا - سوتی کپڑا مارکین -",
+   "ex": []
+  },
+  {
+   "w": "Maroon",
+   "pron": "mə-roon",
+   "pos": "n. & adj.",
+   "def": "Brownish crimson colour",
+   "ur": "بادامی قرمزی رنگ - آتش بازی کا گولا -",
+   "ex": []
+  },
+  {
+   "w": "Maroon",
+   "pron": "mə-roon",
+   "pos": "n.",
+   "def": "One of class of Negroes",
+   "ur": "جزائر غرب الہند اور ڈچ گنی کے حبشی - وہ شخص جو کسی غیر آباد جزیرے میں چھوڑ دیا جائے اور وہاں سے نکل نہ سکے -",
+   "ex": []
+  },
+  {
+   "w": "Maroon",
+   "pron": "mə-roon",
+   "pos": "v.t. & i.",
+   "def": "Put person ashore on a deserted island",
+   "ur": "کسی شخص کو بطور سزا کسی غیر آباد جزیرے میں چھوڑ دینا - مارا مارا پھرنا - آوارہ پھرنا -",
+   "ex": []
+  },
+  {
+   "w": "Marque",
+   "pron": "mark",
+   "pos": "n.",
+   "def": "Licence to fit out armed vessel and capture enemy's merchant shipping",
+   "ur": "اجازت نامہ - دشمن کے تجارتی جہازوں کو پکڑنے کا حکم نامہ - ایسا جہاز جس کے پاس یہ اجازت نامہ ہو -",
+   "ex": []
+  },
+  {
+   "w": "Marquetry-terie",
+   "pron": "mark-i-tri",
+   "pos": "n.",
+   "def": "Inlaid work",
+   "ur": "مینا کاری - مرصع کام - جڑاؤ کام -",
+   "ex": []
+  },
+  {
+   "w": "Marquis-quess",
+   "pron": "mar-kwiz",
+   "pos": "n.",
+   "def": "Noble ranking between duke and earl",
+   "ur": "ڈیوک اور ارل کا درمیانی خطاب - نواب - دوسرے درجے کا بڑا خطاب -",
+   "ex": []
+  },
+  {
+   "w": "Marquise",
+   "pron": "mar-kwizi",
+   "pos": "n.",
+   "def": "Marchioness",
+   "ur": "مارکوئز کی بیگم - انگوٹھی جس میں بیضوی شکل کے نگینے جڑے ہوں -",
+   "ex": []
+  },
+  {
+   "w": "Marquois",
+   "pron": "mar-kwiz",
+   "pos": "n.",
+   "def": "Apparatus for drawing parallel lines",
+   "ur": "متوازی اور یکساں فاصلے کے خطوط کھینچنے کا مسطر -",
+   "ex": []
+  },
+  {
+   "w": "Marriage",
+   "pron": "mar-ij",
+   "pos": "n.",
+   "def": "Wedlock",
+   "ur": "شادی - بیاہ - عقد - نکاح - عروسی - اتحاد - جیون سنگ - (تاش) ایک ہی رنگ کے بادشاہ اور رانی کو ساتھ ساتھ دکھانا -",
+   "ex": []
+  },
+  {
+   "w": "Companionate marriage",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "(امریکہ) عورت اور مرد کا آزمائش کے طور پر میاں بیوی بن کر رہنا -",
+   "ex": []
+  },
+  {
+   "w": "Marriageable",
+   "pron": "mar-ij-əbl",
+   "pos": "adj.",
+   "def": "Of an age to marry",
+   "ur": "شادی کے قابل عمر کے - شادی کے لائق -",
+   "ex": []
+  },
+  {
+   "w": "Married",
+   "pron": "mar-id",
+   "pos": "adj.",
+   "def": "United in wedlock",
+   "ur": "منکوحہ - عاقد - عاقدہ - شادی شدہ -",
+   "ex": []
+  },
+  {
+   "w": "Marrow",
+   "pron": "mar-ō",
+   "pos": "n.",
+   "def": "Soft fatty substance in bones",
+   "ur": "مغز - گودا - ہڈی کا گودا - کسی چیز کا مغز یا نچوڑ - کسی مسئلہ کا اہم نکتہ - لب لباب -",
+   "ex": []
+  },
+  {
+   "w": "Chilled to the marrow",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "افسردہ - اتنی سردی کہ کلیجہ تک کانپ جائے -",
+   "ex": []
+  },
+  {
+   "w": "Marrowy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "گودے دار - مغز دار -",
+   "ex": []
+  },
+  {
+   "w": "Marry",
+   "pron": "mar-i",
+   "pos": "v.t. & i.",
+   "def": "Join in wedlock",
+   "ur": "نکاح پڑھانا - بیاہ کرنا - شادی کر دینا - عقد میں دینا - عقد میں لینا - عقد کرنا - شادی کرنا - بیاہ دینا -",
+   "ex": []
+  },
+  {
+   "w": "Mars",
+   "pron": "mars",
+   "pos": "n.",
+   "def": "Roman god of war, a planet",
+   "ur": "مریخ - جلاد فلک - روسیوں کا جنگ کا دیوتا - منگل - خونی رنگ کا سیارہ -",
+   "ex": []
+  },
+  {
+   "w": "Marseillaise",
+   "pron": "mar-sə-lez",
+   "pos": "n.",
+   "def": "National song of French republic",
+   "ur": "فرانس کا قومی نغمہ - قومی گیت -",
+   "ex": []
+  },
+  {
+   "w": "Marsh",
+   "pron": "marsh",
+   "pos": "n.",
+   "def": "Watery lowland",
+   "ur": "دلدل - گل آب - دھنسن -",
+   "ex": []
+  },
+  {
+   "w": "Marshy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جو دلدل میں پیدا ہوا ہو - کیچڑ پانی والی - دلدلی -",
+   "ex": []
+  },
+  {
+   "w": "Marshal",
+   "pron": "mar-shl",
+   "pos": "n.",
+   "def": "Military official of highest rank",
+   "ur": "سپہ سالار - سالار اعلیٰ - میر تزک - سینا پتی - جنرل -",
+   "ex": []
+  },
+  {
+   "w": "Marshal",
+   "pron": "mar-shl",
+   "pos": "v.t. & i.",
+   "def": "Arrange in due order",
+   "ur": "صف آرائی کرنا - بلحاظ رتبہ نشستوں کی ترتیب کرنا - نشان یا مارکہ بنانا - کسی کو حاکم کے سامنے پیش کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Marsupial",
+   "pron": "mar-su-piəl",
+   "pos": "adj. & n.",
+   "def": "Like a pouch",
+   "ur": "تھیلی دار - تھیلی دار جانور - جانور جو اپنے بچوں کو تھیلی میں رکھتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Mart",
+   "pron": "mãrt",
+   "pos": "n.",
+   "def": "Market place, auction room",
+   "ur": "بازار - منڈی - نیلام گاہ -",
+   "ex": []
+  },
+  {
+   "w": "Martello",
+   "pron": "mar-tel-o",
+   "pos": "n.",
+   "def": "Coastal fort",
+   "ur": "ساحلی قلعہ - ملک کی حفاظت کے لیے ساحلی قلعہ بندی -",
+   "ex": []
+  },
+  {
+   "w": "Marten",
+   "pron": "mãr-tən",
+   "pos": "n.",
+   "def": "Animal like weasel with valuable fur",
+   "ur": "نیولے کی طرح کا ایک جانور جس کا سمور بیش قیمت ہوتا ہے اور اس کی ٹوپیاں بنتی ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Martial",
+   "pron": "mãr-shl",
+   "pos": "adj.",
+   "def": "Of warfare",
+   "ur": "جنگی - حربی - عسکری - فوجی - جرار - جنگ جو - لڑاکا - جنگی خصوصیات رکھنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Martialize",
+   "pron": "",
+   "pos": "v.t.",
+   "def": "",
+   "ur": "جنگ جو بنانا - جنگ کے لیے تیار کرنا - جنگی سیرت پیدا کرنا - فوجی بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Martially",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "جنگ جویانہ - فوجی نقطۂ نظر سے - جنگی اصول کے مطابق -",
+   "ex": []
+  },
+  {
+   "w": "Martian",
+   "pron": "mãr-shən",
+   "pos": "n.",
+   "def": "Inhabitant of mars",
+   "ur": "مریخ کا باشندہ - مریخی -",
+   "ex": []
+  },
+  {
+   "w": "Martin",
+   "pron": "mãr-tin",
+   "pos": "n.",
+   "def": "Birds of swallow family",
+   "ur": "ایک قسم کی ابابیل -",
+   "ex": []
+  },
+  {
+   "w": "Martinet",
+   "pron": "mãr-ti-net",
+   "pos": "n.",
+   "def": "Strict disciplinarian",
+   "ur": "وہ شخص جو نظم و ضبط قائم رکھنے میں سخت ہو - سخت فوجی نظم و ضبط - فوجی نظم و ضبط کا پر جوش حامی -",
+   "ex": []
+  },
+  {
+   "w": "Martingale",
+   "pron": "mar-tin-gāl",
+   "pos": "n.",
+   "def": "Strap fastened to nose band and girth",
+   "ur": "وہ تسمہ جو ایک طرف لگام میں اور دوسری طرف چار جامے کے پچھلے حصے میں بندھا ہو - زیر بند - پیش بند - تنگ بند -",
+   "ex": []
+  },
+  {
+   "w": "Martini",
+   "pron": "mãr-ti-ni",
+   "pos": "n.",
+   "def": "Martini Henry rifle",
+   "ur": "مارٹینی رائفل - ایک مرکب شراب جو جن سے بنتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Martlet",
+   "pron": "mãrt-let",
+   "pos": "n.",
+   "def": "Footless bird",
+   "ur": "بے پیر کا پرند - بے پیر پرند کی تصویر -",
+   "ex": []
+  },
+  {
+   "w": "Martyr",
+   "pron": "mãr-tər",
+   "pos": "n. & v.t.",
+   "def": "One who dies for faith",
+   "ur": "جو اللہ کی راہ میں شہید ہو - جو دین کے واسطے شہید ہو - حق پر جان دینے والا - شہید کرنا - اذیت دینا - مارنا -",
+   "ex": []
+  },
+  {
+   "w": "Make a martyr of oneself",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "لہو لگا کر شہیدوں میں داخل ہونا - نام و نمود کی خاطر ایثار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Martyr to gout",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "نقرس کا دائم المریض - گھٹیا کا مریض -",
+   "ex": []
+  },
+  {
+   "w": "Martyrdom",
+   "pron": "mãr-tər-dom",
+   "pos": "n.",
+   "def": "Suffering and death of martyrs",
+   "ur": "شہادت - اذیت - تکلیف اٹھا کر جام شہادت پینا - مقام شہادت -",
+   "ex": []
+  },
+  {
+   "w": "Martyrise",
+   "pron": "mãr-tə-rīz",
+   "pos": "v.t.",
+   "def": "Make a martyr of",
+   "ur": "شہید بننا - شہید بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Martyrological",
+   "pron": "mar-tər-o-log-i-kəl",
+   "pos": "",
+   "def": "About martyrs",
+   "ur": "شہیدوں کے متعلق - تاریخ شہدا کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Martyrology",
+   "pron": "mãr-tə-ro-logi",
+   "pos": "n.",
+   "def": "History of martyrs",
+   "ur": "تاریخ شہدا - شہادت نامہ - سلسلہ شہدا -",
+   "ex": []
+  },
+  {
+   "w": "Martyry",
+   "pron": "mãr-tə-ri",
+   "pos": "n.",
+   "def": "Shrine erected in honour of martyr",
+   "ur": "روضہ - درگاہ - گرجا -",
+   "ex": []
+  },
+  {
+   "w": "Marvel",
+   "pron": "mãr-vl",
+   "pos": "v.i.",
+   "def": "Be surprised",
+   "ur": "حیران ہونا - تعجب کرنا - محو حیرت ہونا - کسی الجھن میں پڑنا -",
+   "ex": []
+  },
+  {
+   "w": "Marvel",
+   "pron": "mãr-vl",
+   "pos": "n.",
+   "def": "Wonderful thing",
+   "ur": "عجیب و غریب چیز - حیرت انگیز واقعہ - عجوبہ - حیرت انگیز نمونہ -",
+   "ex": []
+  },
+  {
+   "w": "Marvellous",
+   "pron": "mãr-ve-ləs",
+   "pos": "adj.",
+   "def": "Astonishing",
+   "ur": "انوکھی - نرالی - نادر - عجیب - مافوق العادت -",
+   "ex": []
+  },
+  {
+   "w": "Marxian",
+   "pron": "marks-i-ən",
+   "pos": "n. & adj.",
+   "def": "Adherent of Karl Marx",
+   "ur": "جرمن اشتراکی کارل مارکس کا پیرو -",
+   "ex": []
+  },
+  {
+   "w": "Mascot",
+   "pron": "mas-ket",
+   "pos": "n.",
+   "def": "Person or thing that brings luck",
+   "ur": "باعث برکت چیز یا شخص - تعویذ - کوئی چیز جو باعث برکت ہو -",
+   "ex": []
+  },
+  {
+   "w": "Masculine",
+   "pron": "mas-ku-lin",
+   "pos": "adj. & n.",
+   "def": "Of the gender to which males belong",
+   "ur": "مذکر - مردانہ - جوان مرد - سخت - قوی - پر زور - جنس مذکر - مذکر لفظ -",
+   "ex": []
+  },
+  {
+   "w": "Mash",
+   "pron": "mash",
+   "pos": "n.",
+   "def": "Malt mixed with hot water",
+   "ur": "شعیرہ - ملیدہ - کچومر - چنے جو کر اور بھوسے کی سانی جو گھوڑوں کی کھلائی جاتی ہے - ملغوبہ - آلو کا بھرتا -",
+   "ex": []
+  },
+  {
+   "w": "Mash",
+   "pron": "mash",
+   "pos": "v.t.",
+   "def": "Mix, crush",
+   "ur": "ملنا - ملانا - کچلنا - کوٹنا - پیسنا - شعیرہ بنانا - آلو کا بھرتا بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Mash",
+   "pron": "mash",
+   "pos": "n. & v.t.",
+   "def": "Excite admiration",
+   "ur": "(بول چال) فریفتہ کر لینا - من موہ لینا - دلبر - جانی - پیارا -",
+   "ex": []
+  },
+  {
+   "w": "Be mashed on",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دل و جان نثار کرنا - فریفتہ ہونا - لٹو ہو جانا -",
+   "ex": []
+  },
+  {
+   "w": "Masher",
+   "pron": "mash-ər",
+   "pos": "n.",
+   "def": "Fop posing as lady-killer",
+   "ur": "(بول چال) اپنے آپ کو کنہیا سمجھنے والا - چھیلا - بانکا - یہ سمجھنا کہ عورتیں دیکھتے ہی مجھ پر عاشق ہو جاتی ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Mashie",
+   "pron": "mash-i",
+   "pos": "n.",
+   "def": "Iron golf club",
+   "ur": "گلف کا آہنی چوگن -",
+   "ex": []
+  },
+  {
+   "w": "Mask",
+   "pron": "mãsk",
+   "pos": "n.",
+   "def": "Covering for concealing face",
+   "ur": "نقاب - برقعہ - مقنع - پردہ - بہانہ - حیاء - نقاب پوشوں کا ناچ یا جلسہ - برقعہ پوش - گانا بجانا - ناچ رنگ -",
+   "ex": []
+  },
+  {
+   "w": "To throw off the mask",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اصل روپ میں ظاہر ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Mask",
+   "pron": "mask",
+   "pos": "v.t.",
+   "def": "Cover with mask",
+   "ur": "منہ پر نقاب ڈالنا - چہرہ چھپا لینا - مصنوعی چہرے کا استعمال کرنا - اصلیت کو چھپانا - مخفی رکھنا - اپنی قوت کو دشمن سے پوشیدہ رکھنا -",
+   "ex": []
+  },
+  {
+   "w": "Masker",
+   "pron": "mãsk-ər",
+   "pos": "n.",
+   "def": "One who takes part in masquerade",
+   "ur": "وہ شخص جو نقاب پوشی کی تقریب میں حصہ لے - نقاب پوش -",
+   "ex": []
+  },
+  {
+   "w": "Mason",
+   "pron": "ma-sn",
+   "pos": "v.t. & n.",
+   "def": "Worker in stone",
+   "ur": "راج - معمار - کاریگر - فرقہ فری میسن کا آدمی - پتھر کی عمارت بنانا - مضبوطی کے لیے پتھر لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Masonic",
+   "pron": "ma-sə-nik",
+   "pos": "adj.",
+   "def": "Of Free Mason",
+   "ur": "فری میسن برادری کا -",
+   "ex": []
+  },
+  {
+   "w": "Masonry",
+   "pron": "ma-sən-ri",
+   "pos": "n.",
+   "def": "Stone work",
+   "ur": "معماری - راج کا کام - پتھرائیت کا کام -",
+   "ex": []
+  },
+  {
+   "w": "Masque",
+   "pron": "mask",
+   "pos": "n.",
+   "def": "Amateur musical entertainment",
+   "ur": "ایک طرح کا شوقینوں کا ناٹک - وہ قصہ جو اس کے لیے لکھا جائے - غیر پیشہ وروں کا کھیل -",
+   "ex": []
+  },
+  {
+   "w": "Masquerade",
+   "pron": "mask-ər-ad",
+   "pos": "n.",
+   "def": "Masked ball",
+   "ur": "بناوٹ - ریا کاری - نقابی رقص - نقاب پوشوں کا رقص -",
+   "ex": []
+  },
+  {
+   "w": "Masquerade",
+   "pron": "mask-ər-ad",
+   "pos": "v.i.",
+   "def": "Appear in disguise",
+   "ur": "بھیس بدلنا - روپ بدلنا - ریا کاری کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Mass",
+   "pron": "mas",
+   "pos": "n.",
+   "def": "Celebration of the Eucharist",
+   "ur": "دعا جو عشائے ربانی میں پڑھی جاتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Mass",
+   "pron": "mas",
+   "pos": "n., v.t. & i.",
+   "def": "Dense aggregation of objects",
+   "ur": "ڈھیر - انبار - تودہ - بڑی تعداد - عوام الناس - انبوہ کثیر - نور کی چادر - اکٹھا ہونا یا کرنا - فوجوں کا ایک مرکز پر جمع کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Massacre",
+   "pron": "mas-ə-kər",
+   "pos": "n. & v.t.",
+   "def": "General slaughter",
+   "ur": "قتل عام - خون ریزی - بہت سے جانور ذبح کرنا - قتل کرنا - خون ریزی کرنا - بے دردی سے قتل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Massage",
+   "pron": "ma-sa-zh",
+   "pos": "n. & v.t.",
+   "def": "Rubbing, kneading of muscles",
+   "ur": "مالش - جسم کی مالش کرنا - ہاتھ پاؤں دبانا - چپی کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Masseur",
+   "pron": "mas-ər",
+   "pos": "n.",
+   "def": "One who practises massage",
+   "ur": "مالش کرنے والا - جسم ملنے والا - چپی کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Masseuse",
+   "pron": "mas-əz",
+   "pos": "n.",
+   "def": "Woman who practises massage",
+   "ur": "مالش کرنے والی -",
+   "ex": []
+  },
+  {
+   "w": "Massif",
+   "pron": "ma-sef",
+   "pos": "n.",
+   "def": "Mountain heights in a group",
+   "ur": "اونچے پہاڑوں کا سلسلہ -",
+   "ex": []
+  },
+  {
+   "w": "Massiness",
+   "pron": "mas-i-nes",
+   "pos": "n.",
+   "def": "Solidity, heaviness",
+   "ur": "وزن - بھاری پن -",
+   "ex": []
+  },
+  {
+   "w": "Massive",
+   "pron": "mas-iv",
+   "pos": "adj.",
+   "def": "Large, heavy, solid",
+   "ur": "وزنی - بھاری - گراں - چوڑا چکلہ - اہم -",
+   "ex": []
+  },
+  {
+   "w": "Massiveness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ٹھوس پن - بھاری پن -",
+   "ex": []
+  },
+  {
+   "w": "Massy",
+   "pron": "mas-i",
+   "pos": "adj.",
+   "def": "Solid, weighty",
+   "ur": "جسیم - گراں - ٹھوس - اہم - بھاری - وزنی -",
+   "ex": []
+  },
+  {
+   "w": "Mast",
+   "pron": "mast",
+   "pos": "n.",
+   "def": "Long pole of timber to support sails",
+   "ur": "مستول - لکڑی کا شہتیر - ایک قسم کا پھل - شاہ بلوط کا پھل -",
+   "ex": []
+  },
+  {
+   "w": "Master",
+   "pron": "mas-tər",
+   "pos": "n.",
+   "def": "Person having control",
+   "ur": "حاکم - افسر - عامل - سردار - آقا - کارخانے کا مالک - جہاز کا افسر اعلیٰ - معلم - کاریگر - استاد - استاد فن - ماہر فن - میاں - بھیا - لڑکوں کے ساتھ ماسٹر لگاتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "A mastermind",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عالی دماغ - افضل ترین شخص -",
+   "ex": []
+  },
+  {
+   "w": "Be one's own master",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "اپنی مرضی کا مالک ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Master key",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ایسی کنجی جو بہت سے قفلوں میں لگ جائے -",
+   "ex": []
+  },
+  {
+   "w": "Masterpiece",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "عمدگی سے کیا ہوا بہترین کام - شہکار -",
+   "ex": []
+  },
+  {
+   "w": "Master",
+   "pron": "mas-tər",
+   "pos": "v.t.",
+   "def": "Overcome, defeat",
+   "ur": "سر کرنا - غالب آنا - دبانا - قابو میں کرنا - قابو پانا - مطیع کرنا - زیر کرنا - کمال حاصل کرنا - استاد ہو جانا - قدرت پیدا کرنا - حاوی ہونا - قدرت حاصل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Masterful",
+   "pron": "mas-tər-ful",
+   "pos": "adj.",
+   "def": "Self-willed",
+   "ur": "خود سر - خود رائے - استاد -",
+   "ex": []
+  },
+  {
+   "w": "Masterly",
+   "pron": "mas-tər-li",
+   "pos": "adj.",
+   "def": "Skilful",
+   "ur": "ماہرانہ - ہنر مندانہ - استادانہ -",
+   "ex": []
+  },
+  {
+   "w": "Masterliness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "کمال - مہارت - استادی -",
+   "ex": []
+  },
+  {
+   "w": "Mastership",
+   "pron": "mas-tər-ship",
+   "pos": "n.",
+   "def": "Office, function, dominion",
+   "ur": "مہارت - استادی - معلمی - عہدہ داری - فرائض - علاقہ -",
+   "ex": []
+  },
+  {
+   "w": "Mastery",
+   "pron": "mas-təri",
+   "pos": "n.",
+   "def": "Sway, dominion",
+   "ur": "قبضہ - دسترس - دخل - حکومت - سرداری - حاکمی - فتح - نصرت - فوقیت - استادی - کاریگری -",
+   "ex": []
+  },
+  {
+   "w": "Mastic",
+   "pron": "mas-tik",
+   "pos": "n.",
+   "def": "Gum or resin of certain trees",
+   "ur": "مصطگی - مصطگی کا درخت - مصطگی کا گوند - مصطگی ملی ہوئی شراب - ہلکا زرد رنگ -",
+   "ex": []
+  },
+  {
+   "w": "Masticate",
+   "pron": "mas-tik-at",
+   "pos": "v.t.",
+   "def": "Chew",
+   "ur": "چابنا - چبا کر خوب چبا کر کھانا -",
+   "ex": []
+  },
+  {
+   "w": "Mastication",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "دانتوں کا عمل - غذا کو دیر تک منہ میں رکھنا - چبائی -",
+   "ex": []
+  },
+  {
+   "w": "Mastiff",
+   "pron": "mas-tif",
+   "pos": "n.",
+   "def": "Large strong dog",
+   "ur": "ایک قسم کا بڑا کتا جس کے ہونٹ اور کان لٹکے رہتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Mastodon",
+   "pron": "mas-tə-don",
+   "pos": "n.",
+   "def": "Large extinct mammal like elephant",
+   "ur": "ہاتھی کی قسم کا ایک بڑا جانور جو اب معدوم ہے -",
+   "ex": []
+  },
+  {
+   "w": "Masturbate",
+   "pron": "mas-tər-bāt",
+   "pos": "v.t.",
+   "def": "Excite one's own genitals",
+   "ur": "مشت زنی کرنا - جلق لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Masturbation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "مشت زنی - جلق -",
+   "ex": []
+  },
+  {
+   "w": "Mat",
+   "pron": "mat",
+   "pos": "n.",
+   "def": "Coarse fabric of straw",
+   "ur": "چٹائی - بوریا - ٹٹر - فرش - زیر انداز -",
+   "ex": []
+  },
+  {
+   "w": "Mat",
+   "pron": "mat",
+   "pos": "v.t. & i.",
+   "def": "Cover with mats",
+   "ur": "چٹائی یا بوریا بچھانا - چٹائی کا فرش کرنا - چٹائی کی طرح بننا - الجھا دینا - الجھ کر گچھا سا بن جانا -",
+   "ex": []
+  },
+  {
+   "w": "Mat",
+   "pron": "mat",
+   "pos": "adj., n. & v.t.",
+   "def": "Of dull colour",
+   "ur": "بے رونق - پھیکا - مٹھالا - سادہ چوکھٹا - مدھم پن - شیشے کی کھردری سطح - کھردرا یا دانہ دار بنانا - چٹائی کی طرح کا بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Matador",
+   "pron": "mat-ə-dor",
+   "pos": "n.",
+   "def": "Bull-fighter",
+   "ur": "سانڈ سے لڑنے والا - (تاش) بعض کھیلوں میں سب سے بڑا پتا -",
+   "ex": []
+  },
+  {
+   "w": "Match",
+   "pron": "mach",
+   "pos": "n.",
+   "def": "Person equal to another in some quality",
+   "ur": "ٹکر کا شخص - جوڑ - جواب - حریف - مد مقابل - ہم چشم - ہم پلہ - ثانی - مقابلہ کا کھیل - میدان - کھیل - بر - جوڑا - بیاہ - شادی -",
+   "ex": []
+  },
+  {
+   "w": "Match",
+   "pron": "mach",
+   "pos": "v.t. & i.",
+   "def": "Join in marriage, prove a match for",
+   "ur": "برابر کا ہونا - مساوی ہونا - جواب ہونا - ٹکر کا ہونا - مقابلے میں لانا - شادی کرانا - بیاہ کرانا - پیام لگانا - میل کی چیز ڈھونڈھنا - میل ملانا -",
+   "ex": []
+  },
+  {
+   "w": "Match",
+   "pron": "mach",
+   "pos": "n.",
+   "def": "Short piece of wood, piece of wick",
+   "ur": "دیا سلائی - ماچس - اگن تیلی - تیلی - توپ کا فتیلہ - شتابہ -",
+   "ex": []
+  },
+  {
+   "w": "Matchet",
+   "pron": "mach-et",
+   "pos": "n.",
+   "def": "Broad heavy knife",
+   "ur": "بڑا چاقو - خنجر - چھرا -",
+   "ex": []
+  },
+  {
+   "w": "Matchless",
+   "pron": "mach-les",
+   "pos": "adj.",
+   "def": "Without an equal",
+   "ur": "انوکھا - لاثانی - بے جواب - بے نظیر - فرد -",
+   "ex": []
+  },
+  {
+   "w": "Matchlock",
+   "pron": "mach-lok",
+   "pos": "n.",
+   "def": "Old-fashioned gun which was fired by a burning wick",
+   "ur": "توڑے دار بندوق - بندوق جو فتیلے سے چلے -",
+   "ex": []
+  },
+  {
+   "w": "Mate",
+   "pron": "māt",
+   "pos": "n. & v.t.",
+   "def": "Companion, fellow worker",
+   "ur": "ساتھی - دوست - رفیق - مات - مات دینا (شطرنج) -",
+   "ex": []
+  },
+  {
+   "w": "Mate",
+   "pron": "māt",
+   "pos": "n.",
+   "def": "Companion, fellow worker",
+   "ur": "ساتھی - دوست - شریک کار - ہم صحبت - ہم جولی - نر یا مادہ جانور - میاں بیوی - تجارتی جہاز کا نائب کپتان -",
+   "ex": []
+  },
+  {
+   "w": "Mate",
+   "pron": "māt",
+   "pos": "v.t. & i.",
+   "def": "Join in marriage, marry",
+   "ur": "بیاہ کرنا - شادی کرنا - نکاح کرنا - پرندوں کا جوڑا ملانا - پرندوں کا دانہ بدلنا - ہم صحبت ہونا - میاں بیوی کا ہم بستر ہونا - ہم نوالہ و ہم پیالہ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Mater",
+   "pron": "mat-ər",
+   "pos": "n.",
+   "def": "Mother, mother of household",
+   "ur": "ماں - اماں - اماں جان - گھر بھر کی اماں - مسن عورت -",
+   "ex": []
+  },
+  {
+   "w": "Material",
+   "pron": "ma-te-ri-əl",
+   "pos": "adj. & n.",
+   "def": "Concerned with the matter",
+   "ur": "مادی - جسمانی - ہیولائی - اہم - ضروری - اشیائے ضروری - مسالہ - سامان - مواد - نفس مضمون کے متعلق - ہیولیٰ کے متعلق - معنوی -",
+   "ex": []
+  },
+  {
+   "w": "Materiality",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "جسمانیت - مادیت -",
+   "ex": []
+  },
+  {
+   "w": "Materialism",
+   "pron": "mə-te-ri-əl-izm",
+   "pos": "n.",
+   "def": "Opinion that nothing exists but matter and its movements",
+   "ur": "یہ عقیدہ کہ مادہ ہی مادہ ہے اور روح مادے کی پیداوار ہے - شعور اور ارادہ مادے کے مظاہر ہیں - مادیت - مادہ پرستی - دہریت -",
+   "ex": []
+  },
+  {
+   "w": "Materialist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "دہریہ - مادہ پرست -",
+   "ex": []
+  },
+  {
+   "w": "Materialistic",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "دہری - مادہ پرستانہ -",
+   "ex": []
+  },
+  {
+   "w": "Materialize",
+   "pron": "mə-te-ri-ə-liz",
+   "pos": "v.t. & i.",
+   "def": "Make as material",
+   "ur": "جسمانی بنانا - تشکیل کرنا - جسمانی طور پر ظاہر ہونا - روحوں کو متشکل کرنا - ظہور میں آنا - واقع ہونا - حقیقت کا جامہ پہنانا - مادیت کے رنگ میں رنگنا -",
+   "ex": []
+  },
+  {
+   "w": "Materialization",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "وقوع - ظہور - واقع ہونا - ظاہر ہونا - مجسم ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Materially",
+   "pron": "mə-te-ri-ə-li",
+   "pos": "adj.",
+   "def": "Bodily",
+   "ur": "جسمانی حیثیت سے - جسماً - مادی حالت میں - مادی حالت سے - فی الحقیقت - در اصل -",
+   "ex": []
+  },
+  {
+   "w": "Maternal",
+   "pron": "mə-tər-nəl",
+   "pos": "adj.",
+   "def": "Of mother's side",
+   "ur": "ماں کا - مادرانہ - ماں کی طرف کا - ننھیال کا - ماں سے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Maternity",
+   "pron": "mə-tər-nit-i",
+   "pos": "n.",
+   "def": "Motherhood",
+   "ur": "ماں ہونا - ماں بننا - ماں پن - رشتہ مادری - زچگی - ماں کی محبت - مامتا -",
+   "ex": []
+  },
+  {
+   "w": "Mathematical",
+   "pron": "math-i-mat-ikəl",
+   "pos": "adj.",
+   "def": "Of mathematics, precise",
+   "ur": "علم ریاضی کی رو سے - ریاضی کے متعلق - ٹھیک ٹھیک - درست - جچا تلا -",
+   "ex": []
+  },
+  {
+   "w": "Mathematics",
+   "pron": "math-i-mat-iks",
+   "pos": "n.",
+   "def": "Science of quantity and space",
+   "ur": "علم ریاضی - علم کمیت و امتداد - ریاضیات - مقدار - فاصلہ اور وقت کا حساب -",
+   "ex": []
+  },
+  {
+   "w": "Mathematician",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ریاضی کا ماہر - مہندس - ریاضی دان -",
+   "ex": []
+  },
+  {
+   "w": "Matin",
+   "pron": "mat-in",
+   "pos": "n.",
+   "def": "Morning prayers",
+   "ur": "صبح کی نماز اور تسبیح خوانی - ورد صباحی - پرندوں کا چہچہانا - یاد خدا - اسمائے حسنہ کا ورد -",
+   "ex": []
+  },
+  {
+   "w": "Matinee",
+   "pron": "mat-i-nē",
+   "pos": "n.",
+   "def": "Afternoon performance",
+   "ur": "سہ پہر کا تماشا - سہ پہر کا جلسہ موسیقی -",
+   "ex": []
+  },
+  {
+   "w": "Matrass",
+   "pron": "mat-ras",
+   "pos": "n.",
+   "def": "Long-necked vessel used in distilling",
+   "ur": "قرنبیق - بھبکا - کٹھالی - لمبی بوتل -",
+   "ex": []
+  },
+  {
+   "w": "Matriarch",
+   "pron": "mat-ri-ark",
+   "pos": "n.",
+   "def": "Woman corresponding in status to patriarch",
+   "ur": "وہ عورت جو قبیلہ میں سردار کی ہم رتبہ ہو - خاندان کی بزرگ عورت - بچہ دان - سانچہ - قالب - اساسی رنگ جس سے دوسرے رنگ بنتے ہیں -",
+   "ex": []
+  },
+  {
+   "w": "Matrice",
+   "pron": "ma-tris",
+   "pos": "n.",
+   "def": "Matrix",
+   "ur": "دیکھو Matrix -",
+   "ex": []
+  },
+  {
+   "w": "Matricide",
+   "pron": "mat-ris-id",
+   "pos": "n.",
+   "def": "Killing one's own mother",
+   "ur": "ماں کو مار ڈالنا - مادر کشی - ماں کو مار ڈالنے والا - مادر کش - ماں کا قاتل -",
+   "ex": []
+  },
+  {
+   "w": "Matriculate",
+   "pron": "met-rik-ū-lāt",
+   "pos": "v.t. & i.",
+   "def": "Admit to privileges of university",
+   "ur": "مدرسہ میں داخل کرنا - کالج کی فہرست میں نام لکھنا - یونیورسٹی کے رجسٹر میں نام لکھ کر رکن بنانا - یونیورسٹی میں داخلہ کا حق عطا کرنا - داخلہ کا امتحان پاس کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Matriculation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "داخلہ جامعہ - یونیورسٹی میں داخل ہونا - امتحان داخلہ -",
+   "ex": []
+  },
+  {
+   "w": "Matrimony",
+   "pron": "mat-ri-mən-i",
+   "pos": "n.",
+   "def": "Rite of marriage",
+   "ur": "بیاہ - نکاح - ازدواج - شادی - (تاش) بعض کھیلوں میں ایک ہی رنگ کا بادشاہ اور یکم بڑا کھیل ہوتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Matrimonial",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "میاں بیوی کا - نکاح یا شادی کے متعلق - ازدواجی -",
+   "ex": []
+  },
+  {
+   "w": "Matrix",
+   "pron": "mat-riks",
+   "pos": "n.",
+   "def": "Womb",
+   "ur": "بچہ دانی - رحم مادر - سانچہ - قالب - مقام نشو و نما - دھات کا ٹکڑا - چٹان جس میں جواہرات ہوں - سیاہ، سفید، نیلا، پیلا اور لال پانچ اصلی رنگ -",
+   "ex": []
+  },
+  {
+   "w": "Matron",
+   "pron": "ma-trən",
+   "pos": "n.",
+   "def": "Woman managing domestic affairs of hospital or school",
+   "ur": "بیاہی عورت - وہ عورت جو شفاخانہ یا مدرسہ کی منتظم ہو - میٹرن -",
+   "ex": []
+  },
+  {
+   "w": "Matronage",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "جماعت منتظمات - مدرسہ یا شفاخانہ کی منتظمہ کا عہدہ -",
+   "ex": []
+  },
+  {
+   "w": "Matronship",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "منتظمہ کا کام - منتظمہ کی ذمہ داریاں -",
+   "ex": []
+  },
+  {
+   "w": "Mattamore",
+   "pron": "mat-ə-mor",
+   "pos": "n.",
+   "def": "Subterranean dwelling or storehouse",
+   "ur": "تل گھر - تہ خانہ - زمین دوز گودام یا بھو -",
+   "ex": []
+  },
+  {
+   "w": "Matter",
+   "pron": "mat-ər",
+   "pos": "n.",
+   "def": "Substance of which a physical thing is made",
+   "ur": "مادہ - جوہری مادہ - اصل - مغز - جسم - ہیولیٰ - شے - منشا - امر نزاعی - واقعہ - معاملہ - مقدمہ - حال - کیفیت - مطلب - معنی - کتاب یا تقریر کا مضمون - موضوع - مغز - مقام شکایت - مواد - پیپ - ریم -",
+   "ex": []
+  },
+  {
+   "w": "Mattery",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "مواد سے پر - مادہ سے بھرا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Matter",
+   "pron": "mat-ər",
+   "pos": "v.i.",
+   "def": "Be of importance",
+   "ur": "ضروری ہونا - اہم ہونا - پیپ پڑنا - پیپ بہنا -",
+   "ex": []
+  },
+  {
+   "w": "Matting",
+   "pron": "mat-ing",
+   "pos": "n.",
+   "def": "Fabric of hemp",
+   "ur": "بوریا - چٹائی - سن کی کرکٹ کھیلنے کی چٹائی -",
+   "ex": []
+  },
+  {
+   "w": "Mattock",
+   "pron": "mat-ək",
+   "pos": "n.",
+   "def": "Tool of pick shape",
+   "ur": "ایک قسم کی کدال یا پھاوڑا - پکاس -",
+   "ex": []
+  },
+  {
+   "w": "Mattold",
+   "pron": "mat-old",
+   "pos": "n.",
+   "def": "Person of erratic mind",
+   "ur": "غیر معمولی ذہانت مگر خراب دماغ آدمی - سنکی - گھڑی میں کچھ گھڑی میں کچھ - ذہین مگر بے وقوف آدمی -",
+   "ex": []
+  },
+  {
+   "w": "Mattress",
+   "pron": "mat-rəs",
+   "pos": "n.",
+   "def": "Canvas case stuffed with cotton, feathers or straw",
+   "ur": "گدا - توشک - بستا -",
+   "ex": []
+  },
+  {
+   "w": "Maturate",
+   "pron": "mə-tur-āt",
+   "pos": "v.i.",
+   "def": "Come to maturation",
+   "ur": "پھوڑے وغیرہ کا پکنا - مواد آنا -",
+   "ex": []
+  },
+  {
+   "w": "Maturation",
+   "pron": "mə-tur-a-shən",
+   "pos": "n.",
+   "def": "Ripening of morbific matter",
+   "ur": "پھوڑے کا پک جانا - پھوڑے میں پورا مواد آ جانا - پھل کا پکنا - پختہ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Mature",
+   "pron": "mə-tūr",
+   "pos": "adj.",
+   "def": "Fully developed",
+   "ur": "بالغ - کامل - پختہ - پوری نشو و نما کا - پختہ کار - واجب الادا - ہنڈی - تیار - پکا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Matureness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "تیار ہونا - واجب الادا ہونا - پختگی - بلوغ -",
+   "ex": []
+  },
+  {
+   "w": "Maturity",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بلوغ - پختگی - انقضائے میعاد -",
+   "ex": []
+  },
+  {
+   "w": "Mature",
+   "pron": "mə-tūr",
+   "pos": "v.t. & i.",
+   "def": "Develop fully, ripen",
+   "ur": "پکنا یا پکانا - تیار کرنا - تیار ہونا - مکمل کرنا - نشو و نما کا مکمل ہونا - بالغ ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Matutinal",
+   "pron": "mat-ū-tī-nəl",
+   "pos": "adj.",
+   "def": "Occurring in the morning",
+   "ur": "صبح کا - سویرے کا - صبح کے وقت واقع ہونے والا - صبح گاہی - صباحی - قبل از وقت -",
+   "ex": []
+  },
+  {
+   "w": "Maud",
+   "pron": "mawd",
+   "pos": "n.",
+   "def": "Scot shepherd's grey striped plaid",
+   "ur": "سکاٹ لینڈ کے چرواہوں کی دھاری دار چادر - اسی رنگ کا سفری کمبل یا بستر بند -",
+   "ex": []
+  },
+  {
+   "w": "Maudlin",
+   "pron": "mawd-lin",
+   "pos": "adj. & n.",
+   "def": "Tearful stage of drunkenness",
+   "ur": "بے جا رقیق القلب - نشہ کی وجہ سے گریاں - مدہوشی کی رقت - رونا -",
+   "ex": []
+  },
+  {
+   "w": "Maul, mall",
+   "pron": "mawl",
+   "pos": "n.",
+   "def": "Hammer, commonly of wood",
+   "ur": "گھن - موگری -",
+   "ex": []
+  },
+  {
+   "w": "Maul",
+   "pron": "mawl",
+   "pos": "v.t.",
+   "def": "Beat and bruise",
+   "ur": "سخت زد و کوب کرنا - زخمی کر دینا - بری گت بنانا - بے پروائی سے استعمال کرنا - خراب کر دینا - پرخچے اڑا دینا - دھجیاں بکھیر دینا -",
+   "ex": []
+  },
+  {
+   "w": "Maulstick",
+   "pron": "mawl-stik",
+   "pos": "n.",
+   "def": "Balancing stick of painters",
+   "ur": "وہ چھڑی جسے مصور بائیں ہاتھ میں توازن قائم رکھنے کے لیے پکڑتا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Maund",
+   "pron": "mawnd",
+   "pos": "n.",
+   "def": "Pakistani weight of varying value",
+   "ur": "ایک من - پکا من چالیس سیر کا - ٹوکری - چنگیر -",
+   "ex": []
+  },
+  {
+   "w": "Maunder",
+   "pron": "mawnd-ər",
+   "pos": "v.i.",
+   "def": "Move, act, listlessly",
+   "ur": "کھویا کھویا رہنا - بے جوڑ باتیں کہنا - ادھر ادھر کی بے ربط باتیں کرنا - لاپروائی اور سستی سے ادھر ادھر پھرنا -",
+   "ex": []
+  },
+  {
+   "w": "Maundy",
+   "pron": "mawnd-i",
+   "pos": "n.",
+   "def": "Ceremony of washing the feet of poor people",
+   "ur": "کیتھولک ملکوں میں غریبوں کے پیر دھونے کی رسم - انگلستان میں خیراتی جمعرات کو غریبوں میں خیرات بانٹنے کی رسم -",
+   "ex": []
+  },
+  {
+   "w": "Mausoleum",
+   "pron": "maw-so-le-əm",
+   "pos": "n.",
+   "def": "Magnificent tomb",
+   "ur": "قبر کا گنبد - شاندار گنبد - مقبرہ - روضہ - درگاہ -",
+   "ex": []
+  },
+  {
+   "w": "Mauve",
+   "pron": "mov",
+   "pos": "n.",
+   "def": "Bright but delicate purple dye",
+   "ur": "چمکدار مگر ہلکا بنفشی رنگ -",
+   "ex": []
+  },
+  {
+   "w": "Maw",
+   "pron": "maw",
+   "pos": "n.",
+   "def": "Stomach",
+   "ur": "پوٹا - معدہ - (مزاحاً) انسان کا معدہ -",
+   "ex": []
+  },
+  {
+   "w": "Mawkish",
+   "pron": "maw-kish",
+   "pos": "adj.",
+   "def": "Of faint sickly flavour",
+   "ur": "مکروہ - کریہہ - ناگوار - بودار - رقت پیدا کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Mawkishness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ناگواری - رقت - رونا پن -",
+   "ex": []
+  },
+  {
+   "w": "Maxilla",
+   "pron": "maks-i-lā",
+   "pos": "n.",
+   "def": "Upper jaw bone of animals",
+   "ur": "جبڑا - جبڑے - جبڑے کی بالائی ہڈی - جبڑے کی ہڈی -",
+   "ex": []
+  },
+  {
+   "w": "Maxillary",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "جبڑے کے متعلق - جبڑے کی ہڈی کی - جبڑے کی -",
+   "ex": []
+  },
+  {
+   "w": "Maxim",
+   "pron": "maks-im",
+   "pos": "n.",
+   "def": "General truth, principle",
+   "ur": "کہاوت - مقولہ - قاعدہ - اصول - حکمت - قول - دانش مندوں کا قول -",
+   "ex": []
+  },
+  {
+   "w": "Maxim",
+   "pron": "maks-im",
+   "pos": "n.",
+   "def": "Single-barrelled quick-firing machine-gun",
+   "ur": "ایک نال کی مشین گن جو تیزی سے گولیاں برساتی ہے -",
+   "ex": []
+  },
+  {
+   "w": "Maximalist",
+   "pron": "maks-im-ə-list",
+   "pos": "n.",
+   "def": "A person who insists on the maximum demands",
+   "ur": "ایسا شخص جو اپنے مطالبات پر اڑا رہے اور کوئی سمجھوتہ نہ کرے -",
+   "ex": []
+  },
+  {
+   "w": "Maximize",
+   "pron": "maks-im-īz",
+   "pos": "v.t.",
+   "def": "Magnify to the utmost",
+   "ur": "بہت بڑھا دینا - بڑھا چڑھا کر دکھانا - غلو کرنا - انتہائی پہلو اختیار کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Maximation",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "انتہائی حد تک پہنچانا - مبالغہ کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Maximum",
+   "pron": "maks-im-əm",
+   "pos": "n.",
+   "def": "Highest quantity or magnitude",
+   "ur": "بڑی سے بڑی مقدار - آخری حد - زیادہ سے زیادہ کوئی چیز -",
+   "ex": []
+  },
+  {
+   "w": "Maximus",
+   "pron": "maks-i-məs",
+   "pos": "adj.",
+   "def": "Eldest of the names",
+   "ur": "ایک نام کے کئی لڑکوں میں سب سے بڑا -",
+   "ex": []
+  },
+  {
+   "w": "May",
+   "pron": "mā",
+   "pos": "v. aux.",
+   "def": "Expressing possibility",
+   "ur": "ممکن ہونا - اختیار ہونا - امکان ہونا - سکنا - خدا کرے - شاید ایسا ہو -",
+   "ex": []
+  },
+  {
+   "w": "May",
+   "pron": "ma",
+   "pos": "n.",
+   "def": "Maiden",
+   "ur": "نو عمر لڑکی - نوخیز - کنواری - دوشیزہ -",
+   "ex": []
+  },
+  {
+   "w": "May",
+   "pron": "mā",
+   "pos": "n.",
+   "def": "Fifth month of the year",
+   "ur": "سال کا پانچواں مہینہ مئی -",
+   "ex": []
+  },
+  {
+   "w": "May-hap",
+   "pron": "mā-hap",
+   "pos": "adv.",
+   "def": "Probably",
+   "ur": "شاید - غالباً -",
+   "ex": []
+  },
+  {
+   "w": "May-day",
+   "pron": "mā-dā",
+   "pos": "n.",
+   "def": "International distress signal",
+   "ur": "بین الاقوامی خطرہ اور مدد کا اشارہ جو بحری اور ہوائی جہاز استعمال کرتے ہیں - یورپ میں یکم مئی موسم بہار کے آغاز کا دن ہے - یہ دن جشن میں گزارا جاتا ہے - رقص و سرود کا دن -",
+   "ex": []
+  },
+  {
+   "w": "Maya",
+   "pron": "ma-ya",
+   "pos": "n.",
+   "def": "Illusion",
+   "ur": "دنیا کی نعمتیں - فریب زندگی - دنیا - فریب نظر - ہندوستان کے قدیم فلسفہ اور دیومالا میں دنیا کو فریب اور دھوکا قرار دیا گیا ہے -",
+   "ex": []
+  },
+  {
+   "w": "Mayor",
+   "pron": "ma-ər",
+   "pos": "n.",
+   "def": "Head of municipal corporation",
+   "ur": "میر بلدیہ - صدر بلدیہ -",
+   "ex": []
+  },
+  {
+   "w": "Mayoral",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "صدر بلدیہ کے متعلق - میری - صدارتی -",
+   "ex": []
+  },
+  {
+   "w": "Mayoralty",
+   "pron": "ma-ər-əl-ti",
+   "pos": "n.",
+   "def": "Mayor's office",
+   "ur": "عہدہ صدارت بلدیہ - میئر کا زمانہ خدمت -",
+   "ex": []
+  },
+  {
+   "w": "Mayoress",
+   "pron": "ma-ər-es",
+   "pos": "n.",
+   "def": "Wife of mayor",
+   "ur": "صدر بلدیہ کی بیوی -",
+   "ex": []
+  },
+  {
+   "w": "Mazarine",
+   "pron": "maz-ə-rin",
+   "pos": "n. & adj.",
+   "def": "Deep rich blue",
+   "ur": "گہرا نیلا رنگ - لاجوردی -",
+   "ex": []
+  },
+  {
+   "w": "Mazdaism",
+   "pron": "maz-da-izm",
+   "pos": "n.",
+   "def": "Zoroastrianism",
+   "ur": "زرتشتی مذہب - زرتشتیت -",
+   "ex": []
+  },
+  {
+   "w": "Maze",
+   "pron": "maz",
+   "pos": "n. & v.t.",
+   "def": "Labyrinth",
+   "ur": "بھول بھلیاں - گورکھ دھندا - راستوں کا پیچیدہ جال - پیچ در پیچ راستے - حیران کر دینا - سراسیمہ کرنا - گھبرا دینا - چکر میں ڈال دینا -",
+   "ex": []
+  },
+  {
+   "w": "Maziness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "چکر دار ہونا - پیچدار راستہ ہونا - پیچ در پیچ ہونا - گورکھ دھندا ہونا -",
+   "ex": []
+  },
+  {
+   "w": "Mazy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "الجھا ہوا - چکردار - پیچ در پیچ -",
+   "ex": []
+  },
+  {
+   "w": "Me",
+   "pron": "me",
+   "pos": "pron.",
+   "def": "Objective case of I",
+   "ur": "مجھے - مجھکو - میرے تئیں - اپنے تئیں - (بول چال) میں -",
+   "ex": []
+  },
+  {
+   "w": "Mead",
+   "pron": "med",
+   "pos": "n.",
+   "def": "Liquor of fermented honey and water",
+   "ur": "شہد اور پانی کی شراب - شہد کی شراب - شہد کا شربت -",
+   "ex": []
+  },
+  {
+   "w": "Meadow-mead",
+   "pron": "med-o",
+   "pos": "n.",
+   "def": "Piece of grassland",
+   "ur": "چراگاہ - گھاس والا قطعہ زمین -",
+   "ex": []
+  },
+  {
+   "w": "Meadowy",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "رنے کا سا - سبزہ زار کی طرح - ایسی جگہ جہاں گھاس اور سبزہ کی کثرت ہو -",
+   "ex": []
+  },
+  {
+   "w": "Meagre",
+   "pron": "me-gər",
+   "pos": "adj.",
+   "def": "Lean, scanty",
+   "ur": "دبلا پتلا - لاغر - حقیر - نامکمل - ناقص - بنجر -",
+   "ex": []
+  },
+  {
+   "w": "Meagreness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "بے مائگی - کمی - نقاہت - لاغری -",
+   "ex": []
+  },
+  {
+   "w": "Meal",
+   "pron": "mel",
+   "pos": "n.",
+   "def": "Edible thing or gram",
+   "ur": "آٹا - بیسن - روٹی - خوراک - کھانا - ناشتہ - ستو - غذا -",
+   "ex": []
+  },
+  {
+   "w": "Meal",
+   "pron": "mel",
+   "pos": "n. & v.i.",
+   "def": "Food, time of taking food",
+   "ur": "غذا - طعام - کھانے کا وقت - دودھ جو ایک وقت میں بھینس یا گائے سے حاصل ہو - کھانا کھانا -",
+   "ex": []
+  },
+  {
+   "w": "Mealy",
+   "pron": "mēl-i",
+   "pos": "adj.",
+   "def": "Like meal",
+   "ur": "آٹے جیسا - سوکھا - بھربھرا - ابلق (گھوڑا) - پیلے رنگ کا - چرب زبان - چکنی چپڑی باتیں کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Mealy-mouthed",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "چکنی چپڑی باتیں کرنے والا - چرب زبان -",
+   "ex": []
+  },
+  {
+   "w": "Mealiness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "پیلا پن - چرب زبانی - بھر بھرا پن -",
+   "ex": []
+  },
+  {
+   "w": "Mean",
+   "pron": "mēn",
+   "pos": "adj.",
+   "def": "Inferior, shabby",
+   "ur": "حقیر - ذلیل - کمینہ - نیچ - خسیس - پاجی - کم حیثیت - گھٹیا - بخیل - تنگ خیال - تنگ ظرف -",
+   "ex": []
+  },
+  {
+   "w": "Meanly",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قلیل مقدار میں - بخل سے - کمینہ پن سے - افلاس کی حالت میں -",
+   "ex": []
+  },
+  {
+   "w": "Meanness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "رذالت - کمینگی - دنائت -",
+   "ex": []
+  },
+  {
+   "w": "Mean",
+   "pron": "mēn",
+   "pos": "n.",
+   "def": "Condition, pecuniary resource",
+   "ur": "نیچ درجہ کا - اوسط درجہ - اعتدال - توسل - ذریعہ - واسطہ - (جمع) لوازمہ - اسباب - آمدنی - دولت - ثروت -",
+   "ex": []
+  },
+  {
+   "w": "Mean",
+   "pron": "mēn",
+   "pos": "adj.",
+   "def": "Inferior, poor, middle",
+   "ur": "درمیانی - وسطی - درمیان کا - منجھلا - بیچ کا - متوسط -",
+   "ex": []
+  },
+  {
+   "w": "Mean",
+   "pron": "mēn",
+   "pos": "v.t.",
+   "def": "Have in mind",
+   "ur": "چاہنا - نیت کرنا - مد نظر رکھنا - دل میں رکھنا - مطلب ہونا - مراد ہونا - کسی چیز کے لیے مخصوص کرنا - کسی مقصد کے لیے بنانا -",
+   "ex": []
+  },
+  {
+   "w": "Meander",
+   "pron": "mi-an-dər",
+   "pos": "n. & v.i.",
+   "def": "Winding path",
+   "ur": "گھماؤ - چکر - پیچ - موڑ - پیچ دار راستہ - ادھر ادھر پھرنا - دریا کا چکر کھاتے ہوئے بہنا - چکر لگانا -",
+   "ex": []
+  },
+  {
+   "w": "Meanderine",
+   "pron": "mi-an-dər-in",
+   "pos": "adj.",
+   "def": "Full of windings",
+   "ur": "پیچ دار - خمدار - پر پیچ -",
+   "ex": []
+  },
+  {
+   "w": "Meaning",
+   "pron": "mēn-ing",
+   "pos": "n.",
+   "def": "What is meant",
+   "ur": "مقصد - معنی - مطلب - مدعا - مراد - ارادہ - منشا -",
+   "ex": []
+  },
+  {
+   "w": "Meaning",
+   "pron": "mēn-ing",
+   "pos": "adj.",
+   "def": "Expressive",
+   "ur": "پر معنی - معنی خیز - پر مطلب -",
+   "ex": []
+  },
+  {
+   "w": "Measles",
+   "pron": "mē-zls",
+   "pos": "n.",
+   "def": "Infectious disease with red spots on skin",
+   "ur": "ایک قسم کی چھوٹی چیچک - کھسرا - کنکر - پتھر -",
+   "ex": []
+  },
+  {
+   "w": "Measly",
+   "pron": "mē-z-li",
+   "pos": "adj.",
+   "def": "Of measles",
+   "ur": "کھسرے کا - جسے کھسرا ہوا ہو - (بول چال) حقیر - ذلیل - نکما -",
+   "ex": []
+  },
+  {
+   "w": "Measure",
+   "pron": "me-zh-ə-r",
+   "pos": "n.",
+   "def": "Size, quantity",
+   "ur": "پیمائش - ناپ - تول - اندازہ - مقدار - ناپنے کا فیتہ - گز یا اور کوئی ناپ - پیمائش کا طریقہ - شعر کا وزن - گیت کی تال یا وشرام - تدبیر - کاروائی - قانون - ضابطہ -",
+   "ex": []
+  },
+  {
+   "w": "Measure",
+   "pron": "me-zh-ər",
+   "pos": "v.t. & i.",
+   "def": "Estimate, ascertain, look up",
+   "ur": "اندازہ کرنا - پیمائش کرنا - ناپنا - تولنا - کسی شے یا شخص کو غور سے دیکھنا - کسی کے چال چلن کا اندازہ کرنا - طاقت آزمانا - قطع مسافت کرنا - تقسیم کرنا - بانٹنا - دینا -",
+   "ex": []
+  },
+  {
+   "w": "Measurable",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "قابل پیمائش -",
+   "ex": []
+  },
+  {
+   "w": "Measurement",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "اندازہ - پیمائش - ناپ - تول -",
+   "ex": []
+  },
+  {
+   "w": "Measured",
+   "pron": "me-zh-ər-d",
+   "pos": "adj.",
+   "def": "Carefully weighed",
+   "ur": "نپا ہوا - تلا ہوا - اندازہ کیا ہوا - جچا تلا - مناسب - موزوں - معین - محدود - متعین -",
+   "ex": []
+  },
+  {
+   "w": "Meat",
+   "pron": "met",
+   "pos": "n.",
+   "def": "Animal flesh as food",
+   "ur": "گوشت - لحم - گوشت بطور غذا - گوشت کا کھانا - پکا ہوا گوشت -",
+   "ex": []
+  },
+  {
+   "w": "As full as an egg is of meat",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "غذائیت سے پر - بالکل بھرا ہوا -",
+   "ex": []
+  },
+  {
+   "w": "Green meat",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "کاری سبزی -",
+   "ex": []
+  },
+  {
+   "w": "Meat offering",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "آٹے تیل کا چڑھاوا - جانور کی بھینٹ -",
+   "ex": []
+  },
+  {
+   "w": "One man's meat is another man's poison",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "ہر ایک کی پسند جدا جدا ہے - وہی چیز ایک کے لیے امرت اور دوسرے کے لیے زہر ہے -",
+   "ex": []
+  },
+  {
+   "w": "This was meat and drink to him",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "یہ اس کے لیے ایک نعمت تھی -",
+   "ex": []
+  },
+  {
+   "w": "Meaty",
+   "pron": "mēt-i",
+   "pos": "adj.",
+   "def": "Full of meat",
+   "ur": "پر گوشت - گوشت کا - بھر بھرا - مقوی -",
+   "ex": []
+  },
+  {
+   "w": "Mecca",
+   "pron": "mek-ā",
+   "pos": "n.",
+   "def": "The city of peace",
+   "ur": "بیت اللہ - مکہ معظمہ - بلد الامین - سب سے بڑی جگہ جو کسی چیز کے لیے مشہور ہو -",
+   "ex": []
+  },
+  {
+   "w": "Mechanic",
+   "pron": "mi-kan-ik",
+   "pos": "n.",
+   "def": "Skilled workman",
+   "ur": "کاریگر - دست کار - مستری - ہنرمند - مشین چلانے والا - مشینوں کا کام جاننے والا -",
+   "ex": []
+  },
+  {
+   "w": "Mechanics",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "علم جرثقیل - مشینوں کا علم - میکانیات -",
+   "ex": []
+  },
+  {
+   "w": "Mechanical",
+   "pron": "mi-kən-ik-əl",
+   "pos": "adj.",
+   "def": "Of machines or mechanism",
+   "ur": "کلوں کے متعلق - میکانی -",
+   "ex": []
+  },
+  {
+   "w": "Mechanically",
+   "pron": "",
+   "pos": "adv.",
+   "def": "",
+   "ur": "کٹ پتلی کی طرح - مشین کی طرح - کلوں کے ذریعے سے -",
+   "ex": []
+  },
+  {
+   "w": "Mechanician",
+   "pron": "mi-kan-i-shi-ən",
+   "pos": "n.",
+   "def": "One skilled in construction of machinery",
+   "ur": "مشین بنانے والا - مشین ساز - مشینوں کی ساخت کا ماہر -",
+   "ex": []
+  },
+  {
+   "w": "Mechanism",
+   "pron": "mi-kan-izm",
+   "pos": "n.",
+   "def": "Structure of machine",
+   "ur": "کل کی ساخت - کل کے پرزے - بناوٹ - کسی چیز کی ساخت یا ترتیب - مشینوں کا فنی پہلو - ظاہری ساخت -",
+   "ex": []
+  },
+  {
+   "w": "Mechanist",
+   "pron": "me-kan-ist",
+   "pos": "n.",
+   "def": "Expert in mechanics",
+   "ur": "میکانیات کا ماہر - مشینوں کی ساخت کا ماہر - مشین ساز - کاریگر - جو میکانی نظریہ کا قائل ہو -",
+   "ex": []
+  },
+  {
+   "w": "Mechanize",
+   "pron": "me-kan-iz",
+   "pos": "v.t.",
+   "def": "Give mechanical character to",
+   "ur": "مشین کی طرح بنا دینا - مشینوں سے ہر طرح کا کام لینا - مکانیکی بنا دینا - ہر شعبہ حیات میں مشینوں کو داخل کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Medal",
+   "pron": "med-l",
+   "pos": "n.",
+   "def": "Piece of metal with marks or inscription",
+   "ur": "تمغہ - بلہ - امتیازی نشان - سکہ - پرانا سکہ -",
+   "ex": []
+  },
+  {
+   "w": "The reverse of the medal",
+   "pron": "",
+   "pos": "",
+   "def": "",
+   "ur": "تصویر کا دوسرا رخ -",
+   "ex": []
+  },
+  {
+   "w": "Medallion",
+   "pron": "me-dal-yən",
+   "pos": "n.",
+   "def": "Large medal, portrait",
+   "ur": "بڑا تمغہ - کوئی تمغہ نما چیز - کوئی تمغہ جس پر ابھری ہوئی تصویر یا نشان ہو -",
+   "ex": []
+  },
+  {
+   "w": "Medallist",
+   "pron": "med-ə-list",
+   "pos": "n.",
+   "def": "Designer, recipient of medal",
+   "ur": "تمغہ ساز - تمغہ یافتہ شخص - وہ شخص جس نے دوسروں کے مقابلہ میں نمایاں کامیابی حاصل کی ہو -",
+   "ex": []
+  },
+  {
+   "w": "Meddle",
+   "pron": "med-l",
+   "pos": "v.i.",
+   "def": "Interfere in",
+   "ur": "دخل دینا - دخل اندازی کرنا - دست اندازی کرنا - مداخلت کرنا - بیجا طور پر دخل دینا - کسی کام میں ٹانگ اڑانا - دخل در معقولات کرنا -",
+   "ex": []
+  },
+  {
+   "w": "Meddler",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "ٹانگ اڑانے والا - بلا وجہ مداخلت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Meddlesome",
+   "pron": "",
+   "pos": "adj.",
+   "def": "",
+   "ur": "فسادی - بلا وجہ دخل دینے والا - مداخلت کرنے والا -",
+   "ex": []
+  },
+  {
+   "w": "Meddlesomeness",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "فساد کرنے کا شوق - ٹانگ اڑانے کی خو - دخل دینے کی عادت -",
+   "ex": []
+  },
+  {
+   "w": "Mediaeval",
+   "pron": "med-i-e-vl",
+   "pos": "adj.",
+   "def": "Of middle ages",
+   "ur": "چھٹی صدی سے پندرہویں صدی تک کا - قرون وسطیٰ کا - قرون وسطیٰ کے متعلق -",
+   "ex": []
+  },
+  {
+   "w": "Mediaevalism",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "قرون وسطیٰ کے عام عقائد - قرون وسطیٰ کی معاشرت - قرون وسطیٰ کا نظام -",
+   "ex": []
+  },
+  {
+   "w": "Mediaevalist",
+   "pron": "",
+   "pos": "n.",
+   "def": "",
+   "ur": "قرون وسطیٰ کے نظام و معاشرت کا محقق -",
    "ex": []
   }
  ],
